@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for API export pattern
+description: Searching for specific API method definitions in agentmemory-hermes-integration
 resource: agentmemory://observation/obs_mxommjex_0a31b5eeb7c2
-tags: ["observation"]
+tags: ["API documentation", "POST method", "code search", "search"]
 timestamp: 2026-12-15T11:36:58.569681+00:00
 source: agentmemory
 session_id: local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":387,"error_message":null,"is_error":false,"status":"ok","task_id":"local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198","tool_call_id":"call_01a2797dcc7f734a8cadc87ce009cbbc","tool_input":{"path":"/Users/davec/.hermes/skills/autonomous-ai-agents/agentmemory-hermes-integration","pattern":"api::export is POST"},"tool_name":"search_files","tool_output":"{\"total_cou…
+The agent attempted to locate occurrences of a specific API pattern within the Hermes integration directory. No matching files or lines were found, suggesting the pattern might be incorrect or documented differently in the codebase.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Search pattern used: "api::export is POST"
+- Search scope: /Users/davec/.hermes/skills/autonomous-ai-agents/agentmemory-hermes-integration
+- Search returned 0 results
+
+## Concepts
+- API documentation
+- POST method
+- code search
+
+## Files
+- `/Users/davec/.hermes/skills/autonomous-ai-agents/agentmemory-hermes-integration`
+
+_Importance: 2 · Confidence: 1_

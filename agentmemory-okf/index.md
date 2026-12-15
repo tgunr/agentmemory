@@ -6,7 +6,7 @@ description: Auto-generated OKF export of AgentMemory
 ---
 # AgentMemory OKF Bundle
 
-_Exported 2026-12-15T11:37:02.376910Z from AgentMemory v0.9.33 -> OKF v0.1_
+_Exported 2026-12-15T11:41:52.823244Z from AgentMemory v0.9.33 -> OKF v0.1_
 
 * [Session cb731076e754](sessions/cb731076e754.md) — 2 obs
 * [Session eed4ecd6b94e](sessions/eed4ecd6b94e.md) — 0 obs
@@ -10494,12 +10494,14 @@ _Exported 2026-12-15T11:37:02.376910Z from AgentMemory v0.9.33 -> OKF v0.1_
 * [Session local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42](sessions/local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42.md) — 40 obs
 * [Session local-89fa554ae3dcddd199c44c8b456b713db13f310d25e94a64a6a9d9d977bdabee](sessions/local-89fa554ae3dcddd199c44c8b456b713db13f310d25e94a64a6a9d9d977bdabee.md) — 8 obs
 * [Session local-75bdd1d4ab62bfb58cf1abff766f64b51d46aae65705d32067d8532192a74a4c](sessions/local-75bdd1d4ab62bfb58cf1abff766f64b51d46aae65705d32067d8532192a74a4c.md) — 56 obs
-* [Session local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198](sessions/local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198.md) — 45 obs
+* [Session local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198](sessions/local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198.md) — 59 obs
 * [Session local-49e0ced5dcc655f21e25b604a5ecd4a74e41b2f864723c7b81a01982dfb95ec2](sessions/local-49e0ced5dcc655f21e25b604a5ecd4a74e41b2f864723c7b81a01982dfb95ec2.md) — 1 obs
 * [Session local-13ea29e2819817303425bc413ec1c65257039f02453349faecd65524ae6ad0ba](sessions/local-13ea29e2819817303425bc413ec1c65257039f02453349faecd65524ae6ad0ba.md) — 9 obs
 * [Session local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78](sessions/local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78.md) — 1 obs
 * [Session local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679](sessions/local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679.md) — 2 obs
 * [Session local-907036bd9dd526e4e9e48d4146e7140b6594d809fd365a4ca45ad02ff26e4f3a](sessions/local-907036bd9dd526e4e9e48d4146e7140b6594d809fd365a4ca45ad02ff26e4f3a.md) — 14 obs
+* [Session local-cc0f5ea17242bae046308b8f1ebf846babf1841ee67f8fb33de00f140da6503a](sessions/local-cc0f5ea17242bae046308b8f1ebf846babf1841ee67f8fb33de00f140da6503a.md) — 14 obs
+* [Session local-4781c5cf73e388a2c03f13deb120603044173b46076899d1fffd17772634db26](sessions/local-4781c5cf73e388a2c03f13deb120603044173b46076899d1fffd17772634db26.md) — 1 obs
 * [Memory: Love State test memory - white oak UV printing requires proper surface preparati](memories/mem_mrmlwszp_70b56ec8edd6.md)
 * [Memory: Test embedding pipeline: verify that Xenova all-MiniLM-L6-v2 generates 384-dim v](memories/mem_mrmma893_d0a9993676df.md)
 * [Memory: Kilo Code verified memory at  via MCP wrapper proxy](memories/mem_mrnuu7e2_6fa12d394caa.md)
