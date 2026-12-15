@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /Users/davec/Desktop/Camera Grid/pyproject.toml
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:52.014Z
+source: agentmemory
+graph_id: gn_mwtyzrcw_b40331287804
+---
+# Node
+
+- **Type:** file

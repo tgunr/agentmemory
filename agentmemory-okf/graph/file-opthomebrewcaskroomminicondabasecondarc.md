@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /opt/homebrew/Caskroom/miniconda/base/.condarc
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:42.076Z
+source: agentmemory
+graph_id: gn_mwtz08wt_b9f86c6c6ee7
+---
+# Node
+
+- **Type:** file

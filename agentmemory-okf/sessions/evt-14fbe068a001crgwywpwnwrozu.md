@@ -3,7 +3,7 @@ type: Session
 title: Session evt_14fbe068a001CRgWYWpwnwRozU
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_14fbe068a001CRgWYWpwnwRozU
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-18T16:00:16.247Z
 source: agentmemory
 session_id: evt_14fbe068a001CRgWYWpwnwRozU
@@ -12,7 +12,7 @@ session_id: evt_14fbe068a001CRgWYWpwnwRozU
 
 - **Project:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime
 - **CWD:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-10-18T16:00:16.047Z
 - **Updated:** 2026-10-18T16:00:16.247Z

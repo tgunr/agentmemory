@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: shell script execution
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:46:21.804Z
+source: agentmemory
+graph_id: gn_mwtyzrrr_b9b0bfdb93d6
+---
+# Node
+
+- **Type:** concept

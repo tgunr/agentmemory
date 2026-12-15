@@ -1,15 +1,12 @@
 ---
 type: GraphFile
-title: ~/.hermes/.env
+title: //~/.hermes/.env
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:07.754Z
+timestamp: 2026-11-24T00:42:42.553Z
 source: agentmemory
-graph_id: gn_mrtd1ane_0459ab5b51c4
+graph_id: gn_mwtz09a1_058375279e4e
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `description`: Environment variables with BlueBubbles credentials

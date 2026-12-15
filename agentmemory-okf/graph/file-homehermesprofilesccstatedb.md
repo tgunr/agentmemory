@@ -1,15 +1,12 @@
 ---
 type: GraphFile
-title: $HOME/.hermes/profiles/cc/state.db
+title: /home/.hermes/profiles/cc/state.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:52.862Z
+timestamp: 2026-11-24T00:42:42.811Z
 source: agentmemory
-graph_id: gn_mrtd29ge_f8c810fda441
+graph_id: gn_mwtz09h8_b28f002c444a
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `purpose`: CC profile SQLite state database

@@ -3,7 +3,7 @@ type: GraphFile
 title: /Volumes/AI/agentmemory/src/functions/summarize.ts
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:47.502Z
+timestamp: 2026-11-24T00:46:58.411Z
 source: agentmemory
 graph_id: gn_mrtd1oj9_739ba4ebe802
 ---

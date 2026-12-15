@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /Volumes/AI/agentmemory/plugin/.mcp.json
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:44:13.238Z
+source: agentmemory
+graph_id: gn_mwtz2793_82ef26d39051
+---
+# Node
+
+- **Type:** file

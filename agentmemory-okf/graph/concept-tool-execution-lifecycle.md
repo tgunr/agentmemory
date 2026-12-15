@@ -3,7 +3,7 @@ type: GraphConcept
 title: tool execution lifecycle
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-16T18:27:38.781Z
+timestamp: 2026-11-26T18:35:24.611Z
 source: agentmemory
 graph_id: gn_mrnud6l9_544cdc36cf86
 ---

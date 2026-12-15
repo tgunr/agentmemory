@@ -3,7 +3,7 @@ type: Session
 title: Session evt_11fe72a84001z0ZUpaDMCbuvic
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_11fe72a84001z0ZUpaDMCbuvic
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-09T09:03:25.850Z
 source: agentmemory
 session_id: evt_11fe72a84001z0ZUpaDMCbuvic
@@ -12,7 +12,7 @@ session_id: evt_11fe72a84001z0ZUpaDMCbuvic
 
 - **Project:** /Users/davec/.startup
 - **CWD:** /Users/davec/.startup
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-10-09T09:03:25.832Z
 - **Updated:** 2026-10-09T09:03:25.850Z

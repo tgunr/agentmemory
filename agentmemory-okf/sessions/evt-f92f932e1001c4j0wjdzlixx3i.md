@@ -3,7 +3,7 @@ type: Session
 title: Session evt_f92f932e1001c4j0wjDZlixx3i
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_f92f932e1001c4j0wjDZlixx3i
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-24T07:13:52.893Z
 source: agentmemory
 session_id: evt_f92f932e1001c4j0wjDZlixx3i
@@ -12,7 +12,7 @@ session_id: evt_f92f932e1001c4j0wjDZlixx3i
 
 - **Project:** /Users/davec
 - **CWD:** /Users/davec
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-07-24T07:13:52.872Z
 - **Updated:** 2026-07-24T07:13:52.893Z

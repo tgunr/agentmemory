@@ -6,7 +6,7 @@ description: Auto-generated OKF export of AgentMemory
 ---
 # AgentMemory OKF Bundle
 
-_Exported 2026-11-23T09:00:23.595Z from AgentMemory v0.9.27 -> OKF v0.1_
+_Exported 2026-12-15T11:37:02.376910Z from AgentMemory v0.9.33 -> OKF v0.1_
 
 * [Session cb731076e754](sessions/cb731076e754.md) — 2 obs
 * [Session eed4ecd6b94e](sessions/eed4ecd6b94e.md) — 0 obs
@@ -715,7 +715,7 @@ _Exported 2026-11-23T09:00:23.595Z from AgentMemory v0.9.27 -> OKF v0.1_
 * [Session 20260806_080449_9e650f](sessions/20260806-080449-9e650f.md) — 13 obs
 * [Session 20260806_081527_c12345](sessions/20260806-081527-c12345.md) — 11 obs
 * [Session 20260806_083204_2a1fd6](sessions/20260806-083204-2a1fd6.md) — 35 obs
-* [Session 20260806_084129_e170ed](sessions/20260806-084129-e170ed.md) — 197 obs
+* [Session 20260806_084129_e170ed](sessions/20260806-084129-e170ed.md) — 215 obs
 * [Session evt_fd7739027001Ec5iSiEVOxyHWU](sessions/evt-fd7739027001ec5isievoxyhwu.md) — 1 obs
 * [Session evt_fd7739088001s4Pb5VYrNSkFoZ](sessions/evt-fd7739088001s4pb5vyrnskfoz.md) — 1 obs
 * [Session evt_fd77394590018Ynw16w9rQfyz0](sessions/evt-fd77394590018ynw16w9rqfyz0.md) — 1 obs
@@ -2849,7 +2849,7 @@ _Exported 2026-11-23T09:00:23.595Z from AgentMemory v0.9.27 -> OKF v0.1_
 * [Session cron_a9b330e497a5_20260929_065343](sessions/cron-a9b330e497a5-20260929-065343.md) — 11 obs
 * [Session cron_df2ba22a5941_20260929_065448](sessions/cron-df2ba22a5941-20260929-065448.md) — 4 obs
 * [Session cron_d83aeb5238b5_20260929_065549](sessions/cron-d83aeb5238b5-20260929-065549.md) — 5 obs
-* [Session 20260928_073419_a59040](sessions/20260928-073419-a59040.md) — 81 obs
+* [Session 20260928_073419_a59040](sessions/20260928-073419-a59040.md) — 227 obs
 * [Session 20260929_071815_cfed8c](sessions/20260929-071815-cfed8c.md) — 55 obs
 * [Session cron_a9b330e497a5_20260929_080050](sessions/cron-a9b330e497a5-20260929-080050.md) — 9 obs
 * [Session cron_d83aeb5238b5_20260929_090049](sessions/cron-d83aeb5238b5-20260929-090049.md) — 8 obs
@@ -2944,7 +2944,7 @@ _Exported 2026-11-23T09:00:23.595Z from AgentMemory v0.9.27 -> OKF v0.1_
 * [Session 20261005_010820_5efcee](sessions/20261005-010820-5efcee.md) — 68 obs
 * [Session 20261005_012759_d8e5b3](sessions/20261005-012759-d8e5b3.md) — 119 obs
 * [Session 20261005_014523_2ae9d9](sessions/20261005-014523-2ae9d9.md) — 1 obs
-* [Session 20261005_021022_78c10e](sessions/20261005-021022-78c10e.md) — 214 obs
+* [Session 20261005_021022_78c10e](sessions/20261005-021022-78c10e.md) — 440 obs
 * [Session cron_4b310d35c4fd_20261005_021246](sessions/cron-4b310d35c4fd-20261005-021246.md) — 1 obs
 * [Session cron_4b310d35c4fd_20261005_030010](sessions/cron-4b310d35c4fd-20261005-030010.md) — 1 obs
 * [Session cron_9dfd463ca7d0_20261005_030010](sessions/cron-9dfd463ca7d0-20261005-030010.md) — 1 obs
@@ -10064,6 +10064,442 @@ _Exported 2026-11-23T09:00:23.595Z from AgentMemory v0.9.27 -> OKF v0.1_
 * [Session local-7e6a3f30ab8f3dd64ee282b77dabb96a80931ea82e50eb6836908ccc304dfae7](sessions/local-7e6a3f30ab8f3dd64ee282b77dabb96a80931ea82e50eb6836908ccc304dfae7.md) — 32 obs
 * [Session local-0c78ab2b557c0540fd0c6c554fd4170db2d8730d8089e558cba4556d9d710ac1](sessions/local-0c78ab2b557c0540fd0c6c554fd4170db2d8730d8089e558cba4556d9d710ac1.md) — 41 obs
 * [Session local-a9c2a69f01adc9f9eff8b23924794d59dc4d506600ea0ceec5432b53a280f240](sessions/local-a9c2a69f01adc9f9eff8b23924794d59dc4d506600ea0ceec5432b53a280f240.md) — 1 obs
+* [Session local-a810bd093dd247e43aa8d13c032d613e94fb81a8edbb97f8c0c83f7b7d9d1315](sessions/local-a810bd093dd247e43aa8d13c032d613e94fb81a8edbb97f8c0c83f7b7d9d1315.md) — 1 obs
+* [Session local-1b0d50b4412ca2b127f1ff6404d4b4faf98d1b0747c5bfde143fcadae685c1ad](sessions/local-1b0d50b4412ca2b127f1ff6404d4b4faf98d1b0747c5bfde143fcadae685c1ad.md) — 4 obs
+* [Session local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650](sessions/local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650.md) — 259 obs
+* [Session local-fe1050ec9845ffa53ad2ff946e656b3871f0082defec7ce2e61b9cc13f0b9b65](sessions/local-fe1050ec9845ffa53ad2ff946e656b3871f0082defec7ce2e61b9cc13f0b9b65.md) — 11 obs
+* [Session local-d0c9450d1b3b66150fe9b614331f5f3f1a37da50e9e9eb5bf3ab7172c886f6a2](sessions/local-d0c9450d1b3b66150fe9b614331f5f3f1a37da50e9e9eb5bf3ab7172c886f6a2.md) — 24 obs
+* [Session local-8c13fd2c9f152dea5f2e1c841191d92a9ed2a739a17b640a69a9d6eeb42e5ed1](sessions/local-8c13fd2c9f152dea5f2e1c841191d92a9ed2a739a17b640a69a9d6eeb42e5ed1.md) — 7 obs
+* [Session local-7314a00c2988fba0da8f160ade6ae1d17b7c087db49135ca96000c6c1d0e9228](sessions/local-7314a00c2988fba0da8f160ade6ae1d17b7c087db49135ca96000c6c1d0e9228.md) — 5 obs
+* [Session local-c52cc72879b91f1589e66d416c49efa430e3e2f604ae7532a89e12c6571ecddf](sessions/local-c52cc72879b91f1589e66d416c49efa430e3e2f604ae7532a89e12c6571ecddf.md) — 1 obs
+* [Session local-7c69e502b658bc3a0f39ea908be28b81eed8845fadb928d3c0819e8a67c2f1ee](sessions/local-7c69e502b658bc3a0f39ea908be28b81eed8845fadb928d3c0819e8a67c2f1ee.md) — 1 obs
+* [Session local-6553cd15b597e25d370561c35ed697087138345c4500b60b1cbc5906b34b6563](sessions/local-6553cd15b597e25d370561c35ed697087138345c4500b60b1cbc5906b34b6563.md) — 13 obs
+* [Session local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2](sessions/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2.md) — 140 obs
+* [Session local-063021bf49da52fd6c73224ce9431483a9de6723fe114f33019f12a2cc50ec94](sessions/local-063021bf49da52fd6c73224ce9431483a9de6723fe114f33019f12a2cc50ec94.md) — 100 obs
+* [Session local-3537f260e4f3f65824c47235144d8755353fc134eeab7fe15a70309f98a67d8d](sessions/local-3537f260e4f3f65824c47235144d8755353fc134eeab7fe15a70309f98a67d8d.md) — 29 obs
+* [Session local-1ac3a257f2001a5841856bf510bbc4117960fb57ebe3302769932e9d4577c51e](sessions/local-1ac3a257f2001a5841856bf510bbc4117960fb57ebe3302769932e9d4577c51e.md) — 14 obs
+* [Session local-09d27c47d57cd6f403f5442e37959dad290f64bb3b42858ec91279078e371731](sessions/local-09d27c47d57cd6f403f5442e37959dad290f64bb3b42858ec91279078e371731.md) — 15 obs
+* [Session local-bdd9a3423eb8d2b750f6dc53d76916415a2e4da2cf0d033f1ab74ef74ac52fad](sessions/local-bdd9a3423eb8d2b750f6dc53d76916415a2e4da2cf0d033f1ab74ef74ac52fad.md) — 7 obs
+* [Session local-5155854777fde5f5566f8dff84e9cbd092bf6a4285b937f45ef7603de7c52b1e](sessions/local-5155854777fde5f5566f8dff84e9cbd092bf6a4285b937f45ef7603de7c52b1e.md) — 5 obs
+* [Session local-77ef57fa4bb806e41441200289b124273be54a81faaec2a28d61019627f784cd](sessions/local-77ef57fa4bb806e41441200289b124273be54a81faaec2a28d61019627f784cd.md) — 3 obs
+* [Session local-b814966da61cec60df86192637baf77046fe2b8f7e1511a31eeb7d8c5f74e00b](sessions/local-b814966da61cec60df86192637baf77046fe2b8f7e1511a31eeb7d8c5f74e00b.md) — 2 obs
+* [Session local-638319a7382e5e4a566f453e02bf79b3893216664ef98f81f6b393ea4238ea76](sessions/local-638319a7382e5e4a566f453e02bf79b3893216664ef98f81f6b393ea4238ea76.md) — 42 obs
+* [Session local-f440f511234167254139659aa4c819c2bc54b8c6d2058aab3f8f52fc003b3978](sessions/local-f440f511234167254139659aa4c819c2bc54b8c6d2058aab3f8f52fc003b3978.md) — 1 obs
+* [Session local-6c0685ef0e602d40b719e5588dda991a0c1dd89fe371f9a6fe7264d82a85e789](sessions/local-6c0685ef0e602d40b719e5588dda991a0c1dd89fe371f9a6fe7264d82a85e789.md) — 1 obs
+* [Session evt_211fe393b001ApIB7j2O359284](sessions/evt-211fe393b001apib7j2o359284.md) — 1 obs
+* [Session evt_211fe39c3001356Ymr8Qqz9SR5](sessions/evt-211fe39c3001356ymr8qqz9sr5.md) — 1 obs
+* [Session evt_211fe3a8e001Q5PyyGFuehuSfT](sessions/evt-211fe3a8e001q5pyygfuehusft.md) — 1 obs
+* [Session evt_211fe4c6b0025vDJzvvl1wkEzt](sessions/evt-211fe4c6b0025vdjzvvl1wkezt.md) — 1 obs
+* [Session evt_211fe4c6a001v7u2T7v1KPXk2b](sessions/evt-211fe4c6a001v7u2t7v1kpxk2b.md) — 1 obs
+* [Session evt_211fe4c75002SBtFjTtkZLtlLm](sessions/evt-211fe4c75002sbtfjttkzltllm.md) — 1 obs
+* [Session local-a6d0407c40164137ec4a0d6eb10fb14422c653117dbe6c4161d7cdb15c50ba80](sessions/local-a6d0407c40164137ec4a0d6eb10fb14422c653117dbe6c4161d7cdb15c50ba80.md) — 5 obs
+* [Session evt_212da4b19001ESaaR5AE5k4yUd](sessions/evt-212da4b19001esaar5ae5k4yud.md) — 1 obs
+* [Session ses_dee01c6c6ffeNHhKai1yCGsfw7](sessions/ses-dee01c6c6ffenhhkai1ycgsfw7.md) — 303 obs
+* [Session evt_212da7ecf001gGuoAksg6uwkww](sessions/evt-212da7ecf001gguoaksg6uwkww.md) — 1 obs
+* [Session evt_212da8185001J9GQCx5BPk9RP7](sessions/evt-212da8185001j9gqcx5bpk9rp7.md) — 1 obs
+* [Session evt_212dadf70001cvAFFKb4BLUJzS](sessions/evt-212dadf70001cvaffkb4blujzs.md) — 1 obs
+* [Session evt_212e85d23001O4KFBgWN96ffI3](sessions/evt-212e85d23001o4kfbgwn96ffi3.md) — 1 obs
+* [Session evt_212e85d03001mVLyoGZBf1VyRV](sessions/evt-212e85d03001mvlyogzbf1vyrv.md) — 1 obs
+* [Session evt_212e85d1300133GtdaootyFTYc](sessions/evt-212e85d1300133gtdaootyftyc.md) — 1 obs
+* [Session evt_212e85d2a001MXgE2fHceUkbYT](sessions/evt-212e85d2a001mxge2fhceukbyt.md) — 1 obs
+* [Session evt_212e85d44002O0vj1Mx58Jxoqc](sessions/evt-212e85d44002o0vj1mx58jxoqc.md) — 1 obs
+* [Session evt_212e85f7a002rxSpS2sPZRmKPb](sessions/evt-212e85f7a002rxsps2spzrmkpb.md) — 1 obs
+* [Session evt_212e85f49001GlSMdIA6v8kRWf](sessions/evt-212e85f49001glsmdia6v8krwf.md) — 1 obs
+* [Session evt_212e85fad00189nDHEe50Ouvzm](sessions/evt-212e85fad00189ndhee50ouvzm.md) — 1 obs
+* [Session evt_212e860190014Cih3biL66WqK6](sessions/evt-212e860190014cih3bil66wqk6.md) — 1 obs
+* [Session evt_212e8600a001Fy0teW7yOxiUFT](sessions/evt-212e8600a001fy0tew7yoxiuft.md) — 1 obs
+* [Session evt_212e861320016te53ZuXIT8kWS](sessions/evt-212e861320016te53zuxit8kws.md) — 1 obs
+* [Session evt_212e863230019PH8doEaFWbQsT](sessions/evt-212e863230019ph8doeafwbqst.md) — 1 obs
+* [Session evt_212e863c6001zOcB6c97P2WZ2h](sessions/evt-212e863c6001zocb6c97p2wz2h.md) — 1 obs
+* [Session evt_212e86566001zlcu5oDO6DqX94](sessions/evt-212e86566001zlcu5odo6dqx94.md) — 1 obs
+* [Session evt_212e864e5001dJmXsQnIynhPZp](sessions/evt-212e864e5001djmxsqniynhpzp.md) — 1 obs
+* [Session evt_212e86589001WUG3RTrz5BuOV5](sessions/evt-212e86589001wug3rtrz5buov5.md) — 1 obs
+* [Session evt_212e867f3001py3W7wIBntbe1Y](sessions/evt-212e867f3001py3w7wibntbe1y.md) — 1 obs
+* [Session evt_212e867c6001PFdwaQ49rCcvUx](sessions/evt-212e867c6001pfdwaq49rccvux.md) — 1 obs
+* [Session evt_212e86490001BD9Uin8fJKgjDY](sessions/evt-212e86490001bd9uin8fjkgjdy.md) — 1 obs
+* [Session evt_212e86557001nJopvgmO6eB7Kg](sessions/evt-212e86557001njopvgmo6eb7kg.md) — 1 obs
+* [Session evt_212e8660d003z246mpizgohLOk](sessions/evt-212e8660d003z246mpizgohlok.md) — 1 obs
+* [Session evt_212e863fb001M50UdvXDUAQ9Ou](sessions/evt-212e863fb001m50udvxduaq9ou.md) — 1 obs
+* [Session evt_212e867f5001yL1irYQMaT0t63](sessions/evt-212e867f5001yl1iryqmat0t63.md) — 1 obs
+* [Session evt_212e865550013ck9VFu3oy2RFV](sessions/evt-212e865550013ck9vfu3oy2rfv.md) — 1 obs
+* [Session evt_212e865ac0010ov8i81gV1MCe4](sessions/evt-212e865ac0010ov8i81gv1mce4.md) — 1 obs
+* [Session evt_212e867e9001NWN101GJKHyIFa](sessions/evt-212e867e9001nwn101gjkhyifa.md) — 1 obs
+* [Session evt_212fddb18002zTAtjBR2Sir3aw](sessions/evt-212fddb18002ztatjbr2sir3aw.md) — 1 obs
+* [Session evt_21353521a001zVe49wwt2dufQS](sessions/evt-21353521a001zve49wwt2dufqs.md) — 1 obs
+* [Session evt_21353ffe8001QPYZTdazFC9RqS](sessions/evt-21353ffe8001qpyztdazfc9rqs.md) — 1 obs
+* [Session evt_2135895aa001WZ56NasGz1xIsZ](sessions/evt-2135895aa001wz56nasgz1xisz.md) — 1 obs
+* [Session evt_2135b9823002ZpFZWwBM06MSiK](sessions/evt-2135b9823002zpfzwwbm06msik.md) — 1 obs
+* [Session evt_2135c30a9001tph1j9ISSqg9fT](sessions/evt-2135c30a9001tph1j9issqg9ft.md) — 1 obs
+* [Session evt_2135c8258002WnAcyqhyi2yeJw](sessions/evt-2135c8258002wnacyqhyi2yejw.md) — 1 obs
+* [Session evt_2135da9d3001jAFblucJKXoDSJ](sessions/evt-2135da9d3001jafblucjkxodsj.md) — 1 obs
+* [Session evt_2136dd858001tPrw9fTw5XTNz3](sessions/evt-2136dd858001tprw9ftw5xtnz3.md) — 1 obs
+* [Session evt_2136dd86a001EcgfYA2LlQjU20](sessions/evt-2136dd86a001ecgfya2llqju20.md) — 1 obs
+* [Session evt_2136dd88c001wxlVcA4h7Zgtr8](sessions/evt-2136dd88c001wxlvca4h7zgtr8.md) — 1 obs
+* [Session evt_2136dd88f001UvTkOjTrIcUPsm](sessions/evt-2136dd88f001uvtkojtricupsm.md) — 1 obs
+* [Session evt_2136de4ca001Qzq7jYqv1jL29E](sessions/evt-2136de4ca001qzq7jyqv1jl29e.md) — 1 obs
+* [Session evt_2136de4cd001gaG3wz8i9c8MrJ](sessions/evt-2136de4cd001gag3wz8i9c8mrj.md) — 1 obs
+* [Session evt_2136de4d60022jjBp0dDbCQXeF](sessions/evt-2136de4d60022jjbp0ddbcqxef.md) — 1 obs
+* [Session evt_213a3a084001qmwsDdLqjBr1a9](sessions/evt-213a3a084001qmwsddlqjbr1a9.md) — 1 obs
+* [Session evt_213bdc92a001oh2AsC7wcGN3Je](sessions/evt-213bdc92a001oh2asc7wcgn3je.md) — 1 obs
+* [Session evt_213bec0d7001B2FYPxpSM4erPJ](sessions/evt-213bec0d7001b2fypxpsm4erpj.md) — 1 obs
+* [Session evt_213c190b3001Y4EkodBjpqj37i](sessions/evt-213c190b3001y4ekodbjpqj37i.md) — 1 obs
+* [Session evt_213c3a1bc0014WpuPZXSlTSxrG](sessions/evt-213c3a1bc0014wpupzxsltsxrg.md) — 1 obs
+* [Session evt_213d3a358001yynypJ7fWs6s3z](sessions/evt-213d3a358001yynypj7fws6s3z.md) — 1 obs
+* [Session evt_213dbed01001zuUwIRIIWYqSQ7](sessions/evt-213dbed01001zuuwiriiwyqsq7.md) — 1 obs
+* [Session evt_213dbee7f001fOLMWejmnX3jd0](sessions/evt-213dbee7f001folmwejmnx3jd0.md) — 1 obs
+* [Session evt_213dddcc4001Bb8fzSm2iaoe54](sessions/evt-213dddcc4001bb8fzsm2iaoe54.md) — 1 obs
+* [Session evt_213de686f0017cJd7ZeG45Op7K](sessions/evt-213de686f0017cjd7zeg45op7k.md) — 1 obs
+* [Session evt_213e864c9001XuXXFRcqLgi2sU](sessions/evt-213e864c9001xuxxfrcqlgi2su.md) — 1 obs
+* [Session evt_213e8a76d001PU4U6n2JK7WgfA](sessions/evt-213e8a76d001pu4u6n2jk7wgfa.md) — 1 obs
+* [Session evt_213e8a77f001KRB15575brB3HL](sessions/evt-213e8a77f001krb15575brb3hl.md) — 1 obs
+* [Session evt_213e8a7a5001wPeG4DGO9FhB1q](sessions/evt-213e8a7a5001wpeg4dgo9fhb1q.md) — 1 obs
+* [Session evt_213e8a89b00151p5I69H1MFhbF](sessions/evt-213e8a89b00151p5i69h1mfhbf.md) — 1 obs
+* [Session evt_213e8dd4f002QBaAu0Qd86rmNS](sessions/evt-213e8dd4f002qbaau0qd86rmns.md) — 1 obs
+* [Session evt_213e97016001VD3Pzvhg2AlXqO](sessions/evt-213e97016001vd3pzvhg2alxqo.md) — 1 obs
+* [Session evt_213e983bb001QFtNvq0fiZGbEV](sessions/evt-213e983bb001qftnvq0fizgbev.md) — 1 obs
+* [Session evt_213e983cd001JxkFoI8uiCgg1e](sessions/evt-213e983cd001jxkfoi8uicgg1e.md) — 1 obs
+* [Session evt_213ea215c0012hCuoKGCYFCDpS](sessions/evt-213ea215c0012hcuokgcyfcdps.md) — 1 obs
+* [Session evt_213ea215600157WEYwcwUNctwh](sessions/evt-213ea215600157weywcwunctwh.md) — 1 obs
+* [Session evt_213ea220e001vRAy4ZYinxI2jU](sessions/evt-213ea220e001vray4zyinxi2ju.md) — 1 obs
+* [Session evt_213eb35c0001zKbE6qf2vdg9YR](sessions/evt-213eb35c0001zkbe6qf2vdg9yr.md) — 1 obs
+* [Session evt_213eb35b0001H1nasOEbyxRq6l](sessions/evt-213eb35b0001h1nasoebyxrq6l.md) — 1 obs
+* [Session evt_2140cd5e1001B2XCORHKQul6ZH](sessions/evt-2140cd5e1001b2xcorhkqul6zh.md) — 1 obs
+* [Session evt_2140cd6da001naaELhFo9gY2dN](sessions/evt-2140cd6da001naaelhfo9gy2dn.md) — 1 obs
+* [Session evt_2140cd79d001ixwAzSF6eVFQpb](sessions/evt-2140cd79d001ixwazsf6evfqpb.md) — 1 obs
+* [Session evt_2140ce94f001wkbYDowl3YIpyW](sessions/evt-2140ce94f001wkbydowl3yipyw.md) — 1 obs
+* [Session evt_2140ce951001cRFu0YEwYtfMUP](sessions/evt-2140ce951001crfu0yewytfmup.md) — 1 obs
+* [Session evt_2140ce958002BZhWah39VItJAh](sessions/evt-2140ce958002bzhwah39vitjah.md) — 1 obs
+* [Session evt_2140cec3a001FG51MM3KPZaeNt](sessions/evt-2140cec3a001fg51mm3kpzaent.md) — 1 obs
+* [Session evt_2140f487a0010rRH6CgJvSQ8CS](sessions/evt-2140f487a0010rrh6cgjvsq8cs.md) — 1 obs
+* [Session evt_2140f48bb001Brhtr6QSYkq4sc](sessions/evt-2140f48bb001brhtr6qsykq4sc.md) — 1 obs
+* [Session ses_debf32a33ffe1vhcoMkyubyrP5](sessions/ses-debf32a33ffe1vhcomkyubyrp5.md) — 7 obs
+* [Session evt_214108482001FQrI45uaZUV15T](sessions/evt-214108482001fqri45uazuv15t.md) — 1 obs
+* [Session evt_21417dd72001bhkodx7NvaOU3d](sessions/evt-21417dd72001bhkodx7nvaou3d.md) — 1 obs
+* [Session evt_21417ddec001WqmftVmNTyRukd](sessions/evt-21417ddec001wqmftvmntyrukd.md) — 1 obs
+* [Session evt_21417de6f001c56wNXpKRfCjts](sessions/evt-21417de6f001c56wnxpkrfcjts.md) — 1 obs
+* [Session evt_21417e6c7001L5uZOmp0yligA5](sessions/evt-21417e6c7001l5uzomp0yliga5.md) — 1 obs
+* [Session evt_21417e6c9001LWe4lV2DSxGJjZ](sessions/evt-21417e6c9001lwe4lv2dsxgjjz.md) — 1 obs
+* [Session evt_21417e6cd002HYOGDayhn3rMw9](sessions/evt-21417e6cd002hyogdayhn3rmw9.md) — 1 obs
+* [Session local-6a827582a991966f537e4e4fe77bbcbb3d9e11c4d67ca69fe5cc3438511227bb](sessions/local-6a827582a991966f537e4e4fe77bbcbb3d9e11c4d67ca69fe5cc3438511227bb.md) — 4 obs
+* [Session local-cd5c857e25f50226fcaf6d2cfb6c84761a5478ae08310bee68f7ec05a040f33d](sessions/local-cd5c857e25f50226fcaf6d2cfb6c84761a5478ae08310bee68f7ec05a040f33d.md) — 154 obs
+* [Session evt_2148de43a001CgHIGEA6BA7Aqi](sessions/evt-2148de43a001cghigea6ba7aqi.md) — 1 obs
+* [Session evt_2148dea4c001hKFqvekmA5E43z](sessions/evt-2148dea4c001hkfqvekma5e43z.md) — 1 obs
+* [Session evt_2148dea4f001HSnkG166YyJ1Ew](sessions/evt-2148dea4f001hsnkg166yyj1ew.md) — 1 obs
+* [Session evt_2148dea55002Nq7Uodt3NFZBsR](sessions/evt-2148dea55002nq7uodt3nfzbsr.md) — 1 obs
+* [Session evt_2148e4a68001bCgXo0K3WHPswv](sessions/evt-2148e4a68001bcgxo0k3whpswv.md) — 1 obs
+* [Session evt_2148e4a85001j43OZwDMgvCdWy](sessions/evt-2148e4a85001j43ozwdmgvcdwy.md) — 1 obs
+* [Session evt_2148e4ce7001DAQT60oRPV0NVc](sessions/evt-2148e4ce7001daqt60orpv0nvc.md) — 1 obs
+* [Session evt_2148e4ce8001kaXG7xaCGSCTF1](sessions/evt-2148e4ce8001kaxg7xacgsctf1.md) — 1 obs
+* [Session evt_2148e4cf10010U2qooVZlv2RDM](sessions/evt-2148e4cf10010u2qoovzlv2rdm.md) — 1 obs
+* [Session evt_2148ea6da001jOvJsKDj0he4wS](sessions/evt-2148ea6da001jovjskdj0he4ws.md) — 1 obs
+* [Session evt_2148ea6e5001ca7w6YnBccKzuC](sessions/evt-2148ea6e5001ca7w6ynbcckzuc.md) — 1 obs
+* [Session evt_2148ea9350029cIE9WIBPGdfGK](sessions/evt-2148ea9350029cie9wibpgdfgk.md) — 1 obs
+* [Session evt_2148ea934001C4cHSWVbTvt7Ir](sessions/evt-2148ea934001c4chswvbtvt7ir.md) — 1 obs
+* [Session evt_2148ea9380020dhonyGqhN57mE](sessions/evt-2148ea9380020dhonygqhn57me.md) — 1 obs
+* [Session evt_2148faf98001JssgSOpzy3sYmx](sessions/evt-2148faf98001jssgsopzy3symx.md) — 1 obs
+* [Session evt_2148fafcf001gDzJB8sFvgHZ7l](sessions/evt-2148fafcf001gdzjb8sfvghz7l.md) — 1 obs
+* [Session evt_2148fccbc001HbyQi8bFH13zrf](sessions/evt-2148fccbc001hbyqi8bfh13zrf.md) — 1 obs
+* [Session evt_2148fceef001jLgIDwLvE8EjUi](sessions/evt-2148fceef001jlgidwlve8ejui.md) — 1 obs
+* [Session evt_2148fcef2001ndwushUB0THeiQ](sessions/evt-2148fcef2001ndwushub0theiq.md) — 1 obs
+* [Session evt_2148fcf8b002hh5Mbc4Ej4S0De](sessions/evt-2148fcf8b002hh5mbc4ej4s0de.md) — 1 obs
+* [Session evt_21492bdce001xiwtTbYBUftgLM](sessions/evt-21492bdce001xiwttbybuftglm.md) — 1 obs
+* [Session evt_21492bddb001dsZyUzsd9LruWZ](sessions/evt-21492bddb001dszyuzsd9lruwz.md) — 1 obs
+* [Session evt_21492be85001b4mNKnYgau60Ud](sessions/evt-21492be85001b4mnknygau60ud.md) — 1 obs
+* [Session evt_21492c05d001IQqVeYdVZ2i1DA](sessions/evt-21492c05d001iqqveydvz2i1da.md) — 1 obs
+* [Session evt_21492c05f001dIE2K6U1bffg1T](sessions/evt-21492c05f001die2k6u1bffg1t.md) — 1 obs
+* [Session evt_21492c0d8001D7rN4soGQFdQih](sessions/evt-21492c0d8001d7rn4sogqfdqih.md) — 1 obs
+* [Session evt_2149384a1001igMytosgwEmbei](sessions/evt-2149384a1001igmytosgwembei.md) — 1 obs
+* [Session evt_21493854a001lurUsno6lyYUuf](sessions/evt-21493854a001lurusno6lyyuuf.md) — 1 obs
+* [Session evt_214938868001XSgjLHM72dzwlO](sessions/evt-214938868001xsgjlhm72dzwlo.md) — 1 obs
+* [Session evt_21493886a0012dX49v9jvsGAGd](sessions/evt-21493886a0012dx49v9jvsgagd.md) — 1 obs
+* [Session evt_2149388f0002YnoH9mPQEdN5It](sessions/evt-2149388f0002ynoh9mpqedn5it.md) — 1 obs
+* [Session evt_21495318d001WO1HLebKOcDIZ8](sessions/evt-21495318d001wo1hlebkocdiz8.md) — 1 obs
+* [Session evt_214953223001l9FkNOAjc7EJB8](sessions/evt-214953223001l9fknoajc7ejb8.md) — 1 obs
+* [Session evt_2149532c6001x7bcWVgkBE6xeG](sessions/evt-2149532c6001x7bcwvgkbe6xeg.md) — 1 obs
+* [Session evt_214953836001yFG7NaOVMNCa2i](sessions/evt-214953836001yfg7naovmnca2i.md) — 1 obs
+* [Session evt_2149538370017rCkrNy7jPizwm](sessions/evt-2149538370017rckrny7jpizwm.md) — 1 obs
+* [Session evt_21495383a002369KDXPNHOkdzy](sessions/evt-21495383a002369kdxpnhokdzy.md) — 1 obs
+* [Session evt_214badb55001eANF0epcHkDxI6](sessions/evt-214badb55001eanf0epchkdxi6.md) — 1 obs
+* [Session evt_214badceb001oQBdlEQVCZoDOH](sessions/evt-214badceb001oqbdleqvczodoh.md) — 1 obs
+* [Session evt_214badd1d001Ywa2B3TcTsfGzv](sessions/evt-214badd1d001ywa2b3tctsfgzv.md) — 1 obs
+* [Session evt_214baef7c002J6DddFOVAnGWJ1](sessions/evt-214baef7c002j6dddfovangwj1.md) — 1 obs
+* [Session evt_214baef7b001DBLUXrG5rcdf7j](sessions/evt-214baef7b001dbluxrg5rcdf7j.md) — 1 obs
+* [Session evt_214baef80002qqObqw7c7vE162](sessions/evt-214baef80002qqobqw7c7ve162.md) — 1 obs
+* [Session evt_214bb5b1f0017G1k98tvzW0nQP](sessions/evt-214bb5b1f0017g1k98tvzw0nqp.md) — 1 obs
+* [Session evt_214bb5b24001z2An2ZDVHZDoPT](sessions/evt-214bb5b24001z2an2zdvhzdopt.md) — 1 obs
+* [Session evt_214bb5d15001PW6hU54NSv2pYD](sessions/evt-214bb5d15001pw6hu54nsv2pyd.md) — 1 obs
+* [Session evt_214bb5d16002ZPGb34oOZPkK1Z](sessions/evt-214bb5d16002zpgb34oozpkk1z.md) — 1 obs
+* [Session evt_214bb5d19002icMigc9456J1an](sessions/evt-214bb5d19002icmigc9456j1an.md) — 1 obs
+* [Session evt_21764e60f001l8icosHAOyleDK](sessions/evt-21764e60f001l8icoshaoyledk.md) — 1 obs
+* [Session evt_21764e63d001gThRMS6hy1k0xO](sessions/evt-21764e63d001gthrms6hy1k0xo.md) — 1 obs
+* [Session evt_21764e6f0001EWFNwOg8ppU7zt](sessions/evt-21764e6f0001ewfnwog8ppu7zt.md) — 1 obs
+* [Session evt_21764e765001VUf1mXZ0HWqS7M](sessions/evt-21764e765001vuf1mxz0hwqs7m.md) — 1 obs
+* [Session evt_21764e9e5001seuKu1q1W8Nts3](sessions/evt-21764e9e5001seuku1q1w8nts3.md) — 1 obs
+* [Session evt_21764e9e7001jG2QjMqRFUDFMu](sessions/evt-21764e9e7001jg2qjmqrfudfmu.md) — 1 obs
+* [Session evt_21764e9ef002YH62751qrACyBT](sessions/evt-21764e9ef002yh62751qracybt.md) — 1 obs
+* [Session evt_2176e9327001b4zF7XEuaz3ZxQ](sessions/evt-2176e9327001b4zf7xeuaz3zxq.md) — 1 obs
+* [Session evt_2176e933d001rGnMyvHIQBYs1p](sessions/evt-2176e933d001rgnmyvhiqbys1p.md) — 1 obs
+* [Session evt_2176e93950011ZhyOa2LqN3AAQ](sessions/evt-2176e93950011zhyoa2lqn3aaq.md) — 1 obs
+* [Session evt_2176e963f00143kUdgVmunhvoi](sessions/evt-2176e963f00143kudgvmunhvoi.md) — 1 obs
+* [Session evt_2176e963e001IGtc2oecqbTtYH](sessions/evt-2176e963e001igtc2oecqbttyh.md) — 1 obs
+* [Session evt_2176e9648001pKCRJAOk7Y2fQ3](sessions/evt-2176e9648001pkcrjaok7y2fq3.md) — 1 obs
+* [Session evt_217d49c38001lnpqOjntLMVPj0](sessions/evt-217d49c38001lnpqojntlmvpj0.md) — 1 obs
+* [Session evt_217d49c8a001JiIqHiudHhXNfN](sessions/evt-217d49c8a001jiiqhiudhhxnfn.md) — 1 obs
+* [Session evt_217d49fc6001kNF1Ku2kKO1HQD](sessions/evt-217d49fc6001knf1ku2kko1hqd.md) — 1 obs
+* [Session evt_217d49fc3001iT8Q0wxA7wpVJU](sessions/evt-217d49fc3001it8q0wxa7wpvju.md) — 1 obs
+* [Session evt_217d49fce0028A8bwln0RDrG05](sessions/evt-217d49fce0028a8bwln0rdrg05.md) — 1 obs
+* [Session evt_217da9a380012yL7EPLFqmTsq8](sessions/evt-217da9a380012yl7eplfqmtsq8.md) — 1 obs
+* [Session evt_217da9a5b001kQXQ70vaOgeIhH](sessions/evt-217da9a5b001kqxq70vaogeihh.md) — 1 obs
+* [Session evt_217da9b2a0014indKh9XuToUmx](sessions/evt-217da9b2a0014indkh9xutoumx.md) — 1 obs
+* [Session evt_217da9bd1001u6Lcv7Tyitysuy](sessions/evt-217da9bd1001u6lcv7tyitysuy.md) — 1 obs
+* [Session evt_217dab5b6001O0qh1dwVPxbcu0](sessions/evt-217dab5b6001o0qh1dwvpxbcu0.md) — 1 obs
+* [Session evt_217dab5c2001egBAec5NhJFtN6](sessions/evt-217dab5c2001egbaec5nhjftn6.md) — 1 obs
+* [Session evt_217db533e001IordcbIqYbd3w4](sessions/evt-217db533e001iordcbiqybd3w4.md) — 1 obs
+* [Session evt_217db534a0013xDMKFyXj4Piq5](sessions/evt-217db534a0013xdmkfyxj4piq5.md) — 1 obs
+* [Session evt_217db53700014iqHklZex7tQaZ](sessions/evt-217db53700014iqhklzex7tqaz.md) — 1 obs
+* [Session evt_217db60bd001wRPGTJMJaq1sWk](sessions/evt-217db60bd001wrpgtjmjaq1swk.md) — 1 obs
+* [Session evt_217db60bc001AHYGi0yvysJGLG](sessions/evt-217db60bc001ahygi0yvysjglg.md) — 1 obs
+* [Session evt_217db60c4001NcCHK0W327NOzL](sessions/evt-217db60c4001ncchk0w327nozl.md) — 1 obs
+* [Session evt_217db63d80015lohmQuVDnGmiX](sessions/evt-217db63d80015lohmquvdngmix.md) — 1 obs
+* [Session evt_217dc5075001YYmcLSZdJECnq4](sessions/evt-217dc5075001yymclszdjecnq4.md) — 1 obs
+* [Session evt_217dc5ff3001nF7aR60bYTfP6u](sessions/evt-217dc5ff3001nf7ar60bytfp6u.md) — 1 obs
+* [Session local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491](sessions/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491.md) — 16 obs
+* [Session local-5aa66af51acc445b19d52c980c134321e24d7b7b19a011287d79f01b13c8ee6e](sessions/local-5aa66af51acc445b19d52c980c134321e24d7b7b19a011287d79f01b13c8ee6e.md) — 6 obs
+* [Session local-35f894f03717ce6f15863e0f60169d77f004cdeaf97121a184c1da44d4693c48](sessions/local-35f894f03717ce6f15863e0f60169d77f004cdeaf97121a184c1da44d4693c48.md) — 7 obs
+* [Session local-e3e6b2195573d562f8f5468508a4b1c8639b02873bdf37a1ed19b9e80910e766](sessions/local-e3e6b2195573d562f8f5468508a4b1c8639b02873bdf37a1ed19b9e80910e766.md) — 6 obs
+* [Session local-0c870164541ad5e42311402fd17971d3b341fd64f23393ce8d3758c0c253a3ae](sessions/local-0c870164541ad5e42311402fd17971d3b341fd64f23393ce8d3758c0c253a3ae.md) — 1 obs
+* [Session local-b13a075298e9ce24826fbdc408069386a05bf1e58850cd594bf809d4b95d5889](sessions/local-b13a075298e9ce24826fbdc408069386a05bf1e58850cd594bf809d4b95d5889.md) — 3 obs
+* [Session local-804da977aa83d82cb2cac8074a642fe4b4229c693e6e296375202c62adaa4088](sessions/local-804da977aa83d82cb2cac8074a642fe4b4229c693e6e296375202c62adaa4088.md) — 10 obs
+* [Session local-aa885a835849a59d1e60d10489cb5adfb6225048ff2dff5bdaed1457f0929a1d](sessions/local-aa885a835849a59d1e60d10489cb5adfb6225048ff2dff5bdaed1457f0929a1d.md) — 10 obs
+* [Session local-8091d89c0ebab5a30b4c4418003bf9457bb8bb3de020b8cd39d2227c0783d4a9](sessions/local-8091d89c0ebab5a30b4c4418003bf9457bb8bb3de020b8cd39d2227c0783d4a9.md) — 4 obs
+* [Session local-a1c8daa656ac76f7d4002dc0f4c350fa2cc704db0891fa8482711b69ef0eac5c](sessions/local-a1c8daa656ac76f7d4002dc0f4c350fa2cc704db0891fa8482711b69ef0eac5c.md) — 13 obs
+* [Session local-df981c3c02e225379ef14124aa5176149fdd019bfacb1cb28d0d30c76048fa6c](sessions/local-df981c3c02e225379ef14124aa5176149fdd019bfacb1cb28d0d30c76048fa6c.md) — 34 obs
+* [Session local-19768e2df724332c0037199b046fc9408605be6500646fa6ed6503623977f40c](sessions/local-19768e2df724332c0037199b046fc9408605be6500646fa6ed6503623977f40c.md) — 13 obs
+* [Session local-2f0d44e6fb4f992bacc38fe53d9b57daa063e4b9a9e065c0147c16946442d594](sessions/local-2f0d44e6fb4f992bacc38fe53d9b57daa063e4b9a9e065c0147c16946442d594.md) — 20 obs
+* [Session local-76aef2755ee900d45601e498e6a8f99baa2a7c7604bc7456ecb80e31e919b6fc](sessions/local-76aef2755ee900d45601e498e6a8f99baa2a7c7604bc7456ecb80e31e919b6fc.md) — 37 obs
+* [Session local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40](sessions/local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40.md) — 143 obs
+* [Session local-00da04fdda006df4dea98b1fcd9377b6ecace1da8419003a62c239550be2e3f5](sessions/local-00da04fdda006df4dea98b1fcd9377b6ecace1da8419003a62c239550be2e3f5.md) — 21 obs
+* [Session local-e904c7c8de102d94cf0c321b41f78657da5a40288683611b884d45c230fd39a6](sessions/local-e904c7c8de102d94cf0c321b41f78657da5a40288683611b884d45c230fd39a6.md) — 9 obs
+* [Session local-cd97a2fbf403d9c6f18cb59b0b2c99b382e3a13ef868e5bf66acc547a3f4cdd3](sessions/local-cd97a2fbf403d9c6f18cb59b0b2c99b382e3a13ef868e5bf66acc547a3f4cdd3.md) — 3 obs
+* [Session local-76b9fd6fd70893a029c166f28861766480122eae76d64ead01231ec28f530629](sessions/local-76b9fd6fd70893a029c166f28861766480122eae76d64ead01231ec28f530629.md) — 1 obs
+* [Session local-2be8cfa5fb3975984360599ea8bd562c4e9e0f7354021126703b7b49296fbffa](sessions/local-2be8cfa5fb3975984360599ea8bd562c4e9e0f7354021126703b7b49296fbffa.md) — 6 obs
+* [Session local-97c0ced76b38daf81d300e97c4503a5b9c25ce8efc7c45435f7b8eb4cc071bbf](sessions/local-97c0ced76b38daf81d300e97c4503a5b9c25ce8efc7c45435f7b8eb4cc071bbf.md) — 6 obs
+* [Session local-1b191a14ae1aa0430eacb0ee186260dd1844e339ee3bea188659dc7a8d696e87](sessions/local-1b191a14ae1aa0430eacb0ee186260dd1844e339ee3bea188659dc7a8d696e87.md) — 9 obs
+* [Session local-64c0daac97d0d43cdc85c5d92378344c2836bd30747ffbcad462c543e36111b9](sessions/local-64c0daac97d0d43cdc85c5d92378344c2836bd30747ffbcad462c543e36111b9.md) — 12 obs
+* [Session local-49bb986af2892b82c8d7bf1bb8776007b7f63c86a6f4f17e71764aea8cde8d0f](sessions/local-49bb986af2892b82c8d7bf1bb8776007b7f63c86a6f4f17e71764aea8cde8d0f.md) — 1 obs
+* [Session local-dd0dfcda8cdb4532b694fa051d72f09666522d15d1d5a0705cd890c219804ed1](sessions/local-dd0dfcda8cdb4532b694fa051d72f09666522d15d1d5a0705cd890c219804ed1.md) — 1 obs
+* [Session local-bbaae106878c9c4ae68e5b87f637658c7d13727ac1ed4aa3ec06bfd3b3aba972](sessions/local-bbaae106878c9c4ae68e5b87f637658c7d13727ac1ed4aa3ec06bfd3b3aba972.md) — 5 obs
+* [Session local-6afcb5d19971e4cf412f4dea87b83ebf385dd02ae064fbf0299e9388344ca9bf](sessions/local-6afcb5d19971e4cf412f4dea87b83ebf385dd02ae064fbf0299e9388344ca9bf.md) — 8 obs
+* [Session local-c14787bcb7fb73bf86111f675c9a0b155fe83c678631300fda8215ca3a231b33](sessions/local-c14787bcb7fb73bf86111f675c9a0b155fe83c678631300fda8215ca3a231b33.md) — 6 obs
+* [Session local-a204863e4102f73f25bbfdeed3a73e667a3cee37c2e83ac80758e29be0bcb067](sessions/local-a204863e4102f73f25bbfdeed3a73e667a3cee37c2e83ac80758e29be0bcb067.md) — 11 obs
+* [Session local-a09eaa4d92538f5eae61728aa4b6a2323e7b87887921cfc31232cb7bc66a2bd1](sessions/local-a09eaa4d92538f5eae61728aa4b6a2323e7b87887921cfc31232cb7bc66a2bd1.md) — 4 obs
+* [Session local-86430c2f4aaa29369435556807d313407aeea4d6d9056610420c557c13a7257b](sessions/local-86430c2f4aaa29369435556807d313407aeea4d6d9056610420c557c13a7257b.md) — 1 obs
+* [Session local-cda9f7457ab90e882a0c601b29030685cafd17d595fbbaba527b159ec68ee6b3](sessions/local-cda9f7457ab90e882a0c601b29030685cafd17d595fbbaba527b159ec68ee6b3.md) — 1 obs
+* [Session local-4866c6621b3bd0a92f33ea1897c1174b3e7f7a49728b1099001dba08b5dfa6dd](sessions/local-4866c6621b3bd0a92f33ea1897c1174b3e7f7a49728b1099001dba08b5dfa6dd.md) — 6 obs
+* [Session local-2180d142f551bc49eda59f2b923f7ed954682fe716300c69c2f10d543ea85dec](sessions/local-2180d142f551bc49eda59f2b923f7ed954682fe716300c69c2f10d543ea85dec.md) — 9 obs
+* [Session local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b](sessions/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b.md) — 9 obs
+* [Session local-ca515ec0e18bcef068b5bf658d14f30cf2892b8282426d432721f169694bb2b4](sessions/local-ca515ec0e18bcef068b5bf658d14f30cf2892b8282426d432721f169694bb2b4.md) — 5 obs
+* [Session local-3c844d1f24e6e0cd01b596e440fe35af4f17ea09acdc6391b7e9a11b504bae87](sessions/local-3c844d1f24e6e0cd01b596e440fe35af4f17ea09acdc6391b7e9a11b504bae87.md) — 1 obs
+* [Session local-49cca2ab164080407e1665c7334d68328c536a53b2c686a1905ebd43a9a4234e](sessions/local-49cca2ab164080407e1665c7334d68328c536a53b2c686a1905ebd43a9a4234e.md) — 1 obs
+* [Session local-4cc229584f503fef802fc9456fc46a39eb7ccb3c4dfd16568ee2276936fc75b1](sessions/local-4cc229584f503fef802fc9456fc46a39eb7ccb3c4dfd16568ee2276936fc75b1.md) — 2 obs
+* [Session local-a6d57845b8b7f8145961d6aa2ed0bb872a546be15a23eaac3f9441906972c0c0](sessions/local-a6d57845b8b7f8145961d6aa2ed0bb872a546be15a23eaac3f9441906972c0c0.md) — 10 obs
+* [Session local-31ebe68f853345e286a3b61aa4443749e1c04b5984f44874f2d46138c6b9cee1](sessions/local-31ebe68f853345e286a3b61aa4443749e1c04b5984f44874f2d46138c6b9cee1.md) — 8 obs
+* [Session local-ad9a66dea868eed9510319c6fa54fcc2577022116e13bc5ebe6757ff9a64afe3](sessions/local-ad9a66dea868eed9510319c6fa54fcc2577022116e13bc5ebe6757ff9a64afe3.md) — 9 obs
+* [Session local-c1e8f50e29a1782d84f0d771d543bfd57c12c247955159819c2c073954b0117c](sessions/local-c1e8f50e29a1782d84f0d771d543bfd57c12c247955159819c2c073954b0117c.md) — 8 obs
+* [Session local-f6d35f0e7b30f4b768c684acf9130583102c7d2c32ce030e541cf0f41bb77d4d](sessions/local-f6d35f0e7b30f4b768c684acf9130583102c7d2c32ce030e541cf0f41bb77d4d.md) — 1 obs
+* [Session local-5e774cd9a52306e0fa9bf0033ed69af1621b2a73e772e654172332b827780a40](sessions/local-5e774cd9a52306e0fa9bf0033ed69af1621b2a73e772e654172332b827780a40.md) — 1 obs
+* [Session local-98e8775154ba4ee8fb37f09c8eeb686bc126bfb5c4b00b1ac155f56562a04fa0](sessions/local-98e8775154ba4ee8fb37f09c8eeb686bc126bfb5c4b00b1ac155f56562a04fa0.md) — 2 obs
+* [Session local-451b7e6f256757dfeb78af8aa7c0a534e38a5748d8040935d0ae91f2d910a0a1](sessions/local-451b7e6f256757dfeb78af8aa7c0a534e38a5748d8040935d0ae91f2d910a0a1.md) — 18 obs
+* [Session local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b](sessions/local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b.md) — 74 obs
+* [Session local-ca0adc6b774734b52aeb6cb72c85ba3fdace5e4f82b98e223025d9bc7a796252](sessions/local-ca0adc6b774734b52aeb6cb72c85ba3fdace5e4f82b98e223025d9bc7a796252.md) — 13 obs
+* [Session local-53ce79f95b29f79447318570549993ded8bd87b9bb703b69a69569386b322c40](sessions/local-53ce79f95b29f79447318570549993ded8bd87b9bb703b69a69569386b322c40.md) — 14 obs
+* [Session local-87f59f13438368ff154eec7f64111c842eb1eeaf7b856099fa20df1727cf2e02](sessions/local-87f59f13438368ff154eec7f64111c842eb1eeaf7b856099fa20df1727cf2e02.md) — 6 obs
+* [Session local-cb212946d71af3d4dcf4524fda1a6e43f67f5c8d0f6b20c9393ef26e6d0f7289](sessions/local-cb212946d71af3d4dcf4524fda1a6e43f67f5c8d0f6b20c9393ef26e6d0f7289.md) — 11 obs
+* [Session local-a97e7d0d31c153d2b35d2f9ff6346ee2b68c13464f22860e8392da1d48f810b6](sessions/local-a97e7d0d31c153d2b35d2f9ff6346ee2b68c13464f22860e8392da1d48f810b6.md) — 117 obs
+* [Session local-227287bb3c31dc937d851072a3c5aa92fb5ee9a921f912e5e8e136e39d98c070](sessions/local-227287bb3c31dc937d851072a3c5aa92fb5ee9a921f912e5e8e136e39d98c070.md) — 4 obs
+* [Session local-82d29b34e9bb7bf0a618f8ee78c1f6a55f633999adc5db9e394116998ddfc8a8](sessions/local-82d29b34e9bb7bf0a618f8ee78c1f6a55f633999adc5db9e394116998ddfc8a8.md) — 1 obs
+* [Session local-ba0661be6d7e12ad9910509fa5d7f198a3b4953ee2b4fe33c68e78ebfef0e794](sessions/local-ba0661be6d7e12ad9910509fa5d7f198a3b4953ee2b4fe33c68e78ebfef0e794.md) — 1 obs
+* [Session local-a16ead9a50995958968a4df2ec0d080cee6a8c4a146097219d0fe720fd6afc51](sessions/local-a16ead9a50995958968a4df2ec0d080cee6a8c4a146097219d0fe720fd6afc51.md) — 2 obs
+* [Session local-666bd5c326e79c475c227883066cd9a683b6c3dd9fbb83dedcc3779efbc10a53](sessions/local-666bd5c326e79c475c227883066cd9a683b6c3dd9fbb83dedcc3779efbc10a53.md) — 103 obs
+* [Session local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e](sessions/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e.md) — 11 obs
+* [Session local-0c628ac5f26080359a45c7c82648bc5e2d00c05e60f65ea1fe0d54261b7c2c1d](sessions/local-0c628ac5f26080359a45c7c82648bc5e2d00c05e60f65ea1fe0d54261b7c2c1d.md) — 57 obs
+* [Session local-055bbd7cf9eb875d3d657f2d69a9ce1e06cb55e11f1d881b45bd9d79ce7d96ee](sessions/local-055bbd7cf9eb875d3d657f2d69a9ce1e06cb55e11f1d881b45bd9d79ce7d96ee.md) — 26 obs
+* [Session 20261204_072029_8e587a](sessions/20261204-072029-8e587a.md) — 9 obs
+* [Session 20261204_072028_f252ec](sessions/20261204-072028-f252ec.md) — 11 obs
+* [Session 20261204_072418_cc85d5](sessions/20261204-072418-cc85d5.md) — 18 obs
+* [Session 20261204_072416_cf42d2](sessions/20261204-072416-cf42d2.md) — 23 obs
+* [Session 20261204_072417_38d072](sessions/20261204-072417-38d072.md) — 18 obs
+* [Session local-63933c95458dbbd7765609a9761ef2c8999dd71a93800ba95bd2a0175d421adf](sessions/local-63933c95458dbbd7765609a9761ef2c8999dd71a93800ba95bd2a0175d421adf.md) — 11 obs
+* [Session local-48188dc4daf1908fa5548560a2a803553b3a99b0a610622a30b10ffdba25b113](sessions/local-48188dc4daf1908fa5548560a2a803553b3a99b0a610622a30b10ffdba25b113.md) — 7 obs
+* [Session local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce](sessions/local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce.md) — 479 obs
+* [Session 20261204_102551_bfbf43](sessions/20261204-102551-bfbf43.md) — 10 obs
+* [Session 20261204_102551_bad9a3](sessions/20261204-102551-bad9a3.md) — 14 obs
+* [Session 20261204_104002_9430c4](sessions/20261204-104002-9430c4.md) — 32 obs
+* [Session 20261204_105144_539964](sessions/20261204-105144-539964.md) — 8 obs
+* [Session 20261204_105145_bc61ab](sessions/20261204-105145-bc61ab.md) — 6 obs
+* [Session 20261204_113509_4beb45](sessions/20261204-113509-4beb45.md) — 112 obs
+* [Session 20261204_113537_ced558](sessions/20261204-113537-ced558.md) — 3 obs
+* [Session 20261204_125629_2050d8](sessions/20261204-125629-2050d8.md) — 9 obs
+* [Session 20261204_131703_ec3098](sessions/20261204-131703-ec3098.md) — 1 obs
+* [Session 20261204_131702_e56544](sessions/20261204-131702-e56544.md) — 16 obs
+* [Session 20261204_140307_28f374](sessions/20261204-140307-28f374.md) — 5 obs
+* [Session 20261204_141004_a2547f](sessions/20261204-141004-a2547f.md) — 16 obs
+* [Session 20261204_141003_59df10](sessions/20261204-141003-59df10.md) — 17 obs
+* [Session 20261204_144636_2ee081](sessions/20261204-144636-2ee081.md) — 20 obs
+* [Session 20261204_144635_356f49](sessions/20261204-144635-356f49.md) — 62 obs
+* [Session 20261204_151930_11de85](sessions/20261204-151930-11de85.md) — 11 obs
+* [Session 20261204_151929_16f420](sessions/20261204-151929-16f420.md) — 20 obs
+* [Session 20261204_154937_0baf33](sessions/20261204-154937-0baf33.md) — 44 obs
+* [Session 20261204_155029_df98ae](sessions/20261204-155029-df98ae.md) — 36 obs
+* [Session 20261204_155027_a1a427](sessions/20261204-155027-a1a427.md) — 62 obs
+* [Session 20261204_161600_762e10](sessions/20261204-161600-762e10.md) — 37 obs
+* [Session 20261204_161559_3b4753](sessions/20261204-161559-3b4753.md) — 59 obs
+* [Session local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9](sessions/local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9.md) — 34 obs
+* [Session local-9db7fc53dbb7bfb8ed508a1ef57d34c668e75ef0202e2650f0a03d2215128784](sessions/local-9db7fc53dbb7bfb8ed508a1ef57d34c668e75ef0202e2650f0a03d2215128784.md) — 6 obs
+* [Session local-43d3afcee12a02ec67b158c7f7ddcc2e25b997dce0363e8b6db955058a5e6bde](sessions/local-43d3afcee12a02ec67b158c7f7ddcc2e25b997dce0363e8b6db955058a5e6bde.md) — 5 obs
+* [Session local-6f8a698d48ef5e60fbeb7df972c1463302f6b4f2c90fcd2a473e5f09773261d6](sessions/local-6f8a698d48ef5e60fbeb7df972c1463302f6b4f2c90fcd2a473e5f09773261d6.md) — 11 obs
+* [Session local-5d2e621e09291e5a364da1afc5c4d5097585fc7910b4a2c716b7bc8150d1bc8e](sessions/local-5d2e621e09291e5a364da1afc5c4d5097585fc7910b4a2c716b7bc8150d1bc8e.md) — 5 obs
+* [Session local-05de6f272c3fb843be853827b07b6ebdc7dd468db3ba8046be5207e6795e5c7b](sessions/local-05de6f272c3fb843be853827b07b6ebdc7dd468db3ba8046be5207e6795e5c7b.md) — 4 obs
+* [Session local-662c135cc708086d2f13225588e8d372f5b980153660c81c3dcef343bf6d704a](sessions/local-662c135cc708086d2f13225588e8d372f5b980153660c81c3dcef343bf6d704a.md) — 2 obs
+* [Session local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354](sessions/local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354.md) — 66 obs
+* [Session local-fc1f721c63ec3445fabdfffaa8b8e9c94ec875ee48a07e707fa546b3ff2b6216](sessions/local-fc1f721c63ec3445fabdfffaa8b8e9c94ec875ee48a07e707fa546b3ff2b6216.md) — 2 obs
+* [Session local-bb8f3197a4613591e7fcf7216586d0dbca94cf26dce34174ca99f566ede2ad9a](sessions/local-bb8f3197a4613591e7fcf7216586d0dbca94cf26dce34174ca99f566ede2ad9a.md) — 10 obs
+* [Session local-0adb946708c554867a52451cd53f19b616c8f85d2be2c1adf3c0f86f7055de27](sessions/local-0adb946708c554867a52451cd53f19b616c8f85d2be2c1adf3c0f86f7055de27.md) — 6 obs
+* [Session local-87b19e787e0df075e2431149ef544ec9417eb902a6b4fdf37fd691383558340f](sessions/local-87b19e787e0df075e2431149ef544ec9417eb902a6b4fdf37fd691383558340f.md) — 39 obs
+* [Session local-928fbe6075ffb2e97fbcb7ceebe21f6140aaec2278e549395ac84fa8a7a481ea](sessions/local-928fbe6075ffb2e97fbcb7ceebe21f6140aaec2278e549395ac84fa8a7a481ea.md) — 30 obs
+* [Session local-5fabe598064f345bb2a50d7d857221018b82d27b6f551c2c48b52fccd3e5a1b8](sessions/local-5fabe598064f345bb2a50d7d857221018b82d27b6f551c2c48b52fccd3e5a1b8.md) — 33 obs
+* [Session local-136e51f3bcc2b37663acb7fcc326f6f733efa88e7df1639d0187555c16a7e87f](sessions/local-136e51f3bcc2b37663acb7fcc326f6f733efa88e7df1639d0187555c16a7e87f.md) — 1 obs
+* [Session local-dd0dcbf679f44ed43d3b5c85cd18fbd9b71ff47a6b0c9b87a82d111f98bf8797](sessions/local-dd0dcbf679f44ed43d3b5c85cd18fbd9b71ff47a6b0c9b87a82d111f98bf8797.md) — 1 obs
+* [Session local-6056ea0bd4b95830360b4444eacc487536484783dd1e475ceb3d033736a967d2](sessions/local-6056ea0bd4b95830360b4444eacc487536484783dd1e475ceb3d033736a967d2.md) — 3 obs
+* [Session local-fc3a72237f95f21021401d02b92a75ad2076894e21947102c3afcde2af2441f7](sessions/local-fc3a72237f95f21021401d02b92a75ad2076894e21947102c3afcde2af2441f7.md) — 8 obs
+* [Session local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5](sessions/local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5.md) — 130 obs
+* [Session local-35e4da960e0a3d8c9e3d9289a4badb86946493f309283e84600df9a0c7854cb8](sessions/local-35e4da960e0a3d8c9e3d9289a4badb86946493f309283e84600df9a0c7854cb8.md) — 17 obs
+* [Session local-d71b97fb87aa2cfc8c3a9681c890c33ac801c03dd9d7529277db2054a1086a7a](sessions/local-d71b97fb87aa2cfc8c3a9681c890c33ac801c03dd9d7529277db2054a1086a7a.md) — 7 obs
+* [Session local-7af50b71b6623d971cb714eb1cc57c54420ebebda86847b6a0015f7111565eeb](sessions/local-7af50b71b6623d971cb714eb1cc57c54420ebebda86847b6a0015f7111565eeb.md) — 14 obs
+* [Session local-a75e09a4f5eb2de7d7142f264ea3622c599e350867381ac45019e3c75a8a6336](sessions/local-a75e09a4f5eb2de7d7142f264ea3622c599e350867381ac45019e3c75a8a6336.md) — 14 obs
+* [Session local-3cd51291991a2b803f3af82e0e1267d6c1ec63de3884710978c39755fefb3f56](sessions/local-3cd51291991a2b803f3af82e0e1267d6c1ec63de3884710978c39755fefb3f56.md) — 1 obs
+* [Session local-b20d8e347d5890ef0667c34360ca0a62f6c9c05a285fa4e104ce0d7bc84cad54](sessions/local-b20d8e347d5890ef0667c34360ca0a62f6c9c05a285fa4e104ce0d7bc84cad54.md) — 1 obs
+* [Session local-8814fc5a0acbcba85aa6494084120b5648658907dbe1abf35ba362bea7899530](sessions/local-8814fc5a0acbcba85aa6494084120b5648658907dbe1abf35ba362bea7899530.md) — 3 obs
+* [Session local-5b98126d8998adf2b92ac9bf11ef6fa4b800f9afb144d54599a13dbddf530887](sessions/local-5b98126d8998adf2b92ac9bf11ef6fa4b800f9afb144d54599a13dbddf530887.md) — 10 obs
+* [Session local-9e229d58c6c21624fe254843ef0d4db957b739bcc41cac13b3e3b87595614f41](sessions/local-9e229d58c6c21624fe254843ef0d4db957b739bcc41cac13b3e3b87595614f41.md) — 6 obs
+* [Session local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729](sessions/local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729.md) — 242 obs
+* [Session 20261210_135748_60caed](sessions/20261210-135748-60caed.md) — 208 obs
+* [Session local-3a391a42df974a92c5f85d3288e055e1e10fab4a5acdd231c4d14d414eb56689](sessions/local-3a391a42df974a92c5f85d3288e055e1e10fab4a5acdd231c4d14d414eb56689.md) — 9 obs
+* [Session local-0b3b451d49ac4b356d7628dfd29ef77543213e731c65732abc4a3a69c37fe3ea](sessions/local-0b3b451d49ac4b356d7628dfd29ef77543213e731c65732abc4a3a69c37fe3ea.md) — 1 obs
+* [Session local-d1c8dfa80e26050a69622e6967172d877b9f17fd44f30fc47b361f601cabe18d](sessions/local-d1c8dfa80e26050a69622e6967172d877b9f17fd44f30fc47b361f601cabe18d.md) — 1 obs
+* [Session local-9a6e46a94b242c0bfa590ab23c71ad586cc9531ee659cffb87879cbb04f7d580](sessions/local-9a6e46a94b242c0bfa590ab23c71ad586cc9531ee659cffb87879cbb04f7d580.md) — 4 obs
+* [Session local-255e2d8a5490eb0c1cb9802e7f6f30a223e40992dd021b94bb748186940e8eab](sessions/local-255e2d8a5490eb0c1cb9802e7f6f30a223e40992dd021b94bb748186940e8eab.md) — 13 obs
+* [Session local-d133cf5420c159cb6c072ad6330a02f54fd44e723c53c6df15d6a3a58c42d56d](sessions/local-d133cf5420c159cb6c072ad6330a02f54fd44e723c53c6df15d6a3a58c42d56d.md) — 12 obs
+* [Session local-cf0edae06f3b230e095ba3da4079b9446508226d53fe3b2f22cf23b4cb94998a](sessions/local-cf0edae06f3b230e095ba3da4079b9446508226d53fe3b2f22cf23b4cb94998a.md) — 4 obs
+* [Session local-ac4fbb692836acbc54f513b30ab8415952fa763c9be816d5780b291ca7e4b134](sessions/local-ac4fbb692836acbc54f513b30ab8415952fa763c9be816d5780b291ca7e4b134.md) — 8 obs
+* [Session local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4](sessions/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4.md) — 29 obs
+* [Session local-b07cbc9f6b825dc00a7f2b7beeda859da89b6f0ea263387da46174fd5f46e4cd](sessions/local-b07cbc9f6b825dc00a7f2b7beeda859da89b6f0ea263387da46174fd5f46e4cd.md) — 1 obs
+* [Session local-6cb6c9a4738a20431b1472b3b960cb4f79b8753577270fef26c9bd7ad92cf408](sessions/local-6cb6c9a4738a20431b1472b3b960cb4f79b8753577270fef26c9bd7ad92cf408.md) — 1 obs
+* [Session local-ae1985846d66503a2fc8564b9816ddd63c8bc239e9f255dbeb05cb2c96f47283](sessions/local-ae1985846d66503a2fc8564b9816ddd63c8bc239e9f255dbeb05cb2c96f47283.md) — 1 obs
+* [Session local-ec10e594fafcb1eaa922ad57d9eb3c35ca34b01c639f87328d49f88cfb4201fa](sessions/local-ec10e594fafcb1eaa922ad57d9eb3c35ca34b01c639f87328d49f88cfb4201fa.md) — 15 obs
+* [Session local-cf11175556aba1ccf9d6c6e71f9a145250618c2a99b7c5f4678afe9cc711be45](sessions/local-cf11175556aba1ccf9d6c6e71f9a145250618c2a99b7c5f4678afe9cc711be45.md) — 10 obs
+* [Session local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4](sessions/local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4.md) — 311 obs
+* [Session local-eb9cea32a3a4832414bb3cd3f31a272a05035bbf89f45f7cfc38935c93459fc8](sessions/local-eb9cea32a3a4832414bb3cd3f31a272a05035bbf89f45f7cfc38935c93459fc8.md) — 9 obs
+* [Session local-52a58a39de6ccc0f507a1600ba273191f8265128b5c3ea667b715b912be8197f](sessions/local-52a58a39de6ccc0f507a1600ba273191f8265128b5c3ea667b715b912be8197f.md) — 2 obs
+* [Session local-9ba5527c8d3743bc03974ec407af5333b2d9609d1c40cc8cb712ea94e6bface9](sessions/local-9ba5527c8d3743bc03974ec407af5333b2d9609d1c40cc8cb712ea94e6bface9.md) — 1 obs
+* [Session local-b724c9c072cf792d6ef01468e0589cad726dfea63454d5e433ed715adedd2269](sessions/local-b724c9c072cf792d6ef01468e0589cad726dfea63454d5e433ed715adedd2269.md) — 1 obs
+* [Session 20261213_073925_1146c6](sessions/20261213-073925-1146c6.md) — 19 obs
+* [Session 20261028_223157_07f925](sessions/20261028-223157-07f925.md) — 2 obs
+* [Session local-c7f7a1705115af583b21663e86ab7b46fe3ea70c1bb6f653b4d5c116c864706a](sessions/local-c7f7a1705115af583b21663e86ab7b46fe3ea70c1bb6f653b4d5c116c864706a.md) — 8 obs
+* [Session 20261213_083339_3e7163](sessions/20261213-083339-3e7163.md) — 29 obs
+* [Session 20261213_084704_10fa10](sessions/20261213-084704-10fa10.md) — 20 obs
+* [Session 20261213_093525_713bd6](sessions/20261213-093525-713bd6.md) — 19 obs
+* [Session local-af2d60a8feee2b8ff95c7d61a4629934bbbd696b590f356fc35642c6ecf42411](sessions/local-af2d60a8feee2b8ff95c7d61a4629934bbbd696b590f356fc35642c6ecf42411.md) — 82 obs
+* [Session local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5](sessions/local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5.md) — 180 obs
+* [Session local-55d3234fa48db6d28adcd0ebcb955e51b7abbef55dd327698d1d3ae5493c9c06](sessions/local-55d3234fa48db6d28adcd0ebcb955e51b7abbef55dd327698d1d3ae5493c9c06.md) — 46 obs
+* [Session local-3742de5e8a17b41556fa1a877822d9f8b06834433128627535a54e73659d701c](sessions/local-3742de5e8a17b41556fa1a877822d9f8b06834433128627535a54e73659d701c.md) — 86 obs
+* [Session 20261213_223328_ca00d5](sessions/20261213-223328-ca00d5.md) — 24 obs
+* [Session 20261213_224130_0a0dcb](sessions/20261213-224130-0a0dcb.md) — 41 obs
+* [Session local-90c76c2feba588513fca184c4c25fd73b7d8d6c8a765984fda2eeab79640d4be](sessions/local-90c76c2feba588513fca184c4c25fd73b7d8d6c8a765984fda2eeab79640d4be.md) — 9 obs
+* [Session 20261213_230953_60fd68](sessions/20261213-230953-60fd68.md) — 108 obs
+* [Session local-03bd4dd200cf1104922ce0e6f41f9977d018a3731599ecb753a182ebe14a9d92](sessions/local-03bd4dd200cf1104922ce0e6f41f9977d018a3731599ecb753a182ebe14a9d92.md) — 1 obs
+* [Session local-f940cf9323749adfb8b9091a86183d48375184ab3b8492ea086edb78507f05c2](sessions/local-f940cf9323749adfb8b9091a86183d48375184ab3b8492ea086edb78507f05c2.md) — 2 obs
+* [Session local-a6fdea4d157e8e4714780b9d5deae37369991bed0030e844c5694cb83befd216](sessions/local-a6fdea4d157e8e4714780b9d5deae37369991bed0030e844c5694cb83befd216.md) — 14 obs
+* [Session local-efa78cb7be9c882def454e61961c8b88944842ae3fb64fda96911803e89664e5](sessions/local-efa78cb7be9c882def454e61961c8b88944842ae3fb64fda96911803e89664e5.md) — 7 obs
+* [Session local-c42f16385ea7b8aca2700353981a217f7652d0652099c5f194770fe853b8ef3d](sessions/local-c42f16385ea7b8aca2700353981a217f7652d0652099c5f194770fe853b8ef3d.md) — 24 obs
+* [Session local-d7f429802c02c573437c7ecea159602422907f636f0fe312cf5f6c41df54f18b](sessions/local-d7f429802c02c573437c7ecea159602422907f636f0fe312cf5f6c41df54f18b.md) — 33 obs
+* [Session local-09a88c3af84e95e5526b8b90dfbada3e5b2846896001c12df51ef56f7e5905da](sessions/local-09a88c3af84e95e5526b8b90dfbada3e5b2846896001c12df51ef56f7e5905da.md) — 7 obs
+* [Session local-1137f7085b718519b9e6eb0b02279f64604e62fe748871abdd688cefb0d501f4](sessions/local-1137f7085b718519b9e6eb0b02279f64604e62fe748871abdd688cefb0d501f4.md) — 15 obs
+* [Session local-06fdd89d78b159caa562d2f3b85e0cd3621571e4b78fcccdd1cbe6157499a016](sessions/local-06fdd89d78b159caa562d2f3b85e0cd3621571e4b78fcccdd1cbe6157499a016.md) — 31 obs
+* [Session local-65f89c482243e6c7c46bad709163a2cde24535ed44c383aa4a23243a879b165c](sessions/local-65f89c482243e6c7c46bad709163a2cde24535ed44c383aa4a23243a879b165c.md) — 29 obs
+* [Session local-bf17bebd4b4c56c75cd9553c512d11cfd4303ea3cdd81b0e12f8d2689f486a27](sessions/local-bf17bebd4b4c56c75cd9553c512d11cfd4303ea3cdd81b0e12f8d2689f486a27.md) — 58 obs
+* [Session local-f7f8566778c4dcab6a676f8fefd9757895813f0c135e9e4b11cccd424c889d60](sessions/local-f7f8566778c4dcab6a676f8fefd9757895813f0c135e9e4b11cccd424c889d60.md) — 17 obs
+* [Session local-801d4e1bce935ff7a939b7ce77f53f78964d5a57045128e36eee812b444a64c4](sessions/local-801d4e1bce935ff7a939b7ce77f53f78964d5a57045128e36eee812b444a64c4.md) — 14 obs
+* [Session local-005d2ce693dbc9d7ff9770d337117f2f597cb752404cf4c58f8f1607438f11fa](sessions/local-005d2ce693dbc9d7ff9770d337117f2f597cb752404cf4c58f8f1607438f11fa.md) — 23 obs
+* [Session local-1f4efe0e4f90e49b5fe873f52bd1ddc51576e0244ecdef903732942a5950077d](sessions/local-1f4efe0e4f90e49b5fe873f52bd1ddc51576e0244ecdef903732942a5950077d.md) — 41 obs
+* [Session local-7a6623d7cf999611058af9304ee88a8e2a513f1c4e6d4a144d58c838fa951ba6](sessions/local-7a6623d7cf999611058af9304ee88a8e2a513f1c4e6d4a144d58c838fa951ba6.md) — 5 obs
+* [Session local-b703780fc520eb26fb439fbc4f4a63ad4af592788ff381a6c600937dce6e382b](sessions/local-b703780fc520eb26fb439fbc4f4a63ad4af592788ff381a6c600937dce6e382b.md) — 110 obs
+* [Session local-9817207d7e45ebdf8881aa7074c6119aa3f98c96af887c506c3363798048a5aa](sessions/local-9817207d7e45ebdf8881aa7074c6119aa3f98c96af887c506c3363798048a5aa.md) — 10 obs
+* [Session local-5bad0fe3fe6a19b4695e3f0865dff443a879fe502d5ca31b407c2053f505efe3](sessions/local-5bad0fe3fe6a19b4695e3f0865dff443a879fe502d5ca31b407c2053f505efe3.md) — 22 obs
+* [Session local-9d57f1b765c43166eee339ceb404f3a77e02ad98ca3adbb02aca447f2e27fd7c](sessions/local-9d57f1b765c43166eee339ceb404f3a77e02ad98ca3adbb02aca447f2e27fd7c.md) — 30 obs
+* [Session local-1465e860f68fdbed47b59e14a644df6c4b437e8ce3cdefca0df0bc216ccd4ddc](sessions/local-1465e860f68fdbed47b59e14a644df6c4b437e8ce3cdefca0df0bc216ccd4ddc.md) — 67 obs
+* [Session local-50f9135d7eb99ad6483062ef312470c39b5d1e86df0aa25bdf02ae0ed2d224b6](sessions/local-50f9135d7eb99ad6483062ef312470c39b5d1e86df0aa25bdf02ae0ed2d224b6.md) — 53 obs
+* [Session local-341aff1d2d3fa9bb6d53d9f4786330597757e8e8d5cc3b741912040262c0a942](sessions/local-341aff1d2d3fa9bb6d53d9f4786330597757e8e8d5cc3b741912040262c0a942.md) — 18 obs
+* [Session local-17bdf9571951568db63bc2a595911ec14ce14bf6457790099b6f0cc3c47d1620](sessions/local-17bdf9571951568db63bc2a595911ec14ce14bf6457790099b6f0cc3c47d1620.md) — 37 obs
+* [Session local-04bd2001e7ee5e33fd8e61eeaf3c8fce292b642455825e6a51161f8bf1439fb8](sessions/local-04bd2001e7ee5e33fd8e61eeaf3c8fce292b642455825e6a51161f8bf1439fb8.md) — 27 obs
+* [Session local-01fe37cb6fcb8cdb2ff229c7a41c4613e45d8df82cd101bdc820591497c1c1bc](sessions/local-01fe37cb6fcb8cdb2ff229c7a41c4613e45d8df82cd101bdc820591497c1c1bc.md) — 39 obs
+* [Session local-2f3b87b154ce50c6b7a93e6d4da548a26b15116c4b8a993729fbb5c73c2f2fa3](sessions/local-2f3b87b154ce50c6b7a93e6d4da548a26b15116c4b8a993729fbb5c73c2f2fa3.md) — 13 obs
+* [Session evt_2766568fd002MbYXVqTqBJn4cO](sessions/evt-2766568fd002mbyxvqtqbjn4co.md) — 1 obs
+* [Session evt_27665efc40015KfBENsasQpNTY](sessions/evt-27665efc40015kfbensasqpnty.md) — 1 obs
+* [Session evt_27665efd9001W66VCSlHSvsEHe](sessions/evt-27665efd9001w66vcslhsvsehe.md) — 1 obs
+* [Session ses_d899a9702fferttaLui39ohDQk](sessions/ses-d899a9702fferttalui39ohdqk.md) — 8 obs
+* [Session evt_27666c758002L1r5Le3pzYEqgM](sessions/evt-27666c758002l1r5le3pzyeqgm.md) — 1 obs
+* [Session evt_27666ca12001wkqw1bagYzTDbT](sessions/evt-27666ca12001wkqw1bagyztdbt.md) — 1 obs
+* [Session local-04162927f697bab70c59f4805d93a3b31619da0723b3c1aaed4ff19596f246e3](sessions/local-04162927f697bab70c59f4805d93a3b31619da0723b3c1aaed4ff19596f246e3.md) — 9 obs
+* [Session evt_2766ab559001zrUzOsrWiyLA6J](sessions/evt-2766ab559001zruzosrwiyla6j.md) — 1 obs
+* [Session evt_2766b2661001Jl307zMQQ16f9O](sessions/evt-2766b2661001jl307zmqq16f9o.md) — 1 obs
+* [Session evt_2766b2671001YEUy1DTw1TpqzD](sessions/evt-2766b2671001yeuy1dtw1tpqzd.md) — 1 obs
+* [Session ses_d89954aabffez9TrXivorEyBVV](sessions/ses-d89954aabffez9trxivoreybvv.md) — 9 obs
+* [Session evt_2766de8ed001UjQracnCobMiWA](sessions/evt-2766de8ed001ujqracncobmiwa.md) — 1 obs
+* [Session evt_2766ded2a0019H3O4ItE5NucSu](sessions/evt-2766ded2a0019h3o4ite5nucsu.md) — 1 obs
+* [Session evt_27671c4af0016gpf8LNwB5YWRn](sessions/evt-27671c4af0016gpf8lnwb5ywrn.md) — 1 obs
+* [Session evt_276722fdd001uOcZNf6ajNWkCm](sessions/evt-276722fdd001uocznf6ajnwkcm.md) — 1 obs
+* [Session local-0d04c60c94b5c70764dffe2738a53f81a9d351c32fa565704cc85d7957837812](sessions/local-0d04c60c94b5c70764dffe2738a53f81a9d351c32fa565704cc85d7957837812.md) — 10 obs
+* [Session local-db384c23046bb1617ce468be4b2b4e079248e61b775b0f0463fa0c8a84f7dc9c](sessions/local-db384c23046bb1617ce468be4b2b4e079248e61b775b0f0463fa0c8a84f7dc9c.md) — 10 obs
+* [Session local-1f72ab3b1e4caac267c2daf901f547ff313b76580d5590707eefa90ddb5ed823](sessions/local-1f72ab3b1e4caac267c2daf901f547ff313b76580d5590707eefa90ddb5ed823.md) — 108 obs
+* [Session local-da2c815e7b74e8290140b899488c2c3b8cf69c20d37c3ed31208423e42ac84fa](sessions/local-da2c815e7b74e8290140b899488c2c3b8cf69c20d37c3ed31208423e42ac84fa.md) — 7 obs
+* [Session local-ab2925e26c94848012aa417e06de59191bf4bf54ddba8d9dc321b5a7e8e89404](sessions/local-ab2925e26c94848012aa417e06de59191bf4bf54ddba8d9dc321b5a7e8e89404.md) — 6 obs
+* [Session local-97bf22a4db696c5ef7315e54e011c6d5f7d9b95f0cdb7c0174c48d3a5e0686f3](sessions/local-97bf22a4db696c5ef7315e54e011c6d5f7d9b95f0cdb7c0174c48d3a5e0686f3.md) — 7 obs
+* [Session local-efbb9f64c15683faa42e91ea2af5a12c49cb31e7bb5f8ce8b67f308283d789c0](sessions/local-efbb9f64c15683faa42e91ea2af5a12c49cb31e7bb5f8ce8b67f308283d789c0.md) — 9 obs
+* [Session local-63ef0e08c64efce856783310363a6b6ed2855b0b4c19d5146dffdd0408066ed2](sessions/local-63ef0e08c64efce856783310363a6b6ed2855b0b4c19d5146dffdd0408066ed2.md) — 14 obs
+* [Session local-2871946c0696b39f8d6e5c7391d3057f413020ae229089e3adf0eaf3ede51e82](sessions/local-2871946c0696b39f8d6e5c7391d3057f413020ae229089e3adf0eaf3ede51e82.md) — 12 obs
+* [Session local-1e1a7c9949a0ac331154645e46faadc9db2d5d89ad074eb7edb14060cf384b79](sessions/local-1e1a7c9949a0ac331154645e46faadc9db2d5d89ad074eb7edb14060cf384b79.md) — 15 obs
+* [Session local-6232faa81f37de8974b46e81156d383e95bf92f424d2adb2a54621755fedb931](sessions/local-6232faa81f37de8974b46e81156d383e95bf92f424d2adb2a54621755fedb931.md) — 13 obs
+* [Session local-bed1688028f232f10b01eae46db8f7cc489b398590092dceaa6598c5d458cbad](sessions/local-bed1688028f232f10b01eae46db8f7cc489b398590092dceaa6598c5d458cbad.md) — 13 obs
+* [Session local-413aca9c29a24d9d6bdeede4717d6d7638228638fd6a447009022cf810d2a25e](sessions/local-413aca9c29a24d9d6bdeede4717d6d7638228638fd6a447009022cf810d2a25e.md) — 13 obs
+* [Session local-3474361ed012272fc210e0098f3c63035e0f3cc55463a3bf81276fab3a9a3adc](sessions/local-3474361ed012272fc210e0098f3c63035e0f3cc55463a3bf81276fab3a9a3adc.md) — 10 obs
+* [Session local-4bf7b8fd83a2181d88a60cc46e4baf7c118e0d75208a3d6bccc1c67d6e8ec4bf](sessions/local-4bf7b8fd83a2181d88a60cc46e4baf7c118e0d75208a3d6bccc1c67d6e8ec4bf.md) — 62 obs
+* [Session local-bdd11de7cfbbba71aae209a4c6343598f2a5b662917e6de18542865dfff8a9b1](sessions/local-bdd11de7cfbbba71aae209a4c6343598f2a5b662917e6de18542865dfff8a9b1.md) — 56 obs
+* [Session local-7e9b02572b8407514dfba74aae97ce2b9b64292047758cc707b569a74aabe78b](sessions/local-7e9b02572b8407514dfba74aae97ce2b9b64292047758cc707b569a74aabe78b.md) — 100 obs
+* [Session local-5615c9313c94093657fed4f8219abe2fe6bd3af1ca3de2f1c4b560f69810e22c](sessions/local-5615c9313c94093657fed4f8219abe2fe6bd3af1ca3de2f1c4b560f69810e22c.md) — 153 obs
+* [Session local-3b93fa29234d504a15deba2d285e7b229ff73befc5fbb6375af26ea161e4e9f3](sessions/local-3b93fa29234d504a15deba2d285e7b229ff73befc5fbb6375af26ea161e4e9f3.md) — 65 obs
+* [Session local-c563fe54e2b78f17df99e582da72a94a84d320ecd4a2e3626ab3816ef414c0c8](sessions/local-c563fe54e2b78f17df99e582da72a94a84d320ecd4a2e3626ab3816ef414c0c8.md) — 19 obs
+* [Session local-a92a6450e520e3baae710db157fd1b3e1e54a4106db858aab31098b6cd9ba360](sessions/local-a92a6450e520e3baae710db157fd1b3e1e54a4106db858aab31098b6cd9ba360.md) — 33 obs
+* [Session local-9a1777c7e4ffe374b2369c30565780244b71c21bd9150edec99e9dfc048166df](sessions/local-9a1777c7e4ffe374b2369c30565780244b71c21bd9150edec99e9dfc048166df.md) — 26 obs
+* [Session local-1aea634bef6d505f9a6600cfa40b67eca30afa11bf28c863e9ae162d558cf0f0](sessions/local-1aea634bef6d505f9a6600cfa40b67eca30afa11bf28c863e9ae162d558cf0f0.md) — 17 obs
+* [Session local-53ba8f631e7993a6608042dbaaf54b81784c0ef897ae9637ba3f66aabf20116f](sessions/local-53ba8f631e7993a6608042dbaaf54b81784c0ef897ae9637ba3f66aabf20116f.md) — 44 obs
+* [Session local-7c9f0b7400590b31951410549592ffef9cbf3965caa14dca300743f66eadc3ea](sessions/local-7c9f0b7400590b31951410549592ffef9cbf3965caa14dca300743f66eadc3ea.md) — 12 obs
+* [Session local-19f276f14c7daf28f9aaa6ed833c2e8e391aef98c6469c733d6f749d059ad13f](sessions/local-19f276f14c7daf28f9aaa6ed833c2e8e391aef98c6469c733d6f749d059ad13f.md) — 14 obs
+* [Session local-5fcce7e842c085b362ccc740446afedc5fa20442b2f2a3fb0c1b60c8f35e5868](sessions/local-5fcce7e842c085b362ccc740446afedc5fa20442b2f2a3fb0c1b60c8f35e5868.md) — 9 obs
+* [Session local-aad05d5a2c0fee853efb2a99545f5de722156422778320eeadf85c9ed888fd10](sessions/local-aad05d5a2c0fee853efb2a99545f5de722156422778320eeadf85c9ed888fd10.md) — 11 obs
+* [Session local-184d5dddc0b4e340f3bafa84b3a5301eb01e55587dfaebfcb62d4038494ca417](sessions/local-184d5dddc0b4e340f3bafa84b3a5301eb01e55587dfaebfcb62d4038494ca417.md) — 50 obs
+* [Session local-36e6f2236effc2b8b3bb0ea0a53effb99369b0b5bc0d08faff2e84144ae6693f](sessions/local-36e6f2236effc2b8b3bb0ea0a53effb99369b0b5bc0d08faff2e84144ae6693f.md) — 30 obs
+* [Session local-52f7dfa651a8caf1ca3fd93ac421e24c17c9dc326f53d11e3b61abf9ddf645c6](sessions/local-52f7dfa651a8caf1ca3fd93ac421e24c17c9dc326f53d11e3b61abf9ddf645c6.md) — 16 obs
+* [Session local-7a62d75ce943f691f2c9347f93e9fe34a3728edb5a321b9b7d0907fe43644c14](sessions/local-7a62d75ce943f691f2c9347f93e9fe34a3728edb5a321b9b7d0907fe43644c14.md) — 21 obs
+* [Session local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42](sessions/local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42.md) — 40 obs
+* [Session local-89fa554ae3dcddd199c44c8b456b713db13f310d25e94a64a6a9d9d977bdabee](sessions/local-89fa554ae3dcddd199c44c8b456b713db13f310d25e94a64a6a9d9d977bdabee.md) — 8 obs
+* [Session local-75bdd1d4ab62bfb58cf1abff766f64b51d46aae65705d32067d8532192a74a4c](sessions/local-75bdd1d4ab62bfb58cf1abff766f64b51d46aae65705d32067d8532192a74a4c.md) — 56 obs
+* [Session local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198](sessions/local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198.md) — 45 obs
+* [Session local-49e0ced5dcc655f21e25b604a5ecd4a74e41b2f864723c7b81a01982dfb95ec2](sessions/local-49e0ced5dcc655f21e25b604a5ecd4a74e41b2f864723c7b81a01982dfb95ec2.md) — 1 obs
+* [Session local-13ea29e2819817303425bc413ec1c65257039f02453349faecd65524ae6ad0ba](sessions/local-13ea29e2819817303425bc413ec1c65257039f02453349faecd65524ae6ad0ba.md) — 9 obs
+* [Session local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78](sessions/local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78.md) — 1 obs
+* [Session local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679](sessions/local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679.md) — 2 obs
+* [Session local-907036bd9dd526e4e9e48d4146e7140b6594d809fd365a4ca45ad02ff26e4f3a](sessions/local-907036bd9dd526e4e9e48d4146e7140b6594d809fd365a4ca45ad02ff26e4f3a.md) — 14 obs
 * [Memory: Love State test memory - white oak UV printing requires proper surface preparati](memories/mem_mrmlwszp_70b56ec8edd6.md)
 * [Memory: Test embedding pipeline: verify that Xenova all-MiniLM-L6-v2 generates 384-dim v](memories/mem_mrmma893_d0a9993676df.md)
 * [Memory: Kilo Code verified memory at  via MCP wrapper proxy](memories/mem_mrnuu7e2_6fa12d394caa.md)
@@ -37077,3 +37513,3697 @@ session_id: local-fb5aef7be17](memories/mem_mwrmih85_86f63b876956.md)
 
 source: hermes
 session_id: local-fbc18](memories/mem_mwrmihrv_d53344339f4a.md)
+* [Memory: # Dynamic Image Editing Slider App
+
+source: hermes
+session_id: 20260806_084129_e](memories/mem_mwt1ycqh_66a4f090f794.md)
+* [Memory: # Write a single concise git commit message (one… #4
+
+source: hermes
+session_id:](memories/mem_mwt1ydnu_2bdfeeb3fe21.md)
+* [Memory: # Set up a route on the microtik, the same as…
+
+source: hermes
+session_id: local](memories/mem_mwt1yecy_6eb0c6824507.md)
+* [Memory: # local-1b0d50b4412ca2b127f1ff6404d4b4faf98d1b0747c5bfde143fcadae685c1ad
+
+source](memories/mem_mwt1yev6_432c05be7585.md)
+* [Memory: # need you to make an image of the side that has…
+
+source: hermes
+session_id: lo](memories/mem_mwt1yfce_73843b7fcc2f.md)
+* [Memory: # nightly-okf-index · Nov 22 03:17
+
+source: hermes
+session_id: local-8647b400437](memories/mem_mwt1yfta_38ee44aa7645.md)
+* [Memory: # Morning briefing · Nov 22 08:00
+
+source: hermes
+session_id: local-8b66bf3ef9e7](memories/mem_mwt1yg9s_db496f9f21a0.md)
+* [Memory: # agentmemory-okf-mirror · Nov 23 03:00
+
+source: hermes
+session_id: local-a810bd](memories/mem_mwt1ygus_a3578bcaf702.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 23 03:00
+
+source: hermes
+session_id: loc](memories/mem_mwt1yhcj_6796b2e7ca78.md)
+* [Memory: # Evening wind-down · Nov 22 21:00
+
+source: hermes
+session_id: local-abe9f9af4a3](memories/mem_mwt1yhse_05038ae422af.md)
+* [Memory: # How do I use an iPad camera from macOS
+
+source: hermes
+session_id: local-fbc18](memories/mem_mwt1yi9f_4791fe43dc44.md)
+* [Memory: # Dynamic Image Editing Slider App
+
+source: hermes
+session_id: 20260806_084129_e](memories/mem_mwunoz9p_8cc755792cf8.md)
+* [Memory: # Explain Aria in chat-Aria-1777146636836.md
+
+source: hermes
+session_id: 2026112](memories/mem_mwunp02n_9bb33b63f1b5.md)
+* [Memory: # nightly-okf-index · Nov 23 03:17
+
+source: hermes
+session_id: local-1b0d50b4412](memories/mem_mwunp0mr_bad318e238c6.md)
+* [Memory: # Evening wind-down · Nov 23 21:00
+
+source: hermes
+session_id: local-404dfcbc9e0](memories/mem_mwunp15d_878fbbc6d206.md)
+* [Memory: # hello #3
+
+source: hermes
+session_id: local-58a754cd02478d316c56756fbb773460bd7](memories/mem_mwunp1h1_b8b4162abeb6.md)
+* [Memory: # local-7314a00c2988fba0da8f160ade6ae1d17b7c087db49135ca96000c6c1d0e9228
+
+source](memories/mem_mwunp20q_b3a88f514057.md)
+* [Memory: # what is the kerf size for a xtool P3 M lens?
+
+source: hermes
+session_id: local](memories/mem_mwunp2je_e38d4b7444d8.md)
+* [Memory: # local-7c69e502b658bc3a0f39ea908be28b81eed8845fadb928d3c0819e8a67c2f1ee
+
+source](memories/mem_mwunp340_c31612daadae.md)
+* [Memory: # reference 20261123_053731_c98ef2 and explain…
+
+source: hermes
+session_id: loca](memories/mem_mwunp3m9_dde51b270154.md)
+* [Memory: # Workday start reminder · Nov 23 09:00
+
+source: hermes
+session_id: local-8c13fd](memories/mem_mwunp46s_eb8275433758.md)
+* [Memory: # Sanoid checkup
+
+source: hermes
+session_id: local-8c9f2a542e55ca80bab001f972e96](memories/mem_mwunp4rx_8ccede0d68d5.md)
+* [Memory: # local-c52cc72879b91f1589e66d416c49efa430e3e2f604ae7532a89e12c6571ecddf
+
+source](memories/mem_mwunp5bb_941810f834ac.md)
+* [Memory: # on a harvest right countertop freeze dryer can…
+
+source: hermes
+session_id: lo](memories/mem_mwunp5td_f41e6a41e130.md)
+* [Memory: # Makerlook Quicklook
+
+source: hermes
+session_id: local-cdff669c98a6dd347b24ef8e](memories/mem_mwunp6bo_f871a06ac831.md)
+* [Memory: # compare the different HERMES plugins for memory…
+
+source: hermes
+session_id: l](memories/mem_mwunp6vy_a282d0e0fcfe.md)
+* [Memory: # Morning briefing · Nov 23 08:01
+
+source: hermes
+session_id: local-fe1050ec9845](memories/mem_mwunp7ir_98ac933c309d.md)
+* [Memory: # Create grid-patterned transparent circular hole PNG mask
+
+source: hermes
+sessi](memories/mem_mwvwuwpq_3496387017e1.md)
+* [Memory: # Moving code to scripts folder
+
+source: hermes
+session_id: 20260806_080449_9e65](memories/mem_mwvwuy3r_0f5d04035a56.md)
+* [Memory: # Verifying --help full usage output
+
+source: hermes
+session_id: 20260806_081527](memories/mem_mwvwuzue_60ef93471c72.md)
+* [Memory: # Dynamic Image Editing Slider App
+
+source: hermes
+session_id: 20260806_084129_e](memories/mem_mwvwv1pb_da3569f59e36.md)
+* [Memory: # Getting current working directory
+
+source: hermes
+session_id: 20260807_100805_](memories/mem_mwvwvgkn_262103a802c3.md)
+* [Memory: # Image, grid and margin size constraints
+
+source: hermes
+session_id: 20260807_1](memories/mem_mwvwvsp1_d7843130d644.md)
+* [Memory: # Local web preview server stopped
+
+source: hermes
+session_id: 20260807_123516_e](memories/mem_mwvww50t_e05d1e2f67d8.md)
+* [Memory: # Calculating Minimum Perforated Mask Size
+
+source: hermes
+session_id: 20260808_](memories/mem_mwvwwhzq_ae765fbc9773.md)
+* [Memory: # Weighing local changes against upstream PR
+
+source: hermes
+session_id: local-0](memories/mem_mwvwxav5_d761603845f9.md)
+* [Memory: # Morning briefing · Nov 24 08:00
+
+source: hermes
+session_id: local-09d27c47d57c](memories/mem_mwvwy08y_12f176c37d9a.md)
+* [Memory: # Morning briefing · Nov 24 08:00
+
+source: hermes
+session_id: local-09d27c47d57c](memories/mem_mwvwyea9_2ac11ccd241c.md)
+* [Memory: # Create grid-patterned transparent circular hole PNG mask
+
+source: hermes
+sessi](memories/mem_mwvwz4af_0de4a05c8ea5.md)
+* [Memory: # Moving code to scripts folder
+
+source: hermes
+session_id: 20260806_080449_9e65](memories/mem_mwvwz61m_8181a7837b32.md)
+* [Memory: # Verifying --help full usage output
+
+source: hermes
+session_id: 20260806_081527](memories/mem_mwvwz7qq_35a8a44ffb1b.md)
+* [Memory: # Dynamic Image Editing Slider App
+
+source: hermes
+session_id: 20260806_084129_e](memories/mem_mwvwz9gq_2043752fb5f0.md)
+* [Memory: # Getting current working directory
+
+source: hermes
+session_id: 20260807_100805_](memories/mem_mwvwzbjt_bd41f1e3c429.md)
+* [Memory: # Image, grid and margin size constraints
+
+source: hermes
+session_id: 20260807_1](memories/mem_mwvwzdka_d257aafc6bd6.md)
+* [Memory: # Local web preview server stopped
+
+source: hermes
+session_id: 20260807_123516_e](memories/mem_mwvwzfnx_240312c0e0c3.md)
+* [Memory: # Calculating Minimum Perforated Mask Size
+
+source: hermes
+session_id: 20260808_](memories/mem_mwvwzheq_4e3a9830f15e.md)
+* [Memory: # Weighing local changes against upstream PR
+
+source: hermes
+session_id: local-0](memories/mem_mwvwzli1_6ea500b1673e.md)
+* [Memory: # Morning briefing · Nov 24 08:00
+
+source: hermes
+session_id: local-09d27c47d57c](memories/mem_mwvwznna_ade86c0fb4f7.md)
+* [Memory: # Set up a route on the microtik, the same as…
+
+source: hermes
+session_id: local](memories/mem_mwvx13gx_9b45d1a3a2b0.md)
+* [Memory: # Set up a route on the microtik, the same as…
+
+source: hermes
+session_id: local](memories/mem_mwvx1y6t_cbc9e218e882.md)
+* [Memory: # Set up a route on the microtik, the same as…
+
+source: hermes
+session_id: local](memories/mem_mwvx38og_93843e83b8ac.md)
+* [Memory: # Kilo gateway test
+
+source: hermes
+session_id: local-1ac3a257f2001a5841856bf510](memories/mem_mwvx69ae_3fe118ab4d61.md)
+* [Memory: # Verifying --help full usage output
+
+source: hermes
+session_id: 20260806_081527](memories/mem_mwz0i252_e3d8afad73c1.md)
+* [Memory: # Dynamic Image Editing Slider App
+
+source: hermes
+session_id: 20260806_084129_e](memories/mem_mwz0i3ra_871a87573b76.md)
+* [Memory: # Getting current working directory
+
+source: hermes
+session_id: 20260807_100805_](memories/mem_mwz0i4ht_736539df64ed.md)
+* [Memory: # Image, grid and margin size constraints
+
+source: hermes
+session_id: 20260807_1](memories/mem_mwz0i4yk_5a5d9887853c.md)
+* [Memory: # Local web preview server stopped
+
+source: hermes
+session_id: 20260807_123516_e](memories/mem_mwz0i5hb_149405c6ff1a.md)
+* [Memory: # Calculating Minimum Perforated Mask Size
+
+source: hermes
+session_id: 20260808_](memories/mem_mwz0i61r_0d27a7dc59ab.md)
+* [Memory: # Explain Aria in chat-Aria-1777146636836.md
+
+source: hermes
+session_id: 2026112](memories/mem_mwz0i753_75e2ec01050a.md)
+* [Memory: # Weighing local changes against upstream PR
+
+source: hermes
+session_id: local-0](memories/mem_mwz0i838_db265f393f1d.md)
+* [Memory: # Morning briefing · Nov 24 08:00
+
+source: hermes
+session_id: local-09d27c47d57c](memories/mem_mwz0i8p9_2d7f4bb46886.md)
+* [Memory: # Set up a route on the microtik, the same as…
+
+source: hermes
+session_id: local](memories/mem_mwz0i97g_65a3dc61c6b0.md)
+* [Memory: # local-0c870164541ad5e42311402fd17971d3b341fd64f23393ce8d3758c0c253a3ae
+
+source](memories/mem_mwz0i9sb_63b6203fa46f.md)
+* [Memory: # local-174a32d0177f251c4b1eb4855c3923b3417cbaffc2866f233db49443c8fefb04
+
+source](memories/mem_mwz0ia5a_2aa09620d460.md)
+* [Memory: # Kilo gateway test
+
+source: hermes
+session_id: local-1ac3a257f2001a5841856bf510](memories/mem_mwz0iaq6_0cbab626989d.md)
+* [Memory: # agentmemory-okf-mirror · Nov 26 03:00
+
+source: hermes
+session_id: local-26291a](memories/mem_mwz0ibmp_56a632e059d9.md)
+* [Memory: # local-283d4ee56857f6311f5f45b577d3e85537ec2a4791b8d65ed65d5a10eecd65fb
+
+source](memories/mem_mwz0ic6w_41d97bb600a0.md)
+* [Memory: # local-2e9c851dd4524b26330d5711f421d5588969554b04193cccf3b9b1fa0a695513
+
+source](memories/mem_mwz0icni_0a399edc0399.md)
+* [Memory: # hello #7
+
+source: hermes
+session_id: local-2ea5ea8e03bf09f35782f96c5d2a7d199c1](memories/mem_mwz0id2k_240695cf507e.md)
+* [Memory: # local-3299c821204a9a24a22b2ae26c86a602c1a204cb6664cf1e96cfc8177ba25179
+
+source](memories/mem_mwz0idjf_456a73090cf4.md)
+* [Memory: # Weighing local changes against upstream PR #2
+
+source: hermes
+session_id: loca](memories/mem_mwz0ie4q_0d63e812a79a.md)
+* [Memory: # Morning briefing · Nov 26 08:01
+
+source: hermes
+session_id: local-35f894f03717](memories/mem_mwz0ieyk_b9984227ab49.md)
+* [Memory: # Workday start reminder · Nov 24 09:00
+
+source: hermes
+session_id: local-515585](memories/mem_mwz0ifsq_8c143976f544.md)
+* [Memory: # hello #3
+
+source: hermes
+session_id: local-58a754cd02478d316c56756fbb773460bd7](memories/mem_mwz0ig51_b4d2392f77b9.md)
+* [Memory: # Create project under Equipment project
+
+source: hermes
+session_id: local-5aa66](memories/mem_mwz0igri_5e29ab46593d.md)
+* [Memory: # hello #5
+
+source: hermes
+session_id: local-6087487d1a93939dbc974211737815d0e19](memories/mem_mwz0iha3_1f111481a2bc.md)
+* [Memory: # local-6376db8d03e599547bcd32635c9eac1b9cc4d62f3e0732b5ea7bdc738c2aa179
+
+source](memories/mem_mwz0ihp2_6a1b0df34402.md)
+* [Memory: # Look at the 4 files in /Volumes/design/Etsy/4_lo…
+
+source: hermes
+session_id: ](memories/mem_mwz0ii72_bfef6a412836.md)
+* [Memory: # Restructuring flat projects into hierarchy
+
+source: hermes
+session_id: local-6](memories/mem_mwz0iir9_eb4aca755dd3.md)
+* [Memory: # commit changed files
+
+source: hermes
+session_id: local-6a827582a991966f537e4e4](memories/mem_mwz0ij7f_fa49d4efebd1.md)
+* [Memory: # agentmemory-okf-mirror · Nov 25 03:00
+
+source: hermes
+session_id: local-6c0685](memories/mem_mwz0ijz8_8598771c48e2.md)
+* [Memory: # nightly-okf-index · Nov 24 06:14
+
+source: hermes
+session_id: local-7314a00c298](memories/mem_mwz0ikov_f8e0ba5779a0.md)
+* [Memory: # what is the kerf size for a xtool P3 M lens?
+
+source: hermes
+session_id: local](memories/mem_mwz0ildt_5185e2e282a4.md)
+* [Memory: # agentmemory-okf-mirror · Nov 24 06:13
+
+source: hermes
+session_id: local-7c69e5](memories/mem_mwz0ilyb_ac16486a7259.md)
+* [Memory: # need you to make an image of the side that has…
+
+source: hermes
+session_id: lo](memories/mem_mwz0imgl_f00d9e2dd524.md)
+* [Memory: # Agentmemory failure recovery
+
+source: hermes
+session_id: local-8402505f117133d](memories/mem_mwz0in0u_1903034d5c6d.md)
+* [Memory: # Evening wind-down · Nov 24 21:00
+
+source: hermes
+session_id: local-896d76cc128](memories/mem_mwz0inke_7be3558706dc.md)
+* [Memory: # local-944df019c4d595d57b2f672f4df445d4375f5a25890679b84fd4d4446234f766
+
+source](memories/mem_mwz0inwz_0f3a0b9773bd.md)
+* [Memory: # local-a6d0407c40164137ec4a0d6eb10fb14422c653117dbe6c4161d7cdb15c50ba80
+
+source](memories/mem_mwz0ioi8_ec544482b370.md)
+* [Memory: # local-aaed77ab8a07386aaca7b83419ae99a11728b132f0ae1a8590de85b3e9947edf
+
+source](memories/mem_mwz0iotw_ac5fb09a79cb.md)
+* [Memory: # local-b13a075298e9ce24826fbdc408069386a05bf1e58850cd594bf809d4b95d5889
+
+source](memories/mem_mwz0ipia_6baa9477009b.md)
+* [Memory: # AM shows
+
+source: hermes
+session_id: local-b14ba7ef814b8479d5b8238fd79d83c845b](memories/mem_mwz0iq3r_b74eb6edc975.md)
+* [Memory: # Look for precut parchment paper for harvest…
+
+source: hermes
+session_id: local](memories/mem_mwz0iqr8_d499683ef784.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 26 03:00
+
+source: hermes
+session_id: loc](memories/mem_mwz0ira8_9db6228ea29d.md)
+* [Memory: # In xtool studio how can I crop a grouped vector…
+
+source: hermes
+session_id: l](memories/mem_mwz0iru8_92fdfac7c23e.md)
+* [Memory: # Evening wind-down · Nov 26 21:00
+
+source: hermes
+session_id: local-bf8c89d4cab](memories/mem_mwz0ise4_3301efd74bba.md)
+* [Memory: # nightly-okf-index · Nov 26 03:17
+
+source: hermes
+session_id: local-c4e2630bfba](memories/mem_mwz0isw6_041d64867473.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 24 06:13
+
+source: hermes
+session_id: loc](memories/mem_mwz0itgn_8ee3dc8989fe.md)
+* [Memory: # Create nested project Equipment/xtool
+
+source: hermes
+session_id: local-cd5c85](memories/mem_mwz0itvl_1aa1354471dd.md)
+* [Memory: # on a harvest right countertop freeze dryer can…
+
+source: hermes
+session_id: lo](memories/mem_mwz0iuf4_24467140540d.md)
+* [Memory: # Evening wind-down · Nov 25 21:00
+
+source: hermes
+session_id: local-cded265ef7f](memories/mem_mwz0iuym_20f6b7de2986.md)
+* [Memory: # compare the different HERMES plugins for memory…
+
+source: hermes
+session_id: l](memories/mem_mwz0ivii_c531c25612b1.md)
+* [Memory: # Workday start reminder · Nov 26 09:01
+
+source: hermes
+session_id: local-e3e6b2](memories/mem_mwz0iw33_fbf850492619.md)
+* [Memory: # local-e695e78165ea6f2845566231c61e25137c0613adbb44ea7f85bfd7bd6179f83d
+
+source](memories/mem_mwz0iwkr_616c15eefe14.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 25 03:00
+
+source: hermes
+session_id: loc](memories/mem_mwz0ix1u_b65dcabbcbab.md)
+* [Memory: # do the switch, restart and rebuild using…
+
+source: hermes
+session_id: local-fd](memories/mem_mwz0ixir_a1684ad3a838.md)
+* [Memory: # Create grid-patterned transparent circular hole PNG mask
+
+source: hermes
+sessi](memories/mem_mx1mmaip_fe1ade044a08.md)
+* [Memory: # Moving code to scripts folder
+
+source: hermes
+session_id: 20260806_080449_9e65](memories/mem_mx1mmb39_7929a6171c67.md)
+* [Memory: # Build and run imgtagplus server
+
+source: hermes
+session_id: 20261005_021022_78](memories/mem_mx1mmbvj_8ddbcd153cc2.md)
+* [Memory: # restart ollama
+
+source: hermes
+session_id: local-00da04fdda006df4dea98b1fcd937](memories/mem_mx1mmcjf_f1c1e9d0bf3b.md)
+* [Memory: # Evening wind-down · Nov 28 21:01
+
+source: hermes
+session_id: local-05eddd060ee](memories/mem_mx1mmdff_aba2a2b1b84c.md)
+* [Memory: # agentmemory-okf-mirror · Nov 27 07:23
+
+source: hermes
+session_id: local-0c8701](memories/mem_mx1mme0q_08f90236c159.md)
+* [Memory: # Evening wind-down · Nov 28 00:34
+
+source: hermes
+session_id: local-0eefbdbd3b6](memories/mem_mx1mmel2_447e3da745bf.md)
+* [Memory: # Per-window colors in HERMES UI
+
+source: hermes
+session_id: local-19768e2df7243](memories/mem_mx1mmezj_1734b3c9b66a.md)
+* [Memory: # local-2be8cfa5fb3975984360599ea8bd562c4e9e0f7354021126703b7b49296fbffa
+
+source](memories/mem_mx1mmfjj_76af3b89769f.md)
+* [Memory: # /project-new
+
+source: hermes
+session_id: local-2f0d44e6fb4f992bacc38fe53d9b57d](memories/mem_mx1mmg4v_6d860b0cdccc.md)
+* [Memory: # Weighing local changes against upstream PR #2
+
+source: hermes
+session_id: loca](memories/mem_mx1mmgqg_65b66e586eeb.md)
+* [Memory: # local-3b048693d0b99bf35a2c4d88007f16909f1aa120687f57ddd06d3414e3627647
+
+source](memories/mem_mx1mmhbr_0fda3f75c9e5.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 28 03:35
+
+source: hermes
+session_id: loc](memories/mem_mx1mmhwj_00dce23d115e.md)
+* [Memory: # Create project under Equipment project
+
+source: hermes
+session_id: local-5aa66](memories/mem_mx1mmii3_1bae7c793c2e.md)
+* [Memory: # /project-new #2
+
+source: hermes
+session_id: local-76aef2755ee900d45601e498e6a8](memories/mem_mx1mmj3k_7514d46485e9.md)
+* [Memory: # agentmemory-okf-mirror · Nov 29 03:01
+
+source: hermes
+session_id: local-76b9fd](memories/mem_mx1mmjrt_595ef8d55d3a.md)
+* [Memory: # local-7affdd25be81d1fb2ab3f01edb1dcb73d87a5764202b73d88e952936d66eea46
+
+source](memories/mem_mx1mmkan_900e1ed2f20e.md)
+* [Memory: # Morning briefing · Nov 27 08:01
+
+source: hermes
+session_id: local-804da977aa83](memories/mem_mx1mmkxs_bc2bb82ed43b.md)
+* [Memory: # /project-workspace-setup
+
+source: hermes
+session_id: local-8091d89c0ebab5a30b4](memories/mem_mx1mmljr_8a6b1c45cb7b.md)
+* [Memory: # Rename project-workspace-setup skill to project new
+
+source: hermes
+session_id](memories/mem_mx1mmm76_5b6e8d2d769c.md)
+* [Memory: # Workday start reminder · Nov 27 09:01
+
+source: hermes
+session_id: local-aa885a](memories/mem_mx1mmmv8_a4bd1e21d45b.md)
+* [Memory: # nightly-okf-index · Nov 27 07:24
+
+source: hermes
+session_id: local-b13a075298e](memories/mem_mx1mmni8_f23fa580d3ca.md)
+* [Memory: # Create nested project Equipment/xtool
+
+source: hermes
+session_id: local-cd5c85](memories/mem_mx1mmnxa_e7fea1f52822.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 29 03:01
+
+source: hermes
+session_id: loc](memories/mem_mx1mmojw_5bf820e1bcfa.md)
+* [Memory: # I want to create an app, a shortcut, or…
+
+source: hermes
+session_id: local-d9a](memories/mem_mx1mmp01_53502a3a2fc2.md)
+* [Memory: # I'm getting a message that Time Machine backups…
+
+source: hermes
+session_id: l](memories/mem_mx1mmpjx_7b65bbb44617.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 27 07:22
+
+source: hermes
+session_id: loc](memories/mem_mx1mmq5d_7988c2764c78.md)
+* [Memory: # Morning briefing · Nov 28 08:09
+
+source: hermes
+session_id: local-e904c7c8de10](memories/mem_mx1mmqt1_8c54e6e6220c.md)
+* [Memory: # do the switch, restart and rebuild using…
+
+source: hermes
+session_id: local-fd](memories/mem_mx1mmrez_89202fc8c401.md)
+* [Memory: # /project-new #3
+
+source: hermes
+session_id: local-1b191a14ae1aa0430eacb0ee1862](memories/mem_mx321i75_5cee26f581f6.md)
+* [Memory: # nightly-okf-index · Nov 29 03:18
+
+source: hermes
+session_id: local-2be8cfa5fb3](memories/mem_mx321iuf_dcaf4658499f.md)
+* [Memory: # I have an xtool material with a QR code on it…
+
+source: hermes
+session_id: loc](memories/mem_mx321je8_b3c39267c151.md)
+* [Memory: # /project-new #4
+
+source: hermes
+session_id: local-64c0daac97d0d43cdc85c5d92378](memories/mem_mx321k21_341f3308cdfc.md)
+* [Memory: # local-6afcb5d19971e4cf412f4dea87b83ebf385dd02ae064fbf0299e9388344ca9bf
+
+source](memories/mem_mx321kp6_8bca1d780b27.md)
+* [Memory: # Morning briefing · Nov 29 08:01
+
+source: hermes
+session_id: local-97c0ced76b38](memories/mem_mx321lda_7dbc9d0d1c0e.md)
+* [Memory: # agentmemory-okf-mirror · Nov 30 03:01
+
+source: hermes
+session_id: local-bbaae1](memories/mem_mx321m09_ef48272c22f0.md)
+* [Memory: # Evening wind-down · Nov 29 21:00
+
+source: hermes
+session_id: local-d021187d35f](memories/mem_mx321mkz_1cbbefb4611f.md)
+* [Memory: # hermes-conversations-okf-mirror · Nov 30 03:00
+
+source: hermes
+session_id: loc](memories/mem_mx321n7k_acc8ddcb2b75.md)
+* [Memory: # Apple Music is missing a feature to add all…
+
+source: hermes
+session_id: 20260](memories/mem_mx4hhiwd_0c1482d7e456.md)
+* [Memory: # /project-new #3
+
+source: hermes
+session_id: local-1b191a14ae1aa0430eacb0ee1862](memories/mem_mx4hhjwo_4224816b1bd2.md)
+* [Memory: # local-4866c6621b3bd0a92f33ea1897c1174b3e7f7a49728b1099001dba08b5dfa6dd
+
+source](memories/mem_mx4hhkle_376743908db4.md)
+* [Memory: # /project-new #4
+
+source: hermes
+session_id: local-64c0daac97d0d43cdc85c5d92378](memories/mem_mx4hhlay_cd1c96a1ca84.md)
+* [Memory: # nightly-okf-index · Nov 30 03:18
+
+source: hermes
+session_id: local-6afcb5d1997](memories/mem_mx4hhm0a_2f8ca1c30612.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 01 03:00
+
+source: hermes
+session_id: loc](memories/mem_mx4hhmre_fb9ecfd40449.md)
+* [Memory: # hello #8
+
+source: hermes
+session_id: local-9bdbe4484adfae02a26c4c69a76c6a62eff](memories/mem_mx4hhnap_20a86fbf2652.md)
+* [Memory: # Printing CMYK lithophane on Prusa XL
+
+source: hermes
+session_id: local-a09eaa4](memories/mem_mx4hho0a_c31390e9fe9e.md)
+* [Memory: # Workday start reminder · Nov 30 09:01
+
+source: hermes
+session_id: local-a20486](memories/mem_mx4hhon5_634baa483cc4.md)
+* [Memory: # Morning briefing · Nov 30 08:00
+
+source: hermes
+session_id: local-c14787bcb7fb](memories/mem_mx4hhpew_7d0e5b9a63b2.md)
+* [Memory: # Evening wind-down · Nov 30 21:00
+
+source: hermes
+session_id: local-c430d5c6e54](memories/mem_mx4hhq9p_8d8a649b07e5.md)
+* [Memory: # agentmemory-okf-mirror · Dec 01 03:00
+
+source: hermes
+session_id: local-cda9f7](memories/mem_mx4hhqz5_e0ac6a2a43bb.md)
+* [Memory: # Apple Music is missing a feature to add all…
+
+source: hermes
+session_id: 20260](memories/mem_mx5wx5qu_730206f1e4e8.md)
+* [Memory: # Morning briefing · Dec 01 08:01
+
+source: hermes
+session_id: local-2180d142f551](memories/mem_mx5wx6y5_6dcda2ae5046.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 02 03:00
+
+source: hermes
+session_id: loc](memories/mem_mx5wx7r6_ffb8fd43513c.md)
+* [Memory: # nightly-okf-index · Dec 01 03:18
+
+source: hermes
+session_id: local-4866c6621b3](memories/mem_mx5wx8dy_383f43bc94f9.md)
+* [Memory: # I have an xtool material with a QR code on it…
+
+source: hermes
+session_id: loc](memories/mem_mx5wx92n_d215cffdccce.md)
+* [Memory: # agentmemory-okf-mirror · Dec 02 03:00
+
+source: hermes
+session_id: local-49cca2](memories/mem_mx5wxa58_4c38402dd5ec.md)
+* [Memory: # local-4cc229584f503fef802fc9456fc46a39eb7ccb3c4dfd16568ee2276936fc75b1
+
+source](memories/mem_mx5wxaws_2b1083f8700e.md)
+* [Memory: # Evening wind-down · Dec 01 21:00
+
+source: hermes
+session_id: local-642fb142ab7](memories/mem_mx5wxbl3_180cd3d4ae16.md)
+* [Memory: # hello #9
+
+source: hermes
+session_id: local-6ac196d63addf82ca359474c0c7e16a53c6](memories/mem_mx5wxbzp_d9115b72e81a.md)
+* [Memory: # hello #8
+
+source: hermes
+session_id: local-9bdbe4484adfae02a26c4c69a76c6a62eff](memories/mem_mx5wxcny_77157cd4fe73.md)
+* [Memory: # Printing CMYK lithophane on Prusa XL
+
+source: hermes
+session_id: local-a09eaa4](memories/mem_mx5wxdbe_cb6d9b6c8099.md)
+* [Memory: # I keep getting this error:
+
+source: hermes
+session_id: local-ca515ec0e18bcef06](memories/mem_mx5wxe1e_d508ff0012fd.md)
+* [Memory: # what is the best Olama model, uncensored, to…
+
+source: hermes
+session_id: loca](memories/mem_mx5wxepr_ccad538bde3d.md)
+* [Memory: # Workday start reminder · Dec 01 09:01
+
+source: hermes
+session_id: local-e83c86](memories/mem_mx5wxfhk_4eab85f584fb.md)
+* [Memory: # Workday start reminder · Dec 02 09:00
+
+source: hermes
+session_id: local-31ebe6](memories/mem_mx7ccyza_b3d686a61706.md)
+* [Memory: # nightly-okf-index · Dec 02 03:17
+
+source: hermes
+session_id: local-4cc229584f5](memories/mem_mx7cczu2_fb935240b7ad.md)
+* [Memory: # agentmemory-okf-mirror · Dec 03 03:00
+
+source: hermes
+session_id: local-5e774c](memories/mem_mx7cd0fn_f9d37fdecf4d.md)
+* [Memory: # /project-new #4
+
+source: hermes
+session_id: local-64c0daac97d0d43cdc85c5d92378](memories/mem_mx7cd10y_ca6e2b8f8286.md)
+* [Memory: # hello #9
+
+source: hermes
+session_id: local-6ac196d63addf82ca359474c0c7e16a53c6](memories/mem_mx7cd1gi_a42d12272744.md)
+* [Memory: # Evening wind-down · Dec 02 21:00
+
+source: hermes
+session_id: local-75f79f32286](memories/mem_mx7cd27c_7e88be5f9724.md)
+* [Memory: # local-98e8775154ba4ee8fb37f09c8eeb686bc126bfb5c4b00b1ac155f56562a04fa0
+
+source](memories/mem_mx7cd2sj_b34ef471e15f.md)
+* [Memory: # Morning briefing · Dec 02 08:01
+
+source: hermes
+session_id: local-a6d57845b8b7](memories/mem_mx7cd3h9_4fe7089ac044.md)
+* [Memory: # Can kilo access models provided by subq.ai?
+
+source: hermes
+session_id: local-](memories/mem_mx7cd41p_1e9cb79b7634.md)
+* [Memory: # What are the pricings for Subq.ai models?
+
+source: hermes
+session_id: local-c1](memories/mem_mx7cd4j6_c8c20b1b4c4a.md)
+* [Memory: # I keep getting this error:
+
+source: hermes
+session_id: local-ca515ec0e18bcef06](memories/mem_mx7cd56j_3a5df445a38c.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 03 03:00
+
+source: hermes
+session_id: loc](memories/mem_mx7cd5th_d65be47560f0.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mx8rt05e_f18cfbce9a92.md)
+* [Memory: # need a ballpark range for an engraving test on…
+
+source: hermes
+session_id: lo](memories/mem_mx8rt0rk_654b7643b550.md)
+* [Memory: # which Kilocode model is best for working with a…
+
+source: hermes
+session_id: l](memories/mem_mx8rt1e7_fbaca520c373.md)
+* [Memory: # In xtool studio how can i export material…
+
+source: hermes
+session_id: local-4](memories/mem_mx8rt1zi_c57f509b6631.md)
+* [Memory: # Evening wind-down · Dec 03 21:00
+
+source: hermes
+session_id: local-503d98c2ab6](memories/mem_mx8rt2lt_f259ad90522a.md)
+* [Memory: # Morning briefing · Dec 03 08:01
+
+source: hermes
+session_id: local-53ce79f95b29](memories/mem_mx8rt39i_41f6ea442bec.md)
+* [Memory: # Important-mail monitor · Dec 03 05:06
+
+source: hermes
+session_id: local-5db429](memories/mem_mx8rt3vu_c8bcd227ef03.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 04 03:00
+
+source: hermes
+session_id: loc](memories/mem_mx8rt4ji_9ce57a37b8a7.md)
+* [Memory: # Workday start reminder · Dec 03 09:00
+
+source: hermes
+session_id: local-87f59f](memories/mem_mx8rt54w_9d16f028a306.md)
+* [Memory: # nightly-okf-index · Dec 03 03:17
+
+source: hermes
+session_id: local-98e8775154b](memories/mem_mx8rt5rz_5b48d229f323.md)
+* [Memory: # local-a16ead9a50995958968a4df2ec0d080cee6a8c4a146097219d0fe720fd6afc51
+
+source](memories/mem_mx8rt6bs_a9f7aaed1214.md)
+* [Memory: # Examine the current website for…
+
+source: hermes
+session_id: local-a97e7d0d31c](memories/mem_mx8rt6u7_4fe9468704d7.md)
+* [Memory: # Can kilo access models provided by subq.ai?
+
+source: hermes
+session_id: local-](memories/mem_mx8rt7e7_9f3d9177ec96.md)
+* [Memory: # agentmemory-okf-mirror · Dec 04 03:00
+
+source: hermes
+session_id: local-ba0661](memories/mem_mx8rt80i_5ccb7080d09e.md)
+* [Memory: # What are the pricings for Subq.ai models?
+
+source: hermes
+session_id: local-c1](memories/mem_mx8rt8hw_c041249ec187.md)
+* [Memory: # Important-mail monitor · Dec 03 05:31
+
+source: hermes
+session_id: local-ca0adc](memories/mem_mx8rt95u_b47d20d533cb.md)
+* [Memory: # /project-new #5
+
+source: hermes
+session_id: local-cb212946d71af3d4dcf4524fda1a](memories/mem_mx8rt9s8_e59b658b39cf.md)
+* [Memory: # Subagent: CONTEXT:
+
+source: hermes
+session_id: 20261204_072028_f252ec
+resource](memories/mem_mxehn9pb_a09619b210c6.md)
+* [Memory: # Subagent: CONTEXT: #2
+
+source: hermes
+session_id: 20261204_072029_8e587a
+resou](memories/mem_mxehnaus_b295f4079f09.md)
+* [Memory: # 20261204_072416_cf42d2
+
+source: hermes
+session_id: 20261204_072416_cf42d2
+reso](memories/mem_mxehncf2_7614b7c6098b.md)
+* [Memory: # 20261204_072417_38d072
+
+source: hermes
+session_id: 20261204_072417_38d072
+reso](memories/mem_mxehne2c_da3167cf4f6e.md)
+* [Memory: # Subagent: CONTEXT: #3
+
+source: hermes
+session_id: 20261204_072418_cc85d5
+resou](memories/mem_mxehnfq4_3d26589a600c.md)
+* [Memory: # 20261204_102551_bad9a3
+
+source: hermes
+session_id: 20261204_102551_bad9a3
+reso](memories/mem_mxehnhr8_b8dfc30f3401.md)
+* [Memory: # Subagent: CONTEXT: #4
+
+source: hermes
+session_id: 20261204_102551_bfbf43
+resou](memories/mem_mxehnjc9_f7698806932f.md)
+* [Memory: # Subagent: CONTEXT: #5
+
+source: hermes
+session_id: 20261204_104002_9430c4
+resou](memories/mem_mxehnldi_b44a716ca8db.md)
+* [Memory: # 20261204_105144_539964
+
+source: hermes
+session_id: 20261204_105144_539964
+reso](memories/mem_mxehnmhi_649f270d606a.md)
+* [Memory: # Subagent: CONTEXT: #6
+
+source: hermes
+session_id: 20261204_105145_bc61ab
+resou](memories/mem_mxehnnki_f12a9a5c9147.md)
+* [Memory: # Subagent: CONTEXT: #7
+
+source: hermes
+session_id: 20261204_113509_4beb45
+resou](memories/mem_mxehnorb_f795a5fd11e5.md)
+* [Memory: # Subagent: CONTEXT: #8
+
+source: hermes
+session_id: 20261204_113537_ced558
+resou](memories/mem_mxehnpwz_aad25dd18670.md)
+* [Memory: # Subagent: CONTEXT: #9
+
+source: hermes
+session_id: 20261204_125629_2050d8
+resou](memories/mem_mxehnr2x_7f66759c4e21.md)
+* [Memory: # Subagent: CONTEXT: #10
+
+source: hermes
+session_id: 20261204_131702_e56544
+reso](memories/mem_mxehns90_d261a297d911.md)
+* [Memory: # Subagent: CONTEXT: #11
+
+source: hermes
+session_id: 20261204_131703_ec3098
+reso](memories/mem_mxehntjj_8125f1e98304.md)
+* [Memory: # Subagent: CONTEXT: #12
+
+source: hermes
+session_id: 20261204_140307_28f374
+reso](memories/mem_mxehnuzf_2ef727f1bdbe.md)
+* [Memory: # 20261204_141003_59df10
+
+source: hermes
+session_id: 20261204_141003_59df10
+reso](memories/mem_mxehnvuh_c4345a5e4d1e.md)
+* [Memory: # Subagent: CONTEXT: #13
+
+source: hermes
+session_id: 20261204_141004_a2547f
+reso](memories/mem_mxehnx02_1b40eef70d5c.md)
+* [Memory: # 20261204_144635_356f49
+
+source: hermes
+session_id: 20261204_144635_356f49
+reso](memories/mem_mxehnxxm_0deb12259a65.md)
+* [Memory: # Subagent: CONTEXT: #14
+
+source: hermes
+session_id: 20261204_144636_2ee081
+reso](memories/mem_mxehnzcr_bec02588d795.md)
+* [Memory: # Subagent: CONTEXT: #15
+
+source: hermes
+session_id: 20261204_151929_16f420
+reso](memories/mem_mxeho0nk_061b4a53a800.md)
+* [Memory: # 20261204_151930_11de85
+
+source: hermes
+session_id: 20261204_151930_11de85
+reso](memories/mem_mxeho1qg_487e7e0ed50f.md)
+* [Memory: # Subagent: CONTEXT: #16
+
+source: hermes
+session_id: 20261204_154937_0baf33
+reso](memories/mem_mxeho3a3_6f38a48ccdac.md)
+* [Memory: # 20261204_155027_a1a427
+
+source: hermes
+session_id: 20261204_155027_a1a427
+reso](memories/mem_mxeho4pi_9e7023ada535.md)
+* [Memory: # Subagent: CONTEXT: #17
+
+source: hermes
+session_id: 20261204_155029_df98ae
+reso](memories/mem_mxeho6cf_b4fddbdf33f1.md)
+* [Memory: # 20261204_161559_3b4753
+
+source: hermes
+session_id: 20261204_161559_3b4753
+reso](memories/mem_mxeho7zy_e7baa1f47959.md)
+* [Memory: # Subagent: CONTEXT: #18
+
+source: hermes
+session_id: 20261204_161600_762e10
+reso](memories/mem_mxeho96n_803006b17623.md)
+* [Memory: # Examine the current website for… #2
+
+source: hermes
+session_id: local-055bbd7c](memories/mem_mxehob1h_b6186adf8b38.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 07 03:01
+
+source: hermes
+session_id: loc](memories/mem_mxehocbq_287070fc028f.md)
+* [Memory: # local-05de6f272c3fb843be853827b07b6ebdc7dd468db3ba8046be5207e6795e5c7b
+
+source](memories/mem_mxehoef3_e3d6c525f05e.md)
+* [Memory: # The gateway in the status bar is reporting…
+
+source: hermes
+session_id: local-](memories/mem_mxehog83_2a32315354b2.md)
+* [Memory: # need a ballpark range for an engraving test on…
+
+source: hermes
+session_id: lo](memories/mem_mxehoidc_01aa5009933a.md)
+* [Memory: # nightly-okf-index · Dec 06 03:31
+
+source: hermes
+session_id: local-1378513d907](memories/mem_mxehojvm_09b4493c9040.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 05 04:30
+
+source: hermes
+session_id: loc](memories/mem_mxehom59_87f474ad7920.md)
+* [Memory: # Manage rsync.net fm1865b low-change alert
+
+source: hermes
+session_id: local-1f](memories/mem_mxehoo07_590045a18647.md)
+* [Memory: # which Kilocode model is best for working with a…
+
+source: hermes
+session_id: l](memories/mem_mxehopn0_2a22523ebfc9.md)
+* [Memory: # Morning briefing · Dec 07 08:01
+
+source: hermes
+session_id: local-2f3c7c29658e](memories/mem_mxehorev_26bbe98d9d6e.md)
+* [Memory: # Xtool P3 80w CO2 laser scoring settings
+
+source: hermes
+session_id: local-3394](memories/mem_mxehotd0_72f8dbf58be7.md)
+* [Memory: # local-394a6872d3094cf496117fa85cb468cfe140556f31a91e06f1a1f3a1ac8c979e
+
+source](memories/mem_mxehovv7_dcc2284826c3.md)
+* [Memory: # nightly-okf-index · Dec 07 03:43
+
+source: hermes
+session_id: local-3ade8f7c1ed](memories/mem_mxehoxwi_e9c3c4a7585a.md)
+* [Memory: # Mount UV-printed acrylic on basswood box
+
+source: hermes
+session_id: local-3ff](memories/mem_mxehoz89_3efd31b8dcdd.md)
+* [Memory: # agentmemory-okf-mirror · Dec 08 03:02
+
+source: hermes
+session_id: local-412322](memories/mem_mxehp13k_3c7d0a706c2e.md)
+* [Memory: # xTool P3 80W MDF cutting settings
+
+source: hermes
+session_id: local-43d3afcee1](memories/mem_mxehp2cv_62c922fc2655.md)
+* [Memory: # In xtool studio how can i export material…
+
+source: hermes
+session_id: local-4](memories/mem_mxehp4b3_01e299593814.md)
+* [Memory: # Workday start reminder · Dec 04 09:01
+
+source: hermes
+session_id: local-48188d](memories/mem_mxehp6ej_4146239cf8bd.md)
+* [Memory: # Morning briefing · Dec 06 08:01
+
+source: hermes
+session_id: local-4d670a57fd02](memories/mem_mxehp8pz_dd23cba2c8fb.md)
+* [Memory: # View auto-measured focal length in xTool Studio
+
+source: hermes
+session_id: lo](memories/mem_mxehpalf_a51d65dfaf28.md)
+* [Memory: # Morning briefing · Dec 04 08:01
+
+source: hermes
+session_id: local-63933c95458d](memories/mem_mxehpd06_3f1a3ce7e3cb.md)
+* [Memory: # reference 20260907_044454_454df7 I am getting…
+
+source: hermes
+session_id: loc](memories/mem_mxehpeth_e4b84f111e89.md)
+* [Memory: # Update iii-config.yaml and add logrotate
+
+source: hermes
+session_id: local-6f8](memories/mem_mxehpgsh_f5a93099dbbf.md)
+* [Memory: # Evening wind-down · Dec 07 21:01
+
+source: hermes
+session_id: local-765c4762ca1](memories/mem_mxehpigo_fcafa11f4b2a.md)
+* [Memory: # Evening wind-down · Dec 06 21:00
+
+source: hermes
+session_id: local-81406422077](memories/mem_mxehpkpp_4813569a7205.md)
+* [Memory: # Evening wind-down · Dec 05 21:00
+
+source: hermes
+session_id: local-8c86c7ada3f](memories/mem_mxehpmls_23f39261dd4e.md)
+* [Memory: # agentmemory-okf-mirror · Dec 06 03:01
+
+source: hermes
+session_id: local-921c8d](memories/mem_mxehpp7x_c0824c1d3049.md)
+* [Memory: # agentmemory-okf-mirror · Dec 05 04:30
+
+source: hermes
+session_id: local-932dcc](memories/mem_mxehpr7y_205f87556408.md)
+* [Memory: # Morning briefing · Dec 05 08:01
+
+source: hermes
+session_id: local-9db7fc53dbb7](memories/mem_mxehptcb_e089cbd33537.md)
+* [Memory: # nightly-okf-index · Dec 04 03:18
+
+source: hermes
+session_id: local-a16ead9a509](memories/mem_mxehpvpt_c518e827bf7b.md)
+* [Memory: # Xtool P3 M lens focal tolerance
+
+source: hermes
+session_id: local-a55033dab249](memories/mem_mxehpxmh_4cadbb346b0f.md)
+* [Memory: # Examine the current website for…
+
+source: hermes
+session_id: local-a97e7d0d31c](memories/mem_mxehpz5e_a2e8ffc6fcee.md)
+* [Memory: # Examine the current website for… #3
+
+source: hermes
+session_id: local-ba502811](memories/mem_mxehq1vz_36482450b2d1.md)
+* [Memory: # I am creating a triangular light box. One leg…
+
+source: hermes
+session_id: loc](memories/mem_mxehq3kf_eb18a3e5879e.md)
+* [Memory: # Workday start reminder · Dec 07 09:01
+
+source: hermes
+session_id: local-c24153](memories/mem_mxehq58m_9316ef7884bf.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 08 03:01
+
+source: hermes
+session_id: loc](memories/mem_mxehq8xa_7a7222b70d8c.md)
+* [Memory: # /project-new #5
+
+source: hermes
+session_id: local-cb212946d71af3d4dcf4524fda1a](memories/mem_mxehqe5f_b13f975d1a61.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 06 03:00
+
+source: hermes
+session_id: loc](memories/mem_mxehqi5j_a559e9102ace.md)
+* [Memory: # Build English to Spanish voice translator
+
+source: hermes
+session_id: local-dd](memories/mem_mxehqjpb_7c65df79ecf5.md)
+* [Memory: # Determine kerf offset side for fitment
+
+source: hermes
+session_id: local-e30a3](memories/mem_mxehql7u_d49bca4b018a.md)
+* [Memory: # Proxmox pve.local backup alternatives to rsync.net
+
+source: hermes
+session_id:](memories/mem_mxehqn0y_ea8514440c27.md)
+* [Memory: # Acrylic panel cover removal for UV print
+
+source: hermes
+session_id: local-e73](memories/mem_mxehqpin_b8a52b758601.md)
+* [Memory: # agentmemory-okf-mirror · Dec 07 03:01
+
+source: hermes
+session_id: local-ec3e9a](memories/mem_mxehqryw_adc1f6174e57.md)
+* [Memory: # Evening wind-down · Dec 04 21:01
+
+source: hermes
+session_id: local-edebbdfb5c2](memories/mem_mxehqtdr_3489c33b534a.md)
+* [Memory: # The projects popup in the status bar is…
+
+source: hermes
+session_id: local-fb2](memories/mem_mxehqv6q_d351b7df3f58.md)
+* [Memory: # Build a polished, interactive 3D scene that…
+
+source: hermes
+session_id: local](memories/mem_mxehqxa2_3b0bd7b33bdc.md)
+* [Memory: # nightly-okf-index · Dec 08 03:23
+
+source: hermes
+session_id: local-05de6f272c3](memories/mem_mxfx10aw_3fc7f61b4533.md)
+* [Memory: # Workday start reminder · Dec 08 09:01
+
+source: hermes
+session_id: local-0adb94](memories/mem_mxfx13ty_6448634511c4.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 09 03:01
+
+source: hermes
+session_id: loc](memories/mem_mxfx1730_caac6bec3284.md)
+* [Memory: # Determine newspaper subscription tax deductibility
+
+source: hermes
+session_id:](memories/mem_mxfx19wr_bcfff5095573.md)
+* [Memory: # Manage rsync.net fm1865b low-change alert
+
+source: hermes
+session_id: local-1f](memories/mem_mxfx1bo4_5b440f1be307.md)
+* [Memory: # Xtool P3 80w CO2 laser scoring settings
+
+source: hermes
+session_id: local-3394](memories/mem_mxfx1cm0_f68d32b48469.md)
+* [Memory: # Mount UV-printed acrylic on basswood box
+
+source: hermes
+session_id: local-3ff](memories/mem_mxfx1e7p_1ed5b1f13462.md)
+* [Memory: # xTool P3 80W MDF cutting settings
+
+source: hermes
+session_id: local-43d3afcee1](memories/mem_mxfx1gbv_6bb13320ae08.md)
+* [Memory: # View auto-measured focal length in xTool Studio
+
+source: hermes
+session_id: lo](memories/mem_mxfx1i16_e79c31ba384d.md)
+* [Memory: # Resolve agentmemory log file disk usage
+
+source: hermes
+session_id: local-5fab](memories/mem_mxfx1jcd_927ba8df347f.md)
+* [Memory: # local-6056ea0bd4b95830360b4444eacc487536484783dd1e475ceb3d033736a967d2
+
+source](memories/mem_mxfx1kt7_26543e100d6a.md)
+* [Memory: # Change Amazon Business account name
+
+source: hermes
+session_id: local-662c135c](memories/mem_mxfx1mqk_f4dc86ed223f.md)
+* [Memory: # Update iii-config.yaml and add logrotate
+
+source: hermes
+session_id: local-6f8](memories/mem_mxfx1o6h_0fd9d314cce7.md)
+* [Memory: # Using borax for wood engraving
+
+source: hermes
+session_id: local-750b362a5b059](memories/mem_mxfx1phd_3561b0fddf7d.md)
+* [Memory: # Set wall design default gold on black
+
+source: hermes
+session_id: local-87b19e](memories/mem_mxfx1q92_e66e27753538.md)
+* [Memory: # Categorize and link workspace projects
+
+source: hermes
+session_id: local-928fb](memories/mem_mxfx1rcc_c858ced0f5eb.md)
+* [Memory: # Xtool P3 M lens focal tolerance
+
+source: hermes
+session_id: local-a55033dab249](memories/mem_mxfx1s4b_7853fb92130c.md)
+* [Memory: # Morning briefing · Dec 08 08:02
+
+source: hermes
+session_id: local-bb8f3197a461](memories/mem_mxfx1uec_1f86cd835665.md)
+* [Memory: # I am creating a triangular light box. One leg…
+
+source: hermes
+session_id: loc](memories/mem_mxfx1w5b_7630eb961b95.md)
+* [Memory: # Check SMS capabilities for 9369991835
+
+source: hermes
+session_id: local-d255b7](memories/mem_mxfx1xm2_50453bb5ac6e.md)
+* [Memory: # agentmemory-okf-mirror · Dec 09 03:01
+
+source: hermes
+session_id: local-dd0dcb](memories/mem_mxfx21sp_8ab85ac63a89.md)
+* [Memory: # Build English to Spanish voice translator
+
+source: hermes
+session_id: local-dd](memories/mem_mxfx22ds_3f1a305f9f56.md)
+* [Memory: # Determine kerf offset side for fitment
+
+source: hermes
+session_id: local-e30a3](memories/mem_mxfx22v0_97e77e5da129.md)
+* [Memory: # Proxmox pve.local backup alternatives to rsync.net
+
+source: hermes
+session_id:](memories/mem_mxfx23pn_60af03b35506.md)
+* [Memory: # Acrylic panel cover removal for UV print
+
+source: hermes
+session_id: local-e73](memories/mem_mxfx24fc_571ecc4a0f1b.md)
+* [Memory: # The projects popup in the status bar is…
+
+source: hermes
+session_id: local-fb2](memories/mem_mxfx251o_7880f6d8c017.md)
+* [Memory: # Evening wind-down · Dec 08 21:00
+
+source: hermes
+session_id: local-fc02bd0768c](memories/mem_mxfx25pd_b1fad73ad486.md)
+* [Memory: # Verify dailyhackdigest.com legitimacy
+
+source: hermes
+session_id: local-fc1f72](memories/mem_mxfx26c2_aa261ad0ac96.md)
+* [Memory: # Morning briefing · Dec 09 08:01
+
+source: hermes
+session_id: local-35e4da960e0a](memories/mem_mxhch2bc_9ef54ef98f8d.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 10 03:03
+
+source: hermes
+session_id: loc](memories/mem_mxhch43z_483cb0c25c24.md)
+* [Memory: # nightly-okf-index · Dec 09 03:21
+
+source: hermes
+session_id: local-6056ea0bd4b](memories/mem_mxhch5uf_45c165279d59.md)
+* [Memory: # Cutting 1.6 mm balsa on X20P3 80 W
+
+source: hermes
+session_id: local-7af50b71b](memories/mem_mxhch7ms_17fe8a02c418.md)
+* [Memory: # local-8814fc5a0acbcba85aa6494084120b5648658907dbe1abf35ba362bea7899530
+
+source](memories/mem_mxhch9dq_3b46e7f9504b.md)
+* [Memory: # Evening wind-down · Dec 09 21:03
+
+source: hermes
+session_id: local-a75e09a4f5e](memories/mem_mxhchc91_f04307f06aa8.md)
+* [Memory: # agentmemory-okf-mirror · Dec 10 03:03
+
+source: hermes
+session_id: local-b20d8e](memories/mem_mxhchdq3_d077230a13b9.md)
+* [Memory: # Workday start reminder · Dec 09 09:01
+
+source: hermes
+session_id: local-d71b97](memories/mem_mxhchfjd_1fb38e2b1caf.md)
+* [Memory: # Fix Time Machine backup disk full error
+
+source: hermes
+session_id: local-f178](memories/mem_mxhchhc1_386ee9ca95e2.md)
+* [Memory: # Activate menu item via 3Dconnexion forum
+
+source: hermes
+session_id: local-fc3](memories/mem_mxhchj25_c9cbe0b7a772.md)
+* [Memory: # Initialize project-new #2
+
+source: hermes
+session_id: 20261210_135748_60caed
+r](memories/mem_mxirwpe0_ccc9778b52a7.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 11 03:01
+
+source: hermes
+session_id: loc](memories/mem_mxirwqw9_e8338c9d01f5.md)
+* [Memory: # Initialize project-new
+
+source: hermes
+session_id: local-2c2935580908fc542103c](memories/mem_mxirwsxj_d5850d1bc648.md)
+* [Memory: # Evening wind-down · Dec 10 21:02
+
+source: hermes
+session_id: local-3a391a42df9](memories/mem_mxirwui1_220b6d9c3aa2.md)
+* [Memory: # Morning briefing · Dec 10 08:02
+
+source: hermes
+session_id: local-5b98126d8998](memories/mem_mxirwx7d_90d8861e776a.md)
+* [Memory: # Resolve agentmemory log file disk usage
+
+source: hermes
+session_id: local-5fab](memories/mem_mxirwyf7_11715a58cc94.md)
+* [Memory: # Using borax for wood engraving
+
+source: hermes
+session_id: local-750b362a5b059](memories/mem_mxirx07m_fec38e311472.md)
+* [Memory: # Cutting 1.6 mm balsa on X20P3 80 W
+
+source: hermes
+session_id: local-7af50b71b](memories/mem_mxirx1xn_3fcd67c90316.md)
+* [Memory: # nightly-okf-index · Dec 10 03:19
+
+source: hermes
+session_id: local-8814fc5a0ac](memories/mem_mxirx3ro_9d8f1d8eec5d.md)
+* [Memory: # local-9a6e46a94b242c0bfa590ab23c71ad586cc9531ee659cffb87879cbb04f7d580
+
+source](memories/mem_mxirx5j7_850efd3bc0a5.md)
+* [Memory: # Workday start reminder · Dec 10 09:01
+
+source: hermes
+session_id: local-9e229d](memories/mem_mxirx7bp_72b1f0edbf88.md)
+* [Memory: # agentmemory-okf-mirror · Dec 11 03:01
+
+source: hermes
+session_id: local-d1c8df](memories/mem_mxirxah7_bc1d8a84cba9.md)
+* [Memory: # Fix Time Machine backup disk full error
+
+source: hermes
+session_id: local-f178](memories/mem_mxirxck1_6d74044e901a.md)
+* [Memory: # Activate menu item via 3Dconnexion forum
+
+source: hermes
+session_id: local-fc3](memories/mem_mxirxg44_b5b8acd9e879.md)
+* [Memory: # Peek-A-Pair
+
+source: hermes
+session_id: 20261210_135748_60caed
+resource: herme](memories/mem_mxk7cdd1_7ff2fd6c6f7c.md)
+* [Memory: # Compare Eufy and Xtool UV printers
+
+source: hermes
+session_id: local-255e2d8a5](memories/mem_mxk7cetx_b1c82e008ea4.md)
+* [Memory: # Sync hermes-agent to upstream
+
+source: hermes
+session_id: local-2c2935580908fc](memories/mem_mxk7cg2v_3e68cf011600.md)
+* [Memory: # agentmemory-okf-mirror · Dec 12 03:03
+
+source: hermes
+session_id: local-6cb6c9](memories/mem_mxk7chk2_1be32ab874f8.md)
+* [Memory: # nightly-okf-index · Dec 11 03:20
+
+source: hermes
+session_id: local-9a6e46a94b2](memories/mem_mxk7cj44_1fb1558e3608.md)
+* [Memory: # Evening wind-down · Dec 11 21:03
+
+source: hermes
+session_id: local-ac4fbb69283](memories/mem_mxk7ckl8_cf40397447ca.md)
+* [Memory: # local-ae1985846d66503a2fc8564b9816ddd63c8bc239e9f255dbeb05cb2c96f47283
+
+source](memories/mem_mxk7clqu_e55acbd639f4.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 12 03:03
+
+source: hermes
+session_id: loc](memories/mem_mxk7cnnd_f857471a3885.md)
+* [Memory: # Fix Ollama 404 model not found error
+
+source: hermes
+session_id: local-bfcf2f1](memories/mem_mxk7cp0t_a97339eb0a81.md)
+* [Memory: # Workday start reminder · Dec 11 09:01
+
+source: hermes
+session_id: local-cf0eda](memories/mem_mxk7cqu3_783ffc71ac95.md)
+* [Memory: # Morning briefing · Dec 11 08:01
+
+source: hermes
+session_id: local-d133cf5420c1](memories/mem_mxk7csvf_72ae53b13015.md)
+* [Memory: # Peek-A-Pair
+
+source: hermes
+session_id: 20261210_135748_60caed
+resource: herme](memories/mem_mxln7jm4_aeff7b36c1d5.md)
+* [Memory: # Compare Eufy and Xtool UV printers
+
+source: hermes
+session_id: local-255e2d8a5](memories/mem_mxln7l3q_fadf04be9c85.md)
+* [Memory: # Sync hermes-agent to upstream
+
+source: hermes
+session_id: local-2c2935580908fc](memories/mem_mxln7ma5_768f46548f21.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 13 03:06
+
+source: hermes
+session_id: loc](memories/mem_mxln7ni9_418b24c27ff5.md)
+* [Memory: # agentmemory-okf-mirror · Dec 13 03:02
+
+source: hermes
+session_id: local-9ba552](memories/mem_mxln7p5p_fb22cd50e313.md)
+* [Memory: # Pick atomm.com categories for P3 and UV1
+
+source: hermes
+session_id: local-9cc](memories/mem_mxln7qcq_b90da9dad002.md)
+* [Memory: # nightly-okf-index · Dec 12 03:18
+
+source: hermes
+session_id: local-ae1985846d6](memories/mem_mxln7rvh_454fce42ad99.md)
+* [Memory: # Troubleshoot iPhone calls going to voicemail
+
+source: hermes
+session_id: local](memories/mem_mxln7tkd_dc5c811d6321.md)
+* [Memory: # local-b724c9c072cf792d6ef01468e0589cad726dfea63454d5e433ed715adedd2269
+
+source](memories/mem_mxln7v36_10754c45b02b.md)
+* [Memory: # Fix Ollama 404 model not found error
+
+source: hermes
+session_id: local-bfcf2f1](memories/mem_mxln7wpa_98f9234db644.md)
+* [Memory: # Fix Hermes Desktop upgrade failure
+
+source: hermes
+session_id: local-cf1117555](memories/mem_mxln7y1i_0c61ad936beb.md)
+* [Memory: # Evening wind-down · Dec 12 21:02
+
+source: hermes
+session_id: local-eb9cea32a3a](memories/mem_mxln7zu5_8b23d827650a.md)
+* [Memory: # Morning briefing · Dec 12 08:01
+
+source: hermes
+session_id: local-ec10e594fafc](memories/mem_mxln81oz_7d9f7f1ad58f.md)
+* [Memory: # Fix Time Machine backup disk full error
+
+source: hermes
+session_id: local-f178](memories/mem_mxln836h_fde3b024a1cd.md)
+* [Memory: agentmemory log locations and disk-fill control on this Mac: live logs are /tmp/](memories/mem_mxmt0e7f_53c4402a6b79.md)
+* [Memory: # Clarify Hermes profiles and workspaces
+
+source: hermes
+session_id: 01ee7c61f99](memories/mem_mxn292v5_a9d2eb0d43c3.md)
+* [Memory: # Proper Surfacing Order For Vacuum Beds
+
+source: hermes
+session_id: 0d7cdbb4088](memories/mem_mxn293tp_2ee1b452e6d8.md)
+* [Memory: # Git: Show Git Repositories in Folder View
+
+source: hermes
+session_id: 10a0df62](memories/mem_mxn294ph_37e1cf8e32ac.md)
+* [Memory: # Fix eufy UV 1 magenta not printing
+
+source: hermes
+session_id: 11c43bc4f854
+re](memories/mem_mxn295vr_ee680cbaf75a.md)
+* [Memory: # Find Hermes WAN access password
+
+source: hermes
+session_id: 133109b7eccf
+resou](memories/mem_mxn297cl_c68758181ad7.md)
+* [Memory: # Find hex color code for magenta
+
+source: hermes
+session_id: 180d00109d43
+resou](memories/mem_mxn298j3_34d5182975b9.md)
+* [Memory: # Hermes Configuration Summary
+
+source: hermes
+session_id: 20260611_061644_1f12d](memories/mem_mxn299zz_d41b8b9fbcc6.md)
+* [Memory: # How to send messages to the Hermes gateway
+
+source: hermes
+session_id: 2026061](memories/mem_mxn29bu4_cd608d526b08.md)
+* [Memory: # Telegram Authorization Fix After Restart
+
+source: hermes
+session_id: 20260613_](memories/mem_mxn29dgh_7b6fd93912c3.md)
+* [Memory: # Updating and fixing git submodules #5
+
+source: hermes
+session_id: 20260613_091](memories/mem_mxn29ezs_0a4d1ec64cdf.md)
+* [Memory: # GitLens Submodules VS Code
+
+source: hermes
+session_id: 20260615_055950_ed248f
+](memories/mem_mxn29h5j_19614ac5eb79.md)
+* [Memory: # cnc profile
+
+source: hermes
+session_id: 20260618_084943_38d3c4
+resource: herme](memories/mem_mxn29ivg_402d84c4f48f.md)
+* [Memory: # Creating Hermes CNC Profile
+
+source: hermes
+session_id: 20260618_113326_fd1aa8](memories/mem_mxn29kkx_4a7f70d28b36.md)
+* [Memory: # RPM for 1/4" carbide in 6061
+
+source: hermes
+session_id: 20260618_115718_3d3fc](memories/mem_mxn29lmd_30b1c1a76dd3.md)
+* [Memory: # Creating Hermes CNC Profile #2
+
+source: hermes
+session_id: 20260618_120827_2f2](memories/mem_mxn29n6a_d4906e095588.md)
+* [Memory: # USPIS Motivation Plaque Project Status
+
+source: hermes
+session_id: 20260618_12](memories/mem_mxn29p42_d8fc0dacac6a.md)
+* [Memory: # List of CNC Projects
+
+source: hermes
+session_id: 20260619_114025_d26396
+resour](memories/mem_mxn29rcm_1edfd0fa4e7f.md)
+* [Memory: # List of CNC Projects #2
+
+source: hermes
+session_id: 20260619_120659_4adc26
+res](memories/mem_mxn29t0x_4a88d0de0b55.md)
+* [Memory: # Fixing Resin Flood Coat Imperfections
+
+source: hermes
+session_id: 20260619_122](memories/mem_mxn29voz_64d8e9d05da8.md)
+* [Memory: # Creating Soul.md for Carlton Crafted
+
+source: hermes
+session_id: 20260621_1501](memories/mem_mxn29y6p_3f0b233befd0.md)
+* [Memory: # Create Amsler Grid UV Project
+
+source: hermes
+session_id: 20260621_150538_776e](memories/mem_mxn2a0u7_efcbadb17442.md)
+* [Memory: # Create UV Applying Sticker Project
+
+source: hermes
+session_id: 20260621_165919](memories/mem_mxn2a2xo_5369a48e9819.md)
+* [Memory: # Amsler Grid Project Category Update
+
+source: hermes
+session_id: 20260623_10251](memories/mem_mxn2a55h_f4aa44cc3929.md)
+* [Memory: # Windows Hermes Gateway Connection Issue
+
+source: hermes
+session_id: 20260623_1](memories/mem_mxn2a71f_192d9f98e664.md)
+* [Memory: # Create ENA UV Project
+
+source: hermes
+session_id: 20260624_085607_24cbe3
+resou](memories/mem_mxn2a8jk_700a472d1cda.md)
+* [Memory: # Create ENA UV Project #2
+
+source: hermes
+session_id: 20260624_123431_adf75c
+re](memories/mem_mxn2aacs_f6444c632804.md)
+* [Memory: # Eufy Bed Jig For Coin Blanks
+
+source: hermes
+session_id: 20260624_130429_d9b33](memories/mem_mxn2abyx_e96bebf80b7e.md)
+* [Memory: # Gateway WebUI Remote Access From Windows
+
+source: hermes
+session_id: 20260624_](memories/mem_mxn2adh4_3c2d5d9c42f1.md)
+* [Memory: # Onefinity Redline Controller Release Notes
+
+source: hermes
+session_id: 2026062](memories/mem_mxn2aee1_7b64ae217634.md)
+* [Memory: # Allowance Offset Versus Last Pass Allowance
+
+source: hermes
+session_id: 202606](memories/mem_mxn2afo4_0723a4494ae4.md)
+* [Memory: # Install BetterTouchTool MCP Server
+
+source: hermes
+session_id: 20260626_051307](memories/mem_mxn2agmu_36130f23ebe7.md)
+* [Memory: # Hermes and Odysseus AI Agent Comparison
+
+source: hermes
+session_id: 20260626_0](memories/mem_mxn2ai7n_beb7c80e74db.md)
+* [Memory: # Conditionally Add BetterTouchTool Path To Zshprofile #2
+
+source: hermes
+sessio](memories/mem_mxn2akaf_43c86be585f9.md)
+* [Memory: # Checking MCP Router Status
+
+source: hermes
+session_id: 20260626_092425_d8ebfd
+](memories/mem_mxn2al7b_4241f2c5fe69.md)
+* [Memory: # Accounting For Stock Skew When Probing
+
+source: hermes
+session_id: 20260629_14](memories/mem_mxn2amjw_e8a3e9adc756.md)
+* [Memory: # CNC Tool Radius Offset Calculation Error
+
+source: hermes
+session_id: 20260629_](memories/mem_mxn2anr8_cb1f2e7d52f7.md)
+* [Memory: # Fixing Project Creation In Personal Profile
+
+source: hermes
+session_id: 202606](memories/mem_mxn2ap98_59c52ca8f162.md)
+* [Memory: # Installing Exo on Mac and Pro.local
+
+source: hermes
+session_id: 20260701_04020](memories/mem_mxn2aqp0_8cb1ac550985.md)
+* [Memory: # Kilo Code Gateway Authorization Check
+
+source: hermes
+session_id: 20260702_080](memories/mem_mxn2asg1_9a21e1ac1a6c.md)
+* [Memory: # Create aspire category software project
+
+source: hermes
+session_id: 20260702_1](memories/mem_mxn2auk5_bf05d0a2a8e0.md)
+* [Memory: # Redmine Project And Category Creation
+
+source: hermes
+session_id: 20260702_114](memories/mem_mxn2awrq_47b9787fae31.md)
+* [Memory: # Moving Hermes Data To Samba Server
+
+source: hermes
+session_id: 20260702_114845](memories/mem_mxn2azgg_9b9089a9faaa.md)
+* [Memory: # Create USPIS CNC Eagle Plaque Project
+
+source: hermes
+session_id: 20260702_163](memories/mem_mxn2b19y_013b472a8aa1.md)
+* [Memory: # Create Love State UV Project
+
+source: hermes
+session_id: 20260704_044335_7ca7c](memories/mem_mxn2b3kd_ff8dee5163ae.md)
+* [Memory: # Project Hermes Setup
+
+source: hermes
+session_id: 20260704_105708_d71719
+resour](memories/mem_mxn2b4sa_bdc2010eacce.md)
+* [Memory: # Project Hermes session
+
+source: hermes
+session_id: 20260704_105800_cca0e7
+reso](memories/mem_mxn2b65o_f91ca6dab4fe.md)
+* [Memory: # Active projects in cc profile
+
+source: hermes
+session_id: 20260704_112825_bf09](memories/mem_mxn2b84k_814e8c6149cb.md)
+* [Memory: # AI Project Listing
+
+source: hermes
+session_id: 20260704_114615_85711e
+resource](memories/mem_mxn2b914_42d32d2eccc2.md)
+* [Memory: # Detecting CWD
+
+source: hermes
+session_id: 20260704_145333_b55aea
+resource: her](memories/mem_mxn2b9w4_dad2be101924.md)
+* [Memory: # Active Projects Registry Overview
+
+source: hermes
+session_id: 20260705_054820_](memories/mem_mxn2batk_09136a2437ef.md)
+* [Memory: # Copied Missing Skills to Default Skills Directory
+
+source: hermes
+session_id: ](memories/mem_mxn2bbp0_0107dd376479.md)
+* [Memory: # Overview of Registered CNC Projects
+
+source: hermes
+session_id: 20260705_07360](memories/mem_mxn2bcve_624bb2799652.md)
+* [Memory: # List Of Active Projects
+
+source: hermes
+session_id: 20260705_091331_5a47fc
+res](memories/mem_mxn2bea9_4319a43c8571.md)
+* [Memory: # Checking the current working directory
+
+source: hermes
+session_id: 20260705_09](memories/mem_mxn2bfoz_6c6e11ac6bc4.md)
+* [Memory: # Print Working Directory
+
+source: hermes
+session_id: 20260705_091739_45ea46
+res](memories/mem_mxn2birp_1b3f2a239050.md)
+* [Memory: # Hermes agent profile project work
+
+source: hermes
+session_id: 20260705_091839_](memories/mem_mxn2bkea_e6bc56dce0ac.md)
+* [Memory: # Project Management Overview
+
+source: hermes
+session_id: 20260705_093636_940f3d](memories/mem_mxn2bn8s_1b59a96d9a33.md)
+* [Memory: # Checking Current Working Directory
+
+source: hermes
+session_id: 20260705_094146](memories/mem_mxn2bp3s_bab79a5ec8f1.md)
+* [Memory: # Configuring Hermes default working directory
+
+source: hermes
+session_id: 20260](memories/mem_mxn2br3s_0b1885274666.md)
+* [Memory: # Cutting Circle Grids In Affinity 2
+
+source: hermes
+session_id: 20260706_175108](memories/mem_mxn2bthr_e654d708a291.md)
+* [Memory: # Locating Hermes Terminal Backend Settings
+
+source: hermes
+session_id: 20260708](memories/mem_mxn2bwhw_849c4fc6ef4c.md)
+* [Memory: # Resize Nested Circle Group Affinity 2
+
+source: hermes
+session_id: 20260708_064](memories/mem_mxn2byu3_a515f7948039.md)
+* [Memory: # Drag Knife Toolpath For Aspire
+
+source: hermes
+session_id: 20260708_164821_7bd](memories/mem_mxn2c12t_e8f3a1cdbd5a.md)
+* [Memory: # CNC Wood Inlay Toolpath Refresher
+
+source: hermes
+session_id: 20260711_063741_](memories/mem_mxn2c3bp_8eb5dd0519a0.md)
+* [Memory: # Handling Vector Intersections In Aspire
+
+source: hermes
+session_id: 20260712_1](memories/mem_mxn2c5o4_d254dbed925f.md)
+* [Memory: # AgentMemory Usage Report Past Week
+
+source: hermes
+session_id: 20260715_084726](memories/mem_mxn2c8m4_6ff5df0733ab.md)
+* [Memory: # Checking Agentmemory Status and UI
+
+source: hermes
+session_id: 20260715_085728](memories/mem_mxn2camm_7033687a681a.md)
+* [Memory: # Testing Agentmemory Session and Observation Saving
+
+source: hermes
+session_id:](memories/mem_mxn2cdfk_9673b774f7b1.md)
+* [Memory: # Agentmemory Testing Summary
+
+source: hermes
+session_id: 20260715_164244_0f7846](memories/mem_mxn2cewf_0f6723d4022f.md)
+* [Memory: # Fix combinedScore null vector index bug
+
+source: hermes
+session_id: 20260716_0](memories/mem_mxn2cg70_a296339cc0b4.md)
+* [Memory: # Agentmemory Dashboard Shows No Data
+
+source: hermes
+session_id: 20260716_04281](memories/mem_mxn2ch4g_1e67c2534c15.md)
+* [Memory: # Repository Untracked Files Cleanup
+
+source: hermes
+session_id: 20260716_051120](memories/mem_mxn2cii9_1b5b449e6108.md)
+* [Memory: # Summarize findings after tool limit
+
+source: hermes
+session_id: 20260716_09271](memories/mem_mxn2cjo9_0f258d643aeb.md)
+* [Memory: # Verifying agentmemory viewer tab data
+
+source: hermes
+session_id: 20260716_120](memories/mem_mxn2cl2b_1a487b2d4360.md)
+* [Memory: # AgentMemory Localhost Service Health Check
+
+source: hermes
+session_id: 2026071](memories/mem_mxn2cmb9_fdefde67e1b1.md)
+* [Memory: # Fixing environment variable test failures
+
+source: hermes
+session_id: 20260716](memories/mem_mxn2cnof_f3fa7825350e.md)
+* [Memory: # agentmemory not running fix
+
+source: hermes
+session_id: 20260716_151225_199ae8](memories/mem_mxn2cosi_22a3dd598107.md)
+* [Memory: # AgentMemory titles from Hermes or Kilo Code
+
+source: hermes
+session_id: 202607](memories/mem_mxn2cqo2_6e72799c2d75.md)
+* [Memory: # Onefinity Foreman ATC Compatible Dust Boot
+
+source: hermes
+session_id: 2026071](memories/mem_mxn2csws_34be66d02a77.md)
+* [Memory: # Fixing V-bit chamfer center ridge
+
+source: hermes
+session_id: 20260717_124332_](memories/mem_mxn2cuw1_281fcfe0cf1f.md)
+* [Memory: # Centering toolpaths across different stock sizes
+
+source: hermes
+session_id: 2](memories/mem_mxn2cxvn_5f91ab0b43d9.md)
+* [Memory: # Documenting project structure and purpose
+
+source: hermes
+session_id: 20260718](memories/mem_mxn2d0gg_ec87c364166f.md)
+* [Memory: # Sealing maple before UV printing
+
+source: hermes
+session_id: 20260718_081548_1](memories/mem_mxn2d2ox_2869a6253b52.md)
+* [Memory: # Fixing EufyMaker Studio crash on startup
+
+source: hermes
+session_id: 20260719_](memories/mem_mxn2d4ge_8f9545fe081d.md)
+* [Memory: # Maple 1/4 carbide endmill speeds
+
+source: hermes
+session_id: 20260719_090315_a](memories/mem_mxn2d6o2_59445f7731bd.md)
+* [Memory: # Add cost counter to Hermes
+
+source: hermes
+session_id: 20260721_060848_6cb7c8
+](memories/mem_mxn2d8hn_a8b5eead579a.md)
+* [Memory: # Protecting UV flood coated plaques
+
+source: hermes
+session_id: 20260722_055654](memories/mem_mxn2d9mz_f791fbec3978.md)
+* [Memory: # Difference Between /todo and AgentMemory Action
+
+source: hermes
+session_id: 20](memories/mem_mxn2dbf7_cc58202006b1.md)
+* [Memory: # Write commit message for .hermes changes
+
+source: hermes
+session_id: 20260725_](memories/mem_mxn2ddpn_2be6613f7d73.md)
+* [Memory: # cc profile project registry overview
+
+source: hermes
+session_id: 20260727_1111](memories/mem_mxn2dhtb_9f6fc473ae6d.md)
+* [Memory: # Crushing Clumped Dewaxed Shellac Flakes
+
+source: hermes
+session_id: 20260727_1](memories/mem_mxn2dkin_64a21d61a963.md)
+* [Memory: # Setting Hermes Profile Root Folder
+
+source: hermes
+session_id: 20260727_115553](memories/mem_mxn2dn6p_6432168be13a.md)
+* [Memory: # #2 shellac quart mixing ratios
+
+source: hermes
+session_id: 20260727_122041_a6e](memories/mem_mxn2dore_dc20f7d20889.md)
+* [Memory: # Containers on Mac without Docker
+
+source: hermes
+session_id: 20260727_142312_b](memories/mem_mxn2dpxx_f008c3867b13.md)
+* [Memory: # Verifying project creation storage location
+
+source: hermes
+session_id: 202607](memories/mem_mxn2dr34_e4473f153aef.md)
+* [Memory: # Terminal profile and folder mismatch
+
+source: hermes
+session_id: 20260727_1538](memories/mem_mxn2ds8f_e541484fed80.md)
+* [Memory: # Kill hermes CLI sessions, keep desktop
+
+source: hermes
+session_id: 20260727_15](memories/mem_mxn2dtdy_d883836c1c74.md)
+* [Memory: # Hermes -p default loads ai profile
+
+source: hermes
+session_id: 20260727_155125](memories/mem_mxn2dusu_4bca1cc93daa.md)
+* [Memory: # Request to reply with OK
+
+source: hermes
+session_id: 20260727_164215_62bb2d
+re](memories/mem_mxn2dveu_8cb0c718ebe3.md)
+* [Memory: # eufy project setup + sidebar hierarchy feature fork
+
+source: hermes
+session_id](memories/mem_mxn2dwae_da56ffc0dbb7.md)
+* [Memory: # Fixing hermes-agent working directory
+
+source: hermes
+session_id: 20260729_082](memories/mem_mxn2dx6x_b1f3bf2e396f.md)
+* [Memory: # Navigate to hermes-agent directory
+
+source: hermes
+session_id: 20260729_083331](memories/mem_mxn2dyo8_5da70174b4b7.md)
+* [Memory: # Exit chat session
+
+source: hermes
+session_id: 20260729_103005_0dd9ad
+resource:](memories/mem_mxn2dzp2_6087f099fe20.md)
+* [Memory: # Outdoor Suitability of UV Printed Objects
+
+source: hermes
+session_id: 20260729](memories/mem_mxn2e0zr_60486ad59f7a.md)
+* [Memory: # Hermes Agent Repository Inspection
+
+source: hermes
+session_id: 20260729_175210](memories/mem_mxn2e2ki_3ded0683cd70.md)
+* [Memory: # upstream_test
+
+source: hermes
+session_id: 20260729_183908_b2df90
+resource: her](memories/mem_mxn2e3ob_efa11da81522.md)
+* [Memory: # Investigate duplicate UV and uv projects
+
+source: hermes
+session_id: 20260730_](memories/mem_mxn2e5dp_ffc588222d5f.md)
+* [Memory: # Context compaction handoff summary
+
+source: hermes
+session_id: 20260801_070002](memories/mem_mxn2e828_2a0753c9b02e.md)
+* [Memory: # Qwen3:4b-128k Model Not Found
+
+source: hermes
+session_id: 20260801_075936_c47c](memories/mem_mxn2eaud_cee5fa6c6f1f.md)
+* [Memory: # Summarize Local Main Branch Changes
+
+source: hermes
+session_id: 20260801_09420](memories/mem_mxn2ecmc_23506b742725.md)
+* [Memory: # Qwen3 4b 128k missing from ollama
+
+source: hermes
+session_id: 20260801_105601_](memories/mem_mxn2ee1m_b38687f033e0.md)
+* [Memory: # llama.cpp configured as Hermes provider
+
+source: hermes
+session_id: 20260801_1](memories/mem_mxn2efmi_56e677a81aee.md)
+* [Memory: # Reply exactly hermes ok
+
+source: hermes
+session_id: 20260801_112615_6d1743
+res](memories/mem_mxn2eggv_ede7bb2f2121.md)
+* [Memory: # Commit message for Hermes skill updates
+
+source: hermes
+session_id: 20260801_1](memories/mem_mxn2ehc5_1dc103128e58.md)
+* [Memory: # Test hermes llamacpp reply
+
+source: hermes
+session_id: 20260801_114525_347792
+](memories/mem_mxn2ei4o_e21bc85e8b4b.md)
+* [Memory: # Hermes Agent Memory Usage Inquiry
+
+source: hermes
+session_id: 20260801_172632_](memories/mem_mxn2eio1_9fe07d11472f.md)
+* [Memory: # Errors when building hermes desktop
+
+source: hermes
+session_id: 20260802_07472](memories/mem_mxn2ejkk_0ed44d81b341.md)
+* [Memory: # Adding Useful Ollama Models to llama.cpp
+
+source: hermes
+session_id: 20260802_](memories/mem_mxn2ekh2_6aa4dbe3df9a.md)
+* [Memory: # Reverse a string in Python
+
+source: hermes
+session_id: 20260802_110933_61aa72
+](memories/mem_mxn2elkt_7ad064cb2420.md)
+* [Memory: # Fix hermes -p default showing cc profile
+
+source: hermes
+session_id: 20260804_](memories/mem_mxn2empu_7a2e64e59567.md)
+* [Memory: # G-code for 20 inch MDF circle cut
+
+source: hermes
+session_id: 20260805_142543_](memories/mem_mxn2ennb_43f9f6ac632d.md)
+* [Memory: # Fixing agentmemory logger and API errors
+
+source: hermes
+session_id: 20260806_](memories/mem_mxn2eoih_ad203dd9777f.md)
+* [Memory: # Fixing Epoxy Blemishes and Chamfered Sides
+
+source: hermes
+session_id: 2026080](memories/mem_mxn2epv4_70c7f303737e.md)
+* [Memory: # Design cylindrical epoxy casting mold
+
+source: hermes
+session_id: 20260806_121](memories/mem_mxn2erxw_94acb38fe30f.md)
+* [Memory: # EufyMake Studio Web App Alternative
+
+source: hermes
+session_id: 20260807_10005](memories/mem_mxn2etg0_fb3b9abbddb0.md)
+* [Memory: # Rolling Diaphragm Candidate Summary Table
+
+source: hermes
+session_id: 20260817](memories/mem_mxn2ev17_64aa0adac0bf.md)
+* [Memory: # Work kanban task t_cb09befd
+
+source: hermes
+session_id: 20260817_160156_9ffefc](memories/mem_mxn2ex4o_c8f6b68e51bb.md)
+* [Memory: # Work kanban task t_dc6d5163
+
+source: hermes
+session_id: 20260819_114734_c2d37e](memories/mem_mxn2ez62_8940e62dd61c.md)
+* [Memory: # Update skills and memory files
+
+source: hermes
+session_id: 20260820_041255_c03](memories/mem_mxn2f1x7_f6382d84a8be.md)
+* [Memory: # Upstart epoxy blemish fix window
+
+source: hermes
+session_id: 20260822_082743_7](memories/mem_mxn2f5b6_1d25c45411fe.md)
+* [Memory: # Turboquant model work
+
+source: hermes
+session_id: 20260826_035235_b6afaf
+resou](memories/mem_mxn2f7mo_c17d566938e2.md)
+* [Memory: # Set up /project-workspace-setup
+
+source: hermes
+session_id: 20260826_042520_24](memories/mem_mxn2f9m4_cef51d682d07.md)
+* [Memory: # Friendly greeting
+
+source: hermes
+session_id: 20260826_071254_f7e6ee
+resource:](memories/mem_mxn2farr_9fdcbc4a72df.md)
+* [Memory: # Fix TurboQuant 14B /tq14 hang: config port 8080→8000 + restart wedged server
+
+](memories/mem_mxn2fcoe_1c7f77ee483d.md)
+* [Memory: # there is a /mini-suspend or similar named…
+
+source: hermes
+session_id: 2026082](memories/mem_mxn2fegj_ad587370083f.md)
+* [Memory: # combine tq models
+
+source: hermes
+session_id: 20260826_091205_22c9a1
+resource:](memories/mem_mxn2fghi_84f7e564d527.md)
+* [Memory: # TurboQuant: Ollama teardown logic + wedged TQ serve fix
+
+source: hermes
+sessio](memories/mem_mxn2fi3f_6159c4a1a222.md)
+* [Memory: # Non Sticky 3D Filament
+
+source: hermes
+session_id: 20260826_102819_215d61
+reso](memories/mem_mxn2fk7a_9e2d7a610416.md)
+* [Memory: # Move session 20260826_095759_48b148 into profile, project TurboQuant
+
+source: ](memories/mem_mxn2fmpz_bebca5196786.md)
+* [Memory: # Delete one of two agentmemory projects
+
+source: hermes
+session_id: 20260826_15](memories/mem_mxn2fp08_72185fcd92dc.md)
+* [Memory: # Start tq-serve-debug session
+
+source: hermes
+session_id: 20260827_055322_afac7](memories/mem_mxn2frh3_123d4f2a4719.md)
+* [Memory: # Prevent epoxy sticking to standoff support
+
+source: hermes
+session_id: 2026082](memories/mem_mxn2fu1g_4e337ee9ae1c.md)
+* [Memory: # Explain acetone mist on EPOXY flood coat
+
+source: hermes
+session_id: 20260827_](memories/mem_mxn2fwgb_a8103cd7673d.md)
+* [Memory: # List /projects contents
+
+source: hermes
+session_id: 20260828_113100_c82f99
+res](memories/mem_mxn2fydu_09fca2ec712d.md)
+* [Memory: # Get help with projects
+
+source: hermes
+session_id: 20260828_122050_a979c1
+reso](memories/mem_mxn2fzwa_46cdaf1bb4d3.md)
+* [Memory: # Print working directory #2
+
+source: hermes
+session_id: 20260828_130314_2620de
+](memories/mem_mxn2g1a0_1aaf32226e2e.md)
+* [Memory: # Print working directory #3
+
+source: hermes
+session_id: 20260828_131302_356b93
+](memories/mem_mxn2g26c_02760ce1150b.md)
+* [Memory: # Fix flat coat epoxy blemishes without re-sanding
+
+source: hermes
+session_id: 2](memories/mem_mxn2g3sr_d9ef8bc1f4dd.md)
+* [Memory: # Fix /alpha/sources/hermes-knowledge/scripts/skill-to-external.sh No such file.](memories/mem_mxn2g5f9_7fcd3ed8d2e1.md)
+* [Memory: # Set profile default
+
+source: hermes
+session_id: 20260829_044820_c3529e
+resourc](memories/mem_mxn2g7ed_bfd459fbef47.md)
+* [Memory: # Write git commit message for .startup
+
+source: hermes
+session_id: 20260829_091](memories/mem_mxn2g93f_e89d2a60ed68.md)
+* [Memory: # Fix duplicate agentmemory side panel projects
+
+source: hermes
+session_id: 2026](memories/mem_mxn2gc7n_6e7edebf044e.md)
+* [Memory: # Eufy studio is reporting cartridge expired, i…
+
+source: hermes
+session_id: 202](memories/mem_mxn2gez6_a271efa03eca.md)
+* [Memory: # Reply with pong
+
+source: hermes
+session_id: 20260903_102659_ff86f3
+resource: h](memories/mem_mxn2ghye_ed10be64ade1.md)
+* [Memory: # Bot Chat · designer
+
+source: hermes
+session_id: 20260928_072658_7a297d
+resourc](memories/mem_mxn2gkcc_af568a5b916b.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxn2gm0f_744152497878.md)
+* [Memory: # Define category taxonomy and collect training images
+
+source: hermes
+session_i](memories/mem_mxn2gmxq_62098e5d7dd6.md)
+* [Memory: # Define the category taxonomy and editable-tag behavior
+
+source: hermes
+session](memories/mem_mxn2go1e_ff78329840c9.md)
+* [Memory: # Create category tags for image files · worker
+
+source: hermes
+session_id: 2026](memories/mem_mxn2gox6_ac2f23a55084.md)
+* [Memory: # Note model switch to kilo-auto/free
+
+source: hermes
+session_id: 20261002_13105](memories/mem_mxn2gpil_6d091a43d9c1.md)
+* [Memory: # Fix XMP sidecar stem collision (panel.png/svg/dxf share one panel.xmp)
+
+source](memories/mem_mxn2gr7r_95e8ba60b481.md)
+* [Memory: # Fix XMP sidecar stem collision (panel.png/svg/dxf share one panel.xmp) #2
+
+sou](memories/mem_mxn2gsih_9234e3245066.md)
+* [Memory: # Fix XMP sidecar stem collision (panel.png/svg/dxf share one panel.xmp) #3
+
+sou](memories/mem_mxn2gu8h_3a3643da28f6.md)
+* [Memory: # imgtagplus viewer tagging UX - browse fix + Option A WIP
+
+source: hermes
+sessi](memories/mem_mxn2gvxa_c2e98c45d274.md)
+* [Memory: # Draft zsh env commit message
+
+source: hermes
+session_id: 20261015_075112_42708](memories/mem_mxn2gxho_4e0e84d1aa69.md)
+* [Memory: # Draft hermes-agent commit message
+
+source: hermes
+session_id: 20261019_091741_](memories/mem_mxn2gzn6_075661772b03.md)
+* [Memory: # List pantry contents
+
+source: hermes
+session_id: 20261026_065605_fe9c0703
+reso](memories/mem_mxn2h35s_3222079b38d0.md)
+* [Memory: # pve ZFS tank unmount - shutdown speedup
+
+source: hermes
+session_id: 20261029_0](memories/mem_mxn2h5qz_bbe0a63926ab.md)
+* [Memory: # Add Move to profile menu item
+
+source: hermes
+session_id: 20261029_233055_9743](memories/mem_mxn2h90k_ea8bb0c4001e.md)
+* [Memory: # session-rename slash command — shared to external skills
+
+source: hermes
+sessi](memories/mem_mxn2hc83_e684538994e3.md)
+* [Memory: # Hermes desktop: Move to profile menu item
+
+source: hermes
+session_id: 20261030](memories/mem_mxn2hg4d_5b22ebb18335.md)
+* [Memory: # Finder Exclude tags for gallery scanner
+
+source: hermes
+session_id: 20261204_0](memories/mem_mxn2hisq_55d1bc5ee36c.md)
+* [Memory: # Implement carltoncrafted.com homepage with backup verification
+
+source: hermes](memories/mem_mxn2hkr6_c642d959a5a3.md)
+* [Memory: # Audit gallery inlay preview style integration
+
+source: hermes
+session_id: 2026](memories/mem_mxn2hmws_32d1742a7ddf.md)
+* [Memory: # Derive enclosed pocket topology from epoxy samples
+
+source: hermes
+session_id:](memories/mem_mxn2ho4r_fa0f65e73e6c.md)
+* [Memory: # CAD manufacturability screening toolchain investigation
+
+source: hermes
+sessio](memories/mem_mxn2hpw4_64027f2efe64.md)
+* [Memory: # Implement DXF CNC and laser screening
+
+source: hermes
+session_id: 20261204_155](memories/mem_mxn2hrzu_000358aa72a3.md)
+* [Memory: # Fix DXF floating-point and ring false positives
+
+source: hermes
+session_id: 20](memories/mem_mxn2htkf_bbddd6bc4fe2.md)
+* [Memory: # Peek-A-Pair
+
+source: hermes
+session_id: 20261210_135748_60caed
+resource: herme](memories/mem_mxn2hvjx_bff2fe2f49e9.md)
+* [Memory: # Automate gpu_price_monitor.sh routine
+
+source: hermes
+session_id: 20261213_064](memories/mem_mxn2hy0x_fb563b702871.md)
+* [Memory: # Hermes desktop 503 owner_unavailable gateway conflict
+
+source: hermes
+session_](memories/mem_mxn2i0m1_d26dca429517.md)
+* [Memory: # Clarify Hermes profiles and workspaces
+
+source: hermes
+session_id: 01ee7c61f99](memories/mem_mxn2jgb3_2665aecdd6ae.md)
+* [Memory: # Proper Surfacing Order For Vacuum Beds
+
+source: hermes
+session_id: 0d7cdbb4088](memories/mem_mxn2jhii_0e56dc974944.md)
+* [Memory: # Git: Show Git Repositories in Folder View
+
+source: hermes
+session_id: 10a0df62](memories/mem_mxn2jix0_b00a6666373e.md)
+* [Memory: # Fix eufy UV 1 magenta not printing
+
+source: hermes
+session_id: 11c43bc4f854
+re](memories/mem_mxn2jkjm_5f908ce8c8a0.md)
+* [Memory: # Find Hermes WAN access password
+
+source: hermes
+session_id: 133109b7eccf
+resou](memories/mem_mxn2jlyv_9275260ed363.md)
+* [Memory: # Find hex color code for magenta
+
+source: hermes
+session_id: 180d00109d43
+resou](memories/mem_mxn2jo1a_9d0d29b4e704.md)
+* [Memory: # Hermes Configuration Summary
+
+source: hermes
+session_id: 20260611_061644_1f12d](memories/mem_mxn2jpr2_18400ec163c1.md)
+* [Memory: # How to send messages to the Hermes gateway
+
+source: hermes
+session_id: 2026061](memories/mem_mxn2jr7a_24e4158a8a0c.md)
+* [Memory: # Telegram Authorization Fix After Restart
+
+source: hermes
+session_id: 20260613_](memories/mem_mxn2jt2f_4f7806212c63.md)
+* [Memory: # Updating and fixing git submodules #5
+
+source: hermes
+session_id: 20260613_091](memories/mem_mxn2ju7y_21b3562387b8.md)
+* [Memory: # GitLens Submodules VS Code
+
+source: hermes
+session_id: 20260615_055950_ed248f
+](memories/mem_mxn2jvql_7055bbd09ddd.md)
+* [Memory: # cnc profile
+
+source: hermes
+session_id: 20260618_084943_38d3c4
+resource: herme](memories/mem_mxn2jxvi_79ad196bb910.md)
+* [Memory: # Creating Hermes CNC Profile
+
+source: hermes
+session_id: 20260618_113326_fd1aa8](memories/mem_mxn2jzcx_31e666b6d76f.md)
+* [Memory: # RPM for 1/4" carbide in 6061
+
+source: hermes
+session_id: 20260618_115718_3d3fc](memories/mem_mxn2k0qw_916a9fe6c6bf.md)
+* [Memory: # Creating Hermes CNC Profile #2
+
+source: hermes
+session_id: 20260618_120827_2f2](memories/mem_mxn2k293_e24d1ef79a9c.md)
+* [Memory: # USPIS Motivation Plaque Project Status
+
+source: hermes
+session_id: 20260618_12](memories/mem_mxn2k42z_1967d97bd258.md)
+* [Memory: # List of CNC Projects
+
+source: hermes
+session_id: 20260619_114025_d26396
+resour](memories/mem_mxn2k777_2d0e33783b46.md)
+* [Memory: # List of CNC Projects #2
+
+source: hermes
+session_id: 20260619_120659_4adc26
+res](memories/mem_mxn2k9lu_0b58ca15c476.md)
+* [Memory: # Fixing Resin Flood Coat Imperfections
+
+source: hermes
+session_id: 20260619_122](memories/mem_mxn2kdhh_9295881c19d6.md)
+* [Memory: # Creating Soul.md for Carlton Crafted
+
+source: hermes
+session_id: 20260621_1501](memories/mem_mxn2kfyb_9a1c64e48865.md)
+* [Memory: # Create Amsler Grid UV Project
+
+source: hermes
+session_id: 20260621_150538_776e](memories/mem_mxn2ki6t_8eaa95d816e7.md)
+* [Memory: # Create UV Applying Sticker Project
+
+source: hermes
+session_id: 20260621_165919](memories/mem_mxn2kkob_f42151d42268.md)
+* [Memory: # Amsler Grid Project Category Update
+
+source: hermes
+session_id: 20260623_10251](memories/mem_mxn2kn7a_8a91f4cb8fbd.md)
+* [Memory: # Windows Hermes Gateway Connection Issue
+
+source: hermes
+session_id: 20260623_1](memories/mem_mxn2kpxv_ec830bf47245.md)
+* [Memory: # Create ENA UV Project
+
+source: hermes
+session_id: 20260624_085607_24cbe3
+resou](memories/mem_mxn2kswq_374ef12a12fe.md)
+* [Memory: # Create ENA UV Project #2
+
+source: hermes
+session_id: 20260624_123431_adf75c
+re](memories/mem_mxn2kxc2_289a445e70d0.md)
+* [Memory: # Eufy Bed Jig For Coin Blanks
+
+source: hermes
+session_id: 20260624_130429_d9b33](memories/mem_mxn2l0x7_209879824b8d.md)
+* [Memory: # Gateway WebUI Remote Access From Windows
+
+source: hermes
+session_id: 20260624_](memories/mem_mxn2l4v9_86b4b14cec36.md)
+* [Memory: # Onefinity Redline Controller Release Notes
+
+source: hermes
+session_id: 2026062](memories/mem_mxn2l6r8_6c3ab0c01706.md)
+* [Memory: # Allowance Offset Versus Last Pass Allowance
+
+source: hermes
+session_id: 202606](memories/mem_mxn2lb1d_03d86fa38457.md)
+* [Memory: # Install BetterTouchTool MCP Server
+
+source: hermes
+session_id: 20260626_051307](memories/mem_mxn2leoi_48591a7b00a1.md)
+* [Memory: # Hermes and Odysseus AI Agent Comparison
+
+source: hermes
+session_id: 20260626_0](memories/mem_mxn2li9u_0586c7729841.md)
+* [Memory: # Conditionally Add BetterTouchTool Path To Zshprofile #2
+
+source: hermes
+sessio](memories/mem_mxn2lmsh_a3625c7c6d6a.md)
+* [Memory: # Checking MCP Router Status
+
+source: hermes
+session_id: 20260626_092425_d8ebfd
+](memories/mem_mxn2lpof_da9126fef2db.md)
+* [Memory: # Accounting For Stock Skew When Probing
+
+source: hermes
+session_id: 20260629_14](memories/mem_mxn2lrrh_93e5d05101e6.md)
+* [Memory: # CNC Tool Radius Offset Calculation Error
+
+source: hermes
+session_id: 20260629_](memories/mem_mxn2lu9g_0431fc2e71c3.md)
+* [Memory: # Fixing Project Creation In Personal Profile
+
+source: hermes
+session_id: 202606](memories/mem_mxn2lvss_3604d1f7f388.md)
+* [Memory: # Installing Exo on Mac and Pro.local
+
+source: hermes
+session_id: 20260701_04020](memories/mem_mxn2lyyi_b1025367f5a4.md)
+* [Memory: # Kilo Code Gateway Authorization Check
+
+source: hermes
+session_id: 20260702_080](memories/mem_mxn2m0cs_d5b79dd2135d.md)
+* [Memory: # Create aspire category software project
+
+source: hermes
+session_id: 20260702_1](memories/mem_mxn2m4jy_2dcbfc9a30b0.md)
+* [Memory: # Redmine Project And Category Creation
+
+source: hermes
+session_id: 20260702_114](memories/mem_mxn2m89f_b701c77ec46a.md)
+* [Memory: # Moving Hermes Data To Samba Server
+
+source: hermes
+session_id: 20260702_114845](memories/mem_mxn2mc1h_476d81d2754e.md)
+* [Memory: # Create USPIS CNC Eagle Plaque Project
+
+source: hermes
+session_id: 20260702_163](memories/mem_mxn2mfo0_1b3d2d5a8487.md)
+* [Memory: # Create Love State UV Project
+
+source: hermes
+session_id: 20260704_044335_7ca7c](memories/mem_mxn2mjcd_bfb427bf2a87.md)
+* [Memory: # Project Hermes Setup
+
+source: hermes
+session_id: 20260704_105708_d71719
+resour](memories/mem_mxn2mntc_f93a3c4a0412.md)
+* [Memory: # Project Hermes session
+
+source: hermes
+session_id: 20260704_105800_cca0e7
+reso](memories/mem_mxn2mpsu_9da0f4ddf164.md)
+* [Memory: # Active projects in cc profile
+
+source: hermes
+session_id: 20260704_112825_bf09](memories/mem_mxn2mtr2_a09cc8ca2aab.md)
+* [Memory: # AI Project Listing
+
+source: hermes
+session_id: 20260704_114615_85711e
+resource](memories/mem_mxn2mxl8_7c98249bf23c.md)
+* [Memory: # Detecting CWD
+
+source: hermes
+session_id: 20260704_145333_b55aea
+resource: her](memories/mem_mxn2n0xl_f0da2569f25e.md)
+* [Memory: # Active Projects Registry Overview
+
+source: hermes
+session_id: 20260705_054820_](memories/mem_mxn2n32y_909af1712894.md)
+* [Memory: # Copied Missing Skills to Default Skills Directory
+
+source: hermes
+session_id: ](memories/mem_mxn2n5la_697ba7efd9a8.md)
+* [Memory: # Overview of Registered CNC Projects
+
+source: hermes
+session_id: 20260705_07360](memories/mem_mxn2n8tr_0654430031dc.md)
+* [Memory: # List Of Active Projects
+
+source: hermes
+session_id: 20260705_091331_5a47fc
+res](memories/mem_mxn2nb0f_c1a6586ed477.md)
+* [Memory: # Checking the current working directory
+
+source: hermes
+session_id: 20260705_09](memories/mem_mxn2ng3i_c7e4d8a9443e.md)
+* [Memory: # Print Working Directory
+
+source: hermes
+session_id: 20260705_091739_45ea46
+res](memories/mem_mxn2njm8_148590e42cc2.md)
+* [Memory: # Hermes agent profile project work
+
+source: hermes
+session_id: 20260705_091839_](memories/mem_mxn2nn35_cfcc443d7068.md)
+* [Memory: # Project Management Overview
+
+source: hermes
+session_id: 20260705_093636_940f3d](memories/mem_mxn2nphu_cb6c665e6863.md)
+* [Memory: # Checking Current Working Directory
+
+source: hermes
+session_id: 20260705_094146](memories/mem_mxn2nrhn_8c2bce138641.md)
+* [Memory: # Configuring Hermes default working directory
+
+source: hermes
+session_id: 20260](memories/mem_mxn2ntvt_d7a66c845082.md)
+* [Memory: # Cutting Circle Grids In Affinity 2
+
+source: hermes
+session_id: 20260706_175108](memories/mem_mxn2nw6c_d188cc9a835f.md)
+* [Memory: # Locating Hermes Terminal Backend Settings
+
+source: hermes
+session_id: 20260708](memories/mem_mxn2nyr1_6cc315f8c93a.md)
+* [Memory: # Resize Nested Circle Group Affinity 2
+
+source: hermes
+session_id: 20260708_064](memories/mem_mxn2o24z_e0f0c116c509.md)
+* [Memory: # Drag Knife Toolpath For Aspire
+
+source: hermes
+session_id: 20260708_164821_7bd](memories/mem_mxn2o6p3_91fb05f0a515.md)
+* [Memory: # CNC Wood Inlay Toolpath Refresher
+
+source: hermes
+session_id: 20260711_063741_](memories/mem_mxn2o9za_3878aee8d2b7.md)
+* [Memory: # Handling Vector Intersections In Aspire
+
+source: hermes
+session_id: 20260712_1](memories/mem_mxn2oeue_a13d07fa10bc.md)
+* [Memory: # AgentMemory Usage Report Past Week
+
+source: hermes
+session_id: 20260715_084726](memories/mem_mxn2oio4_8d5dd0489c34.md)
+* [Memory: # Checking Agentmemory Status and UI
+
+source: hermes
+session_id: 20260715_085728](memories/mem_mxn2onbk_4cc487bef60d.md)
+* [Memory: # Testing Agentmemory Session and Observation Saving
+
+source: hermes
+session_id:](memories/mem_mxn2orlm_a00b47101d01.md)
+* [Memory: # Agentmemory Testing Summary
+
+source: hermes
+session_id: 20260715_164244_0f7846](memories/mem_mxn2ovgl_32795629f061.md)
+* [Memory: # Fix combinedScore null vector index bug
+
+source: hermes
+session_id: 20260716_0](memories/mem_mxn2ozaq_f65ca44faab0.md)
+* [Memory: # Agentmemory Dashboard Shows No Data
+
+source: hermes
+session_id: 20260716_04281](memories/mem_mxn2p46h_d004fd76de40.md)
+* [Memory: # Repository Untracked Files Cleanup
+
+source: hermes
+session_id: 20260716_051120](memories/mem_mxn2p7tb_2d72b287a053.md)
+* [Memory: # Summarize findings after tool limit
+
+source: hermes
+session_id: 20260716_09271](memories/mem_mxn2pcy2_030c550f3570.md)
+* [Memory: # Verifying agentmemory viewer tab data
+
+source: hermes
+session_id: 20260716_120](memories/mem_mxn2pgf2_e52aedca674b.md)
+* [Memory: # AgentMemory Localhost Service Health Check
+
+source: hermes
+session_id: 2026071](memories/mem_mxn2pkfx_893cbeb1ff91.md)
+* [Memory: # Fixing environment variable test failures
+
+source: hermes
+session_id: 20260716](memories/mem_mxn2pnr5_76913cf0cda9.md)
+* [Memory: # agentmemory not running fix
+
+source: hermes
+session_id: 20260716_151225_199ae8](memories/mem_mxn2pqj9_7693044bfe8b.md)
+* [Memory: # AgentMemory titles from Hermes or Kilo Code
+
+source: hermes
+session_id: 202607](memories/mem_mxn2ptvj_c4f08aaa6e24.md)
+* [Memory: # Onefinity Foreman ATC Compatible Dust Boot
+
+source: hermes
+session_id: 2026071](memories/mem_mxn2pyuk_a0cdd04b49fd.md)
+* [Memory: # Fixing V-bit chamfer center ridge
+
+source: hermes
+session_id: 20260717_124332_](memories/mem_mxn2q5h0_51d34970440c.md)
+* [Memory: # Centering toolpaths across different stock sizes
+
+source: hermes
+session_id: 2](memories/mem_mxn2q9hu_0a8274e71c7e.md)
+* [Memory: # Documenting project structure and purpose
+
+source: hermes
+session_id: 20260718](memories/mem_mxn2qejm_a01a48be35d9.md)
+* [Memory: # Sealing maple before UV printing
+
+source: hermes
+session_id: 20260718_081548_1](memories/mem_mxn2qkas_9ef4f1f19361.md)
+* [Memory: # Fixing EufyMaker Studio crash on startup
+
+source: hermes
+session_id: 20260719_](memories/mem_mxn2qpxg_5cb88a5a20bd.md)
+* [Memory: # Maple 1/4 carbide endmill speeds
+
+source: hermes
+session_id: 20260719_090315_a](memories/mem_mxn2qu5i_ac4a63e85756.md)
+* [Memory: # Add cost counter to Hermes
+
+source: hermes
+session_id: 20260721_060848_6cb7c8
+](memories/mem_mxn2qxny_5b0c09b8e543.md)
+* [Memory: # Protecting UV flood coated plaques
+
+source: hermes
+session_id: 20260722_055654](memories/mem_mxn2r21u_d5b90b3d8ab5.md)
+* [Memory: # Difference Between /todo and AgentMemory Action
+
+source: hermes
+session_id: 20](memories/mem_mxn2r65m_4e51321531a5.md)
+* [Memory: # Write commit message for .hermes changes
+
+source: hermes
+session_id: 20260725_](memories/mem_mxn2r8c3_d6f9cd880db8.md)
+* [Memory: # cc profile project registry overview
+
+source: hermes
+session_id: 20260727_1111](memories/mem_mxn2rafh_ee41f2b2882f.md)
+* [Memory: # Crushing Clumped Dewaxed Shellac Flakes
+
+source: hermes
+session_id: 20260727_1](memories/mem_mxn2rd85_b905162831ef.md)
+* [Memory: # Setting Hermes Profile Root Folder
+
+source: hermes
+session_id: 20260727_115553](memories/mem_mxn2rewh_1b23ba9f25fa.md)
+* [Memory: # #2 shellac quart mixing ratios
+
+source: hermes
+session_id: 20260727_122041_a6e](memories/mem_mxn2rgw2_c79b18a8ba4a.md)
+* [Memory: # Containers on Mac without Docker
+
+source: hermes
+session_id: 20260727_142312_b](memories/mem_mxn2rjy0_2aefb169cc6b.md)
+* [Memory: # Verifying project creation storage location
+
+source: hermes
+session_id: 202607](memories/mem_mxn2rnb1_03158fe3e71c.md)
+* [Memory: # Terminal profile and folder mismatch
+
+source: hermes
+session_id: 20260727_1538](memories/mem_mxn2rqhd_7dbda3d70cca.md)
+* [Memory: # Kill hermes CLI sessions, keep desktop
+
+source: hermes
+session_id: 20260727_15](memories/mem_mxn2rvad_69fb877b272a.md)
+* [Memory: # Hermes -p default loads ai profile
+
+source: hermes
+session_id: 20260727_155125](memories/mem_mxn2rz82_68d2483eef76.md)
+* [Memory: # Request to reply with OK
+
+source: hermes
+session_id: 20260727_164215_62bb2d
+re](memories/mem_mxn2s3jk_f1610bbc5ce4.md)
+* [Memory: # eufy project setup + sidebar hierarchy feature fork
+
+source: hermes
+session_id](memories/mem_mxn2s634_d711fbf3cfb1.md)
+* [Memory: # Fixing hermes-agent working directory
+
+source: hermes
+session_id: 20260729_082](memories/mem_mxn2s8q4_a193333aaa47.md)
+* [Memory: # Navigate to hermes-agent directory
+
+source: hermes
+session_id: 20260729_083331](memories/mem_mxn2sbyr_2e0e9e61d832.md)
+* [Memory: # Exit chat session
+
+source: hermes
+session_id: 20260729_103005_0dd9ad
+resource:](memories/mem_mxn2sdyy_651b53c97653.md)
+* [Memory: # Outdoor Suitability of UV Printed Objects
+
+source: hermes
+session_id: 20260729](memories/mem_mxn2sfr5_dc329729d6ef.md)
+* [Memory: # Hermes Agent Repository Inspection
+
+source: hermes
+session_id: 20260729_175210](memories/mem_mxn2skjv_3a8c7c098d25.md)
+* [Memory: # upstream_test
+
+source: hermes
+session_id: 20260729_183908_b2df90
+resource: her](memories/mem_mxn2spmd_2021ab6f6603.md)
+* [Memory: # Investigate duplicate UV and uv projects
+
+source: hermes
+session_id: 20260730_](memories/mem_mxn2sssl_7633d2053b14.md)
+* [Memory: # Context compaction handoff summary
+
+source: hermes
+session_id: 20260801_070002](memories/mem_mxn2sutd_545f7e60d1c9.md)
+* [Memory: # Qwen3:4b-128k Model Not Found
+
+source: hermes
+session_id: 20260801_075936_c47c](memories/mem_mxn2swzq_f08c0e180b3a.md)
+* [Memory: # Summarize Local Main Branch Changes
+
+source: hermes
+session_id: 20260801_09420](memories/mem_mxn2szqr_63b35858c88f.md)
+* [Memory: # Qwen3 4b 128k missing from ollama
+
+source: hermes
+session_id: 20260801_105601_](memories/mem_mxn2t2d8_687a6ac3cd0a.md)
+* [Memory: # llama.cpp configured as Hermes provider
+
+source: hermes
+session_id: 20260801_1](memories/mem_mxn2t491_b3c5ab2ad1c9.md)
+* [Memory: # Reply exactly hermes ok
+
+source: hermes
+session_id: 20260801_112615_6d1743
+res](memories/mem_mxn2t63y_6c34200bbb9a.md)
+* [Memory: # Commit message for Hermes skill updates
+
+source: hermes
+session_id: 20260801_1](memories/mem_mxn2t8i6_f0ea7b015f18.md)
+* [Memory: # Test hermes llamacpp reply
+
+source: hermes
+session_id: 20260801_114525_347792
+](memories/mem_mxn2taep_1d09340e1bc5.md)
+* [Memory: # Hermes Agent Memory Usage Inquiry
+
+source: hermes
+session_id: 20260801_172632_](memories/mem_mxn2tbq6_a465675e3681.md)
+* [Memory: # Errors when building hermes desktop
+
+source: hermes
+session_id: 20260802_07472](memories/mem_mxn2tejo_2e9addf3993b.md)
+* [Memory: # Adding Useful Ollama Models to llama.cpp
+
+source: hermes
+session_id: 20260802_](memories/mem_mxn2ther_3f115ed91485.md)
+* [Memory: # Reverse a string in Python
+
+source: hermes
+session_id: 20260802_110933_61aa72
+](memories/mem_mxn2tmuj_7d07a4d0aead.md)
+* [Memory: # Fix hermes -p default showing cc profile
+
+source: hermes
+session_id: 20260804_](memories/mem_mxn2tq4l_dc45c5512fd6.md)
+* [Memory: # G-code for 20 inch MDF circle cut
+
+source: hermes
+session_id: 20260805_142543_](memories/mem_mxn2ttqt_8a3c9522d30f.md)
+* [Memory: # Fixing agentmemory logger and API errors
+
+source: hermes
+session_id: 20260806_](memories/mem_mxn2twze_86e7d4af6958.md)
+* [Memory: # Fixing Epoxy Blemishes and Chamfered Sides
+
+source: hermes
+session_id: 2026080](memories/mem_mxn2u288_05de39be79d3.md)
+* [Memory: # Design cylindrical epoxy casting mold
+
+source: hermes
+session_id: 20260806_121](memories/mem_mxn2u4rv_635d109b5f96.md)
+* [Memory: # EufyMake Studio Web App Alternative
+
+source: hermes
+session_id: 20260807_10005](memories/mem_mxn2u6ly_7571eea755fc.md)
+* [Memory: # Rolling Diaphragm Candidate Summary Table
+
+source: hermes
+session_id: 20260817](memories/mem_mxn2u9ql_91077af02ec0.md)
+* [Memory: # Work kanban task t_cb09befd
+
+source: hermes
+session_id: 20260817_160156_9ffefc](memories/mem_mxn2uce5_68fc33c20406.md)
+* [Memory: # Work kanban task t_dc6d5163
+
+source: hermes
+session_id: 20260819_114734_c2d37e](memories/mem_mxn2ugf9_d59b08b87053.md)
+* [Memory: # Update skills and memory files
+
+source: hermes
+session_id: 20260820_041255_c03](memories/mem_mxn2ujso_2e86bd3f3452.md)
+* [Memory: # Upstart epoxy blemish fix window
+
+source: hermes
+session_id: 20260822_082743_7](memories/mem_mxn2uoyc_58e81e60a710.md)
+* [Memory: # Turboquant model work
+
+source: hermes
+session_id: 20260826_035235_b6afaf
+resou](memories/mem_mxn2ur3u_eb8337a7d4c5.md)
+* [Memory: # Set up /project-workspace-setup
+
+source: hermes
+session_id: 20260826_042520_24](memories/mem_mxn2utu2_672e98faf601.md)
+* [Memory: # Friendly greeting
+
+source: hermes
+session_id: 20260826_071254_f7e6ee
+resource:](memories/mem_mxn2uw5j_05b28f10ab25.md)
+* [Memory: # Fix TurboQuant 14B /tq14 hang: config port 8080→8000 + restart wedged server
+
+](memories/mem_mxn2uxv8_d0a65dbd1cbc.md)
+* [Memory: # there is a /mini-suspend or similar named…
+
+source: hermes
+session_id: 2026082](memories/mem_mxn2v1gq_e8fe92872c1f.md)
+* [Memory: # combine tq models
+
+source: hermes
+session_id: 20260826_091205_22c9a1
+resource:](memories/mem_mxn2v641_fff348ba545a.md)
+* [Memory: # TurboQuant: Ollama teardown logic + wedged TQ serve fix
+
+source: hermes
+sessio](memories/mem_mxn2vaec_fc9329857407.md)
+* [Memory: # Non Sticky 3D Filament
+
+source: hermes
+session_id: 20260826_102819_215d61
+reso](memories/mem_mxn2veo5_ba1771a9d434.md)
+* [Memory: # Move session 20260826_095759_48b148 into profile, project TurboQuant
+
+source: ](memories/mem_mxn2vhhm_f6ce3d6af346.md)
+* [Memory: # Delete one of two agentmemory projects
+
+source: hermes
+session_id: 20260826_15](memories/mem_mxn2vjtz_9b634ca3038d.md)
+* [Memory: # Start tq-serve-debug session
+
+source: hermes
+session_id: 20260827_055322_afac7](memories/mem_mxn2vmiz_6500ba386c49.md)
+* [Memory: # Prevent epoxy sticking to standoff support
+
+source: hermes
+session_id: 2026082](memories/mem_mxn2vo55_775f157f21bf.md)
+* [Memory: # Explain acetone mist on EPOXY flood coat
+
+source: hermes
+session_id: 20260827_](memories/mem_mxn2vtj0_70006c060720.md)
+* [Memory: # List /projects contents
+
+source: hermes
+session_id: 20260828_113100_c82f99
+res](memories/mem_mxn2vx5p_2ab3bf50c0e1.md)
+* [Memory: # Get help with projects
+
+source: hermes
+session_id: 20260828_122050_a979c1
+reso](memories/mem_mxn2w0ly_86bb269ab34a.md)
+* [Memory: # Print working directory #2
+
+source: hermes
+session_id: 20260828_130314_2620de
+](memories/mem_mxn2w388_9c48d607f4fe.md)
+* [Memory: # Print working directory #3
+
+source: hermes
+session_id: 20260828_131302_356b93
+](memories/mem_mxn2w6vw_5da922efc4f4.md)
+* [Memory: # Fix flat coat epoxy blemishes without re-sanding
+
+source: hermes
+session_id: 2](memories/mem_mxn2w97w_34073caf2bd6.md)
+* [Memory: # Fix /alpha/sources/hermes-knowledge/scripts/skill-to-external.sh No such file.](memories/mem_mxn2wbma_3f7f8032595b.md)
+* [Memory: # Set profile default
+
+source: hermes
+session_id: 20260829_044820_c3529e
+resourc](memories/mem_mxn2wg5a_dab7a9cacc1c.md)
+* [Memory: # Write git commit message for .startup
+
+source: hermes
+session_id: 20260829_091](memories/mem_mxn2wk99_655d8cc1159e.md)
+* [Memory: # Fix duplicate agentmemory side panel projects
+
+source: hermes
+session_id: 2026](memories/mem_mxn2wplb_714c39688fba.md)
+* [Memory: # Eufy studio is reporting cartridge expired, i…
+
+source: hermes
+session_id: 202](memories/mem_mxn2wtxi_556c70a22ab9.md)
+* [Memory: # Reply with pong
+
+source: hermes
+session_id: 20260903_102659_ff86f3
+resource: h](memories/mem_mxn2x06x_e8722e1a48fc.md)
+* [Memory: # Bot Chat · designer
+
+source: hermes
+session_id: 20260928_072658_7a297d
+resourc](memories/mem_mxn2x6bx_88b98eaaa991.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxn2xam4_e0e7744affde.md)
+* [Memory: # Define category taxonomy and collect training images
+
+source: hermes
+session_i](memories/mem_mxn2xefa_ca8233c5ac95.md)
+* [Memory: # Define the category taxonomy and editable-tag behavior
+
+source: hermes
+session](memories/mem_mxn2xhxt_2b28bb3b0149.md)
+* [Memory: # Create category tags for image files · worker
+
+source: hermes
+session_id: 2026](memories/mem_mxn2xkxh_c80dac892197.md)
+* [Memory: # Note model switch to kilo-auto/free
+
+source: hermes
+session_id: 20261002_13105](memories/mem_mxn2xntn_da1dc8467867.md)
+* [Memory: # Fix XMP sidecar stem collision (panel.png/svg/dxf share one panel.xmp)
+
+source](memories/mem_mxn2xqju_343d7d536bb8.md)
+* [Memory: # Fix XMP sidecar stem collision (panel.png/svg/dxf share one panel.xmp) #2
+
+sou](memories/mem_mxn2xtlw_9671c1607367.md)
+* [Memory: # Fix XMP sidecar stem collision (panel.png/svg/dxf share one panel.xmp) #3
+
+sou](memories/mem_mxn2xw3q_e2b106bc70f1.md)
+* [Memory: # imgtagplus viewer tagging UX - browse fix + Option A WIP
+
+source: hermes
+sessi](memories/mem_mxn2xzl8_4454d989b7a0.md)
+* [Memory: # Draft zsh env commit message
+
+source: hermes
+session_id: 20261015_075112_42708](memories/mem_mxn2y1oq_b30a341a4a6c.md)
+* [Memory: # Draft hermes-agent commit message
+
+source: hermes
+session_id: 20261019_091741_](memories/mem_mxn2y47l_946540e90728.md)
+* [Memory: # List pantry contents
+
+source: hermes
+session_id: 20261026_065605_fe9c0703
+reso](memories/mem_mxn2y72u_97e94fcccba2.md)
+* [Memory: # pve ZFS tank unmount - shutdown speedup
+
+source: hermes
+session_id: 20261029_0](memories/mem_mxn2yapn_1530f1b7867f.md)
+* [Memory: # Add Move to profile menu item
+
+source: hermes
+session_id: 20261029_233055_9743](memories/mem_mxn2yh3k_dad4caad6d74.md)
+* [Memory: # session-rename slash command — shared to external skills
+
+source: hermes
+sessi](memories/mem_mxn2yly9_5460f5670559.md)
+* [Memory: # Hermes desktop: Move to profile menu item
+
+source: hermes
+session_id: 20261030](memories/mem_mxn2yqkt_a6855f4bf26a.md)
+* [Memory: # Finder Exclude tags for gallery scanner
+
+source: hermes
+session_id: 20261204_0](memories/mem_mxn2yxen_d4ac2c1073f8.md)
+* [Memory: # Implement carltoncrafted.com homepage with backup verification
+
+source: hermes](memories/mem_mxn2z1ld_f591c79a1267.md)
+* [Memory: # Audit gallery inlay preview style integration
+
+source: hermes
+session_id: 2026](memories/mem_mxn2z7jt_41b57ee8a495.md)
+* [Memory: # Derive enclosed pocket topology from epoxy samples
+
+source: hermes
+session_id:](memories/mem_mxn2za5i_dd1cdf511630.md)
+* [Memory: # CAD manufacturability screening toolchain investigation
+
+source: hermes
+sessio](memories/mem_mxn2zdhh_15dd250594ab.md)
+* [Memory: # Implement DXF CNC and laser screening
+
+source: hermes
+session_id: 20261204_155](memories/mem_mxn2zg46_58a413c7d3ab.md)
+* [Memory: # Fix DXF floating-point and ring false positives
+
+source: hermes
+session_id: 20](memories/mem_mxn2zkny_c619dd67f552.md)
+* [Memory: # Peek-A-Pair
+
+source: hermes
+session_id: 20261210_135748_60caed
+resource: herme](memories/mem_mxn2zqi6_7becca1b94b1.md)
+* [Memory: # Automate gpu_price_monitor.sh routine
+
+source: hermes
+session_id: 20261213_064](memories/mem_mxn2zv4i_b6cb1d4d8d8f.md)
+* [Memory: # Hermes desktop 503 owner_unavailable gateway conflict
+
+source: hermes
+session_](memories/mem_mxn2zz4s_55dee4d02fe6.md)
+* [Memory: # Update Hermes desktop to 1.0.3
+
+source: hermes
+session_id: 20261213_084704_10f](memories/mem_mxn304h8_9caa0b9451f7.md)
+* [Memory: # Verify mini version 1.0.3 update
+
+source: hermes
+session_id: 20261213_093525_7](memories/mem_mxn308kh_7009c2ed787d.md)
+* [Memory: # Set mini hermes default model to kilo subq-savant
+
+source: hermes
+session_id: ](memories/mem_mxn30c0l_a1bdde056017.md)
+* [Memory: # Monitor agentmemory log file sizes
+
+source: hermes
+session_id: 20261213_224130](memories/mem_mxn30fpv_c2973f21ac84.md)
+* [Memory: # Explain Agents tab sections
+
+source: hermes
+session_id: 20261213_230953_60fd68](memories/mem_mxn30ixi_c95bc4c3a266.md)
+* [Memory: # Add todo in hermes
+
+source: hermes
+session_id: 212b0d278252
+resource: hermes:/](memories/mem_mxn30n9c_65b014277160.md)
+* [Memory: # Create UV Knowledge project
+
+source: hermes
+session_id: 25e52a2ec1eb
+resource:](memories/mem_mxn30rs6_2120e6704cc4.md)
+* [Memory: # White UV ink bottle shaking procedure
+
+source: hermes
+session_id: 2a8f91c01a97](memories/mem_mxn30v8z_1d62b6fbf44b.md)
+* [Memory: # Specifying an Available Ollama Model
+
+source: hermes
+session_id: 2af8a928-ef29](memories/mem_mxn30ykm_3b3d7e501a85.md)
+* [Memory: # List files in workspace
+
+source: hermes
+session_id: 408e999a763e
+resource: her](memories/mem_mxn3117x_9d2f192486f3.md)
+* [Memory: # Optimize maple board cuts for plaques
+
+source: hermes
+session_id: 4afa7bb58641](memories/mem_mxn314o3_069710763b90.md)
+* [Memory: # Secure WAN access to Hermes with password
+
+source: hermes
+session_id: 607d5983](memories/mem_mxn316eh_f3657f88421b.md)
+* [Memory: # Kilo gateway URL for OpenAI-compatible access
+
+source: hermes
+session_id: 6236](memories/mem_mxn3186t_045894f5240a.md)
+* [Memory: # Eugenic 1 first layer color change
+
+source: hermes
+session_id: 624487adaa32
+re](memories/mem_mxn3192y_f10c24cce453.md)
+* [Memory: # Find safe mortgage-to-income ratio range
+
+source: hermes
+session_id: 67cfa3178](memories/mem_mxn31b09_2d98e37203a0.md)
+* [Memory: # Guide AI character outside chat
+
+source: hermes
+session_id: 6d541b7fca9f
+resou](memories/mem_mxn31dbm_767ecea576fa.md)
+* [Memory: # Find projects in Hermes dashboard
+
+source: hermes
+session_id: 85016383fe9f
+res](memories/mem_mxn31gux_c59340162eeb.md)
+* [Memory: # Enhance attached image quality
+
+source: hermes
+session_id: a4722998dad1
+resour](memories/mem_mxn31j70_a508ddcb827e.md)
+* [Memory: # Test authentication flow
+
+source: hermes
+session_id: a71e4900ac8b
+resource: he](memories/mem_mxn31ln8_06b2f695d2e4.md)
+* [Memory: # List projects
+
+source: hermes
+session_id: a9f0b22bda1a
+resource: hermes://sess](memories/mem_mxn31pqn_9144e438d9d8.md)
+* [Memory: # Eufy UV 1 Custom Layer Order
+
+source: hermes
+session_id: b31b3fcf2d2b
+resource](memories/mem_mxn31sdv_90d11dadd8b9.md)
+* [Memory: # Listing Recent Chat Sessions
+
+source: hermes
+session_id: bdfb2d7c-28e8-404c-a6](memories/mem_mxn31u42_6e3409cb8cc9.md)
+* [Memory: # Viewing Recent Chat Sessions
+
+source: hermes
+session_id: c21a6e1d-1c49-43f2-bd](memories/mem_mxn31x97_b623e5eddaf2.md)
+* [Memory: # Supermicro 6048R-E1CR36N - ZFS recovery, GPU and HBA plan
+
+source: hermes
+sess](memories/mem_mxn31zcf_151523456eb1.md)
+* [Memory: # Ensure FM server on port 8001
+
+source: hermes
+session_id: cron_2fb1c7a86634_20](memories/mem_mxn321oh_2564352c1f25.md)
+* [Memory: # Apple FM Serve · Jul 24 04:13
+
+source: hermes
+session_id: cron_2fb1c7a86634_20](memories/mem_mxn3247e_2eb1b6af3d23.md)
+* [Memory: # Apple FM Serve · Jul 24 04:31
+
+source: hermes
+session_id: cron_2fb1c7a86634_20](memories/mem_mxn327vz_c747ced01b1f.md)
+* [Memory: # Apple FM Serve · Jul 24 04:37
+
+source: hermes
+session_id: cron_2fb1c7a86634_20](memories/mem_mxn32e2o_6d43b70c4da4.md)
+* [Memory: # Email inbox triage for urgent mail
+
+source: hermes
+session_id: cron_4146a8cc1c](memories/mem_mxn32hgh_953398db5c31.md)
+* [Memory: # Triage inbox for urgent messages
+
+source: hermes
+session_id: cron_4146a8cc1cca](memories/mem_mxn32jio_67afd4cf8997.md)
+* [Memory: # Triage inbox for urgent mail
+
+source: hermes
+session_id: cron_4146a8cc1cca_202](memories/mem_mxn32m3t_80c066c9cf7c.md)
+* [Memory: # Important-mail monitor · Aug 28 12:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn32ove_85eb14818eec.md)
+* [Memory: # Important-mail monitor · Aug 28 12:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn32rhk_238f588e3443.md)
+* [Memory: # Triage inbox for urgent mail · ai
+
+source: hermes
+session_id: cron_4146a8cc1cc](memories/mem_mxn32vi3_f1039b08a84f.md)
+* [Memory: # Important-mail monitor · Aug 28 14:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn32ynl_616ab9af51a8.md)
+* [Memory: # Important-mail monitor · Aug 28 14:30
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33258_0f72bca2cfe0.md)
+* [Memory: # Important-mail monitor · Aug 28 15:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn333yj_20af3e280daa.md)
+* [Memory: # Important-mail monitor · Aug 29 01:20
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33690_a4f03c58d902.md)
+* [Memory: # Important-mail monitor · Aug 29 01:32
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn338ch_f6173ec0d366.md)
+* [Memory: # Important-mail monitor · Aug 29 02:02
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33ajv_685aab780ae1.md)
+* [Memory: # Important-mail monitor · Aug 29 02:32
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33d4z_4542d2e8af5b.md)
+* [Memory: # Important-mail monitor · Aug 29 03:01
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33g6e_adfa0d337cef.md)
+* [Memory: # Important-mail monitor · Aug 29 03:32
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33jyn_1a2647a3633b.md)
+* [Memory: # Important-mail monitor · Aug 29 04:01
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33ns8_7ccea15309bd.md)
+* [Memory: # Important-mail monitor · Aug 29 04:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33qq5_8f2cd41c0162.md)
+* [Memory: # Important-mail monitor · Aug 29 05:01
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33t0p_1eb0d64a3525.md)
+* [Memory: # Triage urgent email inbox messages
+
+source: hermes
+session_id: cron_4146a8cc1c](memories/mem_mxn33vda_59728a885556.md)
+* [Memory: # Important-mail monitor · Aug 29 06:02
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn33xrg_f96485479fcc.md)
+* [Memory: # Important-mail monitor · Aug 29 06:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn340i5_2cec081e8b29.md)
+* [Memory: # Important-mail monitor · Aug 29 07:02
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn343m0_5f4c06090c5c.md)
+* [Memory: # Important-mail monitor · Aug 29 07:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34746_244881987bf4.md)
+* [Memory: # Important-mail monitor · Aug 29 08:01
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34a8m_c57b8217a411.md)
+* [Memory: # Important-mail monitor · Aug 29 08:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34d6c_099facbf5c28.md)
+* [Memory: # Important-mail monitor · Aug 29 09:08
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34f0i_b845465264e7.md)
+* [Memory: # Important-mail monitor · Aug 29 09:34
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34gsw_57bd7ca91e3c.md)
+* [Memory: # Important-mail monitor · Aug 29 10:02
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34iu4_ffb86d14034e.md)
+* [Memory: # Important-mail monitor · Aug 29 10:33
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34kei_d78e6cf1cfa5.md)
+* [Memory: # Important-mail monitor · Aug 29 11:02
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34mb5_0bd370f5a5a5.md)
+* [Memory: # Important-mail monitor · Aug 29 13:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34ohs_48d98cd6b0d9.md)
+* [Memory: # Important-mail monitor · Aug 29 14:03
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34r92_9d0760e94e81.md)
+* [Memory: # Important-mail monitor · Aug 29 17:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34u66_ba58f244b8fc.md)
+* [Memory: # Important-mail monitor · Aug 29 18:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34x4g_e2c2ce3c7935.md)
+* [Memory: # Important-mail monitor · Aug 29 18:30
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn34zsn_98d3f3bdaeca.md)
+* [Memory: # Important-mail monitor · Aug 29 19:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn351vo_09970692d404.md)
+* [Memory: # Important-mail monitor · Aug 29 20:03
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn3541w_b2a1650872dd.md)
+* [Memory: # Important-mail monitor · Aug 29 21:38
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn355tz_a2bf645f23b5.md)
+* [Memory: # Triage inbox for urgent messages (2)
+
+source: hermes
+session_id: cron_4146a8cc](memories/mem_mxn357fu_90de84c3d106.md)
+* [Memory: # Important-mail monitor · Aug 30 07:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35925_c1e5ecf0a470.md)
+* [Memory: # Important-mail monitor · Aug 30 08:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35ak7_583dd4618a89.md)
+* [Memory: # Important-mail monitor · Aug 30 08:30
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35chu_e9b8d5673364.md)
+* [Memory: # Important-mail monitor · Aug 30 09:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35fc4_c82eb95f351f.md)
+* [Memory: # Important-mail monitor · Aug 30 09:30
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35iad_fc15ca5f88b7.md)
+* [Memory: # Important-mail monitor · Aug 30 10:00
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35lrs_aef16894caea.md)
+* [Memory: # Important-mail monitor · Sep 05 03:32
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35ow2_403934e3c119.md)
+* [Memory: # Triage inbox for urgent mail (2)
+
+source: hermes
+session_id: cron_4146a8cc1cca](memories/mem_mxn35sbm_694b68041f11.md)
+* [Memory: # Important-mail monitor · Sep 08 07:34
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35ut3_3e1d7c809bdd.md)
+* [Memory: # Important-mail monitor · Sep 13 00:31
+
+source: hermes
+session_id: cron_4146a8c](memories/mem_mxn35xne_c1c62709f954.md)
+* [Memory: # agentmemory-okf-mirror · Jul 21 03:00
+
+source: hermes
+session_id: cron_9dfd463](memories/mem_mxn35zgg_6a06fc28eb8e.md)
+* [Memory: # agentmemory-okf-mirror · Aug 17 03:02
+
+source: hermes
+session_id: cron_9dfd463](memories/mem_mxn360z1_eb4848a00c13.md)
+* [Memory: # Run OKF mirror and report output
+
+source: hermes
+session_id: cron_9dfd463ca7d0](memories/mem_mxn3631a_e969b7708997.md)
+* [Memory: # Morning briefing · Aug 29 08:02
+
+source: hermes
+session_id: cron_a9b330e497a5_](memories/mem_mxn365na_5b8f47830840.md)
+* [Memory: # Morning briefing · Aug 30 08:01
+
+source: hermes
+session_id: cron_a9b330e497a5_](memories/mem_mxn367kh_582fde4ceadd.md)
+* [Memory: # Morning briefing · Sep 05 04:22
+
+source: hermes
+session_id: cron_a9b330e497a5_](memories/mem_mxn369o6_4f3e73628ffb.md)
+* [Memory: # Morning briefing · Sep 12 08:00
+
+source: hermes
+session_id: cron_a9b330e497a5_](memories/mem_mxn36chs_5536e438af4b.md)
+* [Memory: # Workday start reminder · Sep 05 04:11
+
+source: hermes
+session_id: cron_d83aeb5](memories/mem_mxn36e8e_a7fbb06f5a2c.md)
+* [Memory: # Workday start reminder · Sep 05 04:24
+
+source: hermes
+session_id: cron_d83aeb5](memories/mem_mxn36g3s_f60f6528ad07.md)
+* [Memory: # Workday start reminder · Sep 11 09:01
+
+source: hermes
+session_id: cron_d83aeb5](memories/mem_mxn36hr4_38096c96615e.md)
+* [Memory: # Run kilo-agentmemory-integration cron job
+
+source: hermes
+session_id: cron_df2](memories/mem_mxn36jqt_8ddf992aab58.md)
+* [Memory: # Find replacement muffler for vacuum pump
+
+source: hermes
+session_id: ddfb2da7d](memories/mem_mxn36m2p_7c059e8addef.md)
+* [Memory: # Hermes Dashboard vs Hermes Agent UI differences
+
+source: hermes
+session_id: df](memories/mem_mxn36ofr_1af149cfe683.md)
+* [Memory: # Check eufy UV 1 bed size
+
+source: hermes
+session_id: eed4ecd6b94e
+resource: he](memories/mem_mxn36rb6_2189d56bd9a7.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 14 03:01
+
+source: hermes
+session_id: loc](memories/mem_mxn36tzz_40dd86516992.md)
+* [Memory: # Write commit message for hermes-agent submodule (2)
+
+source: hermes
+session_id](memories/mem_mxn36xnw_a6b6b49e6811.md)
+* [Memory: # Friendly hello to start
+
+source: hermes
+session_id: local-174a32d0177f251c4b1e](memories/mem_mxn36zpt_bd180ba58e35.md)
+* [Memory: # Reply exactly HERMES_OK
+
+source: hermes
+session_id: local-1c8d50bae9018dd76900](memories/mem_mxn370tv_4c07db51e87c.md)
+* [Memory: # Run scheduled cron job
+
+source: hermes
+session_id: local-23b69c30600cc3abc38a7](memories/mem_mxn3743i_c8390be9bdf1.md)
+* [Memory: # Friendly greeting (3)
+
+source: hermes
+session_id: local-283d4ee56857f6311f5f45](memories/mem_mxn375zf_a042a9300921.md)
+* [Memory: # Write commit message for .hermes changes (2)
+
+source: hermes
+session_id: local](memories/mem_mxn37740_06e55c488c83.md)
+* [Memory: # Friendly greeting (2)
+
+source: hermes
+session_id: local-3299c821204a9a24a22b2a](memories/mem_mxn37ap7_7dac5c1cf124.md)
+* [Memory: # Run scheduled cron job report
+
+source: hermes
+session_id: local-3691c1e028ee72](memories/mem_mxn37f6a_16e2bcda21b3.md)
+* [Memory: # Draft hermes-desktop skill docs commit message
+
+source: hermes
+session_id: loc](memories/mem_mxn37hxh_570b60c6e25d.md)
+* [Memory: # Reference local-638319a7 and try 02
+
+source: hermes
+session_id: local-3742de5e](memories/mem_mxn37lbj_9fba26f98dc7.md)
+* [Memory: # Kilo agentmemory integration cron run
+
+source: hermes
+session_id: local-394a68](memories/mem_mxn37nm6_fdd1bc832770.md)
+* [Memory: # Scheduled cron job execution
+
+source: hermes
+session_id: local-3b048693d0b99bf](memories/mem_mxn37pce_2a935b90fd1b.md)
+* [Memory: # Identify hermes desktop addressable items
+
+source: hermes
+session_id: local-3b](memories/mem_mxn37rzk_c679e3c5cac0.md)
+* [Memory: # Commit changes and merge upstream into master
+
+source: hermes
+session_id: loca](memories/mem_mxn37tft_2fdade9c0a94.md)
+* [Memory: # Cron job missing google-workspace skill
+
+source: hermes
+session_id: local-5413](memories/mem_mxn37vgt_89d35acca764.md)
+* [Memory: # Verify Cloudflare update for 20261021_072819_f04629
+
+source: hermes
+session_id](memories/mem_mxn37z7b_40647eacaeba.md)
+* [Memory: # Fix NextCloud MCP OAuth 404 registration
+
+source: hermes
+session_id: local-637](memories/mem_mxn382xz_0626cb488732.md)
+* [Memory: # Look at the 4 files in /Volumes/design/Etsy/4_lo…
+
+source: hermes
+session_id: ](memories/mem_mxn386k4_a4de5bcceab1.md)
+* [Memory: # Look at the 4 files in /Volumes/design/Etsy/4_lo… #2
+
+source: hermes
+session_i](memories/mem_mxn389ve_185f18cee69c.md)
+* [Memory: # Run kilo-agentmemory-integration cron job (3)
+
+source: hermes
+session_id: loca](memories/mem_mxn38e7d_0b211c5bb896.md)
+* [Memory: # Commit message for hermes-agent skill updates
+
+source: hermes
+session_id: loca](memories/mem_mxn38goy_f75c96d3a67b.md)
+* [Memory: # Draft commit message for .hermes skill updates
+
+source: hermes
+session_id: loc](memories/mem_mxn38j8k_678787a3b91f.md)
+* [Memory: # Evening wind-down · Dec 13 23:08
+
+source: hermes
+session_id: local-90c76c2feba](memories/mem_mxn38m0y_00d3bd55d9d0.md)
+* [Memory: # Friendly greeting (4)
+
+source: hermes
+session_id: local-944df019c4d595d57b2f67](memories/mem_mxn38muo_ec71e2008045.md)
+* [Memory: # Pick atomm.com categories for P3 and UV1
+
+source: hermes
+session_id: local-9cc](memories/mem_mxn38ou1_65488d98d418.md)
+* [Memory: # Run kilo-agentmemory-integration scheduled job
+
+source: hermes
+session_id: loc](memories/mem_mxn38q5b_862f6e7f3048.md)
+* [Memory: # local-a6fdea4d157e8e4714780b9d5deae37369991bed0030e844c5694cb83befd216
+
+source](memories/mem_mxn38spy_a93c7231ce28.md)
+* [Memory: # Casual greeting and chat
+
+source: hermes
+session_id: local-aaed77ab8a07386aaca](memories/mem_mxn38upt_65f7d63350f4.md)
+* [Memory: # Update Hermes Desktop to v1.0.3
+
+source: hermes
+session_id: local-af2d60a8feee](memories/mem_mxn38z1t_5631f6a56825.md)
+* [Memory: # Troubleshoot iPhone calls going to voicemail
+
+source: hermes
+session_id: local](memories/mem_mxn392fa_f10cf3833a7e.md)
+* [Memory: # nightly-okf-index · Dec 13 03:32
+
+source: hermes
+session_id: local-b724c9c072c](memories/mem_mxn39522_5493896012f7.md)
+* [Memory: # Configure son’s Cloudflare Kilo gateway access
+
+source: hermes
+session_id: loc](memories/mem_mxn397of_2f56361df9e9.md)
+* [Memory: # Morning briefing · Dec 13 08:06
+
+source: hermes
+session_id: local-c7f7a1705115](memories/mem_mxn39b4f_5b56ab058c14.md)
+* [Memory: # Run scheduled cron job task
+
+source: hermes
+session_id: local-ddec62a235a08451](memories/mem_mxn39cjh_88333156fcc7.md)
+* [Memory: # Set up son's Cloudflare Kilo gateway access
+
+source: hermes
+session_id: local-](memories/mem_mxn39emu_6fe59d1b38bb.md)
+* [Memory: # Write commit message for .zshrc changes
+
+source: hermes
+session_id: local-f014](memories/mem_mxn39gcp_24c47d697ae0.md)
+* [Memory: # Fix Time Machine backup disk full error
+
+source: hermes
+session_id: local-f178](memories/mem_mxn39if3_613ede330c59.md)
+* [Memory: # Run kilo-agentmemory-integration cron job (2)
+
+source: hermes
+session_id: loca](memories/mem_mxn39mej_04231c50a0e6.md)
+* [Memory: # agentmemory-okf-mirror · Dec 14 03:01
+
+source: hermes
+session_id: local-f940cf](memories/mem_mxn39qw2_de2c5a5a1850.md)
+* [Memory: # RPM for 1/4" carbide in 6061
+
+source: hermes
+session_id: 20260618_115718_3d3fc](memories/mem_mxom7tfp_152f82be5d1f.md)
+* [Memory: # Setting Hermes Profile Root Folder
+
+source: hermes
+session_id: 20260727_115553](memories/mem_mxom7vm8_fd5f57d76fb7.md)
+* [Memory: # Write a single concise git commit message (one…
+
+source: hermes
+session_id: 20](memories/mem_mxom7wp2_8e159d7b459c.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxom7z6s_703ffd6a1da6.md)
+* [Memory: # Set mini hermes default model to kilo subq-savant
+
+source: hermes
+session_id: ](memories/mem_mxom81uu_def0a7d05a41.md)
+* [Memory: # Monitor agentmemory log file sizes
+
+source: hermes
+session_id: 20261213_224130](memories/mem_mxom83ig_687a436e7778.md)
+* [Memory: # Viewing Recent Chat Sessions
+
+source: hermes
+session_id: c21a6e1d-1c49-43f2-bd](memories/mem_mxom85gy_393cc6526e85.md)
+* [Memory: # Triage inbox for urgent mail · ai
+
+source: hermes
+session_id: cron_4146a8cc1cc](memories/mem_mxom878c_5c149da0b6cb.md)
+* [Memory: # Triage urgent email inbox messages
+
+source: hermes
+session_id: cron_4146a8cc1c](memories/mem_mxom88o4_8c4503433d8c.md)
+* [Memory: # Important-mail monitor · Dec 14 13:03
+
+source: hermes
+session_id: local-005d2c](memories/mem_mxom8ah6_08ae8bb4ddef.md)
+* [Memory: # Build design complexity examination skill/tool #2
+
+source: hermes
+session_id: ](memories/mem_mxom8c20_b1368a6617eb.md)
+* [Memory: # Build design complexity examination skill/tool #3
+
+source: hermes
+session_id: ](memories/mem_mxom8dff_0efed667e2dc.md)
+* [Memory: # local-04bd2001e7ee5e33fd8e61eeaf3c8fce292b642455825e6a51161f8bf1439fb8
+
+source](memories/mem_mxom8f0f_08116b351f19.md)
+* [Memory: # Debug hermes desktop build
+
+source: hermes
+session_id: local-06fdd89d78b159caa](memories/mem_mxom8hvt_9a943980e045.md)
+* [Memory: # Troubleshoot Hermes desktop version discrepancy
+
+source: hermes
+session_id: lo](memories/mem_mxom8kiq_270db3323647.md)
+* [Memory: # Important-mail monitor · Dec 14 15:37
+
+source: hermes
+session_id: local-0d04c6](memories/mem_mxom8mz8_fb73fc2b54fd.md)
+* [Memory: # Replace origin main with v1.0.4
+
+source: hermes
+session_id: local-1137f7085b71](memories/mem_mxom8p8n_b32811357df1.md)
+* [Memory: # Exclude "Gray" tagged files from gallery display
+
+source: hermes
+session_id: l](memories/mem_mxom8smw_b03cf31803f5.md)
+* [Memory: # Build design complexity examination skill/tool
+
+source: hermes
+session_id: loc](memories/mem_mxom8ud3_e7070cbbfc5a.md)
+* [Memory: # Important-mail monitor · Dec 15 03:31
+
+source: hermes
+session_id: local-19f276](memories/mem_mxom8vu0_cde766a56003.md)
+* [Memory: # Important-mail monitor · Dec 15 02:32
+
+source: hermes
+session_id: local-1aea63](memories/mem_mxom8xt0_59d6a688619e.md)
+* [Memory: # Important-mail monitor · Dec 14 19:31
+
+source: hermes
+session_id: local-1e1a7c](memories/mem_mxom900q_2bd4f0c00476.md)
+* [Memory: # Fix kilo usage meter menu bar
+
+source: hermes
+session_id: local-1f4efe0e4f90e4](memories/mem_mxom91nv_320c08004f31.md)
+* [Memory: # Important-mail monitor · Dec 14 19:01
+
+source: hermes
+session_id: local-287194](memories/mem_mxom95c6_07c5396da316.md)
+* [Memory: # Investigate plex.polymicro.net offline
+
+source: hermes
+session_id: local-2b8ac](memories/mem_mxom99hy_ed40fe511a28.md)
+* [Memory: # local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679
+
+source](memories/mem_mxom9duj_c88178606a00.md)
+* [Memory: # Important-mail monitor · Dec 14 15:07
+
+source: hermes
+session_id: local-2f3b87](memories/mem_mxom9hdv_d1dff0e0df89.md)
+* [Memory: # local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78
+
+source](memories/mem_mxom9kbc_2b29960dcc61.md)
+* [Memory: # Important-mail monitor · Dec 14 14:33
+
+source: hermes
+session_id: local-341aff](memories/mem_mxom9mlc_dd3716a2f1a7.md)
+* [Memory: # Important-mail monitor · Dec 14 21:31
+
+source: hermes
+session_id: local-347436](memories/mem_mxom9owk_c223395a90d6.md)
+* [Memory: # Important-mail monitor · Dec 15 00:49
+
+source: hermes
+session_id: local-3b93fa](memories/mem_mxom9suo_4b2ad4237cb9.md)
+* [Memory: # Important-mail monitor · Dec 14 21:01
+
+source: hermes
+session_id: local-413aca](memories/mem_mxom9xou_8594dcf37c46.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 15 05:25
+
+source: hermes
+session_id: loc](memories/mem_mxoma1hd_76836a2ebc02.md)
+* [Memory: # Important-mail monitor · Dec 14 22:28
+
+source: hermes
+session_id: local-4bf7b8](memories/mem_mxoma51m_f083037c7bf0.md)
+* [Memory: # Important-mail monitor · Dec 15 04:31
+
+source: hermes
+session_id: local-52f7df](memories/mem_mxomaalo_18232d40a686.md)
+* [Memory: # Important-mail monitor · Dec 15 00:26
+
+source: hermes
+session_id: local-5615c9](memories/mem_mxomaebg_647ca8c8b0c6.md)
+* [Memory: # Important-mail monitor · Dec 14 14:03
+
+source: hermes
+session_id: local-5bad0f](memories/mem_mxomahwe_42a9d8dee25a.md)
+* [Memory: # Important-mail monitor · Dec 14 20:01
+
+source: hermes
+session_id: local-6232fa](memories/mem_mxomalin_c949bc4a11f0.md)
+* [Memory: # Important-mail monitor · Dec 14 18:34
+
+source: hermes
+session_id: local-63ef0e](memories/mem_mxomaou5_edc3444906ac.md)
+* [Memory: # Update gpu_price_monitor.sh to use Kilo free model
+
+source: hermes
+session_id:](memories/mem_mxomarnj_e18914dd8d2f.md)
+* [Memory: # Compare agentmemory repository with current version
+
+source: hermes
+session_id](memories/mem_mxomauhi_07b8dc53904c.md)
+* [Memory: # Important-mail monitor · Dec 15 03:02
+
+source: hermes
+session_id: local-7c9f0b](memories/mem_mxomawrr_3c5be3c02c6a.md)
+* [Memory: # Important-mail monitor · Dec 14 23:31
+
+source: hermes
+session_id: local-7e9b02](memories/mem_mxomb03t_fb38ecdcab6b.md)
+* [Memory: # Morning briefing · Dec 14 12:53
+
+source: hermes
+session_id: local-801d4e1bce93](memories/mem_mxomb2tf_a665ca5a4491.md)
+* [Memory: # Important-mail monitor · Dec 15 05:01
+
+source: hermes
+session_id: local-89fa55](memories/mem_mxomb52h_b59779fb1e6f.md)
+* [Memory: # Important-mail monitor · Dec 14 17:31
+
+source: hermes
+session_id: local-97bf22](memories/mem_mxomb7bh_dcd4c4f179ec.md)
+* [Memory: # Important-mail monitor · Dec 14 13:32
+
+source: hermes
+session_id: local-981720](memories/mem_mxomba7d_79ffd873f4ea.md)
+* [Memory: # Important-mail monitor · Dec 15 02:10
+
+source: hermes
+session_id: local-9a1777](memories/mem_mxombdkc_191d8badc739.md)
+* [Memory: # Change category page display to gold on black (CSS theme)
+
+source: hermes
+sess](memories/mem_mxombfrr_38fcc17aaae1.md)
+* [Memory: # nightly-okf-index · Dec 14 03:49
+
+source: hermes
+session_id: local-a6fdea4d157](memories/mem_mxombip6_b312f934218d.md)
+* [Memory: # Important-mail monitor · Dec 15 01:40
+
+source: hermes
+session_id: local-a92a64](memories/mem_mxomblpy_becb4eeea020.md)
+* [Memory: # Important-mail monitor · Dec 15 04:01
+
+source: hermes
+session_id: local-aad05d](memories/mem_mxomboxi_7215788ac785.md)
+* [Memory: # Important-mail monitor · Dec 14 17:01
+
+source: hermes
+session_id: local-ab2925](memories/mem_mxombu0t_3dd9a498ada4.md)
+* [Memory: # Important-mail monitor · Dec 14 22:45
+
+source: hermes
+session_id: local-bdd11d](memories/mem_mxombydw_25e7e98b1e7b.md)
+* [Memory: # Important-mail monitor · Dec 14 20:31
+
+source: hermes
+session_id: local-bed168](memories/mem_mxomc0ka_f8999bc01676.md)
+* [Memory: # Fix morning briefing routine reporting error
+
+source: hermes
+session_id: local](memories/mem_mxomc2dh_aba147d28570.md)
+* [Memory: # Fix Hermes sandbox extension error
+
+source: hermes
+session_id: local-c42f16385](memories/mem_mxomc48l_32e57fe116ca.md)
+* [Memory: # Generate git commit message for .hermes
+
+source: hermes
+session_id: local-c471](memories/mem_mxomc5fn_b220edafb3d8.md)
+* [Memory: # Important-mail monitor · Dec 15 01:07
+
+source: hermes
+session_id: local-c563fe](memories/mem_mxomc76j_afd5e751d925.md)
+* [Memory: # Remove Telegram bot token
+
+source: hermes
+session_id: local-d7f429802c02c57343](memories/mem_mxomc98t_4df3a4c75a56.md)
+* [Memory: # Important-mail monitor · Dec 14 16:31
+
+source: hermes
+session_id: local-da2c81](memories/mem_mxomcc0r_8e6783fcce1b.md)
+* [Memory: # Important-mail monitor · Dec 14 16:01
+
+source: hermes
+session_id: local-db384c](memories/mem_mxomcg3n_dbf5c2f88b94.md)
+* [Memory: # Workday start reminder · Dec 14 09:01
+
+source: hermes
+session_id: local-efa78c](memories/mem_mxomcjwj_d917884a1650.md)
+* [Memory: # Important-mail monitor · Dec 14 18:01
+
+source: hermes
+session_id: local-efbb9f](memories/mem_mxomcpd4_41d509c27e5d.md)
+* [Memory: # Morning briefing · Dec 14 12:28
+
+source: hermes
+session_id: local-f7f8566778c4](memories/mem_mxomcu7x_a41210dab415.md)

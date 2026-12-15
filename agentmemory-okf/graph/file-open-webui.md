@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: open-webui
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:19.730Z
+source: agentmemory
+graph_id: gn_mwtyzro2_26ac50a697f8
+---
+# Node
+
+- **Type:** file

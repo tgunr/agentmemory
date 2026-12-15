@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: ~/heres/hermes-agent/.git)
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:44:17.466Z
+source: agentmemory
+graph_id: gn_mwtz2aij_9008f06c7b1f
+---
+# Node
+
+- **Type:** file

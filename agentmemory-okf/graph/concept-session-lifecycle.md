@@ -1,16 +1,12 @@
 ---
 type: GraphConcept
-title: session lifecycle
+title: Session lifecycle
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:35.246Z
+timestamp: 2026-11-26T13:35:31.840Z
 source: agentmemory
-graph_id: gn_mrtd0rwv_c4f1e009efa2
+graph_id: gn_mwtyzryv_3894592cf158
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `description`: Interaction cycle of an agent session
-- `phase`: initialization

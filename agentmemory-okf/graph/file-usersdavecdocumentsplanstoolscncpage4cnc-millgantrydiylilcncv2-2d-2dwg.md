@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /Users/davec/Documents/Plans/Tools/CNC/Page4/CNC Mill/Gantry/DIYLILCNCv2_2D_2.dwg
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:47.668Z
+source: agentmemory
+graph_id: gn_mwtz0d84_3e5ceb45da78
+---
+# Node
+
+- **Type:** file

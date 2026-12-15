@@ -3,7 +3,7 @@ type: Session
 title: Session evt_fd6d76cc30014QuBFn8jGNNs2X
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_fd6d76cc30014QuBFn8jGNNs2X
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-06T11:31:10.243Z
 source: agentmemory
 session_id: evt_fd6d76cc30014QuBFn8jGNNs2X
@@ -12,7 +12,7 @@ session_id: evt_fd6d76cc30014QuBFn8jGNNs2X
 
 - **Project:** /Volumes/gcode
 - **CWD:** /Volumes/gcode
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-06T11:31:10.222Z
 - **Updated:** 2026-08-06T11:31:10.243Z

@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /var/lib/vz/template/iso/HighSierra10.13.iso
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:38.338Z
+source: agentmemory
+graph_id: gn_mwtz060y_d0a18e3d1f23
+---
+# Node
+
+- **Type:** file

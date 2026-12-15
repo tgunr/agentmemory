@@ -1,16 +1,12 @@
 ---
 type: GraphFile
-title: /Users/davec/.hermes/skills/autonomous-ai-agents/agentmemory-hermes-integration/scripts/verify-observer-secret.py
+title: /Users/davec/.hermes/skills/autonomous-ai-agents/agentmemory-hermes-integration/scripts/audit_profile_configuration.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:47.815Z
+timestamp: 2026-11-24T00:44:13.002Z
 source: agentmemory
-graph_id: gn_mrtd25k7_47a7e3a5a097
+graph_id: gn_mwtz272i_8604f68908eb
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `limitation`: Does not reload the running Hermes plugin or constitute a full test suite
-- `purpose`: Audits secret resolution and state database selection and performs live API smoke tests

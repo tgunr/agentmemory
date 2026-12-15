@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: Kilo Code
+title: kilo-code
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:47.815Z
+timestamp: 2026-11-24T00:46:43.469Z
 source: agentmemory
-graph_id: gn_mrtd25k7_4f07c03b4abb
+graph_id: gn_mwtz04vr_30079577ba86
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `role`: Client integrated through session lifecycle hooks

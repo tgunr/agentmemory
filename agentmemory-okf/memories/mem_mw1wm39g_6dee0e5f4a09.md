@@ -18,7 +18,7 @@ resource: hermes://session/20260928_073419_a59040
 - **Mo
 resource: agentmemory://memory/mem_mw1wm39g_6dee0e5f4a09
 tags: ["okf", "okf-hermes", "hermes", "hermes://session/20260928_073419_a59040"]
-timestamp: 2026-11-04T09:18:09.206Z
+timestamp: 2026-12-04T09:17:38.827Z
 source: agentmemory
 strength: 7
 ---

@@ -3,7 +3,7 @@ type: Session
 title: Session evt_00fcf6fb3001afaq3vEbP1of2j
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_00fcf6fb3001afaq3vEbP1of2j
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-17T13:00:48.176Z
 source: agentmemory
 session_id: evt_00fcf6fb3001afaq3vEbP1of2j
@@ -12,7 +12,7 @@ session_id: evt_00fcf6fb3001afaq3vEbP1of2j
 
 - **Project:** /Users/davec/MCP_Local/turboquant-mlx
 - **CWD:** /Users/davec/MCP_Local/turboquant-mlx
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-17T13:00:47.937Z
 - **Updated:** 2026-08-17T13:00:48.176Z

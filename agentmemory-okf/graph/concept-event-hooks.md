@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: event hooks
+title: Event hooks
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:08:37.206Z
+timestamp: 2026-11-24T00:44:51.978Z
 source: agentmemory
-graph_id: gn_mrtd0n2u_2e45c5ec2514
+graph_id: gn_mwtz3156_9179b3ea44eb
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `context`: triggers for session lifecycle events

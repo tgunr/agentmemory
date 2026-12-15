@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /Library/Logs/DiagnosticReports/Retired/JetsamEvent-2026-07-19-073704.ips
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:44:12.592Z
+source: agentmemory
+graph_id: gn_mwtz26r5_6cdf9ea5d629
+---
+# Node
+
+- **Type:** file

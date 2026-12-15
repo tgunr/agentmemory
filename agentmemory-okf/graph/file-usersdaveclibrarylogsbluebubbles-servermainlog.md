@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/Library/Logs/bluebubbles-server/main.log
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:27.656Z
+timestamp: 2026-11-24T00:46:46.786Z
 source: agentmemory
 graph_id: gn_mrtd1q08_39fb6fc9d016
 ---

@@ -3,7 +3,7 @@ type: Session
 title: Session local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa
 description: AgentMemory session (131 observations)
 resource: agentmemory://session/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-30T14:49:11.387Z
 source: agentmemory
 session_id: local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa
@@ -12,7 +12,7 @@ session_id: local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0e
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 131
 - **Started:** 2026-10-30T14:25:56.383Z
 - **Updated:** 2026-10-30T14:49:11.387Z
@@ -26,16 +26,16 @@ session_id: local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0e
 * [jupyterlab](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu52nw_7d5aa20810c1.md)
 * [Terminal Output](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu5w3z_207e0a9cc473.md)
 * [Editing kilo_models.json](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu65bl_458a701fb188.md)
-* [Write data to file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu6m9j_7d5434f34d54.md)
 * [Updated Kilometer AI gateway client code](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu6m9j_d6ee3bc426d0.md)
+* [Write data to file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu6m9j_7d5434f34d54.md)
 * [Write score](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu6wv1_d71a951d5112.md)
 * [Sanitize and write to persona.py](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu6wv2_d641e4627deb.md)
 * [Updated policy file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu75b7_8f5c962b5e7d.md)
 * [Write SQLite persistence contacts, turns and reply counts table](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu75b8_a60fb2eb066b.md)
-* [console adapter writes to file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu7gjt_c9b1f7ec6cab.md)
 * [Write file using warden engine](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu7gju_8610e07296e8.md)
-* [Write File Operation](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu7tfo_5aaa2d3051b0.md)
+* [console adapter writes to file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu7gjt_c9b1f7ec6cab.md)
 * [written CLI script](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu7tfo_48f75397ece7.md)
+* [Write File Operation](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu7tfo_5aaa2d3051b0.md)
 * [update code and configuration](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu84ow_9a4dfa83f64b.md)
 * [Terminal call output](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu928j_a14522174481.md)
 * [Install dependencies and run pytest](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvtu9chi_080bab80c67b.md)
@@ -127,8 +127,8 @@ session_id: local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0e
 * [Warden CLI edit](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv2w1pk_9e7366b5bd72.md)
 * [read business file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv2w46y_43aaf8b229b0.md)
 * [Tool usage example](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv2w8fj_c85f2563188b.md)
-* [Read file contents from /Users/davec/Desktop/telegram-warden/warden/adapters/business.py](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv2wazi_f65d313aa19c.md)
 * [read business file](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv2wazi_9f480e74514c.md)
+* [Read file contents from /Users/davec/Desktop/telegram-warden/warden/adapters/business.py](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv2wazi_f65d313aa19c.md)
 * [Tool usage: terminal command execution](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv30ij8_ccd622d97cc8.md)
 * [Running bin/warden serve](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv30tlh_d4c11147ad49.md)
 * [post_tool_call](observations/local-dc35c5b5a8d499aae4dc7d4f11b4a5df7c05f9de3c685fafc582f480691a0efa/obs_mvv30x2a_276350a51fa0.md)

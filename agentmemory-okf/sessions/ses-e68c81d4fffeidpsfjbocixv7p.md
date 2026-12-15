@@ -3,7 +3,7 @@ type: Session
 title: Session ses_e68c81d4fffeiDPsFJboCIXV7P
 description: AgentMemory session (17 observations)
 resource: agentmemory://session/ses_e68c81d4fffeiDPsFJboCIXV7P
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-11-01T15:10:44.959Z
 source: agentmemory
 session_id: ses_e68c81d4fffeiDPsFJboCIXV7P
@@ -12,7 +12,7 @@ session_id: ses_e68c81d4fffeiDPsFJboCIXV7P
 
 - **Project:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime
 - **CWD:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 17
 - **Started:** 2026-11-01T13:06:32.177Z
 - **Updated:** 2026-11-01T15:10:44.959Z
@@ -26,7 +26,7 @@ session_id: ses_e68c81d4fffeiDPsFJboCIXV7P
 * [Tool edit and commit](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxvm9iu_a008f86976ab.md)
 * [PostToolUse - Tool output](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxvuerr_75c5280dc912.md)
 * [PostToolUse trigger](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxwaowv_98cf97ffbf80.md)
-* [observation](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxwhlcf_e61cb1fc3c9c.md)
+* [Run unit tests with @MainActor attribute update](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxwhlcf_e61cb1fc3c9c.md)
 * [Tool written to local file](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxwpeeh_89d604944a6b.md)
 * [Updated package dependencies](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxwww8o_d6e411d20e40.md)
 * [Edit performed on File](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxx5bee_b1691d80fd01.md)
@@ -34,5 +34,5 @@ session_id: ses_e68c81d4fffeiDPsFJboCIXV7P
 * [Post-Tool Use Observation](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxxw1hj_727b16dc6603.md)
 * [Generated updated JSON string from updated configuration file](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxy2jqo_84bb002edd12.md)
 * [Tool usage](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxyg1ok_aef012428c8f.md)
-* [observation](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxymvo7_d359316d80b1.md)
+* [Update MeasurementNormalizerTests with new search parsing tests](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxymvo7_d359316d80b1.md)
 * [Tool usage observation](observations/ses-e68c81d4fffeidpsfjbocixv7p/obs_mvxyvyze_45151741bb7c.md)

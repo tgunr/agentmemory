@@ -1,16 +1,12 @@
 ---
 type: GraphConcept
-title: terminal
+title: Terminal
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:06.958Z
+timestamp: 2026-11-24T00:46:00.248Z
 source: agentmemory
-graph_id: gn_mrtd15tf_cf1b4f6ad76e
+graph_id: gn_mwtyzrfk_21661cb696e5
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `category`: execution environment
-- `purpose`: testing functionality

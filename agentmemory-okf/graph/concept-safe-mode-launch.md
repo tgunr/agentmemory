@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: safe mode launch
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:44:12.592Z
+source: agentmemory
+graph_id: gn_mwtz26r5_7e69144753a9
+---
+# Node
+
+- **Type:** concept

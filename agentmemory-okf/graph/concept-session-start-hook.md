@@ -1,16 +1,12 @@
 ---
 type: GraphConcept
-title: Session start hook
+title: Session start, hook
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:17.370Z
+timestamp: 2026-11-24T00:44:13.065Z
 source: agentmemory
-graph_id: gn_mrtd1i2i_2485130c9e7b
+graph_id: gn_mwtz2749_671e3a04ae93
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `description`: System-level hook that triggers at the beginning of a new session
-- `role`: Initializes session context

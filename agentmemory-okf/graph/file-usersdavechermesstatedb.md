@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/state.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:27.662Z
+timestamp: 2026-12-15T06:53:33.410Z
 source: agentmemory
 graph_id: gn_mrtd1b5z_6969c70070ac
 ---
@@ -13,5 +13,6 @@ graph_id: gn_mrtd1b5z_6969c70070ac
 
 ## Properties
 - `description`: Top-level Hermes SQLite state database
+- `purpose`: Global Hermes session/message state
 - `role`: global default session store
 - `session_count`: 158

@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: state management
+title: State management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:06.955Z
+timestamp: 2026-11-26T21:35:27.444Z
 source: agentmemory
-graph_id: gn_mrtd1a17_a0903390e506
+graph_id: gn_mwwrhgv2_678fef7e37b9
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `description`: State management within the session

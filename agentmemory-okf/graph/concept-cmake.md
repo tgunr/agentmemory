@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: CMake
+title: cmake
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:08:57.867Z
+timestamp: 2026-11-24T00:42:36.909Z
 source: agentmemory
-graph_id: gn_mrtd130r_4d4a50aecb63
+graph_id: gn_mwtz04xb_4b2ca14d5826
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `role`: Native build system

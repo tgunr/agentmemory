@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: Notion
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:42:34.893Z
+source: agentmemory
+graph_id: gn_mwtz03d9_6a3dcf6980c9
+---
+# Node
+
+- **Type:** concept

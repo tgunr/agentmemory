@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: tests/hermes_cli/test_projects_cli.py
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-26T21:35:27.399Z
+source: agentmemory
+graph_id: gn_mwy2n06g_31e1bc38bcf2
+---
+# Node
+
+- **Type:** file

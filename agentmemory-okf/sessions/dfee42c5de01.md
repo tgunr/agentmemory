@@ -3,7 +3,7 @@ type: Session
 title: Session dfee42c5de01
 description: AgentMemory session (13 observations)
 resource: agentmemory://session/dfee42c5de01
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-25T16:47:52.195Z
 source: agentmemory
 session_id: dfee42c5de01
@@ -12,7 +12,7 @@ session_id: dfee42c5de01
 
 - **Project:** /Users/davec/.hermes/hermes-agent
 - **CWD:** /Users/davec/.hermes/hermes-agent
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 13
 - **Started:** 2026-07-25T16:35:07.264Z
 - **Updated:** 2026-07-25T16:47:52.195Z

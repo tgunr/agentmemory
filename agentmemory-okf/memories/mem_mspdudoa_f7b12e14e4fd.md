@@ -19,7 +19,7 @@ resource: hermes://session/01ee7c61f99f
 - **
 resource: agentmemory://memory/mem_mspdudoa_f7b12e14e4fd
 tags: ["okf", "okf-hermes", "hermes", "hermes://session/01ee7c61f99f"]
-timestamp: 2026-08-12T01:00:22.236Z
+timestamp: 2026-12-14T09:18:51.426Z
 source: agentmemory
 strength: 7
 ---

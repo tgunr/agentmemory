@@ -1,16 +1,12 @@
 ---
 type: GraphFile
-title: .env
+title: <~/.env
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-16T18:27:51.105Z
+timestamp: 2026-11-24T00:42:24.977Z
 source: agentmemory
-graph_id: gn_mrnud4vb_2d47c138a6be
+graph_id: gn_mwtyzvpt_bafd1f022a79
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `purpose`: stores environment variables
-- `type`: environment configuration file

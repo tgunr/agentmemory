@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: tailwindcss imports
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:44:17.555Z
+source: agentmemory
+graph_id: gn_mwtz2akz_a9cf38f1f062
+---
+# Node
+
+- **Type:** concept

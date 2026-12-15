@@ -3,7 +3,7 @@ type: Session
 title: Session local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc
 description: AgentMemory session (14 observations)
 resource: agentmemory://session/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-11-04T14:01:12.202Z
 source: agentmemory
 session_id: local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc
@@ -12,15 +12,15 @@ session_id: local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 14
 - **Started:** 2026-11-04T14:00:55.641Z
 - **Updated:** 2026-11-04T14:01:12.202Z
 
 ## Observations
 
-* [tool_search: Gmail list messages search](observations/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc/obs_mw26pqi5_12909953c037.md)
 * [NextCloud API documentation](observations/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc/obs_mw26pqia_a2bd5079548d.md)
+* [tool_search: Gmail list messages search](observations/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc/obs_mw26pqi5_12909953c037.md)
 * [Weekly Review and Planning](observations/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc/obs_mw26pqjf_f1b69dde4cee.md)
 * [email-inbox-triage skill activation](observations/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc/obs_mw26pqjg_127544630ce1.md)
 * [Retrieve Computer Name](observations/local-cb6846a1becf8c40afcc0d802da93f42bd61c0aea313be0061b84eb2a50ee2cc/obs_mw26pr3i_dd3621ae0729.md)

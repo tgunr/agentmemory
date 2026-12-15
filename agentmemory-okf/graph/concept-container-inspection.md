@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: container inspection
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:42:19.848Z
+source: agentmemory
+graph_id: gn_mwtyzrrc_475d6949a26c
+---
+# Node
+
+- **Type:** concept

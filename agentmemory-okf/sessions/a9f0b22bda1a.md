@@ -3,7 +3,7 @@ type: Session
 title: Session a9f0b22bda1a
 description: AgentMemory session (66 observations)
 resource: agentmemory://session/a9f0b22bda1a
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-31T00:13:02.419Z
 source: agentmemory
 session_id: a9f0b22bda1a
@@ -12,7 +12,7 @@ session_id: a9f0b22bda1a
 
 - **Project:** /Users/davec/.hermes/hermes-agent
 - **CWD:** /Users/davec/.hermes/hermes-agent
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 66
 - **Started:** 2026-07-30T23:47:35.850Z
 - **Updated:** 2026-07-31T00:13:02.419Z
@@ -73,13 +73,13 @@ session_id: a9f0b22bda1a
 * [observation](observations/a9f0b22bda1a/obs_ms86u0dp_5cdc2c22f534.md)
 * [observation](observations/a9f0b22bda1a/obs_ms86u1cq_11de8bfb1ea0.md)
 * [Background review denied for non-whitelisted tool](observations/a9f0b22bda1a/obs_ms86u832_21b6ec118ec7.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86u86l_f2e0d5f156ca.md)
+* [List available agent skills](observations/a9f0b22bda1a/obs_ms86u86l_f2e0d5f156ca.md)
 * [Update skill 'projects' documentation](observations/a9f0b22bda1a/obs_ms86uo55_3864fb74875f.md)
 * [Patched SKILL.md in skill 'projects'](observations/a9f0b22bda1a/obs_ms86up2t_d47a3bb7920b.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86upyg_d0da9dff73c4.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86uqv0_1b137fdd7bea.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86urrl_e9c6ae461a68.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86usod_c66e41b4a057.md)
+* [Update projects skill to use profile-based database path](observations/a9f0b22bda1a/obs_ms86upyg_d0da9dff73c4.md)
+* [Update projects skill database path](observations/a9f0b22bda1a/obs_ms86uqv0_1b137fdd7bea.md)
+* [Update project database path logic](observations/a9f0b22bda1a/obs_ms86urrl_e9c6ae461a68.md)
+* [Update projects skill database path](observations/a9f0b22bda1a/obs_ms86usod_c66e41b4a057.md)
 * [observation](observations/a9f0b22bda1a/obs_ms86v41o_020b97cf12e2.md)
 * [observation](observations/a9f0b22bda1a/obs_ms86v4yp_65212b0b3f34.md)
 * [observation](observations/a9f0b22bda1a/obs_ms86v5vh_102b1ff8d667.md)

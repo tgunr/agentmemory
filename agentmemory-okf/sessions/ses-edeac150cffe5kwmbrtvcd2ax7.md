@@ -3,7 +3,7 @@ type: Session
 title: Session ses_edeac150cffe5KwMBRTVcd2Ax7
 description: AgentMemory session (8 observations)
 resource: agentmemory://session/ses_edeac150cffe5KwMBRTVcd2Ax7
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-10T14:02:44.256Z
 source: agentmemory
 session_id: ses_edeac150cffe5KwMBRTVcd2Ax7
@@ -12,7 +12,7 @@ session_id: ses_edeac150cffe5KwMBRTVcd2Ax7
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 8
 - **Started:** 2026-10-09T15:41:58.270Z
 - **Updated:** 2026-10-10T14:02:44.256Z

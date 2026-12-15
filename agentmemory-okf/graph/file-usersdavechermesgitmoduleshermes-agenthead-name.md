@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /Users/davec/.hermes/.git/modules/hermes-agent/head-name
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:25.765Z
+source: agentmemory
+graph_id: gn_mwtyzwbp_451808c487b4
+---
+# Node
+
+- **Type:** file

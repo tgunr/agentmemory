@@ -3,7 +3,7 @@ type: GraphConcept
 title: system-hook
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T19:06:17.583Z
+timestamp: 2026-11-25T15:02:04.132Z
 source: agentmemory
 graph_id: gn_mrnualar_c94f0559daad
 ---

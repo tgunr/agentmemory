@@ -1,16 +1,15 @@
 ---
 type: GraphFunction
-title: web search
+title: web_search
 description: AgentMemory graph node (function)
 tags: ["function"]
-timestamp: 2026-07-20T15:08:47.507Z
+timestamp: 2026-11-25T15:01:53.166Z
 source: agentmemory
-graph_id: gn_mrtd0v0z_c6c3d676b040
+graph_id: gn_mww950ni_a0b34df5dabc
 ---
 # Node
 
 - **Type:** function
 
 ## Properties
-- `purpose`: find slow roasted duck recipes
-- `results_retrieved`: 5
+- `module`: hermes_tools

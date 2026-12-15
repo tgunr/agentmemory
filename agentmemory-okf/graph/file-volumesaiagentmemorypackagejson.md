@@ -3,7 +3,7 @@ type: GraphFile
 title: /Volumes/AI/agentmemory/package.json
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:25.749Z
+timestamp: 2026-11-25T15:02:04.132Z
 source: agentmemory
 graph_id: gn_mrtd1oj9_b5a293bd35bb
 ---
@@ -12,4 +12,5 @@ graph_id: gn_mrtd1oj9_b5a293bd35bb
 - **Type:** file
 
 ## Properties
+- `content`: Project metadata and versioning
 - `module_type`: ES module

@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: openscad combine mode trap
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:42:20.034Z
+source: agentmemory
+graph_id: gn_mwtyzrwj_8eb5d96be2bf
+---
+# Node
+
+- **Type:** concept

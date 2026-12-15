@@ -3,7 +3,7 @@ type: Session
 title: Session evt_f8be427c3001cQgqruMkTE3rip
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_f8be427c3001cQgqruMkTE3rip
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-22T22:13:33.284Z
 source: agentmemory
 session_id: evt_f8be427c3001cQgqruMkTE3rip
@@ -12,7 +12,7 @@ session_id: evt_f8be427c3001cQgqruMkTE3rip
 
 - **Project:** /Volumes/AI/kilocode
 - **CWD:** /Volumes/AI/kilocode
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-07-22T22:13:33.263Z
 - **Updated:** 2026-07-22T22:13:33.284Z

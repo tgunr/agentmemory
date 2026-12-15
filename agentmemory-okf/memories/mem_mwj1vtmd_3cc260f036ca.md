@@ -10,7 +10,7 @@ session_id: local-3736708704d4cd047e0c2fffedcd23c4af6b752169063143c68a2ff2c74e2d
 resource: hermes://session/l
 resource: agentmemory://memory/mem_mwj1vtmd_3cc260f036ca
 tags: ["okf", "okf-hermes", "hermes", "/"]
-timestamp: 2026-11-16T09:17:46.427Z
+timestamp: 2026-12-14T09:45:35.907Z
 source: agentmemory
 strength: 7
 ---

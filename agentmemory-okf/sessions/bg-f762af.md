@@ -3,7 +3,7 @@ type: Session
 title: Session bg_f762af
 description: AgentMemory session (16 observations)
 resource: agentmemory://session/bg_f762af
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-29T14:54:39.412Z
 source: agentmemory
 session_id: bg_f762af
@@ -12,7 +12,7 @@ session_id: bg_f762af
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 16
 - **Started:** 2026-10-29T14:46:48.458Z
 - **Updated:** 2026-10-29T14:54:39.412Z

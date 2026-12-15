@@ -1,15 +1,15 @@
 ---
 type: GraphConcept
-title: agentmemory_observer
+title: AgentMemory Observer
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:47.815Z
+timestamp: 2026-11-24T16:46:10.034Z
 source: agentmemory
-graph_id: gn_mrtd25k7_6a17cba43983
+graph_id: gn_mwuxetm8_47b89d5ca170
 ---
 # Node
 
 - **Type:** concept
 
 ## Properties
-- `role`: Hermes telemetry observer plugin
+- `description`: Plugin for observing AgentMemory

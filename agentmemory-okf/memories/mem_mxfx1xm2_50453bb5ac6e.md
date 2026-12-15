@@ -1,0 +1,55 @@
+---
+type: Fact
+title: # Check SMS capabilities for 9369991835
+
+source: hermes
+session_id: local-d255b7
+description: # Check SMS capabilities for 9369991835
+
+source: hermes
+session_id: local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354
+resource: hermes://session/local-d255b70850d6c9e114680c1c90aa
+resource: agentmemory://memory/mem_mxfx1xm2_50453bb5ac6e
+tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Library/CloudStorage/Nextcloud-cloud.polymicro.net-Dave/CTC"]
+timestamp: 2026-12-09T09:18:56.234Z
+source: agentmemory
+strength: 7
+---
+# Content
+
+# Check SMS capabilities for 9369991835
+
+source: hermes
+session_id: local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354
+resource: hermes://session/local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354
+
+# Conversation
+
+- **Session ID:** `local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354`
+- **Source:** local
+- **Model:** subq-savant-latest
+- **Started:** 2026-12-08T11:31:11Z
+- **Ended:** 2026-12-09T08:45:53Z
+- **Messages:** 138
+- **CWD:** `/Users/davec/Library/CloudStorage/Nextcloud-cloud.polymicro.net-Dave/CTC`
+- **Tokens:** 1016581 in / 32036 out
+
+---
+
+### 👤 User — 2026-12-08T11:31:13Z
+
+Can my voip account at 9369991835 send and receive SMS messages?
+
+### 🤖 Assistant — 2026-12-08T11:31:24Z
+
+<details><summary>Reasoning</summary>
+
+rt1.0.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
+
+</details>
+
+Whether that number can do SMS depends entirely on the VoIP provider and how the number is provisioned — a VoIP account by itself doesn't guarantee SMS support.
+
+What determines it:
+
+- **Provider capability** — some Vo

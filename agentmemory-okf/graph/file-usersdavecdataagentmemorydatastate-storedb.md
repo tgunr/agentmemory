@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/data/agentmemory/data/state_store.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:52.377Z
+timestamp: 2026-12-15T05:53:30.129Z
 source: agentmemory
 graph_id: gn_mrtd292x_d88842666cc7
 ---
@@ -12,4 +12,5 @@ graph_id: gn_mrtd292x_d88842666cc7
 - **Type:** file
 
 ## Properties
-- `purpose`: File-backed observation state store.
+- `content`: State store database
+- `purpose`: state persistence database

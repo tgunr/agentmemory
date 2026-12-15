@@ -1,21 +1,12 @@
 ---
 type: GraphFile
-title: src/components/Button.jsx
+title: /src/components/Button.jsx
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:06.382Z
+timestamp: 2026-11-24T00:42:19.628Z
 source: agentmemory
-graph_id: gn_mrnubcmt_2df352284aba
+graph_id: gn_mwtyzrl8_376ed5eac6db
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `contains`: React patterns, state management
-- `description`: React component using state management
-- `language`: JavaScript JSX
-- `patterns`: useState hook, state management
-- `purpose`: Button component implementation
-- `source`: observation 14
-- `type`: React component

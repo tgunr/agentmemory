@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Volumes/projects/UV/AGENTS.md
+title: /Volumes/projects/uv/AGENTS.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:46.112Z
+timestamp: 2026-11-24T00:44:17.363Z
 source: agentmemory
-graph_id: gn_mrtd248x_550ebc861cc1
+graph_id: gn_mwtz2afn_a167d915bd53
 ---
 # Node
 

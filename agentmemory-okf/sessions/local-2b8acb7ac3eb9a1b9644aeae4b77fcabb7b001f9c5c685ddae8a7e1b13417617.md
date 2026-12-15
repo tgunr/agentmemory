@@ -3,7 +3,7 @@ type: Session
 title: Session local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617
 description: AgentMemory session (161 observations)
 resource: agentmemory://session/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-11-08T14:00:13.503Z
 source: agentmemory
 session_id: local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617
@@ -12,7 +12,7 @@ session_id: local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b134176
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 161
 - **Started:** 2026-11-08T13:54:45.170Z
 - **Updated:** 2026-11-08T14:00:13.503Z
@@ -50,16 +50,16 @@ session_id: local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b134176
 * [Checking SSL certificate validity for plex.polymicro.net](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19je27_785dacd73843.md)
 * [observation](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19jpiq_447ea9d602c5.md)
 * [Plex Media Server Configuration Update](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19mcpu_b0ac07a24d73.md)
-* [observation](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19mgk3_d8a337c384cc.md)
+* [Check Plex Media Server status and logs via SSH](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19mgk3_d8a337c384cc.md)
 * [Mount point check and directory listing](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19ml8c_c935534df01d.md)
 * [Plexmediaserver process analysis](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19mqxu_f96af35e6f19.md)
 * [Run SSH command to check Plex media server and zpool status](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19mv2w_ca6d28f33c4d.md)
 * [Failed mount of plex transcription](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19ob84_856e362a26c7.md)
 * [Enable plex-transcoding mount](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19okus_e99596ecf3e8.md)
-* [observation](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19qp9z_65b2b0e1c509.md)
-* [observation](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19qt5f_8c553bdf9828.md)
+* [Restart Plex Media Server on remote host](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19qp9z_65b2b0e1c509.md)
+* [Verify Plex Media Server Status](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19qt5f_8c553bdf9828.md)
 * [Tool output verification](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19qx1s_add0b8681ce3.md)
-* [observation](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19r1p8_f5fe83eddede.md)
+* [Inspect Plex custom certificate configuration and logs](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19r1p8_f5fe83eddede.md)
 * [Verify certificate and key in plex.polymicro.net](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19r93y_4cebe0a66862.md)
 * [Extracting Plex certificates](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19rnbn_475145b8cdfc.md)
 * [Update Plex certificates](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw19stzh_6cbd2ee2662b.md)
@@ -173,8 +173,8 @@ session_id: local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b134176
 * [Modified script with additional imports](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7wduln_86b4e2d23050.md)
 * [Patch to update sender check condition](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7wdy7k_a13cd28f338f.md)
 * [Plex password reset email](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7we40n_47e281188158.md)
-* [browser-authentication](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7werxd_d198df4fc77f.md)
 * [Run skill to triage email inbox](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7werxg_214541408474.md)
+* [browser-authentication](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7werxd_d198df4fc77f.md)
 * [Fix Hermes cron jobs broken by inference-config drift](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7wf105_5982466a9c7f.md)
 * [Browser-account-recovery-probes](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7wf106_868385180d5a.md)
 * [Dropped patch operation on 'browser-authentication' due to missing file patch](observations/local-2b8acb7ac3eb9a1b9644aeae4b77fcabb7b001f9c5c685ddae8a7e1b13417617/obs_mw7wfmge_bb3184745c54.md)

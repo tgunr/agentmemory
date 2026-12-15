@@ -3,7 +3,7 @@ type: Session
 title: Session evt_fd7ad63c30018kEmSXgVjTaj1e
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_fd7ad63c30018kEmSXgVjTaj1e
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-06T15:24:52.567Z
 source: agentmemory
 session_id: evt_fd7ad63c30018kEmSXgVjTaj1e
@@ -12,7 +12,7 @@ session_id: evt_fd7ad63c30018kEmSXgVjTaj1e
 
 - **Project:** /Volumes/projects/uv/Camera Grid
 - **CWD:** /Volumes/projects/uv/Camera Grid
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-06T15:24:52.551Z
 - **Updated:** 2026-08-06T15:24:52.567Z

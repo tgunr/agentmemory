@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: circuit breaker pattern
+title: Circuit Breaker Pattern
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:25.749Z
+timestamp: 2026-11-24T00:44:12.880Z
 source: agentmemory
-graph_id: gn_mrtd1oj9_27905c21e1e2
+graph_id: gn_mwtz26z5_73c1c4325225
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `state`: closed with no failures during dashboard inspection

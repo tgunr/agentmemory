@@ -3,7 +3,7 @@ type: Session
 title: Session evt_fbc9a5e6b001z462scHwFVwNgp
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_fbc9a5e6b001z462scHwFVwNgp
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-01T09:14:21.194Z
 source: agentmemory
 session_id: evt_fbc9a5e6b001z462scHwFVwNgp
@@ -12,7 +12,7 @@ session_id: evt_fbc9a5e6b001z462scHwFVwNgp
 
 - **Project:** /Users/davec/.hermes/.git/modules/hermes-agent.worktrees/up_main
 - **CWD:** /Users/davec/.hermes/.git/modules/hermes-agent.worktrees/up_main
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-01T09:14:21.175Z
 - **Updated:** 2026-08-01T09:14:21.194Z

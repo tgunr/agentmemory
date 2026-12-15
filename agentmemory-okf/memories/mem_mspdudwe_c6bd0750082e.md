@@ -15,7 +15,7 @@ resource: hermes://session/10a0df62-9b4c-4c28-b384-5b13c7be2331
 - **Sessio
 resource: agentmemory://memory/mem_mspdudwe_c6bd0750082e
 tags: ["okf", "okf-hermes", "hermes", "hermes://session/10a0df62-9b4c-4c28-b384-5b13c7be2331"]
-timestamp: 2026-08-12T01:00:22.566Z
+timestamp: 2026-12-14T09:18:53.681Z
 source: agentmemory
 strength: 7
 ---

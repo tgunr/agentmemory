@@ -3,7 +3,7 @@ type: Session
 title: Session evt_145380f2a001u4WT5IxWAhSdx1
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_145380f2a001u4WT5IxWAhSdx1
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-16T14:57:44.286Z
 source: agentmemory
 session_id: evt_145380f2a001u4WT5IxWAhSdx1
@@ -12,11 +12,11 @@ session_id: evt_145380f2a001u4WT5IxWAhSdx1
 
 - **Project:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime
 - **CWD:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo-server/runtime
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-10-16T14:57:44.237Z
 - **Updated:** 2026-10-16T14:57:44.286Z
 
 ## Observations
 
-* [observation](observations/evt-145380f2a001u4wt5ixwahsdx1/obs_mvb3dly5_562cd3cba36f.md)
+* [SessionStart Hook Triggered](observations/evt-145380f2a001u4wt5ixwahsdx1/obs_mvb3dly5_562cd3cba36f.md)

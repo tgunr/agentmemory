@@ -3,7 +3,7 @@ type: Session
 title: Session evt_0e2faf9290010KcVxtLhefXsqS
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_0e2faf9290010KcVxtLhefXsqS
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-09-27T13:08:14.944Z
 source: agentmemory
 session_id: evt_0e2faf9290010KcVxtLhefXsqS
@@ -12,11 +12,11 @@ session_id: evt_0e2faf9290010KcVxtLhefXsqS
 
 - **Project:** /private/tmp
 - **CWD:** /private/tmp
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-09-27T13:08:13.787Z
 - **Updated:** 2026-09-27T13:08:14.944Z
 
 ## Observations
 
-* [observation](observations/evt-0e2faf9290010kcvxtlhefxsqs/obs_muju3mce_6b355732dd62.md)
+* [Session Initialization](observations/evt-0e2faf9290010kcvxtlhefxsqs/obs_muju3mce_6b355732dd62.md)

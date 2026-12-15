@@ -3,7 +3,7 @@ type: Session
 title: Session local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6
 description: AgentMemory session (81 observations)
 resource: agentmemory://session/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-11-01T10:29:13.710Z
 source: agentmemory
 session_id: local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6
@@ -12,7 +12,7 @@ session_id: local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 81
 - **Started:** 2026-11-01T09:59:18.018Z
 - **Updated:** 2026-11-01T10:29:13.710Z
@@ -24,8 +24,8 @@ session_id: local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06
 * [Search files in desktop directory](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxntizr_1904f25c8723.md)
 * [SQLite query execution](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxntotn_70502b9e07e0.md)
 * [Search files tool usage](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxntpb5_49ec77ab5c7e.md)
-* [Data loading from file.](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxntvmc_ae769850aa4b.md)
 * [read_file](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxntvme_058465ee3d4e.md)
+* [Data loading from file.](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxntvmc_ae769850aa4b.md)
 * [Extracting archived project info from Hermes CLI](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxnu0wo_1111ced2c63e.md)
 * [Update sessions settings](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxnu2n8_6f02d2fbd0ef.md)
 * [Terminal output parsing](observations/local-f72daeb20ac9380be3e18cf64b32ac02cc7aac75cbdaaa69291e411e5ead06e6/obs_mvxnucdo_947fc0c15ddb.md)

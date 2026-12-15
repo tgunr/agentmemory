@@ -3,7 +3,7 @@ type: Session
 title: Session evt_ffa38fd90001ouiliZ50YUYQpl
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_ffa38fd90001ouiliZ50YUYQpl
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-13T08:24:26.801Z
 source: agentmemory
 session_id: evt_ffa38fd90001ouiliZ50YUYQpl
@@ -12,7 +12,7 @@ session_id: evt_ffa38fd90001ouiliZ50YUYQpl
 
 - **Project:** /Users/davec/.config
 - **CWD:** /Users/davec/.config
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-13T08:24:26.777Z
 - **Updated:** 2026-08-13T08:24:26.801Z

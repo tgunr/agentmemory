@@ -3,7 +3,7 @@ type: Session
 title: Session local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e
 description: AgentMemory session (12 observations)
 resource: agentmemory://session/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-11-19T14:00:55.754Z
 source: agentmemory
 session_id: local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e
@@ -12,16 +12,16 @@ session_id: local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c96
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 12
 - **Started:** 2026-11-19T14:00:15.752Z
 - **Updated:** 2026-11-19T14:00:55.754Z
 
 ## Observations
 
-* [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmansw_72685006a090.md)
-* [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmart1_8c559dae1cb7.md)
-* [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmarvu_466c9301c3bf.md)
+* [Skill Discovery: productivity-tools](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmansw_72685006a090.md)
+* [Discovery of iMCP Tools](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmart1_8c559dae1cb7.md)
+* [Read Google Workspace Skill Documentation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmarvu_466c9301c3bf.md)
 * [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmasj6_c403ef541a60.md)
 * [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmaxrm_82376853e7b4.md)
 * [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmb5jx_bc0ac6cf73d5.md)
@@ -30,4 +30,4 @@ session_id: local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c96
 * [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmb62a_bcb12d061871.md)
 * [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmbaon_ed9450dbc897.md)
 * [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmbept_7253d942a1cd.md)
-* [observation](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmbikm_b64ad689f21f.md)
+* [Himalaya CLI list failed](observations/local-80bbd7d1e1f2fee3cc61e6d12df67e30ab4cd1f8023f1d08ec90ac04ce5c960e/obs_mwnmbikm_b64ad689f21f.md)

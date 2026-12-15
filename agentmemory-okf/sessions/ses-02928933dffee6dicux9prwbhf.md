@@ -3,7 +3,7 @@ type: Session
 title: Session ses_02928933dffee6dICux9PrwbHf
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/ses_02928933dffee6dICux9PrwbHf
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-06T11:31:25.185Z
 source: agentmemory
 session_id: ses_02928933dffee6dICux9PrwbHf
@@ -12,7 +12,7 @@ session_id: ses_02928933dffee6dICux9PrwbHf
 
 - **Project:** /Volumes/gcode
 - **CWD:** /Volumes/gcode
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-06T11:31:25.173Z
 - **Updated:** 2026-08-06T11:31:25.185Z

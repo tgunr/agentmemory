@@ -3,7 +3,7 @@ type: Session
 title: Session local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff
 description: AgentMemory session (249 observations)
 resource: agentmemory://session/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-11-06T14:08:21.755Z
 source: agentmemory
 session_id: local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff
@@ -12,7 +12,7 @@ session_id: local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 249
 - **Started:** 2026-11-06T13:12:26.680Z
 - **Updated:** 2026-11-06T14:08:21.755Z
@@ -219,10 +219,10 @@ session_id: local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw504ao1_a6d9d994f49a.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw504nt5_3e4d204376ef.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw504x8v_74c35ce59dca.md)
-* [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw505c88_c47a2360aee7.md)
-* [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw505d90_fd3e843946d9.md)
-* [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw505m3u_d5cc10f1f800.md)
-* [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw506jvr_2fa29091cadc.md)
+* [Cleanup networking systemd overrides and verify service status](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw505c88_c47a2360aee7.md)
+* [System Health and Connectivity Audit](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw505d90_fd3e843946d9.md)
+* [Check network interface readiness and service endpoints on pve.local](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw505m3u_d5cc10f1f800.md)
+* [List DevOps Skills](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw506jvr_2fa29091cadc.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw506jwy_afa40358645d.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw506ohu_7467ebafd24d.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw506ohx_e50cd4c453c1.md)

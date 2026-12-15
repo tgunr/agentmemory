@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /etc/syncoid.conf
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:37.945Z
+source: agentmemory
+graph_id: gn_mwtz05q1_fd8bb153fde3
+---
+# Node
+
+- **Type:** file

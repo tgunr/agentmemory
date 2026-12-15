@@ -3,7 +3,7 @@ type: Session
 title: Session evt_fe16d4a0a001YP73UbQAt62Dbs
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_fe16d4a0a001YP73UbQAt62Dbs
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-08T12:51:03.851Z
 source: agentmemory
 session_id: evt_fe16d4a0a001YP73UbQAt62Dbs
@@ -12,7 +12,7 @@ session_id: evt_fe16d4a0a001YP73UbQAt62Dbs
 
 - **Project:** /Users/davec/Desktop/Camera Grid
 - **CWD:** /Users/davec/Desktop/Camera Grid
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-08T12:51:03.825Z
 - **Updated:** 2026-08-08T12:51:03.851Z

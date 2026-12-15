@@ -3,7 +3,7 @@ type: Session
 title: Session path-cache-init
 description: AgentMemory session (0 observations)
 resource: agentmemory://session/path-cache-init
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-23T11:03:32.776Z
 source: agentmemory
 session_id: path-cache-init
@@ -12,7 +12,7 @@ session_id: path-cache-init
 
 - **Project:** hermes
 - **CWD:** /Users/davec
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 0
 - **Started:** 2026-07-23T11:03:32.776Z
 - **Updated:** 

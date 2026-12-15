@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: BlueBubbles
+title: bluebubbles
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:08:55.615Z
+timestamp: 2026-11-24T00:43:06.482Z
 source: agentmemory
-graph_id: gn_mrtd11a7_15ae7cdfaae3
+graph_id: gn_mwtyzrnp_fb97a0aa9ef9
 ---
 # Node
 

@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: Bash process fd issues
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:42:19.730Z
+source: agentmemory
+graph_id: gn_mwtyzro2_4280b40136b1
+---
+# Node
+
+- **Type:** concept

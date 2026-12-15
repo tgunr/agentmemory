@@ -3,7 +3,7 @@ type: GraphFile
 title: /Volumes/AI/agentmemory/src/state/hermes-sessions.ts
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:47.488Z
+timestamp: 2026-11-24T00:46:46.786Z
 source: agentmemory
 graph_id: gn_mrtd25b4_c4173cdac259
 ---

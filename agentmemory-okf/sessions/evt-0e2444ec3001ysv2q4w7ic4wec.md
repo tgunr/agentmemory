@@ -3,7 +3,7 @@ type: Session
 title: Session evt_0e2444ec3001ysv2q4W7ic4weC
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_0e2444ec3001ysv2q4W7ic4weC
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-09-27T09:48:42.601Z
 source: agentmemory
 session_id: evt_0e2444ec3001ysv2q4W7ic4weC
@@ -12,11 +12,11 @@ session_id: evt_0e2444ec3001ysv2q4W7ic4weC
 
 - **Project:** /Users/davec/Desktop/DXF
 - **CWD:** /Users/davec/Desktop/DXF
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-09-27T09:48:42.571Z
 - **Updated:** 2026-09-27T09:48:42.601Z
 
 ## Observations
 
-* [observation](observations/evt-0e2444ec3001ysv2q4w7ic4wec/obs_mujmz0fb_24aac19ad4dd.md)
+* [Session Started](observations/evt-0e2444ec3001ysv2q4w7ic4wec/obs_mujmz0fb_24aac19ad4dd.md)

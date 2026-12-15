@@ -1,0 +1,63 @@
+---
+type: Fact
+title: # Xtool P3 80w CO2 laser scoring settings
+
+source: hermes
+session_id: local-3394
+description: # Xtool P3 80w CO2 laser scoring settings
+
+source: hermes
+session_id: local-33949637bad203d36ea8fa34ed5685c719fae047c2e33ae5e2c2e5f5ede748c1
+resource: hermes://session/local-33949637bad203d36ea8fa34ed
+resource: agentmemory://memory/mem_mxfx1cm0_f68d32b48469
+tags: ["okf", "okf-hermes", "hermes", "/Users/davec"]
+timestamp: 2026-12-09T09:18:29.645Z
+source: agentmemory
+strength: 7
+---
+# Content
+
+# Xtool P3 80w CO2 laser scoring settings
+
+source: hermes
+session_id: local-33949637bad203d36ea8fa34ed5685c719fae047c2e33ae5e2c2e5f5ede748c1
+resource: hermes://session/local-33949637bad203d36ea8fa34ed5685c719fae047c2e33ae5e2c2e5f5ede748c1
+
+# Conversation
+
+- **Session ID:** `local-33949637bad203d36ea8fa34ed5685c719fae047c2e33ae5e2c2e5f5ede748c1`
+- **Source:** local
+- **Model:** subq-savant-latest
+- **Started:** 2026-12-07T13:38:56Z
+- **Ended:** 2026-12-09T08:45:53Z
+- **Messages:** 8
+- **CWD:** `/Users/davec`
+- **Tokens:** 104509 in / 3929 out
+
+---
+
+### 👤 User — 2026-12-07T13:39:43Z
+
+xtool p3 80w co2 laser scoring on varnished bamboo setting
+
+### 🤖 Assistant — 2026-12-07T13:39:53Z
+
+<details><summary>Reasoning</summary>
+
+rt1.0.WBcR7aZvhwijtrQGaYpPF1uMhpK9/Hs/lUecMGvONePsjBpDqHNwNnJGEWmio/pqwjC+iNazl7pxyo0nJku2GWGoYe317CrVON6z3kP3nfpOqtEahvIfN4QLtepaBLx4hDZXRcHhnJf6J5Xkew339wx3cIRtCgPPj1CsotRwF+Ow9a5GJGgz4ak7BvphPJqX1424W4g5UAcYauKJ54xGsyLBMvUCYrPxL2SJvABleQ8ScVXVy4M8u3z8QdHMrDArwpQKApNt95fvj60y+t9HrmORx16JbwX2sBciLMMrF8yRK23QWDABD6r+sErxniqzYTjVnnzHG7QE5VCBFA7vZaliC2Qz72PICeSKfqd59HvqnCFLL2EsY/speLs1iM776zsIZMLMqfTZr28WQPduUDNXSZWpMXm6lxNJBNlkoNAsiUkeFkERwgM7W8vK+G+5eQoQ6I7om+CmI5S67obUITVJgAFfeE9ercdDJKyCvD9pNOVaRIG4vZDGXQq/Sit5ENlmsdvf+kFpn/dAEubHaiQBfJ0MDGydgZpJuXa34asFze60xWHwy0oy6e+8bdsXjXN3vdW9erdCgxwpv68YGSw9vkFSTkc8W7gc3fpSmkmtg1KGscHnQAzdsvjWedu8IzFhogFW5TewnZZni6HJQVs+ttILcdHKzYU8L4HNBDEDxVtbej3nLTJMCfHebk5SKjCj1XCsMLJfrx/pz9hDbCZUKLHXE3bg57O525tAXQFvaQxtAa9Bd9ruFhnYdqyTtgXxfEZevCmP3S3O1C8W9JrqH3YJ4fhSjm8uPfy7cbQ5DqOvwKDkds+xBch8nDGX0shLPX4sMe/egaVmGa0s4OQTD/T6Qss054gALhnZin9dUjoz3/j/xxM9Xdaa8G2eeWB1h2PsRHJAELk+10079mahSXXUYZ6ClEinn4ItiEjY+JDsWW/M6XXe6mxSvq6hzlokFlIXTyHYq93/mCVTUFFL2BktsG230NiDB8u9iA2b5rvbhAh1L1cCbxg6AVNB+w30+xmihRATyvgLJbGJJjfP22xned6AeKmKGoBS+3Lz
+
+</details>
+
+**Tool call: skill_view**
+
+```json
+{
+  "name": "xtool-material-merge"
+}
+```
+
+### 🤖 Assistant — 2026-12-07T13:40:07Z
+
+<details><summary>Reasoning</summary>
+
+rt1.0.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

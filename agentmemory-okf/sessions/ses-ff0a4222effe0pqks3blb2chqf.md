@@ -3,7 +3,7 @@ type: Session
 title: Session ses_ff0a4222effe0pQKs3BLB2CHQF
 description: AgentMemory session (8 observations)
 resource: agentmemory://session/ses_ff0a4222effe0pQKs3BLB2CHQF
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-17T13:16:42.327Z
 source: agentmemory
 session_id: ses_ff0a4222effe0pQKs3BLB2CHQF
@@ -12,7 +12,7 @@ session_id: ses_ff0a4222effe0pQKs3BLB2CHQF
 
 - **Project:** /Users/davec/MCP_Local/turboquant-mlx
 - **CWD:** /Users/davec/MCP_Local/turboquant-mlx
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 8
 - **Started:** 2026-08-17T10:54:40.353Z
 - **Updated:** 2026-08-17T13:16:42.327Z

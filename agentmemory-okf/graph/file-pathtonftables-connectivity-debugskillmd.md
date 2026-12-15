@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /path/to/nftables-connectivity-debug.SKILL.md
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:42:18.065Z
+source: agentmemory
+graph_id: gn_mwtyzqdu_1313aedec64d
+---
+# Node
+
+- **Type:** file

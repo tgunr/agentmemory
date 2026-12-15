@@ -3,7 +3,7 @@ type: Session
 title: Session evt_f8be7135a002u8JNzPSuOhPfYm
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_f8be7135a002u8JNzPSuOhPfYm
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-22T22:16:44.641Z
 source: agentmemory
 session_id: evt_f8be7135a002u8JNzPSuOhPfYm
@@ -12,7 +12,7 @@ session_id: evt_f8be7135a002u8JNzPSuOhPfYm
 
 - **Project:** /Volumes/AI/kilocode
 - **CWD:** /Volumes/AI/kilocode
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-07-22T22:16:44.635Z
 - **Updated:** 2026-07-22T22:16:44.641Z

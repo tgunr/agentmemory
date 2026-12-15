@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /private/tmp/tiltpal_entitlements.plist
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:44:17.135Z
+source: agentmemory
+graph_id: gn_mwtz2a9c_00fb2f002b21
+---
+# Node
+
+- **Type:** file

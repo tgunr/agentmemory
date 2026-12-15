@@ -1,17 +1,12 @@
 ---
 type: GraphConcept
-title: session initialization
+title: session_initialization
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:26.328Z
+timestamp: 2026-11-24T00:48:11.103Z
 source: agentmemory
-graph_id: gn_mrtd12tt_40669963b3da
+graph_id: gn_mwtyzwvj_36a0ff1d7805
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `context`: agent lifecycle baseline
-- `description`: Establishes baseline context and state tracking
-- `phase`: startup

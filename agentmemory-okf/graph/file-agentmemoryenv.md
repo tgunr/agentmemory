@@ -1,15 +1,12 @@
 ---
 type: GraphFile
-title: ~/.agentmemory/.env
+title: [~/.agentmemory/.env]
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:47.815Z
+timestamp: 2026-11-24T00:42:24.692Z
 source: agentmemory
-graph_id: gn_mrtd25k7_56702f7e5de0
+graph_id: gn_mwtyzvhw_e851f1d794f6
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `purpose`: Fallback source for AgentMemory authentication secrets

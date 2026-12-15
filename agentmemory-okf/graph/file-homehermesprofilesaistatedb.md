@@ -3,7 +3,7 @@ type: GraphFile
 title: $HOME/.hermes/profiles/ai/state.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:52.862Z
+timestamp: 2026-12-15T06:53:33.410Z
 source: agentmemory
 graph_id: gn_mrtd29ge_467bc60423bc
 ---

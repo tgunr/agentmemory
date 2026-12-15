@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: agent initialization
+title: Agent initialization
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:12.021Z
+timestamp: 2026-11-24T00:42:25.416Z
 source: agentmemory
-graph_id: gn_mrtd1dxx_2729b648a95b
+graph_id: gn_mwtyzw20_2ed3d16df3fa
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `description`: beginning of interaction cycle

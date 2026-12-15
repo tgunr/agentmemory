@@ -1,0 +1,50 @@
+---
+type: Session
+title: Session local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4
+description: AgentMemory session (29 observations)
+resource: agentmemory://session/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4
+tags: ["session", "abandoned"]
+timestamp: 2026-12-12T06:54:01.357Z
+source: agentmemory
+session_id: local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4
+---
+# Session
+
+- **Project:** /Users/davec/.hermes
+- **CWD:** /Users/davec/.hermes
+- **Status:** abandoned
+- **Observations:** 29
+- **Started:** 2026-12-12T06:52:18.066Z
+- **Updated:** 2026-12-12T06:54:01.357Z
+
+## Observations
+
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk0yuyw_d2c22048e2a9.md)
+* [Inspect Ollama environment and installed models](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk0zkro_35e608268168.md)
+* [Inspect Hermes configuration and model providers](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk0zssh_d0d3cdc68e5f.md)
+* [Network connectivity check for Ollama API](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk0zxif_70cf831aa70a.md)
+* [Terminal command failed: Ollama API curl error](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk106th_40126e760b1a.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk12ugd_734abe14c81d.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk1302n_967c8f195154.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk131ua_1f7eb7a42ff9.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk1337q_1da2209dff79.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk136ju_507abf4f4482.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk1384n_c3b753742ba4.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk139w7_57b9004a926a.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk13d0v_0369211a65bf.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk13lwo_6ec5072d3f17.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk13tva_4cd0f8e329a7.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk14m8w_b5f99056075b.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk1578e_ec8e4dcf02a7.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk15ni0_804cca52f3d1.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk15pct_33053a8ed352.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk15tvi_7c8ab2178ecd.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk162u4_c551ba875677.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk16gn1_2153c4ecd5dd.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk16gn1_7e11cab85c18.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk16w4f_6063ef0766ef.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk24w1j_efd1d21954b9.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk24yrc_e872d122792c.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk25c3r_b2a3bf167db1.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk25iep_a9a0646dfb2d.md)
+* [post_tool_call](observations/local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4/obs_mxk273oq_24e1047db6f2.md)

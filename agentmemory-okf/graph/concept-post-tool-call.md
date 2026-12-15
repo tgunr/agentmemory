@@ -1,19 +1,12 @@
 ---
 type: GraphConcept
-title: post_tool_call
+title: post-tool_call
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:09:52.397Z
+timestamp: 2026-11-24T00:42:47.550Z
 source: agentmemory
-graph_id: gn_mrnubycp_e26d151f29bd
+graph_id: gn_mwtz0d4v_aae0d032d3b8
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `description`: Lifecycle hook for completed tool executions.
-- `kind`: agent lifecycle hook
-- `role`: Agent lifecycle hook triggered after tool execution
-- `status`: triggered without payload
-- `type`: hook

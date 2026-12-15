@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: PHP file update
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-11-24T00:42:46.597Z
+source: agentmemory
+graph_id: gn_mwtz0cee_b9a21cbb67a3
+---
+# Node
+
+- **Type:** concept

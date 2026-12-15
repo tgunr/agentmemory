@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: launchd
+title: Launchd
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-20T15:08:55.615Z
+timestamp: 2026-11-24T00:46:22.044Z
 source: agentmemory
-graph_id: gn_mrtd11a7_b77697bec9bf
+graph_id: gn_mwtyzrsh_dc2d6200ee9a
 ---
 # Node
 

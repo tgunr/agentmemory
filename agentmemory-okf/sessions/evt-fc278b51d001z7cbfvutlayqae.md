@@ -3,7 +3,7 @@ type: Session
 title: Session evt_fc278b51d001Z7CbfVUTLayQAe
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/evt_fc278b51d001Z7CbfVUTLayQAe
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-02T12:35:18.451Z
 source: agentmemory
 session_id: evt_fc278b51d001Z7CbfVUTLayQAe
@@ -12,7 +12,7 @@ session_id: evt_fc278b51d001Z7CbfVUTLayQAe
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-02T12:35:18.439Z
 - **Updated:** 2026-08-02T12:35:18.451Z

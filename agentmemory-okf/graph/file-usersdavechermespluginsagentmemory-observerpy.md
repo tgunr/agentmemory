@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/plugins/agentmemory_observer.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:47.815Z
+timestamp: 2026-11-24T00:47:23.162Z
 source: agentmemory
 graph_id: gn_mrtd25k7_7385f9b67a60
 ---

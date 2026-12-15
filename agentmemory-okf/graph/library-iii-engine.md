@@ -1,15 +1,15 @@
 ---
 type: GraphLibrary
-title: iii-engine
+title: iii engine
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-07-20T15:09:25.749Z
+timestamp: 2026-11-25T15:02:04.022Z
 source: agentmemory
-graph_id: gn_mrtd1oj9_54c3ff69f7ef
+graph_id: gn_mww95912_b8ba57e8e6d4
 ---
 # Node
 
 - **Type:** library
 
 ## Properties
-- `role`: worker and SDK execution engine
+- `role`: Worker management / core engine

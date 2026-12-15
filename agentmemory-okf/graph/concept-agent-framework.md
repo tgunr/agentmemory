@@ -1,18 +1,12 @@
 ---
 type: GraphConcept
-title: agent framework
+title: agent_framework
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-07-16T18:27:37.507Z
+timestamp: 2026-11-24T00:44:13.228Z
 source: agentmemory
-graph_id: gn_mrnubmc6_30ad149988a4
+graph_id: gn_mwtz278s_e294456f1a4c
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `category`: system architecture
-- `context`: system that triggers post_tool_call hook
-- `description`: Framework that orchestrates agent behavior and hook lifecycle events
-- `role`: triggers hooks

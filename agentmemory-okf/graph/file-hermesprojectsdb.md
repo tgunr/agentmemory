@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: .hermes/projects.db
+title: ./hermes/projects.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-07-20T15:09:08.422Z
+timestamp: 2026-11-24T00:44:17.467Z
 source: agentmemory
-graph_id: gn_mrtd1b5z_938516ad483b
+graph_id: gn_mwtz2aik_cf1dc0fd35b7
 ---
 # Node
 

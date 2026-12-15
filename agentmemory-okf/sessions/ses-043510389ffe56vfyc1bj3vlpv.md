@@ -3,7 +3,7 @@ type: Session
 title: Session ses_043510389ffe56VfyC1bj3vlpV
 description: AgentMemory session (4 observations)
 resource: agentmemory://session/ses_043510389ffe56VfyC1bj3vlpV
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-01T23:23:17.798Z
 source: agentmemory
 session_id: ses_043510389ffe56VfyC1bj3vlpV
@@ -12,7 +12,7 @@ session_id: ses_043510389ffe56VfyC1bj3vlpV
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 4
 - **Started:** 2026-08-01T09:37:01.939Z
 - **Updated:** 2026-08-01T23:23:17.798Z

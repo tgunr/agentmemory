@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /Volumes/davec/Work/tiltpal/Package.swift
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-11-24T00:47:21.683Z
+source: agentmemory
+graph_id: gn_mwtz2a9b_d4746bc8c039
+---
+# Node
+
+- **Type:** file

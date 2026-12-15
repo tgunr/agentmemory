@@ -3,7 +3,7 @@ type: Session
 title: Session ses_0741c6ec5ffe601YOjdaDPJB0e
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/ses_0741c6ec5ffe601YOjdaDPJB0e
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-07-22T22:14:48.208Z
 source: agentmemory
 session_id: ses_0741c6ec5ffe601YOjdaDPJB0e
@@ -12,7 +12,7 @@ session_id: ses_0741c6ec5ffe601YOjdaDPJB0e
 
 - **Project:** /Volumes/AI/kilocode
 - **CWD:** /Volumes/AI/kilocode
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-07-22T22:14:48.199Z
 - **Updated:** 2026-07-22T22:14:48.208Z

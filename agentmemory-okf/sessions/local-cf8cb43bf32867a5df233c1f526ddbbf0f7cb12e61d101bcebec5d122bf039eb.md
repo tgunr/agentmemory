@@ -3,7 +3,7 @@ type: Session
 title: Session local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb
 description: AgentMemory session (27 observations)
 resource: agentmemory://session/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-10-27T16:34:39.718Z
 source: agentmemory
 session_id: local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb
@@ -12,16 +12,16 @@ session_id: local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 27
 - **Started:** 2026-10-27T16:23:53.575Z
 - **Updated:** 2026-10-27T16:34:39.718Z
 
 ## Observations
 
-* [observation](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwarzv_f00f8eb17b2a.md)
-* [observation](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwcjvn_d0f6262053bc.md)
-* [observation](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwepp6_a4400f9016f9.md)
+* [File search timeout](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwarzv_f00f8eb17b2a.md)
+* [Remote Proxmox Host Discovery](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwcjvn_d0f6262053bc.md)
+* [Remote service status check on pve.root](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwepp6_a4400f9016f9.md)
 * [Workspace directory listing](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwhjs6_8cae6941e671.md)
 * [Proxmox Host Configuration](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwhmwn_b09370a499b9.md)
 * [Plex Media Server Status](observations/local-cf8cb43bf32867a5df233c1f526ddbbf0f7cb12e61d101bcebec5d122bf039eb/obs_mvqwhna7_f3fa5e531520.md)

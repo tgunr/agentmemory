@@ -3,7 +3,7 @@ type: Session
 title: Session ses_ff4023cdaffePHVbnPNhYCjTTc
 description: AgentMemory session (1 observations)
 resource: agentmemory://session/ses_ff4023cdaffePHVbnPNhYCjTTc
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-08-16T19:13:01.695Z
 source: agentmemory
 session_id: ses_ff4023cdaffePHVbnPNhYCjTTc
@@ -12,7 +12,7 @@ session_id: ses_ff4023cdaffePHVbnPNhYCjTTc
 
 - **Project:** /Users/davec
 - **CWD:** /Users/davec
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 1
 - **Started:** 2026-08-16T19:13:01.603Z
 - **Updated:** 2026-08-16T19:13:01.695Z
