@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Slash command system
+title: slash command system
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:54.458Z
+timestamp: 2026-12-15T16:51:22.559Z
 source: agentmemory
-graph_id: gn_mwtz0igq_1a3c75aba5dc
+graph_id: gn_mxoxuuyn_b3182f8fd87f
 ---
 # Node
 

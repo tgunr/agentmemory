@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check himalaya CLI version and help
+description: Exploring himalaya envelope command options
 resource: agentmemory://observation/obs_mxj20mr4_a69feb584add
-tags: ["observation"]
+tags: ["CLI help", "email client CLI", "himalaya envelope list", "backend protocols", "commandrun"]
 timestamp: 2026-12-11T14:01:13.264427+00:00
 source: agentmemory
 session_id: local-d133cf5420c159cb6c072ad6330a02f54fd44e723c53c6df15d6a3a58c42d56d
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":92,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:2e7529aa48d040d9bcee57afb46ed9b9","tool_call_id":"call_t7RFEJgRlDrczshWNl5s63hm","tool_input":{"command":"himalaya envelope list --help; himalaya --version","timeout":25},"tool_name":"terminal","tool_output":"{\"output\": \"List envelopes for the active account, regardless of the underlying backend.…
+The user executed himalaya help commands to understand the CLI syntax for listing email envelopes. This provides the necessary context for interacting with email accounts via the himalaya tool.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- himalaya version check requested
+- himalaya envelope list command supports mailbox selection via -m/--mailbox
+- supports backend selection via -b/--backend (auto, imap, jmap, gmail, msgraph, maildir, m2dir, pimdir, smtp)
+- output can be formatted as JSON using --json
+- config can be overridden via -c/--config or HIMALAYA_CONFIG env var
+
+## Concepts
+- CLI help
+- email client CLI
+- himalaya envelope list
+- backend protocols
+
+_Importance: 2 · Confidence: 1_

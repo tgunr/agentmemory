@@ -1,17 +1,47 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: macos-integrations
+description: Overview of macOS and Apple ecosystem automation capabilities
 resource: agentmemory://observation/obs_mx7olz0w_41a6914a68c9
-tags: ["observation"]
+tags: ["macOS automation", "BlueBubbles API", "launchd", "Apple Notes API", "APFS purgeable space", "Computer Use", "discovery"]
 timestamp: 2026-12-03T15:00:26.384681+00:00
 source: agentmemory
 session_id: local-87f59f13438368ff154eec7f64111c842eb1eeaf7b856099fa20df1727cf2e02
-importance: 5
-confidence: 0.3
+importance: 6
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":303,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:d83aeb5238b5:6d852bb6924844b49148275fe3ee0151","tool_call_id":"call_9031b5a638294ac7a524607b21fb81eb","tool_input":{"name":"macos-integrations"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"macos-integrations\", \"description\": \"Apple app data & integrations: Books, Notes, Messages.…
+The agent retrieved the 'macos-integrations' skill documentation, which serves as a comprehensive guide for interacting with the Apple ecosystem. It contains critical troubleshooting information for BlueBubbles, Launchd, and Time Machine, as well as instructions for background computer use.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Provides access to iMessage/SMS via `imsg` CLI and BlueBubbles server API.
+- Includes BlueBubbles troubleshooting: auth issues (check `config.db`), IPv4/IPv6 webhook binding traps, and the macOS Tahoe self-answering loop.
+- Apple Notes management via `memo` CLI and Reminders via `remindctl` or `osascript`.
+- FindMy integration for device/AirTag tracking.
+- Launchd service management with specific pitfalls: emoji menu bar titles, volume symlink `write_file` failures, and `launchctl bootstrap` exit 78.
+- Time Machine diagnostics focusing on APFS purgeable-space discrepancies and `tmutil` usage.
+- macOS Computer Use: background desktop driving (mouse/keyboard) without stealing user focus.
+
+## Concepts
+- macOS automation
+- BlueBubbles API
+- launchd
+- Apple Notes API
+- APFS purgeable space
+- Computer Use
+
+## Files
+- `references/imessage.md`
+- `references/bluebubbles-troubleshooting.md`
+- `references/bluebubbles-tahoe.md`
+- `references/bluebubbles-gateway.md`
+- `references/apple-notes.md`
+- `references/apple-reminders.md`
+- `references/findmy.md`
+- `references/macos-launchd.md`
+- `references/time-machine.md`
+- `scripts/bluebubbles-diag.sh`
+- `scripts/reminders_osascript.py`
+
+_Importance: 6 · Confidence: 1_

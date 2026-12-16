@@ -23,4 +23,4 @@ session_id: ses_ebb5da8d3ffervmXA8ZEXRL6UA
 * [List Memory Projects](observations/ses-ebb5da8d3ffervmxa8zexrl6ua/obs_mvay0oke_d5c48860e29c.md)
 * [List Memory Slots](observations/ses-ebb5da8d3ffervmxa8zexrl6ua/obs_mvay87x2_5c4909e71160.md)
 * [Inspect AGENTS.md history and source file timestamps](observations/ses-ebb5da8d3ffervmxa8zexrl6ua/obs_mvayxae9_536b2f8456dd.md)
-* [observation](observations/ses-ebb5da8d3ffervmxa8zexrl6ua/obs_mvb03cbf_598dd3c8718f.md)
+* [Web Fetch Initiated](observations/ses-ebb5da8d3ffervmxa8zexrl6ua/obs_mvb03cbf_598dd3c8718f.md)

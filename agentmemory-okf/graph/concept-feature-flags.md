@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: feature flags
+title: Feature flags
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:47:26.424Z
+timestamp: 2026-12-15T17:51:19.873Z
 source: agentmemory
-graph_id: gn_mwtz26xm_3ad7bbaca638
+graph_id: gn_mxozzyo1_a9bcd31602ce
 ---
 # Node
 

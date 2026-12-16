@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect recovery log
+description: tailing /tmp/recover_all.log to check status of session recovery
 resource: agentmemory://observation/obs_mwtz34sz_e9122f1b9168
-tags: ["observation"]
+tags: ["data recovery", "compression failure", "log analysis", "commandrun"]
 timestamp: 2026-11-24T00:44:56.723677+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":575,"error_message":null,"is_error":false,"status":"ok","task_id":"local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650","tool_call_id":"call-46e5ada7-135c-4228-8c56-1e105594468d","tool_input":{"command":"tail -n 40 /tmp/recover_all.log 2>&1","timeout":10},"tool_name":"terminal","tool_output":"{\"output\": \"=== Checkpoint 7500/10062: recovered=0, failed=2, attemp…
+The user inspected the recovery log to assess the success rate of a recovery process. The log shows that out of 2 attempted recoveries, both failed due to a compression error, indicating a systematic issue with the compression step during recovery.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Total sessions processed: 10062
+- Total attempted recovery: 2
+- Total recovered: 0
+- Total failed: 2
+- Failure reason: compression_failed
+- Failing observation IDs: obs_mwtdjnhx_0fbd23c10166, obs_mwtdkemx_53a004cdced6
+
+## Concepts
+- data recovery
+- compression failure
+- log analysis
+
+## Files
+- `/tmp/recover_all.log`
+
+_Importance: 5 · Confidence: 1_

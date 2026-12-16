@@ -19,8 +19,8 @@ session_id: local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8f
 
 ## Observations
 
-* [observation](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56guwt_70ee3b7e1a2f.md)
-* [observation](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56gyl2_1fc4087a7115.md)
+* [Verify Samba mount script and current mounts](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56guwt_70ee3b7e1a2f.md)
+* [Read mount-samba-shares.sh](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56gyl2_1fc4087a7115.md)
 * [observation](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56h4lc_b3bb5477b72f.md)
 * [observation](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56h8yq_1541bc924e0d.md)
 * [observation](observations/local-b4c0c5ea0cd42343f37a9b2e9be66dd067f0fe4fbea2382d801d6c1ec6ab8fd7/obs_mw56hg1t_36350429fdfe.md)

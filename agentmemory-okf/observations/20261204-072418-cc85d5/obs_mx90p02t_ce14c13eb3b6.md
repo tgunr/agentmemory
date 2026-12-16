@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: browser_exec failed during JS evaluation
+description: Execution of complex browser automation script failed
 resource: agentmemory://observation/obs_mx90p02t_ce14c13eb3b6
-tags: ["observation"]
+tags: ["browser automation", "CDP (Chrome DevTools Protocol)", "JS evaluation", "mobile emulation", "canvas image processing", "error"]
 timestamp: 2026-12-04T13:26:29.285105+00:00
 source: agentmemory
 session_id: 20261204_072418_cc85d5
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":168,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-2-0321eb86","tool_call_id":"call_aFlpD5elRLifRY6QRAjdT6Us","tool_input":{"code":"# Test keyboard close and mobile viewport fitting\nprint(js(\"JSON.stringify((()=>{let i=document.querySelector('#lbImg'),c=document.createElement('canvas');c.width=i.naturalWidth;c.height=i.naturalHeight;let x=c.getContext('2d');x.d…
+An attempt to run a complex browser automation script designed to test keyboard closing, mobile viewport fitting, and image bounding box calculations failed. The traceback indicates the error happened during JavaScript evaluation within the browser harness.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The script attempted to calculate ink bounds of an image using a canvas element.
+- The script included CDP commands for keyboard events (Escape key) and mobile device emulation (375x667).
+- The execution failed with a Python traceback in `browser_harness/helpers.py` during `_js_evaluate`.
+- Error occurred while running `browser_use_shot.py`.
+
+## Concepts
+- browser automation
+- CDP (Chrome DevTools Protocol)
+- JS evaluation
+- mobile emulation
+- canvas image processing
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/tools/browser_use_shot.py`
+
+_Importance: 5 · Confidence: 1_

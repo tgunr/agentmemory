@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: pyobjc
+title: PyObjC
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.497Z
+timestamp: 2026-12-15T19:54:09.520Z
 source: agentmemory
-graph_id: gn_mwtz26oj_d0bf38a78f86
+graph_id: gn_mxp4dx4g_cdc4b9916239
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: lefthook
+title: Lefthook
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-26T21:35:27.444Z
+timestamp: 2026-12-15T18:51:28.559Z
 source: agentmemory
-graph_id: gn_mwwrhgv2_e8f92dafbee9
+graph_id: gn_mxp25b5b_dd782bae82bc
 ---
 # Node
 

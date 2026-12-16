@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: apple-mail
+description: Details on searching and reading Apple Mail messages on disk
 resource: agentmemory://observation/obs_mx3c4wsx_c266969aa018
-tags: ["observation"]
+tags: ["on-disk mail storage", ".emlx files", "Apple Mail directory structure", "grep search patterns", "AppleScript automation", "discovery"]
 timestamp: 2026-11-30T14:00:10.257219+00:00
 source: agentmemory
 session_id: local-c14787bcb7fb73bf86111f675c9a0b155fe83c678631300fda8215ca3a231b33
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":88,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:c78a852504d54d468b92ce8e56f2314a","tool_call_id":"call_78cc2ced07cd4039add1c94bf9ad5f86","tool_input":{"name":"apple-mail"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"apple-mail\", \"description\": \"Use when searching or reading Apple Mail messages on disk.\", \"tags\":…
+The agent discovered the `apple-mail` skill, which provides a method for searching Apple Mail messages by directly querying the on-disk `.emlx` files. This bypasses common issues with AppleScript timeouts and Spotlight indexing limitations.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Direct disk access to `~/Library/Mail/V10/` is more reliable than AppleScript, CLI tools, or Spotlight.
+- Mail messages are stored as `.emlx` files in a nested directory structure under account UUIDs.
+- Searching requires sequential, single-term `grep -ril` commands; multi-term loops cause exit code 255.
+- `grep` is literal; must search variants (e.g., "print head", "print-head", "printhead") to ensure coverage.
+- `osascript` can be used to enumerate account names quickly, even when message counts hang.
+
+## Concepts
+- on-disk mail storage
+- .emlx files
+- Apple Mail directory structure
+- grep search patterns
+- AppleScript automation
+
+## Files
+- `~/Library/Mail/V10/`
+
+_Importance: 5 · Confidence: 1_

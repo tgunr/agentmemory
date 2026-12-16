@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: List browser vault credentials
+description: Querying browser_vault for available login items
 resource: agentmemory://observation/obs_mxf0m7lg_8e0a3778b6dc
-tags: ["observation"]
+tags: ["credential management", "browser vault", "authentication", "discovery"]
 timestamp: 2026-12-08T18:10:56.116688+00:00
 source: agentmemory
 session_id: local-928fbe6075ffb2e97fbcb7ceebe21f6140aaec2278e549395ac84fa8a7a481ea
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":421,"error_message":null,"is_error":false,"status":"ok","task_id":"local-928fbe6075ffb2e97fbcb7ceebe21f6140aaec2278e549395ac84fa8a7a481ea","tool_call_id":"call_b9a424e71110071536a2106c","tool_input":{"action":"list"},"tool_name":"browser_vault","tool_output":"{\"success\": true, \"items\": [{\"handle\": \"vault_ec5b37d77779\", \"backend\": \"local\", \"label\": \"auth.araglegal.com…
+The browser_vault was queried to list available credentials. The tool returned two active local credentials for auth.araglegal.com and rsync.net, while noting that the Bitwarden backend requires unlocking.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Found login credential for auth.araglegal.com with identifier davec@mac.com
+- Found login credential for rsync.net with identifier fm1865b
+- Bitwarden backend is currently locked
+
+## Concepts
+- credential management
+- browser vault
+- authentication
+
+_Importance: 2 · Confidence: 1_

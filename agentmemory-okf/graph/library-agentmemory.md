@@ -1,15 +1,15 @@
 ---
 type: GraphLibrary
-title: agentmemory
+title: @agentmemory
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-15T05:53:29.988Z
+timestamp: 2026-12-15T19:54:34.433Z
 source: agentmemory
-graph_id: gn_mxoactqc_b302e6ec9480
+graph_id: gn_mxp4egch_9fb94718511a
 ---
 # Node
 
 - **Type:** library
 
 ## Properties
-- `function`: log rotation
+- `installation_method`: Homebrew

@@ -3,7 +3,7 @@ type: GraphConcept
 title: gateway testing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-26T18:35:24.453Z
+timestamp: 2026-12-15T17:51:42.301Z
 source: agentmemory
 graph_id: gn_mwxw7gkl_176e7221fa78
 ---

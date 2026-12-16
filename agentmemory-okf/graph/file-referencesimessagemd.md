@@ -3,7 +3,7 @@ type: GraphFile
 title: references/imessage.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-25T15:01:59.235Z
+timestamp: 2026-12-16T00:02:53.747Z
 source: agentmemory
 graph_id: gn_mrtd1ane_c563ac33e97b
 ---
@@ -12,4 +12,4 @@ graph_id: gn_mrtd1ane_c563ac33e97b
 - **Type:** file
 
 ## Properties
-- `description`: iMessage integration reference document
+- `description`: macOS integration documentation

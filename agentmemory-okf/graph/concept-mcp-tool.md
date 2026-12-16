@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: mcp_tool
+title: MCP tool
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:43:12.498Z
+timestamp: 2026-12-15T18:51:28.556Z
 source: agentmemory
-graph_id: gn_mwtyzrn9_f2ecf154fd87
+graph_id: gn_mxp25b58_06a57143ec66
 ---
 # Node
 

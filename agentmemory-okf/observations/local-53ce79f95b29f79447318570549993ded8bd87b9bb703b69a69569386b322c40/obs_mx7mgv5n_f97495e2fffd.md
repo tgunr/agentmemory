@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Discover MCP tools for events, location, and reminders
+description: Tool description retrieval via tool_describe
 resource: agentmemory://observation/obs_mx7mgv5n_f97495e2fffd
-tags: ["observation"]
+tags: ["MCP tools", "calendar API", "reminders API", "location services", "discovery"]
 timestamp: 2026-12-03T14:00:28.859645+00:00
 source: agentmemory
 session_id: local-53ce79f95b29f79447318570549993ded8bd87b9bb703b69a69569386b322c40
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":449,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:5c158f71fbaf4ce6a73f344b45c02319","tool_call_id":"call_df57ee54875143129381f149e66b8d3e","tool_input":{"names":["mcp__iMCP__events_fetch","mcp__iMCP__location_current","mcp__iMCP__reminders_fetch"]},"tool_name":"tool_describe","tool_output":"{\"tools\": {\"mcp__iMCP__events_fetch\": {\"description\…
+The system retrieved the schemas for three specific MCP tools. This provides the necessary parameter definitions to interact with the user's calendar, location, and reminder services.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- mcp__iMCP__events_fetch allows filtering calendar events by availability, calendars, time range, query, and status.
+- mcp__iMCP__location_current retrieves the user's current location.
+- mcp__iMCP__reminders_fetch allows filtering reminders by completion status, time range, lists, and query.
+
+## Concepts
+- MCP tools
+- calendar API
+- reminders API
+- location services
+
+_Importance: 3 · Confidence: 1_

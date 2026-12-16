@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Permission Denied: Hermes Config Modification
+description: Attempted to patch provider configurations in ~/.hermes/config.yaml
 resource: agentmemory://observation/obs_mx78mtog_faee09ba74eb
-tags: ["observation"]
+tags: ["security-sensitive configuration", "CLI configuration management", "Hermes config", "error"]
 timestamp: 2026-12-03T07:33:12.256336+00:00
 source: agentmemory
 session_id: local-ad9a66dea868eed9510319c6fa54fcc2577022116e13bc5ebe6757ff9a64afe3
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":933,"error_message":"Refusing to write to Hermes config file: /Users/davec/.hermes/config.yaml\nAgent cannot modify security-sensitive configuration. Edit ~/.hermes/config.yaml directly or use 'hermes config' instead.","is_error":true,"status":"error","task_id":"local-ad9a66dea868eed9510319c6fa54fcc2577022116e13bc5ebe6757ff9a64afe3","tool_call_id":"call-97c2cea0-c55b-4f33-98aa-3924…
+The agent tried to update the AI provider list in the Hermes configuration to include SubQ. The operation failed because the agent is prohibited from modifying security-sensitive configuration files via standard file-writing tools.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The agent attempted to use the 'patch' tool to add 'subq' provider configuration to the Hermes config file.
+- The system blocked the write operation due to security restrictions on sensitive configuration files.
+- The error message suggests using 'hermes config' command or direct manual editing instead.
+- Target file: /Users/davec/.hermes/config.yaml
+
+## Concepts
+- security-sensitive configuration
+- CLI configuration management
+- Hermes config
+
+## Files
+- `/Users/davec/.hermes/config.yaml`
+
+_Importance: 5 · Confidence: 1_

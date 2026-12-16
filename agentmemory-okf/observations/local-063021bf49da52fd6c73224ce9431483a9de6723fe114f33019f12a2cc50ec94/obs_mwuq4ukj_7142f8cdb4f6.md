@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Git branch switch and rebase
+description: Updating the local branch with main
 resource: agentmemory://observation/obs_mwuq4ukj_7142f8cdb4f6
-tags: ["observation"]
+tags: ["git rebase", "git checkout", "branch management", "commandrun"]
 timestamp: 2026-11-24T13:22:06.403988+00:00
 source: agentmemory
 session_id: local-063021bf49da52fd6c73224ce9431483a9de6723fe114f33019f12a2cc50ec94
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1430,"error_message":null,"is_error":false,"status":"ok","task_id":"local-063021bf49da52fd6c73224ce9431483a9de6723fe114f33019f12a2cc50ec94","tool_call_id":"call-2f73fc5e-2d07-4920-b277-9aeb4ee9853c","tool_input":{"command":"cd ~/.hermes/hermes-agent && git checkout local 2>&1 && git rebase main 2>&1"},"tool_name":"terminal","tool_output":"{\"output\": \"Switched to branch 'local'\\…
+The agent navigated to the hermes-agent directory and performed a git checkout followed by a rebase. This ensures the local development branch is up to date with the main branch.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Switched to branch 'local'
+- The branch 'local' was ahead of 'origin/local' by 3 commits
+- Successfully rebased 'local' onto 'main'
+
+## Concepts
+- git rebase
+- git checkout
+- branch management
+
+## Files
+- `~/.hermes/hermes-agent`
+
+_Importance: 4 · Confidence: 1_

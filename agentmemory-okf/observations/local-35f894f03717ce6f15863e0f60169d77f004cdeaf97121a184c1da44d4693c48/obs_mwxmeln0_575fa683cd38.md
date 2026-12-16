@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: List NextCloud Calendars
+description: Querying available calendars via MCP NextCloud tool
 resource: agentmemory://observation/obs_mwxmeln0_575fa683cd38
-tags: ["observation"]
+tags: ["NextCloud", "WebDAV", "Calendar API", "discovery"]
 timestamp: 2026-11-26T14:01:01.452957+00:00
 source: agentmemory
 session_id: local-35f894f03717ce6f15863e0f60169d77f004cdeaf97121a184c1da44d4693c48
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":574,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:5151afd301ad4bc180d74f8e0eb183cd","tool_call_id":"call_e558796d5d1c463a899c8dbe59a339d1","tool_input":{},"tool_name":"mcp__NextCloud__calendar_list_calendars","tool_output":"{\"result\": \"[\\n    {\\n        \\\"name\\\": \\\"Personal\\\",\\n        \\\"path\\\": \\\"/remote.php/dav/calendars/dave…
+The agent successfully retrieved the list of available calendars from the NextCloud instance. This provides the necessary paths and permissions for subsequent calendar event management operations.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Found two calendars: 'Personal' and 'Contact birthdays'
+- 'Personal' calendar is writable and owned by 'davec'
+- 'Contact birthdays' calendar is read-only
+- Calendar paths follow WebDAV format: /remote.php/dav/calendars/...
+
+## Concepts
+- NextCloud
+- WebDAV
+- Calendar API
+
+## Files
+- `/remote.php/dav/calendars/davec/personal/`
+- `/remote.php/dav/calendars/davec/contact_birthdays/`
+
+_Importance: 3 · Confidence: 1_

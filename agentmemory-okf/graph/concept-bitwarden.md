@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: bitwarden
+title: Bitwarden
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.716Z
+timestamp: 2026-12-15T17:51:19.873Z
 source: agentmemory
-graph_id: gn_mwtz0cho_cc7c071bd471
+graph_id: gn_mxozzyo1_7f8f1aa83a29
 ---
 # Node
 

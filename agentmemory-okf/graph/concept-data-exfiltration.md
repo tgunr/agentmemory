@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Data Exfiltration
+title: data exfiltration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.863Z
+timestamp: 2026-12-15T19:53:14.400Z
 source: agentmemory
-graph_id: gn_mwtyzrrr_855952728bf6
+graph_id: gn_mxp4cqlc_42534c5cac50
 ---
 # Node
 

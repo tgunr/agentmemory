@@ -20,9 +20,9 @@ session_id: local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad
 ## Observations
 
 * [Discover productivity-tools skill](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmepz42_d98bd8b223e8.md)
-* [observation](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqb4s_97cd7f5f2898.md)
-* [observation](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqbq8_e19bc56fa9ce.md)
-* [observation](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqfhm_cd0309a463eb.md)
+* [Google Workspace Skill Documentation](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqb4s_97cd7f5f2898.md)
+* [Environment Discovery: System Date and Command Availability](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqbq8_e19bc56fa9ce.md)
+* [Check configuration files and himalaya accounts](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqfhm_cd0309a463eb.md)
 * [Himalaya Email CLI documentation](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqrgw_4ee1a871e6e4.md)
 * [himalaya envelope list command failed](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqv58_892ced7bf186.md)
 * [Himalaya command failed](observations/local-f47c2d13a98afdbeb575098ff03fd8b89124abaf766f0f6ba28bed6c37f6ad32/obs_mvmeqyi1_5d36b413a1c9.md)

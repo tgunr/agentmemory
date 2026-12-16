@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect agent repository and desktop logs
+description: Checking git history and recent system logs for debugging
 resource: agentmemory://observation/obs_mxm9js2i_c13f70ec2781
-tags: ["observation"]
+tags: ["git log", "electron-chunk-main", "socket timeout", "gateway routing", "commandrun"]
 timestamp: 2026-12-13T19:55:22.458777+00:00
 source: agentmemory
 session_id: local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":134,"error_message":null,"is_error":false,"status":"ok","task_id":"local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5","tool_call_id":"call_94d087bb7cc4","tool_input":{"command":"cd ~/.hermes/hermes-agent && git log --oneline -3 && echo ---- && ls -la ~/.hermes/logs/desktop.log && tail -c 4000 ~/.hermes/logs/desktop.log","timeout":60},"tool_name":"terminal","too…
+The user executed a compound command to view the last three git commits in the hermes-agent directory and tail the desktop log file. This provides context on recent codebase changes and current runtime behavior/errors in the desktop application.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Recent git commit 8638d83597 fixed config_schema migration and Wave-1 readers.
+- Log file located at ~/.hermes/logs/desktop.log shows recent socket/request timeouts.
+- Hermes agent is running from /Users/davec/.hermes/hermes-agent.
+- Logs indicate connection recovery for [fleet-roster] and gateway routing establishment.
+
+## Concepts
+- git log
+- electron-chunk-main
+- socket timeout
+- gateway routing
+
+## Files
+- `~/.hermes/hermes-agent`
+- `~/.hermes/logs/desktop.log`
+
+_Importance: 3 · Confidence: 1_

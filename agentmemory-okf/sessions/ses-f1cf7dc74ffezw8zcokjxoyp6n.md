@@ -27,6 +27,6 @@ session_id: ses_f1cf7dc74ffezw8zCokJXOYP6n
 * [Execute DXF preview and thumbnail generation test](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujvmbwr_1a2ed63304e2.md)
 * [Investigate LaunchServices plugins](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujvtbld_1de734706bce.md)
 * [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujw07rs_2f29ce4f21fb.md)
-* [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujw6qe2_1063d49ae5f4.md)
-* [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujwefcm_eb2680805d44.md)
+* [Update project bundle identifiers](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujw6qe2_1063d49ae5f4.md)
+* [Inspect DXF Quick Look plugin registration](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujwefcm_eb2680805d44.md)
 * [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujwl728_8d5911ee5d0f.md)

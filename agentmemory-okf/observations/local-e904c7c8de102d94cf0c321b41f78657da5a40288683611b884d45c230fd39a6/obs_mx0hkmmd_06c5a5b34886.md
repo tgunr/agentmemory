@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: email-inbox-triage
+description: Retrieved definition for the email triage skill
 resource: agentmemory://observation/obs_mx0hkmmd_06c5a5b34886
-tags: ["observation"]
+tags: ["email triage", "thread-aware prioritization", "approval batch pattern", "connector skill architecture", "discovery"]
 timestamp: 2026-11-28T14:09:03.109401+00:00
 source: agentmemory
 session_id: local-e904c7c8de102d94cf0c321b41f78657da5a40288683611b884d45c230fd39a6
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":68,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:28bc9a9741dd423db9bb17d9e1811e5c","tool_call_id":"call_poHnZaV8sOKGnks7vc5hJhkv","tool_input":{"name":"email-inbox-triage"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"email-inbox-triage\", \"description\": \"Triage an inbox: prioritize threads, draft replies safely.\", \…
+The system discovered the 'email-inbox-triage' skill documentation. This skill manages high-level inbox decision-making and thread prioritization, delegating low-level provider commands to connector skills.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: email-inbox-triage
+- Purpose: Prioritize email threads and draft safe replies.
+- Dependencies: relies on 'himalaya' or 'google-workspace' connector skills.
+- Workflow: Scope setting -> Thread retrieval -> Classification (6 dispositions) -> Drafting -> Approval batch -> Application/Verification.
+- Safety Policy: Defaults to read + draft; does not assume permission to send or delete.
+
+## Concepts
+- email triage
+- thread-aware prioritization
+- approval batch pattern
+- connector skill architecture
+
+_Importance: 5 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Python virtual environment
+title: python virtual environment
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:38.452Z
+timestamp: 2026-12-15T20:54:24.375Z
 source: agentmemory
-graph_id: gn_mwtz0644_7b79a81537da
+graph_id: gn_mxp6jed5_49d68146607b
 ---
 # Node
 

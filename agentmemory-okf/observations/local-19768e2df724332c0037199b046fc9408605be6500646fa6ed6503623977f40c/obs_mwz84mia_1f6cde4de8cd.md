@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read Desktop Theme Context
+description: /Users/davec/.hermes/hermes-agent/apps/desktop/src/themes/context.tsx
 resource: agentmemory://observation/obs_mwz84mia_1f6cde4de8cd
-tags: ["observation"]
+tags: ["React Context", "CSS Custom Properties", "Tailwind CSS", "Theme Persistence", "Per-profile settings", "fileread"]
 timestamp: 2026-11-27T16:56:53.746578+00:00
 source: agentmemory
 session_id: local-19768e2df724332c0037199b046fc9408605be6500646fa6ed6503623977f40c
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":25,"error_message":null,"is_error":false,"status":"ok","task_id":"local-19768e2df724332c0037199b046fc9408605be6500646fa6ed6503623977f40c","tool_call_id":"toolu_vrtx_01Gct1f5iSc1rkCkWdn8K2N6","tool_input":{"path":"/Users/davec/.hermes/hermes-agent/apps/desktop/src/themes/context.tsx"},"tool_name":"read_file","tool_output":"{\"content\": \"1|/**\\n2| * Desktop theme context.\\n3| *\\…
+The agent read the implementation of the desktop theme context to understand how appearance, skins, and profiles are managed and persisted. This is crucial for understanding the styling architecture and how theme changes propagate through the application.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Theme context applies active theme as CSS custom properties on :root for Tailwind compatibility.
+- Supports two independent dimensions: Mode (light/dark/system) and Skin (accent).
+- Uses localStorage keys: SKIN_KEY, MODE_KEY, PROFILE_SKINS_KEY, PROFILE_MODES_KEY, and LAST_PROFILE_KEY.
+- Implements per-profile theme inheritance, falling back to a global skin if no profile assignment exists.
+- Integrates with backend-sync for theme persistence and user-themes for custom themes.
+
+## Concepts
+- React Context
+- CSS Custom Properties
+- Tailwind CSS
+- Theme Persistence
+- Per-profile settings
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/themes/context.tsx`
+
+_Importance: 5 · Confidence: 1_

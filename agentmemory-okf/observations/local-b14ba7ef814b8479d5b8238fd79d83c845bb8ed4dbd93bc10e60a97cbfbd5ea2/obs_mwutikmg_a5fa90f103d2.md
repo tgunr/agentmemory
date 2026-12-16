@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for compression pattern in agent memory
+description: Searching for typescript files related to compression in local memory directory
 resource: agentmemory://observation/obs_mwutikmg_a5fa90f103d2
-tags: ["observation"]
+tags: ["file search", "compression", "TypeScript", "search"]
 timestamp: 2026-11-24T14:56:45.544470+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":122,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-b1c83f64-3c7e-4a9e-b4f9-0e6adb5418f5","tool_input":{"file_glob":"*.ts","limit":30,"path":"/Users/davec/.agentmemory","pattern":"compression"},"tool_name":"search_files","tool_output":"{\"total_count\": 0}","turn_id":"local-b…
+The agent attempted to find TypeScript files containing the term "compression" within the local agent memory directory. No matching files were found, suggesting either the term is not used or the files are in a different location/format.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Search path: /Users/davec/.agentmemory
+- File pattern: *.ts
+- Search term: compression
+- Result: 0 files found
+
+## Concepts
+- file search
+- compression
+- TypeScript
+
+## Files
+- `/Users/davec/.agentmemory`
+
+_Importance: 2 · Confidence: 1_

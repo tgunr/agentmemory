@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for use-statusbar-items
+description: Searching for usages and definitions of the statusbar items hook
 resource: agentmemory://observation/obs_mxaen70q_6cb829078e4a
-tags: ["observation"]
+tags: ["React hooks", "Vitest mocking", "status bar", "search"]
 timestamp: 2026-12-05T12:44:45.770291+00:00
 source: agentmemory
 session_id: local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":170,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9","tool_call_id":"call-c41dd5e2-0b46-4e22-a0d9-0977e0724e84","tool_input":{"path":"/Users/davec/.hermes/hermes-agent/apps/desktop/src","pattern":"use-statusbar-items"},"tool_name":"search_files","tool_output":"{\"total_count\": 11, \"matches_forma…
+The agent searched for all occurrences of 'use-statusbar-items' to understand its usage across the desktop application. This revealed the hook's location and its integration into various surfaces and terminal components.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Found 11 matches for the pattern "use-statusbar-items"
+- The hook is located at /Users/davec/.hermes/hermes-agent/apps/desktop/src/app/shell/hooks/use-statusbar-items.tsx (implied by test imports)
+- Usages identified in profile-rail-prefs.test.tsx, surfaces.tsx, and terminal/reveal-focus.test.ts
+- Multiple test files mock this hook using vi.mock
+
+## Concepts
+- React hooks
+- Vitest mocking
+- status bar
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/app/shell/hooks/use-statusbar-items.test.tsx`
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/app/contrib/surfaces.tsx`
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/app/right-sidebar/terminal/reveal-focus.test.ts`
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/store/profile-rail-prefs.test.tsx`
+
+_Importance: 3 · Confidence: 1_

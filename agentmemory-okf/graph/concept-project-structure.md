@@ -3,7 +3,7 @@ type: GraphConcept
 title: project structure
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T14:01:39.310Z
+timestamp: 2026-12-16T04:29:34.873Z
 source: agentmemory
 graph_id: gn_mww6zk6o_da6dc105d90c
 ---

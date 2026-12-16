@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Exit code 124
+title: exit code 124
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:28.935Z
+timestamp: 2026-12-15T20:54:24.375Z
 source: agentmemory
-graph_id: gn_mwtyzyrr_34fa627e9058
+graph_id: gn_mxp6jed4_6023e3b1440b
 ---
 # Node
 

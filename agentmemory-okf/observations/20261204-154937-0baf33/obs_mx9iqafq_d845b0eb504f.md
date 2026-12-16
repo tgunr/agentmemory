@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Execute Isolated Linux Integration Tests
+description: Testing SVG rasterizer, xattrs, and manifest logic
 resource: agentmemory://observation/obs_mx9iqafq_d845b0eb504f
-tags: ["observation"]
+tags: ["integration testing", "extended attributes (xattr)", "SVG rasterization", "binary plist", "cache manifest", "commandrun"]
 timestamp: 2026-12-04T21:51:22.454781+00:00
 source: agentmemory
 session_id: 20261204_154937_0baf33
-importance: 5
-confidence: 0.3
+importance: 6
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":26,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-b3f21736","tool_call_id":"call_FmgUkO0m4JNWmc4r86LoTRCr","tool_input":{"content":"#!/usr/bin/env python3\n\"\"\"Isolated Linux integration tests: real xattrs, SVG rasterizer and manifest.\"\"\"\nimport hashlib\nimport json\nimport os\nimport plistlib\nimport shutil\nimport subprocess\nimport sys\nimport tempfile…
+The agent is running a comprehensive suite of integration tests designed to verify how the system handles extended attributes (xattrs) for metadata, SVG rasterization, and manifest synchronization. This ensures that the 'hermes' system correctly processes tagged assets and maintains cache integrity.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tests use a specific xattr key: 'user.DosStream.com.apple.metadata:_kMDItemUserTags:$DATA'
+- Tests verify macOS-style binary plist tagging on Linux filesystems
+- The test suite validates SVG rendering, cache manifest generation, and review file integration
+- Includes edge cases for tag removal on file reuse and prevention of stale record leakage
+
+## Concepts
+- integration testing
+- extended attributes (xattr)
+- SVG rasterization
+- binary plist
+- cache manifest
+
+## Files
+- `/tmp/hermes-tagged-tests`
+
+_Importance: 6 · Confidence: 1_

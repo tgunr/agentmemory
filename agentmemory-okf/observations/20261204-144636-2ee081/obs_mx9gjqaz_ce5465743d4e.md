@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Node.js test script failed with AssertionError
+description: Execution of test.js via terminal
 resource: agentmemory://observation/obs_mx9gjqaz_ce5465743d4e
-tags: ["observation"]
+tags: ["Node.js AssertionError", "unstable flags", "ERR_ASSERTION", "commandrun"]
 timestamp: 2026-12-04T20:50:17.195658+00:00
 source: agentmemory
 session_id: 20261204_144636_2ee081
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":188,"error_message":"exit 1","is_error":true,"status":"error","task_id":"sa-1-ac087af4","tool_call_id":"call_1R7UEEiaMCzdcDnFtF7PXf4M","tool_input":{"command":"node /tmp/epoxy-pocket-study/test.js","timeout":120,"workdir":"/Volumes/www"},"tool_name":"terminal","tool_output":"{\"output\": \"node:internal/assert/utils:77\\n    throw err;\\n    ^\\n\\nAssertionError [ERR_ASSERTION]: T…
+A test script located in a temporary directory failed due to an assertion error regarding unstable flags. The specific logic checking for 'merge' in the unstable labels evaluated to false, indicating a mismatch in the expected environment state or flag configuration.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: node /tmp/epoxy-pocket-study/test.js
+- Error type: AssertionError [ERR_ASSERTION]
+- Failed expression: assert(unstable.flags[unstable.labels[15*W+35]].includes('merge'))
+- Node.js version: v22.22.3
+- Exit code: 1
+
+## Concepts
+- Node.js AssertionError
+- unstable flags
+- ERR_ASSERTION
+
+## Files
+- `/tmp/epoxy-pocket-study/test.js`
+
+_Importance: 5 · Confidence: 1_

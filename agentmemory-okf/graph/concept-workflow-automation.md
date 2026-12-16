@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Workflow automation
+title: workflow automation
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:37.172Z
+timestamp: 2026-12-15T18:51:28.556Z
 source: agentmemory
-graph_id: gn_mwtz054k_cbdb65e73f3e
+graph_id: gn_mxp25b58_7ffe263bf1f7
 ---
 # Node
 

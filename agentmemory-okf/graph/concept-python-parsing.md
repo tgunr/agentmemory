@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Python parsing
+title: python parsing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.934Z
+timestamp: 2026-12-15T18:51:28.560Z
 source: agentmemory
-graph_id: gn_mwtyzrtq_e3e6d83b0941
+graph_id: gn_mxp25b5c_ce7949d1b09d
 ---
 # Node
 

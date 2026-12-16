@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: service-debugging
+description: Detailed documentation for debugging long-running local daemons
 resource: agentmemory://observation/obs_mx90hhi9_c4dc9aaa2efa
-tags: ["observation"]
+tags: ["service debugging", "systemd unit configuration", "namespace isolation", "daemon troubleshooting", "launchd", "runtime directory", "discovery"]
 timestamp: 2026-12-04T13:20:38.625425+00:00
 source: agentmemory
 session_id: 20261204_072028_f252ec
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":177,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-1649c041","tool_call_id":"call_68886c3e3099468fac4dec44ed7305a7","tool_input":{"name":"service-debugging"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"service-debugging\", \"description\": \"Debug local daemons with selective endpoint failures.\", \"tags\": [\"debugging\", \"services…
+The agent discovered the 'service-debugging' skill, which provides a systematic methodology for debugging services that are running but misbehaving, particularly when environmental namespaces or service managers (systemd/launchd) are the suspected cause.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The skill 'service-debugging' is designed for troubleshooting long-running local services (Node/Python daemons) under launchd or systemd.
+- Key troubleshooting technique: Use `systemd-run --wait --uid=<unit user> <cmd>` to replay commands in a fresh transient unit to isolate environment/namespace issues from application code.
+- Common systemd failure modes: Missing runtime directories (use `RuntimeDirectory=`), mount dependencies (use `RequiresMountsFor=`), and namespace/shadow mount issues (detected via `findmnt -T <path>`).
+- Identifies '203/EXEC' errors as potential indicators of broken namespace roots rather than simple permission or binary existence issues.
+
+## Concepts
+- service debugging
+- systemd unit configuration
+- namespace isolation
+- daemon troubleshooting
+- launchd
+- runtime directory
+
+_Importance: 5 · Confidence: 1_

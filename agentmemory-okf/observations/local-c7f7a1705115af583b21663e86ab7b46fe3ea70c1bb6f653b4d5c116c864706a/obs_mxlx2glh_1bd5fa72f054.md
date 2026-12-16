@@ -1,17 +1,26 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: List Calendar Events
+description: Querying apple_mcp calendar for events between 2026-12-13 and 2026-12-14
 resource: agentmemory://observation/obs_mxlx2glh_1bd5fa72f054
-tags: ["observation"]
+tags: ["calendar events", "MCP tool usage", "discovery"]
 timestamp: 2026-12-13T14:05:59.045592+00:00
 source: agentmemory
 session_id: local-c7f7a1705115af583b21663e86ab7b46fe3ea70c1bb6f653b4d5c116c864706a
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":198,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:9cfc053deae34abb8197dd9b886984a0","tool_call_id":"call_2TDOzpmMvKi9bUiXZtHU6lDM","tool_input":{"fromDate":"2026-12-13T00:00:00-06:00","limit":100,"operation":"list","toDate":"2026-12-14T00:00:00-06:00"},"tool_name":"mcp__apple_mcp__calendar","tool_output":"{\"result\": \"No events found from 12/13/…
+The agent attempted to retrieve calendar events for a specific 24-hour window to check for scheduled activities. The tool returned an empty result set, indicating no events are scheduled for those dates.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The operation performed was a 'list' request via the mcp__apple_mcp__calendar tool.
+- Time range: 2026-12-13T00:00:00-06:00 to 2026-12-14T00:00:00-06:00.
+- No calendar events were found within the specified period.
+
+## Concepts
+- calendar events
+- MCP tool usage
+
+_Importance: 2 · Confidence: 1_

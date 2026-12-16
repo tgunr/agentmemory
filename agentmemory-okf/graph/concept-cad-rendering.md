@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: cad rendering
+title: CAD rendering
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.934Z
+timestamp: 2026-12-15T20:54:24.375Z
 source: agentmemory
-graph_id: gn_mwtyzrtr_1583c49d8678
+graph_id: gn_mxp6jed5_1c41ded80f3e
 ---
 # Node
 

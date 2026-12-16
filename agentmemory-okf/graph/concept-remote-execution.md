@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Remote Execution
+title: remote execution
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:38.023Z
+timestamp: 2026-12-15T20:54:24.375Z
 source: agentmemory
-graph_id: gn_mwtz05s7_ba747c2ec64e
+graph_id: gn_mxp6jed5_ccf5821accac
 ---
 # Node
 

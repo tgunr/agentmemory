@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Tool Discovery: session_search
+description: Detailed specification of the session_search tool
 resource: agentmemory://observation/obs_mwz3zce0_fc845ad8f298
-tags: ["observation"]
+tags: ["FTS5", "session discovery", "conversation history search", "context retrieval", "discovery"]
 timestamp: 2026-11-27T15:00:48.888390+00:00
 source: agentmemory
 session_id: local-aa885a835849a59d1e60d10489cb5adfb6225048ff2dff5bdaed1457f0929a1d
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":15,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:d83aeb5238b5:2f4303258b0e4aa0b73efd33813f75b6","tool_call_id":"call_ea0f197f43c34662a43c99ef5623a316","tool_input":{"names":["session_search"]},"tool_name":"tool_describe","tool_output":"{\"tools\": {\"session_search\": {\"description\": \"Search or read past Hermes conversations (FTS5), or scroll inside one. Fo…
+The agent inspected the definition of the session_search tool to understand how to retrieve and navigate past conversation history. This allows the agent to perform exploratory recall and provide context from previous interactions.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- session_search uses FTS5 to search past Hermes conversations.
+- The tool supports four operational shapes: discovery (query), scroll (session_id + around_message_id), read (session_id), and browse (no args).
+- Discovery shape parameters include query, limit, sort (newest/oldest), detail (adaptive/full), after, before, and exclude_session_ids.
+- Scroll shape parameters include session_id, around_message_id, and window size (1-20).
+- Search results are actual DB messages and do not involve LLM generation.
+
+## Concepts
+- FTS5
+- session discovery
+- conversation history search
+- context retrieval
+
+_Importance: 3 · Confidence: 1_

@@ -3,7 +3,7 @@ type: GraphFunction
 title: skill_view
 description: AgentMemory graph node (function)
 tags: ["function"]
-timestamp: 2026-12-14T16:53:42.434Z
+timestamp: 2026-12-15T18:52:02.751Z
 source: agentmemory
 graph_id: gn_mrtd248x_1dcb6b210ea7
 ---
@@ -13,5 +13,5 @@ graph_id: gn_mrtd248x_1dcb6b210ea7
 
 ## Properties
 - `description`: Tool to view skill details and supporting files.
-- `purpose`: View specific skill details
+- `purpose`: Understand capabilities of a skill.
 - `status`: ok

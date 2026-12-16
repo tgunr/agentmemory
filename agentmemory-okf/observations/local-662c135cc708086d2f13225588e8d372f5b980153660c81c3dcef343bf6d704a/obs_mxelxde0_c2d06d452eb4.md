@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Web search for Amazon Business account renaming
+description: Searching for procedures to update business names and legal entities on Amazon
 resource: agentmemory://observation/obs_mxelxde0_c2d06d452eb4
-tags: ["observation"]
+tags: ["Legal Entity Change", "Amazon Seller Central", "Tax Identity Information", "Business Profile management", "search"]
 timestamp: 2026-12-08T11:19:42.600320+00:00
 source: agentmemory
 session_id: local-662c135cc708086d2f13225588e8d372f5b980153660c81c3dcef343bf6d704a
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1949,"error_message":null,"is_error":false,"status":"ok","task_id":"local-662c135cc708086d2f13225588e8d372f5b980153660c81c3dcef343bf6d704a","tool_call_id":"call_fc24f323747f3287e70d60c5","tool_input":{"query":"Amazon Business rename account \"Business name\" account settings help"},"tool_name":"web_search","tool_output":"{\n  \"success\": true,\n  \"data\": {\n    \"web\": [\n     …
+The user searched for how to rename an Amazon Business account. The search results indicate that changing a business name involving a change in legal structure (e.g., Individual to LLC) requires updating tax identity information rather than a simple name edit.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Changing from Individual/Sole Proprietor to LLC is classified as a "Legal Entity Change" on Amazon.
+- Legal entity updates require completing the U.S. Tax Identity Information Interview under Settings > Account Info > Legal Entity.
+- If self-service fails, users must contact Selling Partner Support with LLC documentation (Articles of Organization, EIN).
+- The "Sold by..." name displayed to buyers is managed via Settings > Account Info > Your Seller Profile.
+
+## Concepts
+- Legal Entity Change
+- Amazon Seller Central
+- Tax Identity Information
+- Business Profile management
+
+_Importance: 3 · Confidence: 1_

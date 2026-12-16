@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List Ollama models
+description: Querying local Ollama API via curl
 resource: agentmemory://observation/obs_mwzg1trc_b99173ae4997
-tags: ["observation"]
+tags: ["Ollama API", "LLM quantization", "gguf", "DeepSeek-R1", "commandrun"]
 timestamp: 2026-11-27T20:38:40.104455+00:00
 source: agentmemory
 session_id: local-00da04fdda006df4dea98b1fcd9377b6ecace1da8419003a62c239550be2e3f5
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":102,"error_message":null,"is_error":false,"status":"ok","task_id":"local-00da04fdda006df4dea98b1fcd9377b6ecace1da8419003a62c239550be2e3f5","tool_call_id":"toolu_vrtx_017EEFqes58ba3DFSvTi8Wso","tool_input":{"command":"curl -s http://localhost:11434/api/ps | python3 -m json.tool"},"tool_name":"terminal","tool_output":"{\"output\": \"{\\n    \\\"models\\\": [\\n        {\\n           …
+The user executed a curl command against the local Ollama API to inspect available models. The output confirms the presence of a 14B DeepSeek-R1 distilled model running via llama.cpp.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Running model: DeepSeek-R1-Distill-Qwen-14B-Uncensored.i1-IQ1_M-1738611042937:latest
+- Model size: ~9.85 GB
+- Format: gguf (qwen2 family)
+- Context length: 32768
+- Runner: llamacpp
+
+## Concepts
+- Ollama API
+- LLM quantization
+- gguf
+- DeepSeek-R1
+
+_Importance: 2 · Confidence: 1_

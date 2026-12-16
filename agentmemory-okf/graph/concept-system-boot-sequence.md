@@ -3,7 +3,7 @@ type: GraphConcept
 title: system boot sequence
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:18.798Z
+timestamp: 2026-12-15T16:51:38.664Z
 source: agentmemory
 graph_id: gn_mwtyzqy6_9209429b2225
 ---

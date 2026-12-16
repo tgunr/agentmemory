@@ -1,0 +1,15 @@
+---
+type: GraphFile
+title: ~/.hermes/skills/productivity/google-workspace/scripts/setup.py
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-12-16T00:02:53.747Z
+source: agentmemory
+graph_id: gn_mxp4dijy_a53db041d574
+---
+# Node
+
+- **Type:** file
+
+## Properties
+- `description`: Google Workspace setup script

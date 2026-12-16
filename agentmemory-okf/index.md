@@ -6,7 +6,7 @@ description: Auto-generated OKF export of AgentMemory
 ---
 # AgentMemory OKF Bundle
 
-_Exported 2026-12-15T11:41:52.823244Z from AgentMemory v0.9.33 -> OKF v0.1_
+_Exported 2026-12-16T09:01:16.803083Z from AgentMemory v0.9.33 -> OKF v0.1_
 
 * [Session cb731076e754](sessions/cb731076e754.md) — 2 obs
 * [Session eed4ecd6b94e](sessions/eed4ecd6b94e.md) — 0 obs
@@ -2849,7 +2849,7 @@ _Exported 2026-12-15T11:41:52.823244Z from AgentMemory v0.9.33 -> OKF v0.1_
 * [Session cron_a9b330e497a5_20260929_065343](sessions/cron-a9b330e497a5-20260929-065343.md) — 11 obs
 * [Session cron_df2ba22a5941_20260929_065448](sessions/cron-df2ba22a5941-20260929-065448.md) — 4 obs
 * [Session cron_d83aeb5238b5_20260929_065549](sessions/cron-d83aeb5238b5-20260929-065549.md) — 5 obs
-* [Session 20260928_073419_a59040](sessions/20260928-073419-a59040.md) — 227 obs
+* [Session 20260928_073419_a59040](sessions/20260928-073419-a59040.md) — 282 obs
 * [Session 20260929_071815_cfed8c](sessions/20260929-071815-cfed8c.md) — 55 obs
 * [Session cron_a9b330e497a5_20260929_080050](sessions/cron-a9b330e497a5-20260929-080050.md) — 9 obs
 * [Session cron_d83aeb5238b5_20260929_090049](sessions/cron-d83aeb5238b5-20260929-090049.md) — 8 obs
@@ -10494,14 +10494,105 @@ _Exported 2026-12-15T11:41:52.823244Z from AgentMemory v0.9.33 -> OKF v0.1_
 * [Session local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42](sessions/local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42.md) — 40 obs
 * [Session local-89fa554ae3dcddd199c44c8b456b713db13f310d25e94a64a6a9d9d977bdabee](sessions/local-89fa554ae3dcddd199c44c8b456b713db13f310d25e94a64a6a9d9d977bdabee.md) — 8 obs
 * [Session local-75bdd1d4ab62bfb58cf1abff766f64b51d46aae65705d32067d8532192a74a4c](sessions/local-75bdd1d4ab62bfb58cf1abff766f64b51d46aae65705d32067d8532192a74a4c.md) — 56 obs
-* [Session local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198](sessions/local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198.md) — 59 obs
+* [Session local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198](sessions/local-10904522578afd83c51336b57455aa15f699cc2033353e646e4d6991109be198.md) — 63 obs
 * [Session local-49e0ced5dcc655f21e25b604a5ecd4a74e41b2f864723c7b81a01982dfb95ec2](sessions/local-49e0ced5dcc655f21e25b604a5ecd4a74e41b2f864723c7b81a01982dfb95ec2.md) — 1 obs
 * [Session local-13ea29e2819817303425bc413ec1c65257039f02453349faecd65524ae6ad0ba](sessions/local-13ea29e2819817303425bc413ec1c65257039f02453349faecd65524ae6ad0ba.md) — 9 obs
 * [Session local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78](sessions/local-302c31c57eb21a7338675fb1642310e16f3a55243b88a07cb8ff2960f54d5b78.md) — 1 obs
 * [Session local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679](sessions/local-2d87ec75381ab1d9d17fc7c8ee301f6f42667f29b3c9bb5873a2a9f7a77d1679.md) — 2 obs
 * [Session local-907036bd9dd526e4e9e48d4146e7140b6594d809fd365a4ca45ad02ff26e4f3a](sessions/local-907036bd9dd526e4e9e48d4146e7140b6594d809fd365a4ca45ad02ff26e4f3a.md) — 14 obs
-* [Session local-cc0f5ea17242bae046308b8f1ebf846babf1841ee67f8fb33de00f140da6503a](sessions/local-cc0f5ea17242bae046308b8f1ebf846babf1841ee67f8fb33de00f140da6503a.md) — 14 obs
+* [Session local-cc0f5ea17242bae046308b8f1ebf846babf1841ee67f8fb33de00f140da6503a](sessions/local-cc0f5ea17242bae046308b8f1ebf846babf1841ee67f8fb33de00f140da6503a.md) — 69 obs
 * [Session local-4781c5cf73e388a2c03f13deb120603044173b46076899d1fffd17772634db26](sessions/local-4781c5cf73e388a2c03f13deb120603044173b46076899d1fffd17772634db26.md) — 1 obs
+* [Session local-28b4b203808f4cce26954d76e8311e7f66cc826836eb2d3f96ffc817eb2bb4a3](sessions/local-28b4b203808f4cce26954d76e8311e7f66cc826836eb2d3f96ffc817eb2bb4a3.md) — 1 obs
+* [Session local-9f9b2c5ac972d500efa5096c03a7fbd2741650dab66341bb900963ccdfa04ae5](sessions/local-9f9b2c5ac972d500efa5096c03a7fbd2741650dab66341bb900963ccdfa04ae5.md) — 1 obs
+* [Session local-20ba62804c6a97c0e92dba227197edb88747b27537c6cf690809421c65123e5f](sessions/local-20ba62804c6a97c0e92dba227197edb88747b27537c6cf690809421c65123e5f.md) — 54 obs
+* [Session local-9e27fb11fdf2ef9d17433c21330bf45e8b8664d3c0a8ae378db6a44a3ff408a3](sessions/local-9e27fb11fdf2ef9d17433c21330bf45e8b8664d3c0a8ae378db6a44a3ff408a3.md) — 15 obs
+* [Session local-3cf828b22615373462f8c92e4ef6c82b51c8f44179cebd556fbcb4f03b713ad7](sessions/local-3cf828b22615373462f8c92e4ef6c82b51c8f44179cebd556fbcb4f03b713ad7.md) — 22 obs
+* [Session local-30c0597e60df8914891400c1d58750ddbd3c476e3c4a3dc6d0dc97d8f337fcd8](sessions/local-30c0597e60df8914891400c1d58750ddbd3c476e3c4a3dc6d0dc97d8f337fcd8.md) — 101 obs
+* [Session local-60f8938f69f1e39d2871243b5b9198f7092432048ea9b88a73d2623d33a69bbf](sessions/local-60f8938f69f1e39d2871243b5b9198f7092432048ea9b88a73d2623d33a69bbf.md) — 71 obs
+* [Session local-2e7ef63513597863defe992ff57c782094bebebb7d50ac781441d4ba91ef9304](sessions/local-2e7ef63513597863defe992ff57c782094bebebb7d50ac781441d4ba91ef9304.md) — 106 obs
+* [Session local-f21014902582909c1db11a9ccf911e44f682b330d6786b66039e9d3ba6c61261](sessions/local-f21014902582909c1db11a9ccf911e44f682b330d6786b66039e9d3ba6c61261.md) — 84 obs
+* [Session local-ace358094bb9d15b629589b369ccdc8f914f6d692b44d114089f490b1c6891ff](sessions/local-ace358094bb9d15b629589b369ccdc8f914f6d692b44d114089f490b1c6891ff.md) — 22 obs
+* [Session local-aaf78689287eac422bd4de823365e05be27ebcf6876fe6cf63c7925dd097a824](sessions/local-aaf78689287eac422bd4de823365e05be27ebcf6876fe6cf63c7925dd097a824.md) — 1 obs
+* [Session local-0223aaf40a834e700faad911d94e08dba5ad95c9ffaeb4c10171c8a9e07e0687](sessions/local-0223aaf40a834e700faad911d94e08dba5ad95c9ffaeb4c10171c8a9e07e0687.md) — 12 obs
+* [Session local-e46bedce477bbf6a37593543ed851b2850ace0d94fd6e12858f5564ae44213d5](sessions/local-e46bedce477bbf6a37593543ed851b2850ace0d94fd6e12858f5564ae44213d5.md) — 14 obs
+* [Session local-80a44513d0079339733563bf12a12be5ee1a4d78c2a530bc505a694485c505d5](sessions/local-80a44513d0079339733563bf12a12be5ee1a4d78c2a530bc505a694485c505d5.md) — 114 obs
+* [Session local-758513eebacecc0459f9c34bcc3d74b77de0fe74a660c6d621e4c22c96bea0d5](sessions/local-758513eebacecc0459f9c34bcc3d74b77de0fe74a660c6d621e4c22c96bea0d5.md) — 10 obs
+* [Session local-b5638df83c78941e7d4c4826bf561a957247b34442893dff4b2a7f7099da742e](sessions/local-b5638df83c78941e7d4c4826bf561a957247b34442893dff4b2a7f7099da742e.md) — 104 obs
+* [Session local-7b11e82527e3642aabbe6040ef16e72cc9032cccc896075bacbfd0df6e45c892](sessions/local-7b11e82527e3642aabbe6040ef16e72cc9032cccc896075bacbfd0df6e45c892.md) — 17 obs
+* [Session local-3792dd23d4773196901026ae79abb3ef416041ad6e2f83dc71e31d196dbaf395](sessions/local-3792dd23d4773196901026ae79abb3ef416041ad6e2f83dc71e31d196dbaf395.md) — 81 obs
+* [Session local-c176d08b96b027bddea0b7dd4b38219b6e0247739c983e13ff1bd98fd3666b26](sessions/local-c176d08b96b027bddea0b7dd4b38219b6e0247739c983e13ff1bd98fd3666b26.md) — 2 obs
+* [Session local-f1828606f64443f46a17f93ee1f31900ace15d37cb15fbe12b84fa4849e5d3ca](sessions/local-f1828606f64443f46a17f93ee1f31900ace15d37cb15fbe12b84fa4849e5d3ca.md) — 17 obs
+* [Session local-02687f09c1becde0555d3822a4a28f450e576dfb282fb9822bbc3aa8b1a7b6d0](sessions/local-02687f09c1becde0555d3822a4a28f450e576dfb282fb9822bbc3aa8b1a7b6d0.md) — 70 obs
+* [Session local-2c30420c24f33bcb68517923fcb51350724330479f994f6dd439fc615465b556](sessions/local-2c30420c24f33bcb68517923fcb51350724330479f994f6dd439fc615465b556.md) — 115 obs
+* [Session local-84b5491a38987ee7a7c1ac8440ec3864bdcf54f0a0893fc2f0171a03e7f5e0bf](sessions/local-84b5491a38987ee7a7c1ac8440ec3864bdcf54f0a0893fc2f0171a03e7f5e0bf.md) — 10 obs
+* [Session local-4e85a0d0deb86d7724a34da89e732f7c5783e046ac8926954e9c12cad4c90076](sessions/local-4e85a0d0deb86d7724a34da89e732f7c5783e046ac8926954e9c12cad4c90076.md) — 45 obs
+* [Session local-8eb731d20960134b861630891c444dd2217b4389f92180352473176166d71a69](sessions/local-8eb731d20960134b861630891c444dd2217b4389f92180352473176166d71a69.md) — 72 obs
+* [Session local-10a9c0ece79a6daff5a4a662dfa4b51a9e96f210181129d277539cd34d042e26](sessions/local-10a9c0ece79a6daff5a4a662dfa4b51a9e96f210181129d277539cd34d042e26.md) — 6 obs
+* [Session local-2588e74203baba2aefe405a27258a28ffc6ec438a71223862ad1e46901d365b5](sessions/local-2588e74203baba2aefe405a27258a28ffc6ec438a71223862ad1e46901d365b5.md) — 78 obs
+* [Session local-8ac1c92c2489f843100d4d2e088f862fa0317ad277153f7e1840de6ea12a9cb5](sessions/local-8ac1c92c2489f843100d4d2e088f862fa0317ad277153f7e1840de6ea12a9cb5.md) — 58 obs
+* [Session local-4c54a4e81f072474add58765c2ebc60bacbcbfd374b777aa6ceed95d16d83328](sessions/local-4c54a4e81f072474add58765c2ebc60bacbcbfd374b777aa6ceed95d16d83328.md) — 14 obs
+* [Session local-bf8e0f948c58ea7efb555fbfea9ac8eb0fdd2aa5c000a3205dbb89cb87d55591](sessions/local-bf8e0f948c58ea7efb555fbfea9ac8eb0fdd2aa5c000a3205dbb89cb87d55591.md) — 81 obs
+* [Session ed0feb10b217](sessions/ed0feb10b217.md) — 4 obs
+* [Session local-1c07f48a12a889e7ada40a97dbc3f418e840ed9b6d6a76c8958aa67c1f026026](sessions/local-1c07f48a12a889e7ada40a97dbc3f418e840ed9b6d6a76c8958aa67c1f026026.md) — 18 obs
+* [Session local-adb07e72de14bbbc9458907c42322e5d27f40336eedbe8512cdc8fec563b352f](sessions/local-adb07e72de14bbbc9458907c42322e5d27f40336eedbe8512cdc8fec563b352f.md) — 89 obs
+* [Session local-7350fd1bc93ff9856d8553a6c895bcf6b4015adaa64d734c627bccf96965f47d](sessions/local-7350fd1bc93ff9856d8553a6c895bcf6b4015adaa64d734c627bccf96965f47d.md) — 24 obs
+* [Session local-30172f8c132de26eb9b5f601cc3debee00b6abccdcd0034c4b5975cbb5bb14bd](sessions/local-30172f8c132de26eb9b5f601cc3debee00b6abccdcd0034c4b5975cbb5bb14bd.md) — 46 obs
+* [Session local-0a51e9fb6842eefe47b3205b1c3e33d2f2d291e0b0147cb8d82a5873906e4bd8](sessions/local-0a51e9fb6842eefe47b3205b1c3e33d2f2d291e0b0147cb8d82a5873906e4bd8.md) — 12 obs
+* [Session local-4809ca9e5d3e2a7df49e6050e07d7f5c03882a417068cba356a3d2997e646e13](sessions/local-4809ca9e5d3e2a7df49e6050e07d7f5c03882a417068cba356a3d2997e646e13.md) — 13 obs
+* [Session local-6b21ec2c0ca65d8aff6f1f94b012137f37099f27b5f33e493efee258f4293e06](sessions/local-6b21ec2c0ca65d8aff6f1f94b012137f37099f27b5f33e493efee258f4293e06.md) — 11 obs
+* [Session local-e794e8af3b08edf2eb8c037081629dcd5480f12949929dc236e1694514a705c0](sessions/local-e794e8af3b08edf2eb8c037081629dcd5480f12949929dc236e1694514a705c0.md) — 9 obs
+* [Session local-252e2e2bbf021afb46d2e2fdacd03e99cbed67fd50404892a0865f065f9749d7](sessions/local-252e2e2bbf021afb46d2e2fdacd03e99cbed67fd50404892a0865f065f9749d7.md) — 73 obs
+* [Session local-55cc9c159cf70960467ff2b550a475911a1d6991f60deafdc79befa45fd652e1](sessions/local-55cc9c159cf70960467ff2b550a475911a1d6991f60deafdc79befa45fd652e1.md) — 6 obs
+* [Session local-55e612faa1c5d77bb984dec9403ae4df998fc4ab58a227ce39269258d2c65b77](sessions/local-55e612faa1c5d77bb984dec9403ae4df998fc4ab58a227ce39269258d2c65b77.md) — 14 obs
+* [Session local-817e64e68086bdeb78a0a4f19fe1c1a506f45e21f108e61360c2a2eaa0362a53](sessions/local-817e64e68086bdeb78a0a4f19fe1c1a506f45e21f108e61360c2a2eaa0362a53.md) — 3 obs
+* [Session local-b9819cfee2f949bf3e5148edc84921576ec468c8027a69cdb4585e85aad828db](sessions/local-b9819cfee2f949bf3e5148edc84921576ec468c8027a69cdb4585e85aad828db.md) — 7 obs
+* [Session local-23f5ce93eec3a5b6dddcd95c86690d56d9b2fb995c4de2080931d39792e174eb](sessions/local-23f5ce93eec3a5b6dddcd95c86690d56d9b2fb995c4de2080931d39792e174eb.md) — 10 obs
+* [Session local-597d98abdc7005242c82ccc21efe030e7911633e6eb0880b2c21d09426525a90](sessions/local-597d98abdc7005242c82ccc21efe030e7911633e6eb0880b2c21d09426525a90.md) — 12 obs
+* [Session local-cc0885e5c16604a281187591998e0b78269f3318882e3b969c673569e033dce2](sessions/local-cc0885e5c16604a281187591998e0b78269f3318882e3b969c673569e033dce2.md) — 19 obs
+* [Session local-1a6470f9520f16e7a71c29dcfff2786eb52469f7179967f499fcb97cfcb6edbe](sessions/local-1a6470f9520f16e7a71c29dcfff2786eb52469f7179967f499fcb97cfcb6edbe.md) — 15 obs
+* [Session local-d466035dfd1a3c82aff8fc00593e128eb7117021e49b62b1baa79e80a1f13937](sessions/local-d466035dfd1a3c82aff8fc00593e128eb7117021e49b62b1baa79e80a1f13937.md) — 75 obs
+* [Session local-5176bda7bb4c5f06ca3a3daa816753f7a5ff96ad32de09993064009f93bddebb](sessions/local-5176bda7bb4c5f06ca3a3daa816753f7a5ff96ad32de09993064009f93bddebb.md) — 16 obs
+* [Session local-30b19ab6df1ea51336018a63a6a58c45503bb259b4256b4768da2c1c0e6e6ce2](sessions/local-30b19ab6df1ea51336018a63a6a58c45503bb259b4256b4768da2c1c0e6e6ce2.md) — 32 obs
+* [Session local-478db576197874f4d6cf5710f5fa2476bd1042de50070e606f223d8a4d91a8a0](sessions/local-478db576197874f4d6cf5710f5fa2476bd1042de50070e606f223d8a4d91a8a0.md) — 32 obs
+* [Session local-ae716b70fc8def6bb0c0ef3f2def268a365d9d198423f2641cdf13c3ea6c519f](sessions/local-ae716b70fc8def6bb0c0ef3f2def268a365d9d198423f2641cdf13c3ea6c519f.md) — 39 obs
+* [Session local-74a7dae11ccc5ee68264003ba16da7e4f3501f489c46c6c8514d79f6d8d5f1f1](sessions/local-74a7dae11ccc5ee68264003ba16da7e4f3501f489c46c6c8514d79f6d8d5f1f1.md) — 23 obs
+* [Session local-28bb0776abd25da26cd03d390ee293ed37003f9c5ef6f50b3e5cba3a178b5757](sessions/local-28bb0776abd25da26cd03d390ee293ed37003f9c5ef6f50b3e5cba3a178b5757.md) — 10 obs
+* [Session local-09d6c0e21f217f7800c57657ae100a477782b24084a7cace3b855a17287d4055](sessions/local-09d6c0e21f217f7800c57657ae100a477782b24084a7cace3b855a17287d4055.md) — 16 obs
+* [Session local-2760f0cd5ddac39db74f8ad383f91712a20bb31b48276d915bb33e3495deb8fe](sessions/local-2760f0cd5ddac39db74f8ad383f91712a20bb31b48276d915bb33e3495deb8fe.md) — 25 obs
+* [Session local-eb68aa9046af4c36029cbe4f36b403a28f10de83580417e40b554850a8171b1b](sessions/local-eb68aa9046af4c36029cbe4f36b403a28f10de83580417e40b554850a8171b1b.md) — 15 obs
+* [Session local-e0252139d301a32fe77e1c5bf4c1ff1f736101c102680ea1f1c7ba00924cbaf6](sessions/local-e0252139d301a32fe77e1c5bf4c1ff1f736101c102680ea1f1c7ba00924cbaf6.md) — 12 obs
+* [Session local-a6d25dd384c2c911205a9d16e7d51a31cfcfcd0e7383baf8cb5295bf32cd3e21](sessions/local-a6d25dd384c2c911205a9d16e7d51a31cfcfcd0e7383baf8cb5295bf32cd3e21.md) — 55 obs
+* [Session local-78a62c4d9c93cdc5f197b093897dc978656f22b4d1446d92193e773aac2e2f97](sessions/local-78a62c4d9c93cdc5f197b093897dc978656f22b4d1446d92193e773aac2e2f97.md) — 9 obs
+* [Session local-84ed7326f3873ad59166f9b14c8e8d5593fc7c7fff19d5402f6616c39eacc28e](sessions/local-84ed7326f3873ad59166f9b14c8e8d5593fc7c7fff19d5402f6616c39eacc28e.md) — 8 obs
+* [Session local-aaf4448c84be78dbc5072204e8174d52b36ee82927488c45e5c61668a2912e73](sessions/local-aaf4448c84be78dbc5072204e8174d52b36ee82927488c45e5c61668a2912e73.md) — 1 obs
+* [Session local-0cb0418a25a7dcd5795c73750f6c10b6603c0759156b54f5ff133876d52c4dc3](sessions/local-0cb0418a25a7dcd5795c73750f6c10b6603c0759156b54f5ff133876d52c4dc3.md) — 3 obs
+* [Session local-4f15641842da7cc4d137988a526f126850c6c2efb31765537c7ad1614c608a57](sessions/local-4f15641842da7cc4d137988a526f126850c6c2efb31765537c7ad1614c608a57.md) — 22 obs
+* [Session local-a839098771f267ada3244251123923b9ea9378d3739327367809e4c7692e55b0](sessions/local-a839098771f267ada3244251123923b9ea9378d3739327367809e4c7692e55b0.md) — 1 obs
+* [Session local-12d17836a67e8f9962584dcc9f546fdbc02e54f0a4b9ac732010ec7295522728](sessions/local-12d17836a67e8f9962584dcc9f546fdbc02e54f0a4b9ac732010ec7295522728.md) — 6 obs
+* [Session local-7bb2bf7aaa2dc5a8f313b757afb4c7cc48c491ca10f467b6dabfe2fc3b2520ae](sessions/local-7bb2bf7aaa2dc5a8f313b757afb4c7cc48c491ca10f467b6dabfe2fc3b2520ae.md) — 1 obs
+* [Session local-fa13b3d5d4f55e065843b2008cec7c16f0a28f6aa138336018dd268f71024363](sessions/local-fa13b3d5d4f55e065843b2008cec7c16f0a28f6aa138336018dd268f71024363.md) — 11 obs
+* [Session local-3618ee2df2d05d00973901442b44e41419c372b53bdcd5fd6b34f32d3abebb1e](sessions/local-3618ee2df2d05d00973901442b44e41419c372b53bdcd5fd6b34f32d3abebb1e.md) — 1 obs
+* [Session local-05460210b05f9fdd26b6a198d6304a212b426ed82899207a632ec6f38037a1dd](sessions/local-05460210b05f9fdd26b6a198d6304a212b426ed82899207a632ec6f38037a1dd.md) — 1 obs
+* [Session local-c9782f341edbc6042363cc20688f5cb6f23cd0cf82c00a02bf2eff186448a70b](sessions/local-c9782f341edbc6042363cc20688f5cb6f23cd0cf82c00a02bf2eff186448a70b.md) — 1 obs
+* [Session local-570fb98ff4166343c8341b8d3db89da3bf854f96b48f1bc2eaff599f68c4d396](sessions/local-570fb98ff4166343c8341b8d3db89da3bf854f96b48f1bc2eaff599f68c4d396.md) — 1 obs
+* [Session local-d23556c453794bdc5581a53c58754ecf269cffa0f7ef120a9bdb849cc26e7a4c](sessions/local-d23556c453794bdc5581a53c58754ecf269cffa0f7ef120a9bdb849cc26e7a4c.md) — 0 obs
+* [Session local-a4d806826a071bd7957b356e07928e472fadd5d3f743b24d62a180fb5dd763d0](sessions/local-a4d806826a071bd7957b356e07928e472fadd5d3f743b24d62a180fb5dd763d0.md) — 1 obs
+* [Session local-4707b940c12c7547b98446681004925f56459f99f306bf8337f34a6041b4e6a5](sessions/local-4707b940c12c7547b98446681004925f56459f99f306bf8337f34a6041b4e6a5.md) — 2 obs
+* [Session local-d67ddd7f2a683b3cc491acb0de41cffd52bcae079c1d03ccce9b5a297dfbc9a4](sessions/local-d67ddd7f2a683b3cc491acb0de41cffd52bcae079c1d03ccce9b5a297dfbc9a4.md) — 1 obs
+* [Session local-cab17f1a45ceb6d647455af2c5257559e1ae50d832f54c51a879651f8b75bc59](sessions/local-cab17f1a45ceb6d647455af2c5257559e1ae50d832f54c51a879651f8b75bc59.md) — 2 obs
+* [Session local-201b79ea61f3b5db6bdce6dac101b2fb3f6749603f03e544728321ec5dbdd12c](sessions/local-201b79ea61f3b5db6bdce6dac101b2fb3f6749603f03e544728321ec5dbdd12c.md) — 0 obs
+* [Session local-18d4e42c64935fdd022d4fe991da12867a058cdc207a94a4b789342705a08798](sessions/local-18d4e42c64935fdd022d4fe991da12867a058cdc207a94a4b789342705a08798.md) — 5 obs
+* [Session local-8a56f11390c5f2d3552ae60325537ee1be9e10345e2f65be081a8c4aced6b4c4](sessions/local-8a56f11390c5f2d3552ae60325537ee1be9e10345e2f65be081a8c4aced6b4c4.md) — 2 obs
+* [Session local-8690ab9923d7783e012d44222479e4aac0a7184721316ac04fcecb6a84c12f15](sessions/local-8690ab9923d7783e012d44222479e4aac0a7184721316ac04fcecb6a84c12f15.md) — 3 obs
+* [Session local-e79380455288e8fbcf4ac4f5414fed964ec43acbf88e1cec53fa6be3571d5e98](sessions/local-e79380455288e8fbcf4ac4f5414fed964ec43acbf88e1cec53fa6be3571d5e98.md) — 0 obs
+* [Session local-35f918709c2d5c3356fad8e35e4c2863ff71992491a48d9ab7cca2db5d42cce2](sessions/local-35f918709c2d5c3356fad8e35e4c2863ff71992491a48d9ab7cca2db5d42cce2.md) — 1 obs
+* [Session local-94eba9583a11f0ff555f90577d81fe9a2b5d3c65527ed1ae11c53b3663aa0c02](sessions/local-94eba9583a11f0ff555f90577d81fe9a2b5d3c65527ed1ae11c53b3663aa0c02.md) — 1 obs
+* [Session local-52813343238cdbb657a8513dcf7ea569b9c405c7d34b72a7d882de7a286e652d](sessions/local-52813343238cdbb657a8513dcf7ea569b9c405c7d34b72a7d882de7a286e652d.md) — 3 obs
+* [Session local-0b180f65aa0b59ef8dc346ded332378b32330f8e1b4329be472de44dec070be8](sessions/local-0b180f65aa0b59ef8dc346ded332378b32330f8e1b4329be472de44dec070be8.md) — 5 obs
+* [Session local-8209dc4b597b2eefd4fbde641cfd5b23682b522646eecce0a156778fb579b304](sessions/local-8209dc4b597b2eefd4fbde641cfd5b23682b522646eecce0a156778fb579b304.md) — 1 obs
+* [Session local-ed8d99dfdcd6102afa208ae62321979d6b2ba5ef03c6ebe379d987b47c8dc988](sessions/local-ed8d99dfdcd6102afa208ae62321979d6b2ba5ef03c6ebe379d987b47c8dc988.md) — 1 obs
+* [Session local-ce38b5e2fbff505bfeb31bd9eba3f54a23c2b4060e3127e6731c59cdfcf7b7f3](sessions/local-ce38b5e2fbff505bfeb31bd9eba3f54a23c2b4060e3127e6731c59cdfcf7b7f3.md) — 3 obs
+* [Session local-6e63c555e3d1fc9868d4cfc4bfd0fbccac8c9196ce6460281c17b43093bf38d9](sessions/local-6e63c555e3d1fc9868d4cfc4bfd0fbccac8c9196ce6460281c17b43093bf38d9.md) — 2 obs
 * [Memory: Love State test memory - white oak UV printing requires proper surface preparati](memories/mem_mrmlwszp_70b56ec8edd6.md)
 * [Memory: Test embedding pipeline: verify that Xenova all-MiniLM-L6-v2 generates 384-dim v](memories/mem_mrmma893_d0a9993676df.md)
 * [Memory: Kilo Code verified memory at  via MCP wrapper proxy](memories/mem_mrnuu7e2_6fa12d394caa.md)
@@ -41209,3 +41300,35 @@ session_id: local-efbb9f](memories/mem_mxomcpd4_41d509c27e5d.md)
 
 source: hermes
 session_id: local-f7f8566778c4](memories/mem_mxomcu7x_a41210dab415.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxomuayf_dfa4dc3020c9.md)
+* [Memory: # Evening wind-down · Dec 15 05:27
+
+source: hermes
+session_id: local-13ea29e2819](memories/mem_mxomucns_31dc2f50bf30.md)
+* [Memory: # agentmemory-okf-mirror · Dec 15 05:42
+
+source: hermes
+session_id: local-28b4b2](memories/mem_mxomue5p_ecb93857eee6.md)
+* [Memory: # nightly-okf-index · Dec 15 05:30
+
+source: hermes
+session_id: local-2d87ec75381](memories/mem_mxomug32_d8a1d3f1acb1.md)
+* [Memory: # agentmemory-okf-mirror · Dec 15 05:29
+
+source: hermes
+session_id: local-302c31](memories/mem_mxomuhi3_21acb1bd0eac.md)
+* [Memory: # hermes-conversations-okf-mirror · Dec 15 05:41
+
+source: hermes
+session_id: loc](memories/mem_mxomuj4p_0b4774d36377.md)
+* [Memory: # Important-mail monitor · Dec 15 05:32
+
+source: hermes
+session_id: local-907036](memories/mem_mxomul2n_da89cf31ddd4.md)
+* [Memory: # local-9f9b2c5ac972d500efa5096c03a7fbd2741650dab66341bb900963ccdfa04ae5
+
+source](memories/mem_mxomundo_44ca758585f3.md)

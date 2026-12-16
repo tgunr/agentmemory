@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Terminal execution failed due to improper backgrounding
+description: Attempted to run python http.server with & in foreground command
 resource: agentmemory://observation/obs_mx8yy40d_ed916340df8e
-tags: ["observation"]
+tags: ["shell backgrounding", "process management", "http.server", "error"]
 timestamp: 2026-12-04T12:37:35.053251+00:00
 source: agentmemory
 session_id: local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2,"error_message":"Foreground command uses '&' backgrounding. Re-send WITHOUT the '&' as terminal(command=\"<cmd>\", background=true) — add notify_on_complete=true for bounded jobs — then run health checks and tests in follow-up terminal calls.","is_error":true,"status":"error","task_id":"local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e","tool_call_id":"call-b…
+The user attempted to start a local HTTP server in the background using shell syntax. The terminal tool rejected this, requiring background processes to be handled via specific tool parameters rather than shell backgrounding operators.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command attempted: cd /Users/davec/pyramid-scene && python3 -m http.server 8765 >/tmp/hs.log 2>&1 &
+- The terminal tool forbids using '&' for backgrounding within a foreground command string.
+- Error suggests using the background=true parameter instead of '&'
+
+## Concepts
+- shell backgrounding
+- process management
+- http.server
+
+## Files
+- `/tmp/hs.log`
+
+_Importance: 3 · Confidence: 1_

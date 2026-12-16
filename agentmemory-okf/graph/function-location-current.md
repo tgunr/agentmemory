@@ -3,7 +3,7 @@ type: GraphFunction
 title: location_current
 description: AgentMemory graph node (function)
 tags: ["function"]
-timestamp: 2026-11-24T16:46:00.939Z
+timestamp: 2026-12-15T18:52:02.751Z
 source: agentmemory
 graph_id: gn_mwuxf2sr_ced7767b77da
 ---
@@ -12,4 +12,4 @@ graph_id: gn_mwuxf2sr_ced7767b77da
 - **Type:** function
 
 ## Properties
-- `purpose`: user location retrieval
+- `purpose`: Retrieve current geographic coordinates.

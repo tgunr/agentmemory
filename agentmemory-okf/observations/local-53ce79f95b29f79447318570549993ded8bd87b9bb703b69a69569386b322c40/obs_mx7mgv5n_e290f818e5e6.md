@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Tool capability search failed
+description: Searching for Gmail and Google Calendar tools
 resource: agentmemory://observation/obs_mx7mgv5n_e290f818e5e6
-tags: ["observation"]
+tags: ["tool discovery", "lexical search", "MCP", "discovery"]
 timestamp: 2026-12-03T14:00:28.859352+00:00
 source: agentmemory
 session_id: local-53ce79f95b29f79447318570549993ded8bd87b9bb703b69a69569386b322c40
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":250,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:5c158f71fbaf4ce6a73f344b45c02319","tool_call_id":"call_5822973532c54f6aa3bd713fd8cb8819","tool_input":{"queries":["gmail search","google calendar list events"]},"tool_name":"tool_search","tool_output":"{\"queries\": [\"gmail search\", \"google calendar list events\"], \"total_available\": 3327, \"r…
+The agent attempted to find tools related to Gmail and Google Calendar but received no direct matches from the tool search. This indicates that the specific tool names for these services were not found using the current query terms, despite many other tool sources being available.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Queries "gmail search" and "google calendar list events" returned zero lexical matches.
+- Available tool sources include cloudflare (3055), comfyui (100), redmine (90), iMCP (21), BTT (18), apple-mcp (8), and agentmemory (7).
+- The system hint suggests retrying with service names plus concrete actions/objects.
+
+## Concepts
+- tool discovery
+- lexical search
+- MCP
+
+_Importance: 3 · Confidence: 1_

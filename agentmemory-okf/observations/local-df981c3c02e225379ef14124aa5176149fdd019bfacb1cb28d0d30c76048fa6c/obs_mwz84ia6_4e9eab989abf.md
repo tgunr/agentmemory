@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Trigger Time Machine Backup
+description: Running system backup via tmutil
 resource: agentmemory://observation/obs_mwz84ia6_4e9eab989abf
-tags: ["observation"]
+tags: ["Time Machine", "tmutil", "macOS backup", "sudo", "commandrun"]
 timestamp: 2026-11-27T16:56:48.270393+00:00
 source: agentmemory
 session_id: local-df981c3c02e225379ef14124aa5176149fdd019bfacb1cb28d0d30c76048fa6c
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":134096,"error_message":null,"is_error":false,"status":"ok","task_id":"local-df981c3c02e225379ef14124aa5176149fdd019bfacb1cb28d0d30c76048fa6c","tool_call_id":"toolu_vrtx_01EWfU2NV6Ufgx759BRyk7Xb","tool_input":{"command":"sudo tmutil startbackup --auto 2>&1","timeout":30},"tool_name":"terminal","tool_output":"{\"output\": \"\", \"exit_code\": 0, \"error\": null, \"approval\": \"Comma…
+The user triggered a manual Time Machine backup using the tmutil command. The operation was successful and authorized via sudo approval.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: sudo tmutil startbackup --auto
+- Exit code: 0
+- Command required and received user approval for sudo privileges
+
+## Concepts
+- Time Machine
+- tmutil
+- macOS backup
+- sudo
+
+_Importance: 2 · Confidence: 1_

@@ -20,9 +20,9 @@ session_id: ses_ec0bd4093ffeTDL2iQb5UT0ZWB
 ## Observations
 
 * [System diagnostic for boxtap printserver](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb266q3_1b77d4d8a7aa.md)
-* [observation](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb2d5xn_0c239cd5768b.md)
-* [observation](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb2lvr8_1edd4fb3ed6d.md)
-* [observation](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb2t1yu_07caee2d0a9d.md)
+* [Run xcodebuild for BoxTap iOS Simulator](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb2d5xn_0c239cd5768b.md)
+* [Git repository structure and status investigation](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb2lvr8_1edd4fb3ed6d.md)
+* [User inquiry via question tool](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb2t1yu_07caee2d0a9d.md)
 * [Prompt tool to initialize workspace](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb33ftm_bd764518d1d0.md)
 * [observation](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb39vk3_b4a3bf8f30ba.md)
 * [observation](observations/ses-ec0bd4093ffetdl2iqb5ut0zwb/obs_mvb3hskd_95bdde653a57.md)

@@ -1,17 +1,27 @@
 ---
 type: Observation
-title: post_tool_call
-description: 
+title: Fetch calendar events
+description: mcp__iMCP__events_fetch tool execution
 resource: agentmemory://observation/obs_mxgz21gt_0388e7ac05ad
-tags: ["observation"]
+tags: ["calendar events", "event fetching", "time range query", "observation"]
 timestamp: 2026-12-10T03:02:47.789416+00:00
 source: agentmemory
 session_id: local-a75e09a4f5eb2de7d7142f264ea3622c599e350867381ac45019e3c75a8a6336
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":46,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:579965e2d62f:d3497af9d69c431a90314d0d5c324cf7","tool_call_id":"call_function_m727i888enif_1","tool_input":{"end":"2026-12-16T00:00:00-06:00","includeAllDay":true,"start":"2026-12-07T00:00:00-06:00"},"tool_name":"mcp__iMCP__events_fetch","tool_output":"{\"result\": \"[]\"}","turn_id":"local-a75e09a4f5eb2de7d7142f…
+The agent attempted to fetch calendar events for the specified week in December 2026. No events were found within the requested time range.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Query range: 2026-12-07T00:00:00-06:00 to 2026-12-16T00:00:00-06:00
+- includeAllDay parameter set to true
+- The tool returned an empty result array: []
+
+## Concepts
+- calendar events
+- event fetching
+- time range query
+
+_Importance: 2 · Confidence: 1_

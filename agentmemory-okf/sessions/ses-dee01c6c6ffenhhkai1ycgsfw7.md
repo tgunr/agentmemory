@@ -218,7 +218,7 @@ session_id: ses_dee01c6c6ffeNHhKai1yCGsfw7
 * [Extract merge conflict context](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbmboj_3ce13befa7e0.md)
 * [File edit operation initiated](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbmn6d_ff11604317cc.md)
 * [File read operation initiated](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbmvrv_8a4374979a8c.md)
-* [PostToolUse](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbmvtg_335491ae54fa.md)
+* [Search for git merge markers and specific patterns](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbmvtg_335491ae54fa.md)
 * [Search for compression and context length patterns](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbmw5e_d49e37aad49b.md)
 * [File edit operation completed](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbnfjr_894f107057ea.md)
 * [Git add command executed](observations/ses-dee01c6c6ffenhhkai1ycgsfw7/obs_mwwbnm94_f890aee09182.md)

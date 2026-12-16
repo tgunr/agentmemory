@@ -3,7 +3,7 @@ type: Session
 title: Session local-1465e860f68fdbed47b59e14a644df6c4b437e8ce3cdefca0df0bc216ccd4ddc
 description: AgentMemory session (67 observations)
 resource: agentmemory://session/local-1465e860f68fdbed47b59e14a644df6c4b437e8ce3cdefca0df0bc216ccd4ddc
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-14T20:44:58.742Z
 source: agentmemory
 session_id: local-1465e860f68fdbed47b59e14a644df6c4b437e8ce3cdefca0df0bc216ccd4ddc
@@ -12,7 +12,7 @@ session_id: local-1465e860f68fdbed47b59e14a644df6c4b437e8ce3cdefca0df0bc216ccd4d
 
 - **Project:** /Users/davec/.hermes/kanban/workspaces/t_bb277a4f
 - **CWD:** /Users/davec/.hermes/kanban/workspaces/t_bb277a4f
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 67
 - **Started:** 2026-12-14T20:23:29.989Z
 - **Updated:** 2026-12-14T20:44:58.742Z

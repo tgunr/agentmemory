@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Directory structure exploration
+title: directory structure exploration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.162Z
+timestamp: 2026-12-15T20:54:24.375Z
 source: agentmemory
-graph_id: gn_mwtz08z7_d73501960e0d
+graph_id: gn_mxp6jed3_9685872c4937
 ---
 # Node
 

@@ -20,7 +20,7 @@ session_id: local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d8512
 ## Observations
 
 * [Nextcloud API call with calendar list events subcommands](observations/local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d85127f/obs_mw3m5eb2_fca93aff62f1.md)
-* [observation](observations/local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d85127f/obs_mw3m5eb3_27e44b51c974.md)
+* [Skill Discovery: weekly-review-planning](observations/local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d85127f/obs_mw3m5eb3_27e44b51c974.md)
 * [Skill Discovery: email-inbox-triage](observations/local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d85127f/obs_mw3m5ec1_f158fd96b0ef.md)
 * [Tooling and system information](observations/local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d85127f/obs_mw3m5ffk_23c07f891b08.md)
 * [Tool search query execution](observations/local-fdb2decc6e9bdae7cfbd3b82c602bcfafaea29bef444d72b4ed91b255d85127f/obs_mw3m5fj5_d33d47c305bd.md)

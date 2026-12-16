@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Update raster-inlay-previews instructions
+description: Modifying user preference for inlay visualization
 resource: agentmemory://observation/obs_mx9f63yk_8b8df891452d
-tags: ["observation"]
+tags: ["raster inlay", "data visualization", "user preference management", "visual segmentation", "file_edit"]
 timestamp: 2026-12-04T20:11:42.092174+00:00
 source: agentmemory
 session_id: 20261204_141003_59df10
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":947,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-7071932b","tool_call_id":"call_ceDJtdWIuLuN6hnyympHStRE","tool_input":{"operations":[{"action":"patch","name":"raster-inlay-previews","new_string":"- This user rejects blended or gradient random inlay: use distinct solid colors. When the detected inlay is one connected field, additional color boundaries are nec…
+The skill definition for 'raster-inlay-previews' was patched to align with specific user preferences. The user rejects blended color treatments in favor of distinct solid colors to avoid misinterpreting visual segmentation as physical compartments.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Replaced blended/gradient random inlay instruction with a requirement for distinct solid colors.
+- Instruction now clarifies that color boundaries represent visual segmentation rather than inferred physical compartments.
+- Added requirement to preserve all black design pixels and disclose artificial boundaries.
+- Retained requirement for a synchronized Shuffle control.
+
+## Concepts
+- raster inlay
+- data visualization
+- user preference management
+- visual segmentation
+
+_Importance: 5 · Confidence: 1_

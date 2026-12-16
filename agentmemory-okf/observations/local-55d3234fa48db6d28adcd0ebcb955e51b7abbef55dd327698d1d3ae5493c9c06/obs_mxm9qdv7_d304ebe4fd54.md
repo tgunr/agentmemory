@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Tool Description: session_search
+description: Capabilities and parameters of the session search tool
 resource: agentmemory://observation/obs_mxm9qdv7_d304ebe4fd54
-tags: ["observation"]
+tags: ["FTS5", "session management", "conversation history search", "compression lineage", "discovery"]
 timestamp: 2026-12-13T20:00:30.643257+00:00
 source: agentmemory
 session_id: local-55d3234fa48db6d28adcd0ebcb955e51b7abbef55dd327698d1d3ae5493c9c06
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":559,"error_message":null,"is_error":false,"status":"ok","task_id":"local-55d3234fa48db6d28adcd0ebcb955e51b7abbef55dd327698d1d3ae5493c9c06","tool_call_id":"call_01a270fe166375139bdbb51e","tool_input":{"names":["session_search"]},"tool_name":"tool_describe","tool_output":"{\"tools\": {\"session_search\": {\"description\": \"Search or read past Hermes conversations (FTS5), or scroll i…
+The agent retrieved the technical specification for the `session_search` tool. This tool is essential for navigating, searching, and reading historical conversation data within the Hermes system.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- session_search uses FTS5 for searching past Hermes conversations.
+- Tool supports five modes: discovery (query), scroll (session_id + around_message_id), search inside session (query + session_id), read whole session (session_id alone), and browse (no args).
+- Discovery mode parameters include query, limit, sort (newest/oldest), detail (adaptive/full), after, and before.
+- 'adaptive' detail hydrates the top result fully; 'full' returns complete windows for all results.
+
+## Concepts
+- FTS5
+- session management
+- conversation history search
+- compression lineage
+
+_Importance: 3 · Confidence: 1_

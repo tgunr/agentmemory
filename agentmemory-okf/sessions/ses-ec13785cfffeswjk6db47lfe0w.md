@@ -20,7 +20,7 @@ session_id: ses_ec13785cfffesWJk6dB47lFE0W
 ## Observations
 
 * [File Read Operation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mv9yusow_4cf6d7c25283.md)
-* [observation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mv9z3922_0b58ce3c5bde.md)
+* [File Read Operation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mv9z3922_0b58ce3c5bde.md)
 * [observation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mv9zdags_f88f18643d52.md)
 * [observation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mv9zwelz_2dd7aabc4f2b.md)
 * [Created new file in /home/user/Documents](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mva04k83_c09f7f0bd6f6.md)
@@ -33,4 +33,4 @@ session_id: ses_ec13785cfffesWJk6dB47lFE0W
 * [Tool usage for new code addition](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mva200qt_8cc247844f1b.md)
 * [Attempting iOS build via xcodebuild](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mva26md9_0bf48c604fd5.md)
 * [Search for TagManager and Category usage](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mva2dm9h_4d4afe2b1931.md)
-* [observation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mva2k4w7_8f11534673e8.md)
+* [File Read Operation](observations/ses-ec13785cfffeswjk6db47lfe0w/obs_mva2k4w7_8f11534673e8.md)

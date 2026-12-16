@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Verify agentmemory launch agent
+description: Checking presence of com.github.agentmemory in launchctl
 resource: agentmemory://observation/obs_mx3217vf_ed96765ba9d3
-tags: ["observation"]
+tags: ["launchctl", "macOS services", "agentmemory", "commandrun"]
 timestamp: 2026-11-30T09:17:21.819899+00:00
 source: agentmemory
 session_id: local-6afcb5d19971e4cf412f4dea87b83ebf385dd02ae064fbf0299e9388344ca9bf
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":92,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:df2ba22a5941:66e760c98516475098203519d860d613","tool_call_id":"call-90afdb19-6521-470d-b8b9-9908c6185c6f","tool_input":{"command":"launchctl list | grep agentmemory || echo \"NOT IN LAUNCHCTL LIST\""},"tool_name":"terminal","tool_output":"{\"output\": \"712\\t0\\tcom.github.agentmemory\", \"exit_code\": 0, \"err…
+The system checked if the agentmemory service is running as a launch agent. The grep command successfully located the service entry in the launchctl list.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: launchctl list | grep agentmemory
+- Result: 712	0	com.github.agentmemory
+- The agent is currently registered and running with PID 712
+
+## Concepts
+- launchctl
+- macOS services
+- agentmemory
+
+_Importance: 3 · Confidence: 1_

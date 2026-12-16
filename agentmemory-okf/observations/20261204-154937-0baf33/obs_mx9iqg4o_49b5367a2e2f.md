@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Remote test execution failed
+description: Running tagged tests on remote server via SSH
 resource: agentmemory://observation/obs_mx9iqg4o_49b5367a2e2f
-tags: ["observation"]
+tags: ["CLI argument mismatch", "argparse error", "remote test execution", "integration testing", "commandrun"]
 timestamp: 2026-12-04T21:51:29.832928+00:00
 source: agentmemory
 session_id: 20261204_154937_0baf33
-importance: 5
-confidence: 0.3
+importance: 7
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":937,"error_message":"exit 1","is_error":true,"status":"error","task_id":"sa-0-b3f21736","tool_call_id":"call_T7espjjgeVXHnyxTWrBV1l3W","tool_input":{"command":"tar -C /tmp/hermes-verify-panel-audit -cf - render_panels.py test_tagged.py | ssh -o BatchMode=yes -o ConnectTimeout=5 root@10.1.2.1 'mkdir -p /tmp/hermes-verify-panel-audit && tar -C /tmp/hermes-verify-panel-audit -xf - && …
+The remote test suite execution failed because the test script test_tagged.py attempts to pass a --review-file argument to render_panels.py, which does not recognize this argument. This indicates a mismatch between the test requirements and the CLI implementation of the rendering script.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: tar and ssh used to transfer and run tests on 10.1.2.1
+- Tests failed: test_actual_tag_and_known_reason, test_bad_tag_aborts_before_publication, test_gray_and_exclude_and_tag_removal_on_reuse, test_missing_or_invalid_review_keeps_real_badge, test_stale_unknown_and_untagged_records_never_leak
+- Root cause: render_panels.py error: unrecognized arguments: --review-file
+- The script render_panels.py is missing the --review-file argument in its argparse configuration
+
+## Concepts
+- CLI argument mismatch
+- argparse error
+- remote test execution
+- integration testing
+
+## Files
+- `render_panels.py`
+- `test_tagged.py`
+
+_Importance: 7 · Confidence: 1_

@@ -19,8 +19,8 @@ session_id: local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb99
 
 ## Observations
 
-* [post_tool_call](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqalw_e071c85b6459.md)
-* [post_tool_call](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqasg_0438a9a25711.md)
+* [Tool search for calendar, session, and todo queries](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqalw_e071c85b6459.md)
+* [Skill Discovery: weekly-review-planning](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqasg_0438a9a25711.md)
 * [post_tool_call](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqasi_c79e065c738c.md)
 * [post_tool_call](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqemt_71b6b08d3f2a.md)
 * [Check calendar and reminders](observations/local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b/obs_mx4tqfun_fb1292fb1227.md)

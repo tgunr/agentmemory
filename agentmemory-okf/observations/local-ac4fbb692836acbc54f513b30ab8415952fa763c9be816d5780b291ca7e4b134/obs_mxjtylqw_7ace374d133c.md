@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: execute_code blocked in unattended cron session
+description: Security policy violation during automated task execution
 resource: agentmemory://observation/obs_mxjtylqw_7ace374d133c
-tags: ["observation"]
+tags: ["security policy", "unattended session", "cron mode approvals", "subprocess restriction", "error"]
 timestamp: 2026-12-12T03:03:27.896239+00:00
 source: agentmemory
 session_id: local-ac4fbb692836acbc54f513b30ab8415952fa763c9be816d5780b291ca7e4b134
-importance: 5
-confidence: 0.3
+importance: 7
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":53,"error_message":"BLOCKED: execute_code runs arbitrary local Python (including subprocess calls that bypass shell-string approval checks). Cron jobs run without a user present to approve it. Use normal tools instead, or set approvals.cron_mode: approve only if this cron profile is intentionally trusted.","is_error":true,"status":"error","task_id":"cron:579965e2d62f:6a8bb403970248…
+An automated cron job attempted to use execute_code to run a curl command through a Python subprocess. The system blocked this action because arbitrary code execution is restricted in unattended sessions to prevent unapproved subprocess calls.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The tool call attempted to run arbitrary Python code using a terminal subprocess via hermes_tools
+- The attempt was blocked by the system security policy for unattended/cron sessions
+- The code was trying to fetch weather data from open-meteo.com via curl
+- Security policy requires setting approvals.cron_mode or using standard tools instead of execute_code in cron environments
+
+## Concepts
+- security policy
+- unattended session
+- cron mode approvals
+- subprocess restriction
+
+_Importance: 7 · Confidence: 1_

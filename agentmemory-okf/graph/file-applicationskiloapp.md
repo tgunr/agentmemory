@@ -3,7 +3,7 @@ type: GraphFile
 title: /Applications/Kilo.app
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:26.413Z
+timestamp: 2026-12-16T00:46:37.383Z
 source: agentmemory
 graph_id: gn_mwtyzwtp_ac428e1d14b5
 ---

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: App passwords
+title: App Passwords
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.539Z
+timestamp: 2026-12-15T19:53:14.400Z
 source: agentmemory
-graph_id: gn_mwtz03v9_36bd29c49a52
+graph_id: gn_mxp4cqld_9d7d771f21ec
 ---
 # Node
 

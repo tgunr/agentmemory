@@ -1,17 +1,37 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Review Google Workspace Skill Documentation
+description: Examining references/google-workspace.md for setup and usage
 resource: agentmemory://observation/obs_mwz1u3kf_fbc61d50895e
-tags: ["observation"]
+tags: ["Google Workspace OAuth", "OAuth2 setup", "Hermes-managed OAuth", "CLI wrapper", "Google API fallback", "discovery"]
 timestamp: 2026-11-27T14:00:44.943154+00:00
 source: agentmemory
 session_id: local-804da977aa83d82cb2cac8074a642fe4b4229c693e6e296375202c62adaa4088
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":86,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:ff6861825d9746429e614c025a30bc8f","tool_call_id":"call_2a3223fcd3e240358ab4c771bf5b7dab","tool_input":{"file_path":"references/google-workspace.md","name":"productivity-tools"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"productivity-tools\", \"file\": \"references/google…
+The agent inspected the documentation for the productivity-tools skill. This reveals the architectural dependence on Google Cloud OAuth, the fallback mechanisms between `gws` and Python, and the decision logic for users needing only email services.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The skill supports Gmail, Calendar, Drive, Contacts, Sheets, and Docs via OAuth or a thin CLI wrapper.
+- It uses `gws` as a preferred execution backend if installed; otherwise, it falls back to a Python client.
+- Setup involves a non-interactive `scripts/setup.py` for OAuth2 authorization.
+- Users requiring only email can use the `himalaya` skill instead of this one for simpler setup via App Passwords.
+- Setup requires creating a Google Cloud Project, enabling specific APIs, and configuring an OAuth 2.0 Desktop app client.
+
+## Concepts
+- Google Workspace OAuth
+- OAuth2 setup
+- Hermes-managed OAuth
+- CLI wrapper
+- Google API fallback
+
+## Files
+- `references/google-workspace.md`
+- `scripts/setup.py`
+- `scripts/google_api.py`
+- `references/gmail-search-syntax.md`
+
+_Importance: 5 · Confidence: 1_

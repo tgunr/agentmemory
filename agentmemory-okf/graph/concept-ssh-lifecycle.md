@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: ssh-lifecycle
+title: SSH lifecycle
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.187Z
+timestamp: 2026-12-15T16:51:22.559Z
 source: agentmemory
-graph_id: gn_mwtz08zv_64c69041c300
+graph_id: gn_mxoxuuyn_e9140b67cf8b
 ---
 # Node
 

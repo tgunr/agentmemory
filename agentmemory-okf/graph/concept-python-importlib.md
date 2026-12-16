@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Python importlib
+title: python importlib
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.497Z
+timestamp: 2026-12-15T20:54:24.375Z
 source: agentmemory
-graph_id: gn_mwtz26oi_7f56746c6369
+graph_id: gn_mxp6jed6_6c387a0d4f79
 ---
 # Node
 

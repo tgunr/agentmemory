@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Discovery of visual-design skill
+description: Exploring capabilities for generating visual artifacts
 resource: agentmemory://observation/obs_mx973vvm_83ccdee166df
-tags: ["observation"]
+tags: ["visual design", "SVG diagrams", "design tokens", "knowledge comics (知识漫画)", "ComfyUI workflows", "pixel art", "Excalidraw", "discovery"]
 timestamp: 2026-12-04T16:26:01.378646+00:00
 source: agentmemory
 session_id: 20261204_102551_bad9a3
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":195,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-1-8ac15ca3","tool_call_id":"call_ad4d3933e9a04c25bc4f2a549ca4af75","tool_input":{"name":"visual-design"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"visual-design\", \"description\": \"Generate visual artifacts: SVG diagrams, infographics, HTML/CSS designs, hand-drawn diagrams, design …
+The agent queried the visual-design skill to understand how to generate various visual assets. This reveals a comprehensive suite of design capabilities ranging from technical architecture diagrams to creative pixel art and ComfyUI automation.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The visual-design skill provides tools for SVG diagrams, infographics, HTML/CSS designs, pixel art, and more.
+- Includes specialized sub-capabilities: architecture diagrams, Baoyu infographics, design tokens (Google spec), and Excalidraw diagrams.
+- Supports ComfyUI workflows for image/video/audio generation and pixel art with era-accurate palettes.
+- References specific documentation for different modalities (e.g., references/architecture-diagram.md, references/baoyu-comic.md).
+
+## Concepts
+- visual design
+- SVG diagrams
+- design tokens
+- knowledge comics (知识漫画)
+- ComfyUI workflows
+- pixel art
+- Excalidraw
+
+## Files
+- `creative/visual-design/SKILL.md`
+
+_Importance: 3 · Confidence: 1_

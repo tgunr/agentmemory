@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: API Gateway
+title: API gateway
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T15:02:04.132Z
+timestamp: 2026-12-15T19:54:09.520Z
 source: agentmemory
-graph_id: gn_mwtz04tm_9cddf17fd729
+graph_id: gn_mxp4dx4h_99ae961653c6
 ---
 # Node
 

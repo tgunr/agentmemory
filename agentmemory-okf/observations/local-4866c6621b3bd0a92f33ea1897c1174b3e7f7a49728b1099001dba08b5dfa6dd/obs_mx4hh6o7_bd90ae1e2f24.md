@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: System Diagnostic: Nightly Indexing and Worker Status
+description: Checking script existence, logs, running processes, and port binding
 resource: agentmemory://observation/obs_mx4hh6o7_bd90ae1e2f24
-tags: ["observation"]
+tags: ["system diagnostics", "process monitoring", "launchd", "nightly indexing", "commandrun"]
 timestamp: 2026-12-01T09:17:27.175841+00:00
 source: agentmemory
 session_id: local-4866c6621b3bd0a92f33ea1897c1174b3e7f7a49728b1099001dba08b5dfa6dd
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":640,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:df2ba22a5941:5dc13e6d14214a37a542c36bbf31469b","tool_call_id":"call-94a9d953-af00-433b-ad2b-01a5723a9624","tool_input":{"command":"ls -la /Users/davec/.hermes/scripts/nightly_okf_index.sh /Users/davec/data/consolidated-okf/nightly.log 2>&1; echo '---AM PROC---'; pgrep -fl 'dist/index.mjs' || echo 'AM worker NOT…
+The user executed a diagnostic command string to verify the state of the nightly OKF indexing system. The output confirms that the necessary scripts and logs are present, the index worker is running, and the agentmemory launchd service is active.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Script /Users/davec/.hermes/scripts/nightly_okf_index.sh exists and is executable
+- Log file /Users/davec/data/consolidated-okf/nightly.log was last updated Nov 30 03:17
+- Worker process 'dist/index.mjs' is running with PID 5931
+- Port 3111 is occupied by PID 4679 (iii)
+- launchd agent 'com.github.agentmemory' is active with PID 4679
+
+## Concepts
+- system diagnostics
+- process monitoring
+- launchd
+- nightly indexing
+
+## Files
+- `/Users/davec/.hermes/scripts/nightly_okf_index.sh`
+- `/Users/davec/data/consolidated-okf/nightly.log`
+
+_Importance: 3 · Confidence: 1_

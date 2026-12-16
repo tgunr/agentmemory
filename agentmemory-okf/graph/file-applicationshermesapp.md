@@ -3,7 +3,7 @@ type: GraphFile
 title: /Applications/Hermes.app
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-14T20:53:50.407Z
+timestamp: 2026-12-15T18:52:10.506Z
 source: agentmemory
 graph_id: gn_mwtyzwdi_9b036b93e14e
 ---
@@ -13,3 +13,4 @@ graph_id: gn_mwtyzwdi_9b036b93e14e
 
 ## Properties
 - `type`: macOS Application
+- `version`: 0.0.0

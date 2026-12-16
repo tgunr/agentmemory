@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Environment configuration
+title: environment configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.825Z
+timestamp: 2026-12-15T19:54:23.995Z
 source: agentmemory
-graph_id: gn_mwtz26xm_e85431f8495c
+graph_id: gn_mxp4e8aj_f1c99e69305d
 ---
 # Node
 

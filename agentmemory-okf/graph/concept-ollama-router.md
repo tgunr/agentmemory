@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Ollama router
+title: ollama router
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.881Z
+timestamp: 2026-12-15T18:51:28.560Z
 source: agentmemory
-graph_id: gn_mwtyzrs9_d1cd265a1bd2
+graph_id: gn_mxp25b5c_801cdbac9c2b
 ---
 # Node
 

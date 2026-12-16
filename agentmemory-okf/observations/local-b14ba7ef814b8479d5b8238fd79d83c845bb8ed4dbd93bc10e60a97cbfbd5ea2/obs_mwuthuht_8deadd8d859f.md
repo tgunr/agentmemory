@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Probing local service endpoints
+description: Testing connectivity and access to localhost:3111
 resource: agentmemory://observation/obs_mwuthuht_8deadd8d859f
-tags: ["observation"]
+tags: ["REST API probing", "HTTP 401 Unauthorized", "HTTP 404 Not Found", "local service discovery", "commandrun"]
 timestamp: 2026-11-24T14:56:11.681887+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":329,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-38cade24-a364-4e1b-a25b-56e6c517ad08","tool_input":{"command":"curl -s -w '\\nHTTP %{http_code}\\n' -X GET http://localhost:3111/agentmemory/compression 2>&1 | head -c 300; echo \"---\"; curl -s -w '\\nHTTP %{http_code}\\n' …
+The agent attempted to probe several endpoints on a local service running at port 3111 to understand its API structure. The service appears to be running but requires authentication for the compression endpoint and lacks the expected resources at the root and agentmemory paths.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Endpoint /agentmemory/compression returned HTTP 401 Unauthorized
+- Root endpoint / returned HTTP 404 Not Found
+- Endpoint /agentmemory/ returned HTTP 404 Not Found
+
+## Concepts
+- REST API probing
+- HTTP 401 Unauthorized
+- HTTP 404 Not Found
+- local service discovery
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Validate API Keys via Terminal
+description: Testing multiple authentication tokens against AI Gateway
 resource: agentmemory://observation/obs_mwurklgp_9eb273b370a4
-tags: ["observation"]
+tags: ["API key validation", "authentication error handling", "BYOK (Bring Your Own Key)", "HTTP 401 Unauthorized", "HTTP 403 Forbidden", "commandrun"]
 timestamp: 2026-11-24T14:02:20.713452+00:00
 source: agentmemory
 session_id: local-1ac3a257f2001a5841856bf510bbc4117960fb57ebe3302769932e9d4577c51e
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1556,"error_message":null,"is_error":false,"status":"ok","task_id":"local-1ac3a257f2001a5841856bf510bbc4117960fb57ebe3302769932e9d4577c51e","tool_call_id":"call-e6e5708b-cd1f-4670-9f21-663c66cbd2fa","tool_input":{"command":"python3 -c 'import json,urllib.request,urllib.error; keys=[\"[REDACTED_SECRET]\",\"[REDACTED_SECRET]\",\"[REDACTED_SECRET]\",\"[REDACTED_SECRET]\"]; body=json.d…
+The agent executed a Python script to batch-test four authentication tokens against the Kilo AI gateway. The results confirm that three tokens are invalid and one token lacks the necessary subscription tier permissions to access the specified model.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Three keys returned HTTP 401 (INVALID_TOKEN) errors.
+- One key returned HTTP 403 (BYOK_ERROR) indicating insufficient permissions for the 'kilo-auto/efficient' model.
+- The test target was https://ai-gateway.kilo.ai/api/v1/chat/completions.
+
+## Concepts
+- API key validation
+- authentication error handling
+- BYOK (Bring Your Own Key)
+- HTTP 401 Unauthorized
+- HTTP 403 Forbidden
+
+_Importance: 5 · Confidence: 1_

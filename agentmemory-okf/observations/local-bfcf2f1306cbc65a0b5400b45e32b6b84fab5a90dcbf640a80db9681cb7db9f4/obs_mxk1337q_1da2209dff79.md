@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect API request configuration
+description: Extracted model and endpoint details from session request dump
 resource: agentmemory://observation/obs_mxk1337q_1da2209dff79
-tags: ["observation"]
+tags: ["API endpoint configuration", "LLM model identification", "request dump analysis", "commandrun"]
 timestamp: 2026-12-12T06:22:54.470550+00:00
 source: agentmemory
 session_id: local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":179,"error_message":null,"is_error":false,"status":"ok","task_id":"local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4","tool_call_id":"call_ad0529d57237114bc0b7d044","tool_input":{"command":"cd ~/.hermes/sessions && f=$(ls -t | grep '^request_dump_' | head -1); echo \"$f\"; python3 - \"$f\" <<'EOF'\nimport json,sys\nd=json.load(open(sys.argv[1]))\ndef walk(o,p='…
+The system ran a Python script via a terminal heredoc to parse the most recent session request dump. This was done to identify the active LLM provider, endpoint URL, and model name being used in the current environment.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Target URL: https://api.subq.ai/v1/chat/completions
+- Model used: subq-savant-latest
+- Source file: request_dump_local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4_20261212_002252_880710.json
+
+## Concepts
+- API endpoint configuration
+- LLM model identification
+- request dump analysis
+
+## Files
+- `~/.hermes/sessions/request_dump_local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4_20261212_002252_880710.json`
+
+_Importance: 4 · Confidence: 1_
