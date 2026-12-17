@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Process interruption
+title: process interruption
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:34.205Z
+timestamp: 2026-12-15T21:53:56.950Z
 source: agentmemory
-graph_id: gn_mwtz02u5_a0c29c5eb28b
+graph_id: gn_mxp8nyzb_87f3859d691c
 ---
 # Node
 

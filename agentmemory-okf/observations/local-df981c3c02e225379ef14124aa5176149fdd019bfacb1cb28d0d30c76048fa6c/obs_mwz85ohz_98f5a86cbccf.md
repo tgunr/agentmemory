@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check Time Machine backup status
+description: Running tmutil status to monitor system backup progress
 resource: agentmemory://observation/obs_mwz85ohz_98f5a86cbccf
-tags: ["observation"]
+tags: ["Time Machine", "tmutil", "macOS backup", "commandrun"]
 timestamp: 2026-11-27T16:57:42.983084+00:00
 source: agentmemory
 session_id: local-df981c3c02e225379ef14124aa5176149fdd019bfacb1cb28d0d30c76048fa6c
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":30176,"error_message":null,"is_error":false,"status":"ok","task_id":"local-df981c3c02e225379ef14124aa5176149fdd019bfacb1cb28d0d30c76048fa6c","tool_call_id":"toolu_vrtx_012AyhUB7rMrKmc8YtWEJEaG","tool_input":{"command":"sleep 30 && tmutil status 2>&1","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"Backup session status:\\n{\\n    BackupPhase = PreparingSourceVolu…
+The user executed a terminal command to check the status of the macOS Time Machine backup. The output indicates that a backup session is active and currently in the volume preparation phase.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Backup is currently running (Running = 1)
+- Current phase is PreparingSourceVolumes
+- Destination mount point is /Volumes/Time Machine
+- ClientID is com.apple.backupd
+
+## Concepts
+- Time Machine
+- tmutil
+- macOS backup
+
+_Importance: 2 · Confidence: 1_

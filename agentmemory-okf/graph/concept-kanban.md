@@ -3,7 +3,7 @@ type: GraphConcept
 title: Kanban
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:38.037Z
+timestamp: 2026-12-16T12:08:15.481Z
 source: agentmemory
 graph_id: gn_mwtz05sl_af6bdeeba5f1
 ---

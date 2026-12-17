@@ -3,7 +3,7 @@ type: GraphLibrary
 title: Ollama
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-11-25T15:02:04.132Z
+timestamp: 2026-12-16T18:23:24.370Z
 source: agentmemory
 graph_id: gn_mrtd292x_55c1bec70eaa
 ---
@@ -12,5 +12,5 @@ graph_id: gn_mrtd292x_55c1bec70eaa
 - **Type:** library
 
 ## Properties
-- `role`: Local LLM provider
+- `role`: local model provider
 - `use`: Local LLM provider for observation compression.

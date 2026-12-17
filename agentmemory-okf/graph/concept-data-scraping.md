@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: data scraping
+title: Data scraping
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.502Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mwtz03u6_76e5eb61217a
+graph_id: gn_mxpcxyco_6db7d5f6951b
 ---
 # Node
 

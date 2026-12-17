@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: data-attributes
+title: Data attributes
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T20:54:24.375Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mxp6jed5_d01d19ccc708
+graph_id: gn_mxpcxyco_875056f0024a
 ---
 # Node
 

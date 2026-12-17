@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: SSH_batch_mode
+title: ssh batch mode
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:47.229Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mwtz0cvx_b888872509a6
+graph_id: gn_mxpcxycp_4fbe16a46023
 ---
 # Node
 

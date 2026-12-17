@@ -21,7 +21,7 @@ session_id: ses_eb57cea4affec5cqILztKZmbYu
 
 * [Updated configuration file](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvcl8h6n_8035c523be7a.md)
 * [Search project configuration for Display Name key](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvcleys2_42454865d9a2.md)
-* [observation](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvclnyoy_6e58ed355a7d.md)
+* [Xcode Project Build](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvclnyoy_6e58ed355a7d.md)
 * [observation](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvcluq7q_aa717289055d.md)
 * [observation](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvcm5j2m_50293469e1fd.md)
 * [observation](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvcn9nxj_41b5e977e58c.md)
@@ -54,5 +54,5 @@ session_id: ses_eb57cea4affec5cqILztKZmbYu
 * [Newline character detection issue fixed in YAML](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvdum1wg_aa0cedb36283.md)
 * [Running post-tool post_script](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvdv83k7_00fbfaf332f4.md)
 * [Inspect video file metadata](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvdvep0j_a0e87f94c5df.md)
-* [observation](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvdvlevp_88ab6f13acc2.md)
+* [Configure iOS Simulator and capture splash screen](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvdvlevp_88ab6f13acc2.md)
 * [Reading tool logs](observations/ses-eb57cea4affec5cqilztkzmbyu/obs_mvdvs9wo_1a9a3ce9fc63.md)

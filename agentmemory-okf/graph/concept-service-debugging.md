@@ -3,7 +3,7 @@ type: GraphConcept
 title: service debugging
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.863Z
+timestamp: 2026-12-17T05:16:27.139Z
 source: agentmemory
 graph_id: gn_mwtyzrrr_f833052f27c3
 ---

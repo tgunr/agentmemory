@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: python path
+title: Python path
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.702Z
+timestamp: 2026-12-15T21:53:36.995Z
 source: agentmemory
-graph_id: gn_mwtz03zq_a18013143cb8
+graph_id: gn_mxp8njl1_be2eae0389e9
 ---
 # Node
 

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect git configuration and repository state
+description: Checking remote origins and branch status in hermes-agent
 resource: agentmemory://observation/obs_mxlyl4cb_217b3e05064e
-tags: ["observation"]
+tags: ["git remote", "upstream repository", "git branch -vv", "commandrun"]
 timestamp: 2026-12-13T14:48:29.243174+00:00
 source: agentmemory
 session_id: 20261213_084704_10fa10
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":135,"error_message":null,"is_error":false,"status":"ok","task_id":"20261213_084704_10fa10","tool_call_id":"call_01a26fe06db77c03bee5288a","tool_input":{"command":"cd ~/.hermes/hermes-agent && git config --get remote.origin.url; git config --get remote.upstream.url; git branch -vv | head; grep -ri \"upstream\\|origin\" ~/.hermes/config.yaml | head; hostname"},"tool_name":"terminal",…
+The agent executed a series of commands to audit the git environment, identifying the upstream repository and the current branch state. This provides context on the repository's remote relationships and available local branches.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Origin remote: git@github.com:tgunr/hermes-agent.git
+- Upstream remote: https://github.com/NousResearch/hermes-agent.git
+- Current branch is 'main' at commit 97b7187a78
+- Branch 'local' is ahead of origin/local by 8 commits
+- Hostname is Mini.local
+
+## Concepts
+- git remote
+- upstream repository
+- git branch -vv
+
+## Files
+- `~/.hermes/hermes-agent`
+- `~/.hermes/config.yaml`
+
+_Importance: 3 · Confidence: 1_

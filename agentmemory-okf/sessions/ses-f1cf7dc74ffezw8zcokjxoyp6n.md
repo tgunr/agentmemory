@@ -20,7 +20,7 @@ session_id: ses_f1cf7dc74ffezw8zCokJXOYP6n
 ## Observations
 
 * [List directory contents](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujumcue_42bc26ff4741.md)
-* [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujusspp_d51358fd782c.md)
+* [Cleanup build artifacts and inspection](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujusspp_d51358fd782c.md)
 * [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujuzrl3_98347d8f5613.md)
 * [Debug QuickLook DXF rendering](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujv8wwg_2f2e493d3656.md)
 * [QuickLook diagnostic test for DXF files](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujvfqcc_e703a59a1505.md)
@@ -29,4 +29,4 @@ session_id: ses_f1cf7dc74ffezw8zCokJXOYP6n
 * [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujw07rs_2f29ce4f21fb.md)
 * [Update project bundle identifiers](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujw6qe2_1063d49ae5f4.md)
 * [Inspect DXF Quick Look plugin registration](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujwefcm_eb2680805d44.md)
-* [observation](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujwl728_8d5911ee5d0f.md)
+* [Execute Bash script to open directory and monitor DXFThumbnail process](observations/ses-f1cf7dc74ffezw8zcokjxoyp6n/obs_mujwl728_8d5911ee5d0f.md)

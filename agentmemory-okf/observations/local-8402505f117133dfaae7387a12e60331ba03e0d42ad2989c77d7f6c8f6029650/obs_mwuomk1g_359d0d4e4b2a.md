@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Terminal command failed: scan_failed.py not found
+description: Attempting to run a diagnostic script in /tmp
 resource: agentmemory://observation/obs_mwuomk1g_359d0d4e4b2a
-tags: ["observation"]
+tags: ["file not found error", "python execution", "errno 2", "commandrun"]
 timestamp: 2026-11-24T12:39:53.332033+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":822,"error_message":null,"is_error":false,"status":"ok","task_id":"local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650","tool_call_id":"call-4a6f5716-6cdf-40e6-b18e-a3ee90d27037","tool_input":{"command":"python3 /tmp/scan_failed.py 2>&1 | tail -20","timeout":120},"tool_name":"terminal","tool_output":"{\"output\": \"python3: can't open file '/tmp/scan_failed.py': …
+An attempt was made to run a Python script located at /tmp/scan_failed.py to diagnose a failure, but the file was not found. This indicates either an incorrect path or that the script was never created.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: python3 /tmp/scan_failed.py 2&>1 | tail -20
+- Error: [Errno 2] No such file or directory
+- The file /tmp/scan_failed.py does not exist on the filesystem
+
+## Concepts
+- file not found error
+- python execution
+- errno 2
+
+## Files
+- `/tmp/scan_failed.py`
+
+_Importance: 3 · Confidence: 1_

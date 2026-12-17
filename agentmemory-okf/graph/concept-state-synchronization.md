@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: state synchronization
+title: State synchronization
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T06:53:33.410Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mwwrhgv2_61c1de5f0125
+graph_id: gn_mxpcxyco_02a2b7339e0a
 ---
 # Node
 

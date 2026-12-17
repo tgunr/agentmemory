@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: project-workspace-setup
+description: Reviewing instructions for project workspace initialization
 resource: agentmemory://observation/obs_mwz7rd3j_7a81f340d2bf
-tags: ["observation"]
+tags: ["workspace scaffolding", "project registry", "Hermes profiles", "project-workspace-setup", "discovery"]
 timestamp: 2026-11-27T16:46:35.023900+00:00
 source: agentmemory
 session_id: local-a1c8daa656ac76f7d4002dc0f4c350fa2cc704db0891fa8482711b69ef0eac5c
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":72,"error_message":null,"is_error":false,"status":"ok","task_id":"local-a1c8daa656ac76f7d4002dc0f4c350fa2cc704db0891fa8482711b69ef0eac5c","tool_call_id":"toolu_vrtx_016A3CjvBLTa5fj6ss79oBd3","tool_input":{"name":"project-workspace-setup"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"project-workspace-setup\", \"description\": \"Use when setting up a new p…
+The agent retrieved the definition for the `project-workspace-setup` skill. This skill provides a strict protocol for initializing new projects, emphasizing user clarification over automated guessing to maintain registry integrity in `projects.yaml`.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The skill `project-workspace-setup` is used to scaffold new project workspaces within an active Hermes profile.
+- Initialization requires answering three specific questions: Project name/description/existing sources, Category (software, making, writing, etc.), and Project folder location.
+- The skill must reconcile information with `projects.yaml` located in `~/.hermes/profiles/<PROFILE>/projects.yaml` to avoid duplicates.
+- The skill prohibits creating any files (directories, git, yaml, etc.) until all three clarification questions are answered.
+
+## Concepts
+- workspace scaffolding
+- project registry
+- Hermes profiles
+- project-workspace-setup
+
+## Files
+- `~/.hermes/profiles/<PROFILE>/projects.yaml`
+
+_Importance: 5 · Confidence: 1_

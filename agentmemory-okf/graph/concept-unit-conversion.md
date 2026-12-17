@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Unit conversion
+title: unit conversion
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:52.481Z
+timestamp: 2026-12-17T00:50:34.949Z
 source: agentmemory
-graph_id: gn_mwtyzrcw_5da75b257942
+graph_id: gn_mxp8oudv_465c90fde5ab
 ---
 # Node
 

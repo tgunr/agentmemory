@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: New project created
+description: Initialized the Systems project directory
 resource: agentmemory://observation/obs_mx7zfneu_5f87e086dce3
-tags: ["observation"]
+tags: ["project initialization", "workspace setup", "discovery"]
 timestamp: 2026-12-03T20:03:27.174042+00:00
 source: agentmemory
 session_id: local-cb212946d71af3d4dcf4524fda1a6e43f67f5c8d0f6b20c9393ef26e6d0f7289
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":22,"error_message":null,"is_error":false,"status":"ok","task_id":"local-cb212946d71af3d4dcf4524fda1a6e43f67f5c8d0f6b20c9393ef26e6d0f7289","tool_call_id":"call_d215f5356035dadd470983e7","tool_input":{"action":"create","name":"Systems","path":"/Volumes/projects/Systems"},"tool_name":"desktop_project","tool_output":"{\"success\": true, \"id\": \"p_70579250\", \"slug\": \"systems\", \"…
+The user successfully created a new desktop project named 'Systems' at the specified volume path. This establishes the workspace for upcoming development tasks.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Project name: Systems
+- Project ID: p_70579250
+- Project slug: systems
+- Primary path: /Volumes/projects/Systems
+
+## Concepts
+- project initialization
+- workspace setup
+
+## Files
+- `/Volumes/projects/Systems`
+
+_Importance: 5 · Confidence: 1_

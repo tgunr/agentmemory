@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Search SKILL.md for scaffold and migration rules
+description: Searching project skill documentation for project setup constraints
 resource: agentmemory://observation/obs_mwz8vzy5_b601e272ed8c
-tags: ["observation"]
+tags: ["project scaffolding", "cloud migration", "database-driven metadata", "directory structure", "commandrun"]
 timestamp: 2026-11-27T17:18:10.877413+00:00
 source: agentmemory
 session_id: local-76aef2755ee900d45601e498e6a8f99baa2a7c7604bc7456ecb80e31e919b6fc
-importance: 5
-confidence: 0.3
+importance: 7
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":90,"error_message":null,"is_error":false,"status":"ok","task_id":"local-76aef2755ee900d45601e498e6a8f99baa2a7c7604bc7456ecb80e31e919b6fc","tool_call_id":"toolu_vrtx_01JenRpBqPr92rE1K65VMrvN","tool_input":{"command":"grep -n -A5 \"Scaffold\\|Migration\\|scaffold=no\\|Always ask about migration\" /Users/davec/.hermes/skills/autonomous-ai-agents/project-new/SKILL.md"},"tool_name":"ter…
+The agent searched the SKILL.md file to understand the mandatory procedures for project scaffolding and cloud migration. This reveals critical constraints on how new projects must be initialized and where they should be stored.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Scaffold=no means skip directory creation (work/, assets/, etc.), brief, and git init, but still register in projects.db and create the bare directory.
+- Migration must be explicitly asked if the path is on iCloud or Nextcloud; never migrate silently.
+- Canonical top-level project path is /Volumes/projects/<PROJECT_NAME>.
+- projects.yaml is retired; all metadata must be in projects.db.
+
+## Concepts
+- project scaffolding
+- cloud migration
+- database-driven metadata
+- directory structure
+
+## Files
+- `/Users/davec/.hermes/skills/autonomous-ai-agents/project-new/SKILL.md`
+
+_Importance: 7 · Confidence: 1_

@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Discovery of visual-design skill
+description: Exploring available visual artifact generation capabilities
 resource: agentmemory://observation/obs_mx9f46h1_bc6350ef039b
-tags: ["observation"]
+tags: ["visual design", "SVG diagrams", "design tokens", "知识漫画", "knowledge comics", "ComfyUI", "Excalidraw", "design systems", "discovery"]
 timestamp: 2026-12-04T20:10:12.037272+00:00
 source: agentmemory
 session_id: 20261204_141004_a2547f
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":822,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-1-65c67677","tool_call_id":"call_70895af272cd4b95930b18c98d0b73bc","tool_input":{"name":"visual-design"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"visual-design\", \"description\": \"Generate visual artifacts: SVG diagrams, infographics, HTML/CSS designs, hand-drawn diagrams, design …
+The agent queried the `skill_view` tool for the `visual-design` skill. This revealed a comprehensive suite of visual generation capabilities ranging from technical architecture diagrams to creative assets like pixel art and educational comics.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The `visual-design` skill provides tools for generating SVG diagrams, HTML/CSS mockups, infographics, and pixel art.
+- Key sub-modules include Architecture Diagrams, Infographics (Baoyu), Design Token Spec (Google format), Knowledge Comics (知识漫画), and Excalidraw-style hand-drawn diagrams.
+- Supports real-world design system matching (e.g., Stripe, Linear, Vercel) and ComfyUI workflow generation.
+- Skill directory: /Users/davec/.hermes/skills/creative/visual-design
+
+## Concepts
+- visual design
+- SVG diagrams
+- design tokens
+- 知识漫画
+- knowledge comics
+- ComfyUI
+- Excalidraw
+- design systems
+
+## Files
+- `creative/visual-design/SKILL.md`
+
+_Importance: 3 · Confidence: 1_

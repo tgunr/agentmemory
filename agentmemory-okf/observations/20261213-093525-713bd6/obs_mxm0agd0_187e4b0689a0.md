@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Environment inspection for hermes and python
+description: Checking PATH, binaries, and package availability
 resource: agentmemory://observation/obs_mxm0agd0_187e4b0689a0
-tags: ["observation"]
+tags: ["environment path", "binary resolution", "python venv", "hermes-agent", "commandrun"]
 timestamp: 2026-12-13T15:36:10.836549+00:00
 source: agentmemory
 session_id: 20261213_093525_713bd6
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":471,"error_message":"exit 1","is_error":true,"status":"error","task_id":"20261213_093525_713bd6","tool_call_id":"call_3cef57980fc14cb396e01699","tool_input":{"command":"export PATH=\"$PATH:/opt/homebrew/bin:$HOME/.local/bin\"; echo \"=== which ===\"; which -a hermes python3; echo \"=== version ===\"; hermes --version 2>&1 | tail -3; echo \"=== pip show ===\"; python3 -m pip show he…
+The user attempted to diagnose the environment by checking the locations of hermes and python3 binaries. The command revealed a complex PATH with multiple hermes installations and identified that the expected hermes-agent package could not be inspected via pip in the current venv.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Multiple hermes binaries found in .hermes directories and .local/bin
+- Python 3.14.9 is the primary version identified via hermes
+- pip show hermes-agent failed because no module named pip was found in the specific venv
+- launchctl list returned no matching hermes jobs
+
+## Concepts
+- environment path
+- binary resolution
+- python venv
+- hermes-agent
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/.hermes/bin/hermes`
+- `/Users/davec/.local/bin/hermes`
+- `/Users/davec/.pyenv/versions/3.13.2/bin/python3`
+
+_Importance: 4 · Confidence: 1_

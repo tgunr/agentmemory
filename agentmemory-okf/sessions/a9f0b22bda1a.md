@@ -83,5 +83,5 @@ session_id: a9f0b22bda1a
 * [Update skill documentation for project DB scoping](observations/a9f0b22bda1a/obs_ms86v41o_020b97cf12e2.md)
 * [Update projects skill to use per-profile database](observations/a9f0b22bda1a/obs_ms86v4yp_65212b0b3f34.md)
 * [Update project database path logic](observations/a9f0b22bda1a/obs_ms86v5vh_102b1ff8d667.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86v6qt_ae23d86f1750.md)
-* [observation](observations/a9f0b22bda1a/obs_ms86vad6_ec2634e60c1b.md)
+* [Update projects skill documentation](observations/a9f0b22bda1a/obs_ms86v6qt_ae23d86f1750.md)
+* [Review Projects Skill Documentation](observations/a9f0b22bda1a/obs_ms86vad6_ec2634e60c1b.md)

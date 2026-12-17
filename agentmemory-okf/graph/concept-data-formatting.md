@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: data formatting
+title: Data formatting
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:38.452Z
+timestamp: 2026-12-15T20:55:10.319Z
 source: agentmemory
-graph_id: gn_mwtz0644_88183b9f1fdd
+graph_id: gn_mxp6kdtb_acf348aee639
 ---
 # Node
 

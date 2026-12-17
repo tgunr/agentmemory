@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Routing logic
+title: routing logic
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:13.037Z
+timestamp: 2026-12-15T21:53:56.950Z
 source: agentmemory
-graph_id: gn_mwtz273k_0c1e20c4dd98
+graph_id: gn_mxp8nyza_cad81464624a
 ---
 # Node
 

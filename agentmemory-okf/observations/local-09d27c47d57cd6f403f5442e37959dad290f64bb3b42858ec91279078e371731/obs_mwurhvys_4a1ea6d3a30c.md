@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Tool capability search for Google and Gmail
+description: Searching for existing tools to manage calendar and email
 resource: agentmemory://observation/obs_mwurhvys_4a1ea6d3a30c
-tags: ["observation"]
+tags: ["tool discovery", "lexical search", "API integration", "search"]
 timestamp: 2026-11-24T14:00:14.356524+00:00
 source: agentmemory
 session_id: local-09d27c47d57cd6f403f5442e37959dad290f64bb3b42858ec91279078e371731
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":366,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:c433e138d39441ff96a83d7490492085","tool_call_id":"call_50a1295138ce43989bd1a83aedfa1d5a","tool_input":{"queries":["google calendar list events","gmail search messages"]},"tool_name":"tool_search","tool_output":"{\"queries\": [\"google calendar list events\", \"gmail search messages\"], \"total_avai…
+The agent attempted to find tools for Google Calendar and Gmail integration. While no direct matches were found, the search confirmed a large repository of available tools across multiple platforms, indicating the need for more specific query parameters.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Queries "google calendar list events" and "gmail search messages" returned no direct lexical matches.
+- 3217 total tools are available across various sources including cloudflare, redmine, and iMCP.
+- The search engine suggests retrying with service names plus concrete actions/objects.
+
+## Concepts
+- tool discovery
+- lexical search
+- API integration
+
+_Importance: 3 · Confidence: 1_

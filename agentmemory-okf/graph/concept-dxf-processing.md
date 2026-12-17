@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: dxf processing
+title: DXF processing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T14:01:57.573Z
+timestamp: 2026-12-17T07:12:37.939Z
 source: agentmemory
-graph_id: gn_mwtyzqsb_de0e4c259a2c
+graph_id: gn_mxp8oudv_947f38524d73
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: natural sort
+title: Natural sort
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-16T08:33:11.045Z
+timestamp: 2026-12-15T21:53:36.995Z
 source: agentmemory
-graph_id: gn_mxp6jed5_dc9594a2a4a1
+graph_id: gn_mxp8njl0_de48adf631d0
 ---
 # Node
 

@@ -27,6 +27,6 @@ session_id: local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098ac
 * [Environment Context Discovery](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51l5jr_fa284382918f.md)
 * [Skill Discovery: email-inbox-triage](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51l919_b25a0ce5e921.md)
 * [List tasks from NextCloud calendar](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51le79_31929e5f0d6d.md)
-* [observation](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51lezw_7e5dd17f48e9.md)
-* [observation](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51lf36_6d77cdf19a7f.md)
+* [Fetch weather data for Conroe](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51lezw_7e5dd17f48e9.md)
+* [Failed Himalaya envelope list command](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51lf36_6d77cdf19a7f.md)
 * [observation](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51li7t_04983ffccd29.md)

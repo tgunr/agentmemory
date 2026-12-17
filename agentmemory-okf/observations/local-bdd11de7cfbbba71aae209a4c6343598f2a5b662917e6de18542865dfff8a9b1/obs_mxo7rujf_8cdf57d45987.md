@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Terminal command timeout
+description: himalaya envelope list command failed due to 120s timeout
 resource: agentmemory://observation/obs_mxo7rujf_8cdf57d45987
-tags: ["observation"]
+tags: ["CLI timeout", "himalaya envelope list", "exit code 124", "error"]
 timestamp: 2026-12-15T04:41:12.027375+00:00
 source: agentmemory
 session_id: local-bdd11de7cfbbba71aae209a4c6343598f2a5b662917e6de18542865dfff8a9b1
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":120394,"error_message":"exit 124","is_error":true,"status":"error","task_id":"cron:4146a8cc1cca:eb873d432f4844ccb8ab5fa086752f67","tool_call_id":"call_01a277ff521a77a8b79311f0149c37cc","tool_input":{"command":"himalaya envelope list --account default --page 1 --page-size 20 --json 2>&1 | head -c 20000; echo; echo EXIT:${PIPESTATUS[0]:-$?}","timeout":120},"tool_name":"terminal","too…
+The attempt to list envelopes using the Himalaya CLI timed out after 120 seconds. The command failed to return results within the allocated timeframe, suggesting the operation is too heavy for the current timeout setting.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: himalaya envelope list --account default --page 1 --page-size 20 --json 2&>1 | head -c 20000; echo; echo EXIT:${PIPESTATUS[0]:-$?}
+- Exit code: 124 (timeout)
+- Timeout limit reached: 120s
+
+## Concepts
+- CLI timeout
+- himalaya envelope list
+- exit code 124
+
+_Importance: 3 · Confidence: 1_

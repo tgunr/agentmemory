@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: software-development
+title: software development
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.919Z
+timestamp: 2026-12-15T21:54:37.649Z
 source: agentmemory
-graph_id: gn_mwtz2707_eddebec29c7e
+graph_id: gn_mxp8oudv_73f76062abea
 ---
 # Node
 

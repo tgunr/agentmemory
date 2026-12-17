@@ -3,7 +3,7 @@ type: GraphLibrary
 title: himalaya
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-16T03:51:58.658Z
+timestamp: 2026-12-17T06:55:32.882Z
 source: agentmemory
 graph_id: gn_mww6zpzy_9e03ac324450
 ---
@@ -13,7 +13,8 @@ graph_id: gn_mww6zpzy_9e03ac324450
 
 ## Properties
 - `config_format`: TOML
-- `description`: Email client CLI tool
+- `description`: CLI mail client
 - `functionality`: email envelope management CLI
-- `type`: CLI Mail Client
+- `type`: email client
 - `usage`: CLI tool for email management
+- `version`: 2.1.0

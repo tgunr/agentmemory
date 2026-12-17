@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect agentmemory-okf-mirror cron job logs
+description: Checking status of periodic OKF mirror task
 resource: agentmemory://observation/obs_mxlwicos_7b17a7ac5afd
-tags: ["observation"]
+tags: ["cron job failure", "REST service error", "HTTP 405 Method Not Allowed", "agentmemory-okf-mirror", "commandrun"]
 timestamp: 2026-12-13T13:50:20.860575+00:00
 source: agentmemory
 session_id: 20261213_073925_1146c6
-importance: 5
-confidence: 0.3
+importance: 6
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":67,"error_message":null,"is_error":false,"status":"ok","task_id":"20261213_073925_1146c6","tool_call_id":"call_051c5fdc95434175ba5f0ea2","tool_input":{"command":"cd ~/.hermes/cron && echo \"=== job dirs present ===\"; ls output/ | head -30; echo; echo \"=== newest files for agentmemory-okf-mirror (9dfd463ca7d0) ===\"; ls -lat output/9dfd463ca7d0/ 2>&1 | head -5; echo; echo \"=== co…
+The agent inspected the logs for the 'agentmemory-okf-mirror' cron job to diagnose failures. The logs reveal a RuntimeError causing an EXPORT_FAILED status due to an HTTP 405 error when attempting to contact the local AgentMemory service on port 3111.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Job ID: 9dfd463ca7d0
+- Last run time: 2026-12-13 03:02:49
+- Status: FAILED with EXPORT_FAILED error
+- Error detail: HTTP 405 for http://127.0.0.1:3111/agentmemory/export
+- Likely cause: AgentMemory REST service on port 3111 is down or misconfigured
+
+## Concepts
+- cron job failure
+- REST service error
+- HTTP 405 Method Not Allowed
+- agentmemory-okf-mirror
+
+## Files
+- `~/.hermes/cron/output/9dfd463ca7d0/2026-12-13_03-02-51.md`
+
+_Importance: 6 · Confidence: 1_

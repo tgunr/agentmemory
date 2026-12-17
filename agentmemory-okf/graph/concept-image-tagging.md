@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Image Tagging
+title: image tagging
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:24.459Z
+timestamp: 2026-12-15T21:53:36.995Z
 source: agentmemory
-graph_id: gn_mwtyzvbf_e289586b52cb
+graph_id: gn_mxp8njl0_1446c21cad13
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email inbox inspection
+title: Email inbox inspection
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T19:53:33.450Z
+timestamp: 2026-12-15T20:55:10.319Z
 source: agentmemory
-graph_id: gn_mxp4d5ai_beb262b22bc0
+graph_id: gn_mxp6kdtb_5ee701751fee
 ---
 # Node
 

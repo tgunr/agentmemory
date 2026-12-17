@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: SPLINE entities
+title: spline entities
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-26T09:35:24.407Z
+timestamp: 2026-12-15T21:54:37.649Z
 source: agentmemory
-graph_id: gn_mwxcx0jb_57ba6127f9c7
+graph_id: gn_mxp8oudv_111f02bc1be2
 ---
 # Node
 

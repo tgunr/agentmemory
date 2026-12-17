@@ -1,17 +1,46 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: macOS-Integrations
+description: Overview of Apple ecosystem integration capabilities
 resource: agentmemory://observation/obs_mwurhwbd_820831c08be0
-tags: ["observation"]
+tags: ["macOS automation", "BlueBubbles gateway", "Launchd plists", "Apple ecosystem integrations", "computer use", "mode-based service manager pattern", "discovery"]
 timestamp: 2026-11-24T14:00:14.809937+00:00
 source: agentmemory
 session_id: local-09d27c47d57cd6f403f5442e37959dad290f64bb3b42858ec91279078e371731
-importance: 5
-confidence: 0.3
+importance: 6
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":855,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:c433e138d39441ff96a83d7490492085","tool_call_id":"call_7ebc37449cd4451ca6db4f835aca2794","tool_input":{"name":"macos-integrations"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"macos-integrations\", \"description\": \"Apple app data & integrations: Books, Notes, Messages.…
+The agent retrieved the 'macos-integrations' skill definition, revealing a wide array of capabilities for interacting with Apple services (iMessage, Notes, Reminders, FindMy, Launchd) and background macOS automation. This documentation identifies critical technical pitfalls such as webhook binding, SIP+dylib fixes, and Launchd service constraints.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Integrates with iMessage via imsg CLI and BlueBubbles gateway.
+- BlueBubbles gateway troubleshooting involves IPv4/IPv6 webhook bind traps and macOS Tahoe self-answering loops.
+- Apple Notes managed via memo CLI; Reminders via remindctl or osascript.
+- Launchd management includes handling GUI app domain issues (exit 78) and volume symlink limitations.
+- Includes "Computer Use" for background macOS desktop automation (mouse/keyboard/screenshot).
+- Supports mode-based service management for Menu Bar apps using rumps.
+
+## Concepts
+- macOS automation
+- BlueBubbles gateway
+- Launchd plists
+- Apple ecosystem integrations
+- computer use
+- mode-based service manager pattern
+
+## Files
+- `references/imessage.md`
+- `references/bluebubbles-troubleshooting.md`
+- `references/bluebubbles-tahoe.md`
+- `references/bluebubbles-gateway.md`
+- `references/apple-notes.md`
+- `references/apple-reminders.md`
+- `references/findmy.md`
+- `references/macos-launchd.md`
+- `references/macos-menubar-apps.md`
+- `scripts/bluebubbles-diag.sh`
+- `scripts/reminders_osascript.py`
+
+_Importance: 6 · Confidence: 1_

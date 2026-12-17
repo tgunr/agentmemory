@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Profile Configuration
+title: Profile configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T15:01:42.318Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mww94sa6_7448f07801e7
+graph_id: gn_mxpcxyco_0d174def7919
 ---
 # Node
 

@@ -3,7 +3,7 @@ type: GraphConcept
 title: ezdxf library
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T14:01:57.573Z
+timestamp: 2026-12-17T04:19:01.534Z
 source: agentmemory
 graph_id: gn_mwtyzqsc_2d15086ddbc3
 ---

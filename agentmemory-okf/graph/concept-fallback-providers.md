@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Fallback Providers
+title: fallback_providers
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.880Z
+timestamp: 2026-12-15T21:53:56.950Z
 source: agentmemory
-graph_id: gn_mwtz26z5_43efe64968e4
+graph_id: gn_mxp8nyza_8662e1d36faa
 ---
 # Node
 

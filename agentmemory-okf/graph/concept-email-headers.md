@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email headers
+title: Email headers
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T20:53:15.129Z
+timestamp: 2026-12-15T20:55:10.319Z
 source: agentmemory
-graph_id: gn_mxp6hwxm_c442cdca5428
+graph_id: gn_mxp6kdtd_6230c869520f
 ---
 # Node
 

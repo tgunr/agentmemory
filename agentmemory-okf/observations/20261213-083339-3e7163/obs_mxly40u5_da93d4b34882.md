@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read gateway-rpc.ts
+description: Examining RPC and REST error handling utilities
 resource: agentmemory://observation/obs_mxly40u5_da93d4b34882
-tags: ["observation"]
+tags: ["JSON-RPC", "error handling", "REST API", "IPC bridge", "protocol version mismatch", "fileread"]
 timestamp: 2026-12-13T14:35:11.549607+00:00
 source: agentmemory
 session_id: 20261213_083339_3e7163
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2,"error_message":null,"is_error":false,"status":"ok","task_id":"20261213_083339_3e7163","tool_call_id":"call_function_lf5so81sfv09_3","tool_input":{"limit":140,"offset":1,"path":"/Users/davec/.hermes/hermes-agent/apps/desktop/src/lib/gateway-rpc.ts"},"tool_name":"read_file","tool_output":"{\"content\": \"1|import { JSON_RPC_METHOD_NOT_FOUND } from '@hermes/shared'\\n2|\\n3|/** Tru…
+The user read the gateway-rpc.ts file to understand how the system differentiates between transient network errors and terminal capability/routing errors (like missing RPC methods or REST endpoints). This is crucial for determining whether an operation should be retried or treated as a version mismatch.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The file contains utility functions to identify specific types of network/protocol errors.
+- isMissingRpcMethod checks for JSON-RPC -32601 error codes or specific message patterns.
+- isMissingRestEndpoint identifies 404 errors related to missing API endpoints vs transient failures.
+- isUnroutedRestPath distinguishes between missing routes and missing resource IDs (path params).
+- isOutOfSyncRpcParams detects version mismatch errors.
+
+## Concepts
+- JSON-RPC
+- error handling
+- REST API
+- IPC bridge
+- protocol version mismatch
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/lib/gateway-rpc.ts`
+
+_Importance: 3 · Confidence: 1_

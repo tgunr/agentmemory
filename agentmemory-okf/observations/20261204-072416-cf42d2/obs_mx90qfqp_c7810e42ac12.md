@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Run panelrender integration test via SSH
+description: Executing remote test script using systemd-run
 resource: agentmemory://observation/obs_mx90qfqp_c7810e42ac12
-tags: ["observation"]
+tags: ["systemd-run", "integration testing", "plistlib.InvalidFileException", "systemd timer", "commandrun"]
 timestamp: 2026-12-04T13:27:36.241142+00:00
 source: agentmemory
 session_id: 20261204_072416_cf42d2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":10356,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-0e57d39a","tool_call_id":"call_8eTsbRvMyPH6h5stnnCUaX5Q","tool_input":{"command":"ssh root@10.1.2.1 'systemd-run --unit=panelrender-test --on-active=3s /opt/panelrender-venv/bin/python /tmp/test_panels.py; sleep 10; systemctl show panelrender-test.service -p Result -p ExecMainStatus; journalctl -u panelrender…
+The user executed a remote test suite on the production-like environment via SSH to verify panel rendering logic. The tests passed the primary logic checks, although a plistlib exception was caught in the logs.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed via SSH on 10.1.2.1 using systemd-run for a transient unit.
+- The test script /tmp/test_panels.py passed several test cases: inclusion/exclusion, incremental, changed render, missing source, lock, malformed tag, and no download.
+- One error noted in logs: plistlib.InvalidFileException: Invalid file.
+- The service resulted in SUCCESS (status 0).
+- panelrender.timer is both enabled and active.
+
+## Concepts
+- systemd-run
+- integration testing
+- plistlib.InvalidFileException
+- systemd timer
+
+## Files
+- `/tmp/test_panels.py`
+
+_Importance: 5 · Confidence: 1_

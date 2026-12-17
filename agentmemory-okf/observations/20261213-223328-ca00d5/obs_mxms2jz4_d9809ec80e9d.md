@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect Hermes CLI Configuration and Model Help
+description: Running help commands for hermes config and hermes model
 resource: agentmemory://observation/obs_mxms2jz4_d9809ec80e9d
-tags: ["observation"]
+tags: ["CLI interface", "module version mismatch", "gateway restart", "model provider cache", "commandrun"]
 timestamp: 2026-12-14T04:33:51.520666+00:00
 source: agentmemory
 session_id: 20261213_223328_ca00d5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1048,"error_message":null,"is_error":false,"status":"ok","task_id":"20261213_223328_ca00d5","tool_call_id":"call_cff0df5e893f3d8eb5207164","tool_input":{"command":"hermes config --help 2>&1 | tail -30; echo ---; hermes model --help 2>&1 | tail -20"},"tool_name":"terminal","tool_output":"{\"output\": \"⚠ A previous `hermes update` pulled new code but did not restart running gateways…
+The user executed help commands to understand the Hermes CLI interface. The output revealed a critical warning about outdated running gateways following a code update, suggesting a need for `hermes gateway restart`.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- A warning indicates a previous `hermes update` requires a gateway restart to prevent mixed `sys.modules`.
+- `hermes config` supports subcommands: show, edit, get, set, unset, path, env-path, check, migrate.
+- `hermes model` supports a `--refresh` flag to wipe disk cache and re-fetch provider model lists.
+- `hermes model` includes options for portal-url, inference-url, client-id, and OAuth scopes.
+
+## Concepts
+- CLI interface
+- module version mismatch
+- gateway restart
+- model provider cache
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List root projects from SQLite database
+description: Querying ~/.hermes/projects.db for active non-archived projects
 resource: agentmemory://observation/obs_mx2fkjzu_a94c8776a8bd
-tags: ["observation"]
+tags: ["SQLite", "project management", "database query", "commandrun"]
 timestamp: 2026-11-29T22:48:32.826876+00:00
 source: agentmemory
 session_id: local-64c0daac97d0d43cdc85c5d92378344c2836bd30747ffbcad462c543e36111b9
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":532,"error_message":null,"is_error":false,"status":"ok","task_id":"local-64c0daac97d0d43cdc85c5d92378344c2836bd30747ffbcad462c543e36111b9","tool_call_id":"toolu_vrtx_01E8ABfmo5BVZy116TJE3sty","tool_input":{"command":"sqlite3 ~/.hermes/projects.db \"SELECT id, slug, name, primary_path FROM projects WHERE parent_id IS NULL AND archived=0 ORDER BY name\""},"tool_name":"terminal","tool…
+The agent executed a sqlite3 command to list all active, non-archived root projects. This provides a directory structure of managed project workspaces across various volumes and local paths.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Database path: ~/.hermes/projects.db
+- Query returned 14 top-level projects
+- Fields retrieved: id, slug, name, primary_path
+
+## Concepts
+- SQLite
+- project management
+- database query
+
+## Files
+- `~/.hermes/projects.db`
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Discover visual-design skill capabilities
+description: Exploring the visual-design skill documentation
 resource: agentmemory://observation/obs_mx9d80sk_a7ea953dce43
-tags: ["observation"]
+tags: ["visual design", "SVG diagrams", "design tokens", "知识漫画 (knowledge comics)", "ComfyUI workflows", "Excalidraw", "discovery"]
 timestamp: 2026-12-04T19:17:12.068829+00:00
 source: agentmemory
 session_id: 20261204_131702_e56544
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":498,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-806d74db","tool_call_id":"call_f15ace0b158c442e9973935a21370bed","tool_input":{"name":"visual-design"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"visual-design\", \"description\": \"Generate visual artifacts: SVG diagrams, infographics, HTML/CSS designs, hand-drawn diagrams, design …
+The agent queried the visual-design skill to understand its scope and specific sub-capabilities. This provides a roadmap for generating visual assets like architecture diagrams, mockups, or infographics.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The visual-design skill supports SVG diagrams, infographics, HTML/CSS designs, pixel art, and ComfyUI workflows.
+- Capabilities include architecture diagrams, knowledge comics (知识漫画), design tokens (Google format), and Excalidraw JSON generation.
+- References available for real-world design systems like Stripe, Linear, and Vercel.
+- Skill directory is located at /Users/davec/.hermes/skills/creative/visual-design
+
+## Concepts
+- visual design
+- SVG diagrams
+- design tokens
+- 知识漫画 (knowledge comics)
+- ComfyUI workflows
+- Excalidraw
+
+## Files
+- `creative/visual-design/SKILL.md`
+
+_Importance: 3 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Business logic
+title: business logic
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:38.452Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mwtz0644_d177157a1185
+graph_id: gn_mxpcxycp_14ecf4c27e56
 ---
 # Node
 

@@ -3,7 +3,7 @@ type: GraphConcept
 title: email envelope management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T23:08:48.156Z
+timestamp: 2026-12-17T05:53:00.371Z
 source: agentmemory
 graph_id: gn_mxp25b58_52a79c5030b0
 ---

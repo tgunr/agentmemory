@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: TUI (text user interface)
+title: TUI (Text User Interface)
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.076Z
+timestamp: 2026-12-15T21:53:36.995Z
 source: agentmemory
-graph_id: gn_mwtz08wt_f9d199b403d0
+graph_id: gn_mxp8njl1_83c2c5a7befd
 ---
 # Node
 

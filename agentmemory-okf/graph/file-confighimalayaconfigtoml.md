@@ -3,7 +3,7 @@ type: GraphFile
 title: ~/.config/himalaya/config.toml
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-16T03:51:58.658Z
+timestamp: 2026-12-17T06:55:32.882Z
 source: agentmemory
 graph_id: gn_mwtz0chp_c27e53a3a69b
 ---
@@ -13,4 +13,7 @@ graph_id: gn_mwtz0chp_c27e53a3a69b
 
 ## Properties
 - `content`: Himalaya mail client settings
-- `purpose`: Himalaya CLI configuration
+- `description`: Himalaya configuration file
+- `format`: TOML
+- `purpose`: Himalaya mail client configuration
+- `role`: configuration

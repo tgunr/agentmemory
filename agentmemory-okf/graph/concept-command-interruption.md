@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Command interruption
+title: command interruption
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:45.188Z
+timestamp: 2026-12-15T21:53:36.995Z
 source: agentmemory
-graph_id: gn_mwtz0bb8_4170d14b421e
+graph_id: gn_mxp8njl1_7afbf00ea43d
 ---
 # Node
 

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Explore agent memory directory
+description: Listing contents of ~/.agentmemory/ to understand memory structure
 resource: agentmemory://observation/obs_mwutimmh_997653902c13
-tags: ["observation"]
+tags: ["memory storage structure", "agent state management", "sqlite state store", "commandrun"]
 timestamp: 2026-11-24T14:56:48.137800+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":323,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-35f113ec-a2dc-49c1-8f88-fc4e37b81a46","tool_input":{"command":"ls ~/.agentmemory/; echo \"---\"; find ~/.agentmemory -name '*.ts' -o -name '*.js' -o -name '*.mjs' 2>/dev/null | head -20"},"tool_name":"terminal","tool_output"…
+The agent executed a terminal command to inspect the internal structure of the memory storage directory. This was done to identify where session data, configurations, and state databases are located.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The directory ~/.agentmemory/ contains backups, current-session, data, and engine-state.json
+- Configuration is stored in iii-config.yaml
+- State is maintained in state_store.db
+- The find command returned no .ts, .js, or .mjs files in the first 20 results
+
+## Concepts
+- memory storage structure
+- agent state management
+- sqlite state store
+
+## Files
+- `~/.agentmemory/engine-state.json`
+- `~/.agentmemory/iii-config.yaml`
+- `~/.agentmemory/state_store.db`
+
+_Importance: 3 · Confidence: 1_

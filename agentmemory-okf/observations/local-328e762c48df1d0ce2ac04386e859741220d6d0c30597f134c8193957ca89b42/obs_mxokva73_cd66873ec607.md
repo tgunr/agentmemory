@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_write
+title: Create gateway restart verification script
+description: Writing a Python script to validate gateway process lifecycle
 resource: agentmemory://observation/obs_mxokva73_cd66873ec607
-tags: ["observation"]
+tags: ["process lifecycle verification", "launchctl", "signal handling (SIGUSR1)", "automated testing", "file_write"]
 timestamp: 2026-12-15T10:47:47.295587+00:00
 source: agentmemory
 session_id: local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":34,"error_message":null,"is_error":false,"status":"ok","task_id":"local-328e762c48df1d0ce2ac04386e859741220d6d0c30597f134c8193957ca89b42","tool_call_id":"call_01a27950bf3f77d9b3bbed92ba9288b5","tool_input":{"content":"import subprocess\nimport sys\nimport time\nfrom pathlib import Path\n\nold_pid = sys.argv[1] if len(sys.argv) > 1 else \"?\"\ntime.sleep(90)\n\nout_path = Path(\"/tm…
+A verification script was created to automate the detection of a gateway restart. It compares old and new PIDs, checks the hermes gateway list command, and validates signal receipt in the system logs.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Script path: /tmp/verify-gateway-restart.py
+- Verifies PID changes via launchctl list
+- Checks gateway status using /Users/davec/.hermes/hermes-agent/.hermes/bin/hermes gateway list
+- Inspects /Users/davec/.hermes/logs/gateway.log for 'SIGUSR1 received' signal
+- Includes a 90-second sleep to allow for process restart transition
+
+## Concepts
+- process lifecycle verification
+- launchctl
+- signal handling (SIGUSR1)
+- automated testing
+
+## Files
+- `/tmp/verify-gateway-restart.py`
+
+_Importance: 5 · Confidence: 1_

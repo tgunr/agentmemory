@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: weekly-review-planning
+description: Retrieving capabilities for weekly reset and planning automation
 resource: agentmemory://observation/obs_mx4rl9zk_ec1a6fbdc4ac
-tags: ["observation"]
+tags: ["weekly review", "automation blueprint", "capacity-aware planning", "inbox triage", "cron job scheduling", "discovery"]
 timestamp: 2026-12-01T14:00:34.256001+00:00
 source: agentmemory
 session_id: local-2180d142f551bc49eda59f2b923f7ed954682fe716300c69c2f10d543ea85dec
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":503,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:732278411a6046c5bfae9891b037c827","tool_call_id":"call_bbb9e14124e04b34bdc574d5aace8ec8","tool_input":{"name":"weekly-review-planning"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"weekly-review-planning\", \"description\": \"Weekly reset: commitments, stalled work, next-…
+The agent queried the skill view to understand the 'weekly-review-planning' capability. This skill provides a structured methodology for conducting a weekly review across various productivity tools like Obsidian and Google Workspace.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: weekly-review-planning
+- Description: Weekly reset covering commitments, stalled work, and next-week planning.
+- Related skills: obsidian, google-workspace, email-inbox-triage
+- Procedure involves 7 steps: setting systems, reviewing calendar, clearing inboxes, reconciling projects, reviewing waiting items, building capacity-aware plans, and applying updates.
+- Scheduled via cron job as part of an Automation Blueprint.
+
+## Concepts
+- weekly review
+- automation blueprint
+- capacity-aware planning
+- inbox triage
+- cron job scheduling
+
+## Files
+- `weekly-review-planning`
+
+_Importance: 5 · Confidence: 1_

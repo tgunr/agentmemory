@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Search for PHP binaries
+description: Checking common installation paths for PHP
 resource: agentmemory://observation/obs_mxf0ydse_17d6540984d5
-tags: ["observation"]
+tags: ["PHP installation", "environment discovery", "binary paths", "commandrun"]
 timestamp: 2026-12-08T18:20:24.014540+00:00
 source: agentmemory
 session_id: local-928fbe6075ffb2e97fbcb7ceebe21f6140aaec2278e549395ac84fa8a7a481ea
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":6897,"error_message":null,"is_error":false,"status":"ok","task_id":"local-928fbe6075ffb2e97fbcb7ceebe21f6140aaec2278e549395ac84fa8a7a481ea","tool_call_id":"call_083e5a0d772e89e6dbad4ea5","tool_input":{"command":"ls /usr/bin/php* /opt/homebrew/bin/php* /usr/local/bin/php* 2>/dev/null; echo done","timeout":30},"tool_name":"terminal","tool_output":"{\"output\": \"done\", \"exit_code\"…
+The system attempted to locate PHP executables in standard system and Homebrew directories. No PHP installation was found in these paths, indicating PHP might not be installed or is located elsewhere.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Searched /usr/bin/php*, /opt/homebrew/bin/php*, and /usr/local/bin/php*
+- The command returned no PHP binaries in the specified locations
+- Exit code was 0
+
+## Concepts
+- PHP installation
+- environment discovery
+- binary paths
+
+_Importance: 2 · Confidence: 1_

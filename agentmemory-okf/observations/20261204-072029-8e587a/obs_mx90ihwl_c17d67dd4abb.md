@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Inspect PanelWebcache and Design Source
+description: Analyzing manifest structure and PHP implementation
 resource: agentmemory://observation/obs_mx90ihwl_c17d67dd4abb
-tags: ["observation"]
+tags: ["JSON manifest", "Apache Alias", "PHP file handling", "Web cache architecture", "discovery"]
 timestamp: 2026-12-04T13:21:25.797452+00:00
 source: agentmemory
 session_id: 20261204_072029_8e587a
-importance: 5
-confidence: 0.3
+importance: 6
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":958,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-1-810d19ae","tool_call_id":"call_h1dlEJeF0aBvZv1FcyJXn1jX","tool_input":{"command":"ssh -o BatchMode=yes root@10.1.2.1 'python3 - <<'\"'\"'PY'\"'\"'\nimport os,json,collections\np=\"/beta/design/PanelWebcache\"\nprint(\"cache entries:\")\nfor n in os.listdir(p):\n q=os.path.join(p,n); print(n,\"symlink=\"+str(os.…
+Investigated the backend cache structure and the PHP logic used to serve design panels. Confirmed that the manifest file is located outside the webroot and that assets are served via an Apache alias.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Cache directory is located at /beta/design/PanelWebcache
+- manifest.json contains keys: 'generated', 'rendered', 'failures', 'categories'
+- The manifest includes nested design objects with 'thumb' and 'download' paths
+- PHP implementation at /alpha/sites/cc/designs/index.php reads the manifest directly from /beta/design/PanelWebcache/manifest.json
+- Thumbnails and sources are served via Apache Alias mapped to /panels
+
+## Concepts
+- JSON manifest
+- Apache Alias
+- PHP file handling
+- Web cache architecture
+
+## Files
+- `/beta/design/PanelWebcache/manifest.json`
+- `/alpha/sites/cc/designs/index.php`
+
+_Importance: 6 · Confidence: 1_

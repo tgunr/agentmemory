@@ -1,17 +1,47 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skill Discovery: macos-integrations
+description: Overview of macOS and Apple ecosystem integration capabilities
 resource: agentmemory://observation/obs_mx4tqasi_c79e065c738c
-tags: ["observation"]
+tags: ["macOS automation", "BlueBubbles gateway", "Launchd plists", "APFS purgeable space", "macOS Computer Use", "discovery"]
 timestamp: 2026-12-01T15:00:27.810501+00:00
 source: agentmemory
 session_id: local-e83c86a0adccfbd7a890ace1f54b108bd2ea404f37b8afe8ab86b3dccbeb991b
-importance: 5
-confidence: 0.3
+importance: 7
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1034,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:d83aeb5238b5:8592a475d53942dcb22102c7b2648398","tool_call_id":"call_f6e40a5d1ad24236ab107cb004c59c13","tool_input":{"name":"macos-integrations"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"macos-integrations\", \"description\": \"Apple app data & integrations: Books, Notes, Messages…
+The agent discovered the 'macos-integrations' skill documentation, which outlines various ways to interact with Apple services. It contains critical warnings regarding BlueBubbles networking, macOS Tahoe loops, and Launchd deployment pitfalls.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Supports iMessage/SMS via `imsg` CLI and BlueBubbles gateway (localhost:1234).
+- BlueBubbles gateway requires `BLUEBUBBLES_WEBHOOK_HOST` set to LAN IPv4 to avoid IPv6 bind traps.
+- BlueBubbles Tahoe users must address a self-answering loop via sent-GUID guards.
+- Apple Notes managed via `memo` CLI; Reminders via `remindctl` or `osascript`.
+- FindMy integration for device/AirTag tracking.
+- Launchd management covers plist creation and debugging (e.g., exit code 78 for GUI apps).
+- Time Machine troubleshooting addresses APFS purgeable-space discrepancies.
+- macOS Computer Use allows background desktop driving (mouse/keyboard/screenshots).
+
+## Concepts
+- macOS automation
+- BlueBubbles gateway
+- Launchd plists
+- APFS purgeable space
+- macOS Computer Use
+
+## Files
+- `references/imessage.md`
+- `references/bluebubbles-troubleshooting.md`
+- `references/bluebubbles-tahoe.md`
+- `references/bluebubbles-gateway.md`
+- `references/apple-notes.md`
+- `references/apple-reminders.md`
+- `references/findmy.md`
+- `references/macos-launchd.md`
+- `references/time-machine.md`
+- `scripts/bluebubbles-diag.sh`
+- `scripts/reminders_osascript.py`
+
+_Importance: 7 · Confidence: 1_

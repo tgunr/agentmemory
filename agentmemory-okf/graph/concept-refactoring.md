@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: refactoring
+title: Refactoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-16T08:33:11.045Z
+timestamp: 2026-12-15T21:54:37.649Z
 source: agentmemory
-graph_id: gn_mwtyzrts_24c01bceffb4
+graph_id: gn_mxp8oudv_15736533d126
 ---
 # Node
 

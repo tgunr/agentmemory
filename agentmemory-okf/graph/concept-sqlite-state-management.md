@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: sqlite state management
+title: SQLite state management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T06:53:13.200Z
+timestamp: 2026-12-15T23:53:41.160Z
 source: agentmemory
-graph_id: gn_mxochmk1_50152c79e95e
+graph_id: gn_mxpcxyco_c342c089f4c9
 ---
 # Node
 

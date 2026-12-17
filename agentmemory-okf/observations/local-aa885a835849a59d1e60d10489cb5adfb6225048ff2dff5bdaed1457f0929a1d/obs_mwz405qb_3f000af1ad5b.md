@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Terminal command timed out
+description: osascript calendar event retrieval failed
 resource: agentmemory://observation/obs_mwz405qb_3f000af1ad5b
-tags: ["observation"]
+tags: ["AppleScript", "osascript", "command timeout", "macOS Calendar automation", "error"]
 timestamp: 2026-11-27T15:01:26.915161+00:00
 source: agentmemory
 session_id: local-aa885a835849a59d1e60d10489cb5adfb6225048ff2dff5bdaed1457f0929a1d
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":25443,"error_message":"exit 124","is_error":true,"status":"error","task_id":"cron:d83aeb5238b5:2f4303258b0e4aa0b73efd33813f75b6","tool_call_id":"call_8ef3593452014e00ad92ad631a92f8be","tool_input":{"command":"osascript -e 'set s to current date' -e 'set time of s to 0' -e 'set f to s + 1 * days' -e 'set out to {}' -e 'tell application \"Calendar\"' -e 'repeat with c in calendars' -…
+An attempt to retrieve calendar events using osascript timed out after 25 seconds. The script was iterating through all calendars and events, likely causing high latency due to the data volume or AppleScript execution speed.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: osascript to fetch calendar events via AppleScript
+- Exit code: 124 (Timeout)
+- Timeout limit reached: 25s
+
+## Concepts
+- AppleScript
+- osascript
+- command timeout
+- macOS Calendar automation
+
+_Importance: 3 · Confidence: 1_
