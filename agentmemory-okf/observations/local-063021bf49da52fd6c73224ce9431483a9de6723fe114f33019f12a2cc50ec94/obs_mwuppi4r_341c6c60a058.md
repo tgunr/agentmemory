@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect git repository state
+description: Checking branches, remotes, and status for hermes-agent
 resource: agentmemory://observation/obs_mwuppi4r_341c6c60a058
-tags: ["observation"]
+tags: ["git branch -vv", "git remote -v", "git status", "branch divergence", "commandrun"]
 timestamp: 2026-11-24T13:10:10.443928+00:00
 source: agentmemory
 session_id: local-063021bf49da52fd6c73224ce9431483a9de6723fe114f33019f12a2cc50ec94
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":3212,"error_message":null,"is_error":false,"status":"ok","task_id":"local-063021bf49da52fd6c73224ce9431483a9de6723fe114f33019f12a2cc50ec94","tool_call_id":"call-d3cc30bb-9eb9-4151-af92-2c1e896f5f09","tool_input":{"command":"git -C ~/.hermes/hermes-agent branch -vv 2>&1; echo \"---REMOTE---\"; git -C ~/.hermes/hermes-agent remote -v 2>&1; echo \"---STATUS---\"; git -C ~/.hermes/herm…
+The agent executed a series of git commands to audit the repository state. This provides visibility into the local branch progress, remote tracking, and the significant divergence between the local upstream branch and the actual upstream repository.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Current local branch is 'local' (e9e4cc2543), which is ahead of 'origin/local' by 3 commits.
+- The 'up/main' branch is behind 'upstream/main' by 3030 commits.
+- Remotes are configured as 'origin' (tgunr/hermes-agent.git) and 'upstream' (NousResearch/hermes-agent.git).
+- The working directory is currently clean (no status output).
+
+## Concepts
+- git branch -vv
+- git remote -v
+- git status
+- branch divergence
+
+## Files
+- `~/.hermes/hermes-agent`
+
+_Importance: 3 · Confidence: 1_

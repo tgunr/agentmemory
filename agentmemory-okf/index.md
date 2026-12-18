@@ -6,7 +6,7 @@ description: Auto-generated OKF export of AgentMemory
 ---
 # AgentMemory OKF Bundle
 
-_Exported 2026-12-17T09:00:41.315280Z from AgentMemory v0.9.33 -> OKF v0.1_
+_Exported 2026-12-18T09:01:23.880216Z from AgentMemory v0.9.33 -> OKF v0.1_
 
 * [Session cb731076e754](sessions/cb731076e754.md) — 2 obs
 * [Session eed4ecd6b94e](sessions/eed4ecd6b94e.md) — 0 obs
@@ -10659,6 +10659,8 @@ _Exported 2026-12-17T09:00:41.315280Z from AgentMemory v0.9.33 -> OKF v0.1_
 * [Session local-1a0a3005eb298fa79d35ced8f436ffd9d0b41106bbc42511913aae494948babc](sessions/local-1a0a3005eb298fa79d35ced8f436ffd9d0b41106bbc42511913aae494948babc.md) — 1 obs
 * [Session local-f8e6aad8cd0c78c1510be77eb45ab2e4ca2e1e3efc127cd4eaaeae92db4c2bf3](sessions/local-f8e6aad8cd0c78c1510be77eb45ab2e4ca2e1e3efc127cd4eaaeae92db4c2bf3.md) — 1 obs
 * [Session local-75196ffce2375632634eb2f4c8b5a43c25b47af4b654fdc47a154efa52dc13e3](sessions/local-75196ffce2375632634eb2f4c8b5a43c25b47af4b654fdc47a154efa52dc13e3.md) — 1 obs
+* [Session local-53c98c79adb27f9a90f3c2d09aa1e9cd6d886cfeeb6d286823b7d3f803acc6be](sessions/local-53c98c79adb27f9a90f3c2d09aa1e9cd6d886cfeeb6d286823b7d3f803acc6be.md) — 1 obs
+* [Session local-e7d4e1a0875cff2c3a4a15c93dd178511844f56a93a93bc395bf162e484fb20c](sessions/local-e7d4e1a0875cff2c3a4a15c93dd178511844f56a93a93bc395bf162e484fb20c.md) — 2 obs
 * [Memory: Love State test memory - white oak UV printing requires proper surface preparati](memories/mem_mrmlwszp_70b56ec8edd6.md)
 * [Memory: Test embedding pipeline: verify that Xenova all-MiniLM-L6-v2 generates 384-dim v](memories/mem_mrmma893_d0a9993676df.md)
 * [Memory: Kilo Code verified memory at  via MCP wrapper proxy](memories/mem_mrnuu7e2_6fa12d394caa.md)
@@ -42327,3 +42329,95 @@ session_id](memories/mem_mxq1lype_f8e28d754ed0.md)
 
 source: hermes
 session_id](memories/mem_mxq1mk6c_0b345ead299c.md)
+* [Memory: # Research compact UV printers for budget
+
+source: hermes
+session_id: 00b4fd68f1](memories/mem_mxrcjond_420c2c33b39b.md)
+* [Memory: # Research compact UV printers for budget
+
+source: hermes
+session_id: 00b4fd68f1](memories/mem_mxrckchh_f0630737fd3a.md)
+* [Memory: # Research compact UV printers for budget
+
+source: hermes
+session_id: 00b4fd68f1](memories/mem_mxrcl9cl_323f9a544809.md)
+* [Memory: # Identify unique AI monetization opportunity
+
+source: hermes
+session_id: 0f99e6](memories/mem_mxrclwmp_58017cffcaa0.md)
+* [Memory: # Identify unique AI monetization opportunity
+
+source: hermes
+session_id: 0f99e6](memories/mem_mxrcmf5s_7d727d807c82.md)
+* [Memory: # Identify unique AI monetization opportunity
+
+source: hermes
+session_id: 0f99e6](memories/mem_mxrcn0je_038d8cefe09c.md)
+* [Memory: # Evaluate product legitimacy and quality
+
+source: hermes
+session_id: 1a7a515c18](memories/mem_mxrcp3a3_490bf650c4d8.md)
+* [Memory: # Evaluate product legitimacy and quality
+
+source: hermes
+session_id: 1a7a515c18](memories/mem_mxrcp7lb_ce1133dfb41d.md)
+* [Memory: # Evaluate product legitimacy and quality
+
+source: hermes
+session_id: 1a7a515c18](memories/mem_mxrcpn86_889a43c7de81.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxrcq2j1_cc97c4e7a758.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxrcqxt5_c9429778276f.md)
+* [Memory: # Bot Chat
+
+source: hermes
+session_id: 20260928_073419_a59040
+resource: hermes:/](memories/mem_mxrcrrzz_b4bbc6d71280.md)
+* [Memory: # Explain Agents tab sections
+
+source: hermes
+session_id: 20261213_230953_60fd68](memories/mem_mxrcsf07_461c5e5701f2.md)
+* [Memory: # Explain Agents tab sections
+
+source: hermes
+session_id: 20261213_230953_60fd68](memories/mem_mxrct057_15d63f82b9d3.md)
+* [Memory: # Explain Agents tab sections
+
+source: hermes
+session_id: 20261213_230953_60fd68](memories/mem_mxrctmpt_d93f215c767b.md)
+* [Memory: # Check weather in Willis, Texas
+
+source: hermes
+session_id: 22c043c28b55
+resour](memories/mem_mxrcuf19_66a1b743ac1d.md)
+* [Memory: # Evening wind-down · Sep 16 21:02
+
+source: hermes
+session_id: cron_579965e2d62f](memories/mem_mxrcv825_5c38a9f76469.md)
+* [Memory: # Evening wind-down · Sep 16 21:02
+
+source: hermes
+session_id: cron_579965e2d62f](memories/mem_mxrcvpnt_f941ed8a414f.md)
+* [Memory: # Research compact UV printers for budget
+
+source: hermes
+session_id: 00b4fd68f1](memories/mem_mxrcwmt9_a6f8cb0993b6.md)
+* [Memory: # Research compact UV printers for budget
+
+source: hermes
+session_id: 00b4fd68f1](memories/mem_mxrcx747_d23c4d7467ad.md)
+* [Memory: # Research compact UV printers for budget
+
+source: hermes
+session_id: 00b4fd68f1](memories/mem_mxrcy2yt_1f45ab1f6e41.md)
+* [Memory: # Identify unique AI monetization opportunity
+
+source: hermes
+session_id: 0f99e6](memories/mem_mxrcz1g0_1a3ff96fe21c.md)

@@ -228,7 +228,7 @@ session_id: local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7
 * [Skill Discovery: Network Infrastructure](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw506ohx_e50cd4c453c1.md)
 * [Read PVE host triage reference](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw50742d_674734e699ab.md)
 * [Update service-debugging skill content](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw507vdl_921d768317ea.md)
-* [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw508hg8_a684183e34d3.md)
+* [Create PVE Host Triage Reference](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw508hg8_a684183e34d3.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw5098k2_f3dc29779cf2.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw509oed_e6bc07c8465c.md)
 * [observation](observations/local-8ef33c32e52cde7148dacf6aa07a1ff93cd08abd254c0bb379729b950c6fd7ff/obs_mw509tkd_5a1b09950232.md)
