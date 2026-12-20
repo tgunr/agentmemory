@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Polling
+title: polling
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.539Z
+timestamp: 2026-12-19T10:18:40.824Z
 source: agentmemory
-graph_id: gn_mwtz03v8_51bbc4acb5ff
+graph_id: gn_mxu9l9a0_4fd05dfe89fa
 ---
 # Node
 

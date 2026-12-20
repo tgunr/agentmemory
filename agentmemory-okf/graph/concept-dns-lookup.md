@@ -3,7 +3,7 @@ type: GraphConcept
 title: DNS lookup
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:20.949Z
+timestamp: 2026-12-19T10:18:52.161Z
 source: agentmemory
 graph_id: gn_mwtz0cho_0505cd9609f4
 ---

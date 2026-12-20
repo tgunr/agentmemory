@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Path management
+title: path management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.963Z
+timestamp: 2026-12-19T10:18:40.890Z
 source: agentmemory
-graph_id: gn_mwtz271f_737098689b76
+graph_id: gn_mxu9l9bv_2c7151896e07
 ---
 # Node
 

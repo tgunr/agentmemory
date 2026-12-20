@@ -3,7 +3,7 @@ type: GraphConcept
 title: file searching
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T06:53:33.410Z
+timestamp: 2026-12-19T10:18:52.161Z
 source: agentmemory
 graph_id: gn_mwtyzrdn_1580a6988688
 ---

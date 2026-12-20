@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: PHP linting
+title: php linting
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-17T07:12:37.939Z
+timestamp: 2026-12-19T10:18:40.816Z
 source: agentmemory
-graph_id: gn_mxp6jed7_d238be1ed597
+graph_id: gn_mxu9l99s_b7fffbe95e02
 ---
 # Node
 

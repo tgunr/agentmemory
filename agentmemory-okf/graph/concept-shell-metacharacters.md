@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Shell metacharacters
+title: shell metacharacters
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:13.037Z
+timestamp: 2026-12-19T10:18:40.823Z
 source: agentmemory
-graph_id: gn_mwtz273k_5cc73c192248
+graph_id: gn_mxu9l99z_a9a88a60d195
 ---
 # Node
 

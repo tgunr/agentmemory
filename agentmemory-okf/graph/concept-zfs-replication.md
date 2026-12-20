@@ -3,7 +3,7 @@ type: GraphConcept
 title: zfs replication
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:28.935Z
+timestamp: 2026-12-19T10:18:57.990Z
 source: agentmemory
 graph_id: gn_mwtyzyrr_3cbe25d1fd95
 ---

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Kilo Code integration
+title: kilo-code-integration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:45:37.146Z
+timestamp: 2026-12-19T10:18:40.890Z
 source: agentmemory
-graph_id: gn_mwtyzs7s_b341ae844d69
+graph_id: gn_mxu9l9bv_11a945353f1a
 ---
 # Node
 

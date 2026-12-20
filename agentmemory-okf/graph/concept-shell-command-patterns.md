@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: shell-command-patterns
+title: shell command patterns
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:19.754Z
+timestamp: 2026-12-19T10:18:40.890Z
 source: agentmemory
-graph_id: gn_mwtz0645_8eb5330441ea
+graph_id: gn_mxu9l9bw_6e35fd22a323
 ---
 # Node
 

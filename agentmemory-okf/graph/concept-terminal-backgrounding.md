@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: terminal_backgrounding
+title: terminal backgrounding
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.702Z
+timestamp: 2026-12-19T10:18:40.792Z
 source: agentmemory
-graph_id: gn_mwtz03zr_d1e10447edb3
+graph_id: gn_mxu9l994_8a546a60af34
 ---
 # Node
 

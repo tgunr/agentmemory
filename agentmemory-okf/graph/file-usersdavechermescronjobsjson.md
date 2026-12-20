@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/cron/jobs.json
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-15T19:53:50.638Z
+timestamp: 2026-12-19T10:18:52.161Z
 source: agentmemory
 graph_id: gn_mwtyzqlh_9850ece8f708
 ---

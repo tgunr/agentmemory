@@ -3,7 +3,7 @@ type: GraphConcept
 title: log parsing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:36.660Z
+timestamp: 2026-12-19T10:18:59.097Z
 source: agentmemory
 graph_id: gn_mwtz04qc_5422dc0acdc8
 ---
