@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: BetterTouchTool trigger query via AppleScript
+description: Inspecting BTT keyboard-shortcut triggers on macOS
 resource: agentmemory://observation/obs_mwzb6xcm_b7cc96c86de4
-tags: ["observation"]
+tags: ["BetterTouchTool", "AppleScript", "macOS keyboard shortcuts", "context menu action", "CLI missing executable", "commandrun"]
 timestamp: 2026-11-27T18:22:39.958259+00:00
 source: agentmemory
 session_id: local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":9120,"error_message":null,"is_error":false,"status":"ok","task_id":"local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40","tool_call_id":"toolu_vrtx_016GWmQezB1oKuTEFpnUmuao","tool_input":{"command":"# Check if BTT actually has the trigger - search via AppleScript\nosascript -e 'tell application \"BetterTouchTool\" to get_triggers' 2>&1 | head -20 || echo \"No dir…
+The agent checked whether BetterTouchTool exposes triggers through AppleScript and its CLI. AppleScript revealed an F1 keyboard shortcut that triggers Xcode's Services menu Lookup In Dash action, while the expected BTT CLI executable was missing.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- osascript querying BetterTouchTool get_triggers returned a JSON trigger list.
+- The trigger has UUID 14FCB360-20C7-47DE-8F78-4EF62550B004, belongs to preset Default, and is a keyboard-shortcut trigger for F1 with keyCode 122 and modifier value 8388608.
+- Its configured action is predefined action type 162 named Trigger Context Menu Item, with context menu path Xcode;Services;Lookup In Dash.
+- The BetterTouchTool CLI path /Applications/Setapp/BetterTouchTool.app/Contents/SharedSupport/bin/btt did not exist, producing No such file or directory; the overall command still exited 0 because output was piped and handled.
+
+## Concepts
+- BetterTouchTool
+- AppleScript
+- macOS keyboard shortcuts
+- context menu action
+- CLI missing executable
+
+_Importance: 4 · Confidence: 1_

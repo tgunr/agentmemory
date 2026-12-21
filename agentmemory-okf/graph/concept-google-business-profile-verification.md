@@ -3,9 +3,9 @@ type: GraphConcept
 title: Google Business Profile verification
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:51.114Z
+timestamp: 2026-12-19T11:27:20.679Z
 source: agentmemory
-graph_id: gn_mxu9l95s_3783099d0ae8
+graph_id: gn_mxuaq2xj_2fbbf075652f
 ---
 # Node
 

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Himalaya search for urgent Gmail envelopes since 2026-12-13
+description: Cron job ran himalaya envelope search on the gmail account
 resource: agentmemory://observation/obs_mxpkrnka_29f40cfdec6a
-tags: ["observation"]
+tags: ["himalaya CLI", "email search query", "Gmail account", "cron job", "JSON output", "commandrun"]
 timestamp: 2026-12-16T03:32:44.170930+00:00
 source: agentmemory
 session_id: local-8690ab9923d7783e012d44222479e4aac0a7184721316ac04fcecb6a84c12f15
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":551,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:42eaa1c9a21046b4b4c9c1941923ea42","tool_call_id":"call-ec0c213b-a262-4c15-88e5-006c0a0873ef","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --account gmail --json \"after 2026-12-13 and subject urgent\""},"tool_name":"terminal","tool_output":"{\"output\": \"{\\\"envelopes\\\":[…
+A scheduled cron task queried the Gmail account via the himalaya CLI for envelopes dated after 2026-12-13 with "urgent" in the subject. The search succeeded but returned zero matching envelopes, so there is nothing to process from this run.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope search --account gmail --json "after 2026-12-13 and subject urgent"
+- Exit code 0, no error
+- Output was {"envelopes":[]} — no matching messages
+- Duration 551 ms; executed under cron task_id cron:4146a8cc1cca:42eaa1c9a21046b4b4c9c1941923ea42
+
+## Concepts
+- himalaya CLI
+- email search query
+- Gmail account
+- cron job
+- JSON output
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 2 · Confidence: 1_

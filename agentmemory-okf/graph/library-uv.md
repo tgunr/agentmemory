@@ -1,15 +1,15 @@
 ---
 type: GraphLibrary
-title: UV
+title: uv
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-07-20T15:09:27.656Z
+timestamp: 2026-12-20T13:49:57.409Z
 source: agentmemory
-graph_id: gn_mrtd1q08_73c492599ed1
+graph_id: gn_mxvwkt9e_d393f96d6f38
 ---
 # Node
 
 - **Type:** library
 
 ## Properties
-- `description`: Python installer and runtime manager providing Hermes Python 3.11.11
+- `usage`: venv creation and package installation

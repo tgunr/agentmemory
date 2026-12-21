@@ -11,7 +11,7 @@ session_id: local-cd5c857e25f50226fcaf6d2cfb6c84761a5478ae08310bee68f7ec05a040f3
 resource: hermes://session/local-cd5c857e25f50226fcaf6d2cfb6c
 resource: agentmemory://memory/mem_mx1mmnxa_e7fea1f52822
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/.hermes/.git/modules/hermes-agent/.worktrees/merge-project"]
-timestamp: 2026-11-29T09:18:22.094Z
+timestamp: 2026-12-19T11:15:26.364Z
 source: agentmemory
 strength: 7
 ---

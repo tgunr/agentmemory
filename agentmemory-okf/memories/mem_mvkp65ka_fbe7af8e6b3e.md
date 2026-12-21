@@ -15,7 +15,7 @@ resource: hermes://session/20261020_042909_69904a
 - **Session ID:** `20261020_042909_69904a
 resource: agentmemory://memory/mem_mvkp65ka_fbe7af8e6b3e
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/davec"]
-timestamp: 2026-10-23T08:17:43.306Z
+timestamp: 2026-12-19T09:36:17.435Z
 source: agentmemory
 strength: 7
 ---

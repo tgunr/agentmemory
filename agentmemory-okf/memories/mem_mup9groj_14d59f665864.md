@@ -15,7 +15,7 @@ resource: hermes://session/20260924_151957_591aa2
 - **Session ID:** `20260924_151957
 resource: agentmemory://memory/mem_mup9groj_14d59f665864
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Desktop/openwarp"]
-timestamp: 2026-10-01T08:17:13.365Z
+timestamp: 2026-12-19T09:26:25.093Z
 source: agentmemory
 strength: 7
 ---

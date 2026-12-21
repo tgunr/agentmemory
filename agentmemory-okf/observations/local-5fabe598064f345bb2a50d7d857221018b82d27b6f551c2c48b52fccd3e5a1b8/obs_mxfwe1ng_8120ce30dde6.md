@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Viewed logging-management skill documentation
+description: skill_view retrieved logging-management skill from local skill directory
 resource: agentmemory://observation/obs_mxfwe1ng_8120ce30dde6
-tags: ["observation"]
+tags: ["logging management", "logrotate", "log truncation", "skill system", "logging-management", "discovery"]
 timestamp: 2026-12-09T09:00:22.876143+00:00
 source: agentmemory
 session_id: local-5fabe598064f345bb2a50d7d857221018b82d27b6f551c2c48b52fccd3e5a1b8
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":82,"error_message":null,"is_error":false,"status":"ok","task_id":"71c5329c-d3e5-46e9-811a-934c9f5c1e4d","tool_call_id":"call_c4ff5f0d9ff6dc51fe73ed10","tool_input":{"name":"logging-management"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"logging-management\", \"description\": \"How to manage, truncate, and rotate log files to save space.\", \"tags\": [],…
+The agent viewed the logging-management skill documentation, which details procedures for managing, truncating, and rotating log files to save space. This matters because it provides operational guidance for controlling log file growth, including immediate truncation using shell redirection for very large files and logrotate configuration with absolute paths to avoid macOS path expansion issues.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: logging-management
+- Skill path: logging-management/SKILL.md
+- Skill directory: /Users/davec/.hermes/skills/logging-management
+- Readiness status: available
+- Procedure covers: identify growth, immediate truncation via > /path/to/file, configuration tuning via log_level, automation via logrotate
+- Pitfalls documented: massive file timeout with truncate -s 0, macOS ~ path expansion in logrotate
+
+## Concepts
+- logging management
+- logrotate
+- log truncation
+- skill system
+- logging-management
+
+## Files
+- `logging-management/SKILL.md`
+- `/Users/davec/.hermes/skills/logging-management`
+
+_Importance: 2 · Confidence: 1_

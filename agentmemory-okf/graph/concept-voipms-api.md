@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: VoIP.ms API
+title: VoIPMS API
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:41.179Z
+timestamp: 2026-11-24T00:42:46.505Z
 source: agentmemory
-graph_id: gn_mxu9l9jv_98c832c1d04a
+graph_id: gn_mwtz0cbv_567f6d1d0aa2
 ---
 # Node
 

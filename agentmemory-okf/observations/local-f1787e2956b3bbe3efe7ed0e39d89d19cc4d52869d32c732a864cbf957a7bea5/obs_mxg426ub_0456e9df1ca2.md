@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Terminal command rejected due to '&' backgrounding
+description: Network diagnostics command failed before execution
 resource: agentmemory://observation/obs_mxg426ub_0456e9df1ca2
-tags: ["observation"]
+tags: ["terminal command backgrounding", "network diagnostics", "SSH config", "mDNS discovery", "error"]
 timestamp: 2026-12-09T12:35:06.659584+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":7473,"error_message":"Foreground command uses '&' backgrounding. Re-send WITHOUT the '&' as terminal(command=\"<cmd>\", background=true) — add notify_on_complete=true for bounded jobs — then run health checks and tests in follow-up terminal calls.","is_error":true,"status":"error","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"cal…
+A terminal tool call was rejected because the command string ended with '&' to background the dns-sd process. The system prohibits backgrounding in foreground terminal calls and requires using the background=true parameter instead. No command output was produced; the user must re-send the command without '&' and then run follow-up health checks.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool name: terminal, task_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5, tool_call_id: call_e63461c3e153894929a86989
+- Error: Foreground command uses '&' backgrounding; must re-send without '&' using background=true parameter
+- Duration: 7473ms, exit_code: -1, status: error
+- Command attempted: ping imacm1.local, dns-sd -B _ssh._tcp local writing to /tmp/mdns.txt, grep ~/.ssh/config for imac/pro.local
+- Required fix: Remove trailing '&', use terminal(command="...", background=true) with optional notify_on_complete=true
+
+## Concepts
+- terminal command backgrounding
+- network diagnostics
+- SSH config
+- mDNS discovery
+
+## Files
+- `/tmp/mdns.txt`
+- `~/.ssh/config`
+
+_Importance: 3 · Confidence: 1_

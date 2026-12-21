@@ -3,9 +3,9 @@ type: GraphConcept
 title: ripgrep optimization
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_be3e994d94a0
+graph_id: gn_mxuapw2z_ec1b380d3345
 ---
 # Node
 

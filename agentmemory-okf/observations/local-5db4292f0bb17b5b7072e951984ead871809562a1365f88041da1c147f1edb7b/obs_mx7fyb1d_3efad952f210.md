@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: pass CLI unavailable; credential lookup failed
+description: Terminal check of pass password store for google/app-password and gmail
 resource: agentmemory://observation/obs_mx7fyb1d_3efad952f210
-tags: ["observation"]
+tags: ["pass password manager", "CLI availability check", "shell command failure", "credential lookup", "commandrun"]
 timestamp: 2026-12-03T10:58:05.281160+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":116,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-866537f2-01c1-4527-b2b6-fa79138c6482","tool_input":{"command":"which pass 2>&1; pass show google/app-password 2>&1 | head -3; pass show gmail 2>&1 | head -3","timeout":30},"tool_name":"terminal","tool_output":"{\"output\": \"/opt/homebrew/bin/b…
+A terminal check tried to locate and use the pass password manager to read two credential entries. The environment does not have pass installed, so both lookups failed and exposed no secrets. This should be treated as unavailable credential storage rather than successful retrieval.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Executed a terminal command to check pass availability and try to read google/app-password and gmail entries.
+- Command output reported `/opt/homebrew/bin/bash: line 27: pass: command not found` twice.
+- The command exited with code 0 and was not marked as an error, but no secret values were returned.
+
+## Concepts
+- pass password manager
+- CLI availability check
+- shell command failure
+- credential lookup
+
+_Importance: 2 · Confidence: 1_

@@ -15,7 +15,7 @@ resource: hermes://session/20261001_120542_df63e6
 - **Session ID:** `20261001_120542_df
 resource: agentmemory://memory/mem_mutjskgo_29b95d3f8325
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/www"]
-timestamp: 2026-10-04T08:17:24.749Z
+timestamp: 2026-12-19T09:30:39.389Z
 source: agentmemory
 strength: 7
 ---

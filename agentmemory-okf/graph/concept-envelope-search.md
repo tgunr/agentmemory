@@ -3,7 +3,7 @@ type: GraphConcept
 title: envelope search
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:47.195Z
+timestamp: 2026-12-19T11:27:11.695Z
 source: agentmemory
 graph_id: gn_mxp4d5ai_c046f3f2b335
 ---

@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked macOS Keychain for Gmail credentials
+description: Keychain lookups for imap.gmail.com, smtp.gmail.com, and an account generic password returned not-found errors.
 resource: agentmemory://observation/obs_mx7fyb70_c5ad226b8bb7
-tags: ["observation"]
+tags: ["macOS Keychain", "security CLI", "find-internet-password", "find-generic-password", "credential storage", "missing keychain items", "commandrun"]
 timestamp: 2026-12-03T10:58:05.484994+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":141,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-ed1e6eec-e037-475d-9271-583a53761cb0","tool_input":{"command":"security find-internet-password -s imap.gmail.com 2>&1 | head -6; echo ===; security find-internet-password -s smtp.gmail.com 2>&1 | head -6; echo ===; security find-generic-passwor…
+The agent checked the local macOS Keychain for stored Gmail mail-account credentials and an account-specific generic password, but none were present under the queried keys. This means credentials are unavailable in the current keychain and may need to be added or sourced elsewhere.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Ran a terminal command using the macOS security CLI to look up Gmail IMAP and SMTP internet passwords and a generic password by account name.
+- Each lookup produced: SecKeychainSearchCopyNext: The specified item could not be found in the keychain.
+- The command was reported as ok with exit_code 0, although the keychain items were missing; this may be masked by the pipeline/head usage.
+
+## Concepts
+- macOS Keychain
+- security CLI
+- find-internet-password
+- find-generic-password
+- credential storage
+- missing keychain items
+
+_Importance: 3 · Confidence: 1_

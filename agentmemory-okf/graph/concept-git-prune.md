@@ -3,9 +3,9 @@ type: GraphConcept
 title: git prune
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.882Z
+timestamp: 2026-12-19T10:51:09.513Z
 source: agentmemory
-graph_id: gn_mxu9l9bm_8910dd6f3bc6
+graph_id: gn_mxuar0w9_49778fb45b1c
 ---
 # Node
 

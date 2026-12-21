@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_mxu81n81_7b4f56f20a9d
+tags: ["observation"]
+timestamp: 2026-12-19T09:35:26.161865+00:00
+source: agentmemory
+session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":122217,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_80f437e612b2d875337449cc","tool_input":{"command":"sleep 120; cd /home/davec && python3 -c \"\nimport json; d=json.load(open('/home/davec/data/okf/indexed.json')); print('indexed docs:', len(d))\"; pgrep -f 'okf_to_agentm…
+
+_Importance: 5 · Confidence: 0.3_

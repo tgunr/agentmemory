@@ -3,9 +3,9 @@ type: GraphConcept
 title: Linuxbrew
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.737Z
+timestamp: 2026-12-19T10:50:32.579Z
 source: agentmemory
-graph_id: gn_mxu9l97l_3b62bd8e34e2
+graph_id: gn_mxuaq8eb_096880e483d6
 ---
 # Node
 

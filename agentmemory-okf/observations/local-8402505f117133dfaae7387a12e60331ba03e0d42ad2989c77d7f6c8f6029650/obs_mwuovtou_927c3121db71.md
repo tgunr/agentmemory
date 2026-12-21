@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Health check on agentmemory service passed
+description: Waiting 10s then curling local health endpoint with auth header
 resource: agentmemory://observation/obs_mwuovtou_927c3121db71
-tags: ["observation"]
+tags: ["health check", "agentmemory service", "curl", "localhost port 3111", "service readiness", "commandrun"]
 timestamp: 2026-11-24T12:47:05.742461+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":10245,"error_message":null,"is_error":false,"status":"ok","task_id":"local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650","tool_call_id":"call-76598998-fe52-4af7-b786-a96961e0c3a9","tool_input":{"command":"sleep 10; curl -s -o /dev/null -w \"health:%{http_code}\\n\" -H \"Authorization: [REDACTED_SECRET]\" http://127.0.0.1:3111/agentmemory/health","timeout":20},"t…
+The agent waited 10 seconds and then queried the agentmemory service's health endpoint on localhost port 3111 with an authorization header. The service returned HTTP 200, confirming it is up and responding correctly after startup.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: sleep 10; curl health check on http://127.0.0.1:3111/agentmemory/health
+- Authorization header sent (token redacted)
+- HTTP response code: 200
+- Exit code 0, no errors, duration 10245ms
+- Timeout configured to 20 seconds
+
+## Concepts
+- health check
+- agentmemory service
+- curl
+- localhost port 3111
+- service readiness
+
+_Importance: 4 · Confidence: 1_

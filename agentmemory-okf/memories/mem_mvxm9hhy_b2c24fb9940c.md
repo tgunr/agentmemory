@@ -17,7 +17,7 @@ resource: hermes://session/20261010_124753_a8bc94
 - **Source:** desk
 resource: agentmemory://memory/mem_mvxm9hhy_b2c24fb9940c
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Multiboard"]
-timestamp: 2026-11-01T09:17:20.217Z
+timestamp: 2026-12-19T09:35:17.536Z
 source: agentmemory
 strength: 7
 ---

@@ -3,9 +3,9 @@ type: GraphConcept
 title: sheldon plugin manager
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.882Z
+timestamp: 2026-12-19T10:51:09.513Z
 source: agentmemory
-graph_id: gn_mxu9l9bm_47bbecb34699
+graph_id: gn_mxuar0w9_e018310dd3d5
 ---
 # Node
 

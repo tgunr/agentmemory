@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: command_allowlist
+title: command allowlist
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.963Z
+timestamp: 2026-12-20T22:49:27.618Z
 source: agentmemory
-graph_id: gn_mwtz271f_d42a90f15e2b
+graph_id: gn_mxwfum9y_bdfea39b6784
 ---
 # Node
 

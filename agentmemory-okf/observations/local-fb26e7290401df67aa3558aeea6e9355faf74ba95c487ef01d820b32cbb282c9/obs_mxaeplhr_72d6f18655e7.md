@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: skill_manage patch on hermes-desktop failed: old_string not found
+description: Tool call call-f9f19c85-9f23-4763-982a-716e47d3adcc, task f57eac40-42b3-47e1-9757-dec922978cb7
 resource: agentmemory://observation/obs_mxaeplhr_72d6f18655e7
-tags: ["observation"]
+tags: ["string replacement / patch", "edit conflict", "file editing", "error"]
 timestamp: 2026-12-05T12:46:37.839602+00:00
 source: agentmemory
 session_id: local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":175,"error_message":"operations[0] (patch on 'hermes-desktop') failed: Could not find a match for old_string in the file\n\nDid you mean one of these sections?\n 206|    `profiles.list` plus fleet groups from other connections; an SSH connection reports\n 207|    `profiles: null` (\"connect-on-demand\"), so its agents appear only after the desktop dials it and\n 208|    its per-pro…
+A skill_manage patch operation attempted to insert a new bullet about narrowing the status-bar projects popup to the current profile into hermes-desktop, but failed because the old_string did not match any content in the target file. The engine suggested alternative text sections near lines 206-213 and 368-260, and the entire batch was rolled back. This indicates a string mismatch or stale edit target in the patch operation.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_manage, action: patch, target: hermes-desktop
+- Error: Could not find a match for old_string in the file
+- Duration: 175 ms, status: error, is_error: true
+- old_string referenced project chip/tree reading /api/profiles/projects/tree
+- Suggested alternate sections at lines 206-213 and 368-260 of the file
+- Batch aborted, all touched skills rolled back
+
+## Concepts
+- string replacement / patch
+- edit conflict
+- file editing
+
+## Files
+- `hermes-desktop`
+
+_Importance: 4 · Confidence: 1_

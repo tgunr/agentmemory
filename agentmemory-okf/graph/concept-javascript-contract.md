@@ -3,9 +3,9 @@ type: GraphConcept
 title: JavaScript contract
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.823Z
+timestamp: 2026-12-19T10:50:49.788Z
 source: agentmemory
-graph_id: gn_mxu9l99z_59231bbd422f
+graph_id: gn_mxuaqloc_34c41f87efa3
 ---
 # Node
 

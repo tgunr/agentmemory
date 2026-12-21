@@ -11,7 +11,7 @@ session_id: local-79c59ea81955decf5d826e0c7c2c371bdc331d43a88209f9d6cb26883c3565
 resource: hermes://session/local-79c59ea81955decf5
 resource: agentmemory://memory/mem_mwbwoo26_e418689b1d26
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Library/Mobile Documents/com~apple~CloudDocs/3CL/design"]
-timestamp: 2026-11-11T09:17:51.311Z
+timestamp: 2026-12-19T10:56:14.290Z
 source: agentmemory
 strength: 7
 ---

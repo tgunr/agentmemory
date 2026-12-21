@@ -3,9 +3,9 @@ type: GraphConcept
 title: CLI tool versioning
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.817Z
+timestamp: 2026-12-19T10:50:43.218Z
 source: agentmemory
-graph_id: gn_mxu9l99t_460f4d2e33ff
+graph_id: gn_mxuaqglu_c85d3792bb5c
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: asterisk_database
+title: Asterisk database
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:41.045Z
+timestamp: 2026-11-24T00:42:46.597Z
 source: agentmemory
-graph_id: gn_mxu9l9g5_a4fb83f81fb2
+graph_id: gn_mwtz0cee_01622d1da7a1
 ---
 # Node
 

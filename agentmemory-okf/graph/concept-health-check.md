@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Health Check
+title: Health check
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.792Z
+timestamp: 2026-11-24T00:44:12.497Z
 source: agentmemory
-graph_id: gn_mxu9l994_5f9ad5c41a7d
+graph_id: gn_mwtz26oi_c6dcd2e789b7
 ---
 # Node
 

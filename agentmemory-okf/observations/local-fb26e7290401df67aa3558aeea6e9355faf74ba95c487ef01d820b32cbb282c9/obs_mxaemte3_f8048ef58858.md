@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for ProjectSwitcher references returns zero results
+description: Searched desktop app src directory for ProjectSwitcher/project-switcher/ProjectPopup patterns
 resource: agentmemory://observation/obs_mxaemte3_f8048ef58858
-tags: ["observation"]
+tags: ["file search", "project switcher", "component discovery", "search"]
 timestamp: 2026-12-05T12:44:28.107657+00:00
 source: agentmemory
 session_id: local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":348,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9","tool_call_id":"call-da659a17-bb56-47e8-850d-114f7adaae37","tool_input":{"path":"/Users/davec/.hermes/hermes-agent/apps/desktop/src","pattern":"ProjectSwitcher|project-switcher|ProjectPopup"},"tool_name":"search_files","tool_output":"{\"total_co…
+A search_files call scanned the desktop app source directory for references to ProjectSwitcher, project-switcher, or ProjectPopup and returned zero matches. This suggests these components do not currently exist in the codebase or may be named differently.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: search_files, pattern: "ProjectSwitcher|project-switcher|ProjectPopup"
+- Path searched: /Users/davec/.hermes/hermes-agent/apps/desktop/src
+- Total count: 0 matches found
+- Duration: 348ms, status: ok, no error
+
+## Concepts
+- file search
+- project switcher
+- component discovery
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src`
+
+_Importance: 2 · Confidence: 1_

@@ -19,7 +19,7 @@ session_id: local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098ac
 
 ## Observations
 
-* [observation](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51kzyq_c31eaefafa4f.md)
+* [NextCloud MCP tool schemas discovered (calendar, tasks, mail)](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51kzyq_c31eaefafa4f.md)
 * [List NextCloud Calendars](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51l48j_911a56dc7cf8.md)
 * [Fetch NextCloud calendar events](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51l4i4_d4445e2ed17e.md)
 * [List NextCloud Calendars](observations/local-95ddbdded5e61bd4eee57341ad6115106f5d8158af041a4de3aa18a3a098acbd/obs_mw51l4vk_4f7889b42594.md)

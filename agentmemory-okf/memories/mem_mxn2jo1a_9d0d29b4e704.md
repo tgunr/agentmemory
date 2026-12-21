@@ -18,7 +18,7 @@ resource: hermes://session/180d00109d43
 - **Model:** ki
 resource: agentmemory://memory/mem_mxn2jo1a_9d0d29b4e704
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/projects/Develop"]
-timestamp: 2026-12-14T09:27:05.705Z
+timestamp: 2026-12-19T09:22:17.272Z
 source: agentmemory
 strength: 7
 ---

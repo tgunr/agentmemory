@@ -3,9 +3,9 @@ type: GraphFile
 title: /tmp/reveal-audit-paths.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.823Z
+timestamp: 2026-12-19T10:50:49.788Z
 source: agentmemory
-graph_id: gn_mxu9l99z_ee0bf753d39b
+graph_id: gn_mxuaqloc_c8601b5a5434
 ---
 # Node
 

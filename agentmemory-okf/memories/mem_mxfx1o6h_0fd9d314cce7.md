@@ -11,7 +11,7 @@ session_id: local-6f8a698d48ef5e60fbeb7df972c1463302f6b4f2c90fcd2a473e5f09773261
 resource: hermes://session/local-6f8a698d48ef5e60fbeb7df97
 resource: agentmemory://memory/mem_mxfx1o6h_0fd9d314cce7
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/AI/agentmemory"]
-timestamp: 2026-12-09T09:18:43.994Z
+timestamp: 2026-12-19T10:54:10.856Z
 source: agentmemory
 strength: 7
 ---

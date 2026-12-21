@@ -11,7 +11,7 @@ session_id: local-9bdbe4484adfae02a26c4c69a76c6a62eff3691494233f7d56966a26a61c12
 resource: hermes://session/local-9bdbe4484adfae02a26c4c69a76c6a62eff3691494233f7d56966a26a
 resource: agentmemory://memory/mem_mx5wxcny_77157cd4fe73
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Software"]
-timestamp: 2026-12-02T09:17:41.374Z
+timestamp: 2026-12-19T11:03:32.186Z
 source: agentmemory
 strength: 7
 ---

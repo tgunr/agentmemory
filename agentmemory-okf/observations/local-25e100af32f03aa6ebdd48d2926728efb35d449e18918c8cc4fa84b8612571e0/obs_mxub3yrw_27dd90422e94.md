@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Ran himalaya envelope list --help
+description: Inspected CLI help for listing email envelopes
 resource: agentmemory://observation/obs_mxub3yrw_27dd90422e94
-tags: ["observation"]
+tags: ["CLI help", "himalaya email client", "envelope list", "commandrun"]
 timestamp: 2026-12-19T11:01:13.292553+00:00
 source: agentmemory
 session_id: local-25e100af32f03aa6ebdd48d2926728efb35d449e18918c8cc4fa84b8612571e0
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":501,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:33050fc5da09473fac2e564b8ba27333","tool_call_id":"call_c42099a046be5f4009dce69c","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --help 2>&1 | head -40"},"tool_name":"terminal","tool_output":"{\"output\": \"List envelopes for the active account, regardless of the underlying backen…
+The agent ran the himalaya envelope list --help command to inspect CLI options for listing email envelopes. The command succeeded and revealed supported flags such as mailbox, pagination, max width, recipient rendering, and attachment population. This matters for understanding how to query and display envelopes in the himalaya email client.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: /opt/homebrew/bin/himalaya envelope list --help 2>&1 | head -40
+- Exit code 0, status ok, duration 501ms
+- himalaya envelope list lists envelopes for the active account, ordered by date descending
+- Options include -m/--mailbox, -p/--page, -s/--page-size, -w/--max-width, -r/--recipient, --has-attachment, -c/--config
+- Default page-size fallback is 25 when config is unset
+
+## Concepts
+- CLI help
+- himalaya email client
+- envelope list
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

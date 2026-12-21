@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: himalaya envelope list rejects positional query argument
+description: Cron email check failed with exit code 2
 resource: agentmemory://observation/obs_mwuri1c1_3016d54f4d54
-tags: ["observation"]
+tags: ["himalaya CLI", "email search query syntax", "cron job failure", "command-line argument error", "error"]
 timestamp: 2026-11-24T14:00:21.313526+00:00
 source: agentmemory
 session_id: local-09d27c47d57cd6f403f5442e37959dad290f64bb3b42858ec91279078e371731
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":780,"error_message":"exit 2","is_error":true,"status":"error","task_id":"cron:a9b330e497a5:c433e138d39441ff96a83d7490492085","tool_call_id":"call_c0a77703864a4c52895e81f01c251148","tool_input":{"command":"date '+%F %T %Z'; command -v gws; command -v gog; command -v himalaya; himalaya envelope list --account default --page-size 35 'after 2026-11-22 and not flag seen'","timeout":20},…
+A scheduled cron task tried to list unseen emails newer than 2026-11-22 using the himalaya CLI, but the query string was supplied as a positional argument, which the CLI rejects. The command aborted with exit code 2 so no messages were fetched; the query needs to be passed via the correct himalaya option syntax.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: date '+%F %T %Z'; command -v gws; command -v gog; command -v himalaya; himalaya envelope list --account default --page-size 35 'after 2026-11-22 and not flag seen'
+- Exit code 2 with error "unexpected argument 'after 2026-11-22 and not flag seen' found"
+- himalaya is installed at /opt/homebrew/bin/himalaya; gws and gog are not found
+- System time at run: 2026-11-24 08:00:21 CST
+- Search query must be passed as an option (e.g. --query) or via --help usage, not as a bare positional argument
+
+## Concepts
+- himalaya CLI
+- email search query syntax
+- cron job failure
+- command-line argument error
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

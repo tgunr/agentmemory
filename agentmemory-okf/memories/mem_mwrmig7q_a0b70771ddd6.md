@@ -11,7 +11,7 @@ session_id: local-9086060240d8a6c2ea24f922ba6710d50b39561ac4a77fb0605228ca72e755
 resource: hermes://session/local-9086060240d8a6c2ea24f922ba6710d50b3956
 resource: agentmemory://memory/mem_mwrmig7q_a0b70771ddd6
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Equipment"]
-timestamp: 2026-11-22T09:17:23.754Z
+timestamp: 2026-12-19T11:01:44.207Z
 source: agentmemory
 strength: 7
 ---

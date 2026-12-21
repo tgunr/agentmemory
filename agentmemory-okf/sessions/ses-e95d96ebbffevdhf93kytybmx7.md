@@ -20,6 +20,6 @@ session_id: ses_e95d96ebbffeVDHf93KYtYbMx7
 ## Observations
 
 * [Search for ollama configuration in kilo.jsonc](observations/ses-e95d96ebbffevdhf93kytybmx7/obs_mvld5a9w_7f8d2e62856f.md)
-* [observation](observations/ses-e95d96ebbffevdhf93kytybmx7/obs_mvldcbej_0602e5f6ac37.md)
+* [Run ollama list via bash with timeout](observations/ses-e95d96ebbffevdhf93kytybmx7/obs_mvldcbej_0602e5f6ac37.md)
 * [List installed Ollama models](observations/ses-e95d96ebbffevdhf93kytybmx7/obs_mvldkmrs_6a59113fda2b.md)
 * [File edit operation performed](observations/ses-e95d96ebbffevdhf93kytybmx7/obs_mvldrmey_466146929b31.md)

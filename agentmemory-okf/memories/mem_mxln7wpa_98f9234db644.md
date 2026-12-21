@@ -11,7 +11,7 @@ session_id: local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9
 resource: hermes://session/local-bfcf2f1306cbc65a0b5400b45e32b
 resource: agentmemory://memory/mem_mxln7wpa_98f9234db644
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Products/LaserUV"]
-timestamp: 2026-12-13T09:30:15.643Z
+timestamp: 2026-12-19T11:11:45.978Z
 source: agentmemory
 strength: 7
 ---

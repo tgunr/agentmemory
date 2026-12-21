@@ -3,7 +3,7 @@ type: GraphFile
 title: ~/.hermes/cron/inbox_triage_lastrun
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:54.476Z
+timestamp: 2026-12-19T11:27:13.768Z
 source: agentmemory
 graph_id: gn_mxp8zr49_4df153a1c645
 ---

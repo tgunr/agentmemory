@@ -3,7 +3,7 @@ type: GraphLibrary
 title: google-workspace
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-15T19:53:50.638Z
+timestamp: 2026-12-20T13:49:53.014Z
 source: agentmemory
 graph_id: gn_mxp261dr_60f4b7707152
 ---
@@ -12,5 +12,5 @@ graph_id: gn_mxp261dr_60f4b7707152
 - **Type:** library
 
 ## Properties
-- `description`: A skill providing Google ecosystem access via OAuth2.
+- `description`: Gmail, Calendar, Drive, Docs, Sheets via gws CLI or Python.
 - `integration`: OAuth2

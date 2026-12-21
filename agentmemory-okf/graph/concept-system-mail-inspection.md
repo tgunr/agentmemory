@@ -3,9 +3,9 @@ type: GraphConcept
 title: system mail inspection
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.824Z
+timestamp: 2026-12-19T10:50:46.885Z
 source: agentmemory
-graph_id: gn_mxu9l9a0_39536d94bdc3
+graph_id: gn_mxuaqjfp_a769562641e4
 ---
 # Node
 

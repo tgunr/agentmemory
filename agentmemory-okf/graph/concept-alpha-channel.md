@@ -3,7 +3,7 @@ type: GraphConcept
 title: alpha channel
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.328Z
+timestamp: 2026-12-21T02:50:22.925Z
 source: agentmemory
 graph_id: gn_mwtyzrcw_294d2c062dce
 ---

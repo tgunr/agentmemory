@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Users/davec/Library/Application Support/PopClip/Extensions/@4ctkcx.com.pilotmoon.popclip.extension.perplexity-app.popclipext/Config.plist
+title: /Users/davec/Library/Application Support/PopClip/Extensions/@4ctkcx.com.pilotmoon.popclip.extension.perplexity-app.popclipext
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:44:17.362Z
+timestamp: 2026-12-20T21:49:28.540Z
 source: agentmemory
-graph_id: gn_mwtz2afm_f35e531aeb64
+graph_id: gn_mxwdph7g_f00996f9ff70
 ---
 # Node
 

@@ -16,7 +16,7 @@ resource: hermes://session/20261022_090022_aefa59
 
 resource: agentmemory://memory/mem_mvqextuu_53136d311da3
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Library/CloudStorage/Nextcloud-cloud.polymicro.net-davec/CTC"]
-timestamp: 2026-10-27T08:17:55.935Z
+timestamp: 2026-12-19T09:36:49.673Z
 source: agentmemory
 strength: 7
 ---

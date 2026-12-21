@@ -3,9 +3,9 @@ type: GraphFile
 title: ~/.hermes/cron/output/4146a8cc1cca/2026-12-14_15-04-53.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_ebed656f746a
+graph_id: gn_mxuapw2w_e21f17fd34e5
 ---
 # Node
 

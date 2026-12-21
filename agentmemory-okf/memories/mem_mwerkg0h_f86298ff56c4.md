@@ -11,7 +11,7 @@ session_id: local-e1125060688edc01601a1c41bbcd4927aa4a0634cda8b94c012c878353651b
 resource: hermes://session/local-e1125060688edc01601a1
 resource: agentmemory://memory/mem_mwerkg0h_f86298ff56c4
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/alpha/sources/FactorWork"]
-timestamp: 2026-11-13T09:17:54.703Z
+timestamp: 2026-12-19T11:19:52.861Z
 source: agentmemory
 strength: 7
 ---

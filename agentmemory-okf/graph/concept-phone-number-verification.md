@@ -3,9 +3,9 @@ type: GraphConcept
 title: phone number verification
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.816Z
+timestamp: 2026-12-19T10:50:43.586Z
 source: agentmemory
-graph_id: gn_mxu9l99s_a821578c0b48
+graph_id: gn_mxuaqgw2_2b1fafac8abe
 ---
 # Node
 

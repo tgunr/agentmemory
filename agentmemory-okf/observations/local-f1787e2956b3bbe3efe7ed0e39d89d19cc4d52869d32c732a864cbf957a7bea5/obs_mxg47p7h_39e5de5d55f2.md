@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Time Machine status check via SSH on pro.local
+description: SSH command executed to inspect tmutil and AutoBackup settings
 resource: agentmemory://observation/obs_mxg47p7h_39e5de5d55f2
-tags: ["observation"]
+tags: ["Time Machine", "tmutil", "SSH remote command execution", "macOS AutoBackup", "commandrun"]
 timestamp: 2026-12-09T12:39:23.741477+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":27690,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_ebe8fca33b6da8e8cecad073","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=8 pro.local 'tmutil disable; tmutil isautomatic 2>&1 || defaults read /Library/Preferences/com.apple.TimeMachine AutoBackup 2>&1; tm…
+An SSH command was run against pro.local to query Time Machine configuration and status. The check confirmed AutoBackup is enabled (defaults value 1) but no backup is currently running (Running=0). Attempts to disable Time Machine via tmutil failed due to missing root privileges, and tmutil isautomatic is not supported on this system.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: ssh -o BatchMode=yes -o ConnectTimeout=8 pro.local 'tmutil disable; tmutil isautomatic 2>&1 || defaults read /Library/Preferences/com.apple.TimeMachine AutoBackup 2>&1; tmutil status | head -6'
+- Exit code: 0, duration: 27690ms (~27.7s)
+- tmutil disable failed: requires root privileges
+- tmutil isautomatic: Unrecognized verb
+- defaults read com.apple.TimeMachine AutoBackup returned 1 (AutoBackup enabled)
+- tmutil status shows Running=0, Percent=-1, ClientID=com.apple.backupd (backup not running)
+
+## Concepts
+- Time Machine
+- tmutil
+- SSH remote command execution
+- macOS AutoBackup
+
+_Importance: 4 · Confidence: 1_

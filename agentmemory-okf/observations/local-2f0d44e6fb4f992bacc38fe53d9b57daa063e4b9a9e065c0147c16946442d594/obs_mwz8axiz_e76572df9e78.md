@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Updated Onefinity project parent and description in SQLite
+description: Terminal command successfully modified the projects table for slug onefinity.
 resource: agentmemory://observation/obs_mwz8axiz_e76572df9e78
-tags: ["observation"]
+tags: ["SQLite UPDATE", "project hierarchy", "database metadata", "commandrun"]
 timestamp: 2026-11-27T17:01:47.963141+00:00
 source: agentmemory
 session_id: local-2f0d44e6fb4f992bacc38fe53d9b57daa063e4b9a9e065c0147c16946442d594
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":107,"error_message":null,"is_error":false,"status":"ok","task_id":"local-2f0d44e6fb4f992bacc38fe53d9b57daa063e4b9a9e065c0147c16946442d594","tool_call_id":"toolu_vrtx_01J3cdrNau8gkEVSbbUNQJhK","tool_input":{"command":"sqlite3 ~/.hermes/projects.db \"UPDATE projects SET parent_id = 'p_4862a180', description = 'Onefinity Redline controller' WHERE slug = 'onefinity'\""},"tool_name":"te…
+A terminal command updated a SQLite project record to link the Onefinity entry under parent project p_4862a180 and set its description. The operation completed successfully with exit code 0 and no errors. This changes project metadata and hierarchy for the Onefinity entry.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command used sqlite3 on ~/.hermes/projects.db.
+- SQL UPDATE set parent_id to p_4862a180 for the row with slug onefinity.
+- Description was set to Onefinity Redline controller.
+- Command exited with code 0 and produced no output or error.
+
+## Concepts
+- SQLite UPDATE
+- project hierarchy
+- database metadata
+
+## Files
+- `~/.hermes/projects.db`
+
+_Importance: 4 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: google-workspace skill
+title: Google Workspace skill
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T19:53:14.400Z
+timestamp: 2026-12-20T23:49:59.882Z
 source: agentmemory
-graph_id: gn_mxp4cqlc_fa1330d3b0fa
+graph_id: gn_mxvyp76f_fc25f5c05628
 ---
 # Node
 

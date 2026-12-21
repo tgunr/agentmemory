@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Web extraction failed - Brave Search backend is search-only
+description: Attempted to extract voip-ms docs.rs SetSMSParams page
 resource: agentmemory://observation/obs_mxenoo56_7ac4bb6a7265
-tags: ["observation"]
+tags: ["web extraction backend", "Brave Search limitation", "docs.rs voip-ms API documentation", "URL content extraction", "error"]
 timestamp: 2026-12-08T12:08:55.866777+00:00
 source: agentmemory
 session_id: local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":43,"error_message":"Brave Search (Free) is a search-only backend and cannot extract URL content. Set web.extract_backend to firecrawl, tavily, keenable, exa, or parallel.","is_error":true,"status":"error","task_id":"local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354","tool_call_id":"call_f906364ad60ac42726477291","tool_input":{"urls":["https://docs.rs/voip-ms/la…
+A web_extract call tried to fetch content from the voip-ms docs.rs SetSMSParams struct page but failed because the configured Brave Search Free backend only supports search operations, not URL content extraction. The error recommends switching to firecrawl, tavily, keenable, exa, or parallel backends to enable content extraction.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: web_extract attempted to extract https://docs.rs/voip-ms/latest/voip_ms/struct.SetSMSParams.html
+- Error: Brave Search (Free) backend cannot extract URL content, search-only
+- Suggested backends: firecrawl, tavily, keenable, exa, or parallel
+- Duration: 43ms, status: error, is_error: true
+- Task ID: local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354
+
+## Concepts
+- web extraction backend
+- Brave Search limitation
+- docs.rs voip-ms API documentation
+- URL content extraction
+
+## Files
+- `https://docs.rs/voip-ms/latest/voip_ms/struct.SetSMSParams.html`
+
+_Importance: 3 · Confidence: 1_

@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_mxufm0v7_b87c5681c4c0
+tags: ["observation"]
+timestamp: 2026-12-19T13:07:14.275518+00:00
+source: agentmemory
+session_id: local-0499bdbe2985357660f29298df309d3a299e240d5c532052547560f54ddd307a
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":183,"error_message":null,"is_error":false,"status":"ok","task_id":"2031c7b4-0f78-4b81-a180-f18205be2dd0","tool_call_id":"call_4bc563e85b1aea43b100f7b2","tool_input":{"new_string":"[project]\nname = \"amazon-access\"","old_string":"[project]\nname = \"amazon-access\"","path":"/home/davec/.hermes/kanban/workspaces/t_f7cbf429/_build2/amazon-access/pyproject.toml"},"tool_name":"patch",…
+
+_Importance: 5 · Confidence: 0.3_

@@ -3,9 +3,9 @@ type: GraphConcept
 title: path management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_2c7151896e07
+graph_id: gn_mxuapw2x_86c414b1bde1
 ---
 # Node
 

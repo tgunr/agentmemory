@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspected launchd agent keepalive settings on macOS
+description: Checked hostname, user, and ai.hermes.gateway.plist for KeepAlive/ThrottleInterval behavior
 resource: agentmemory://observation/obs_mx8zdu8d_e4a3021d91eb
-tags: ["observation"]
+tags: ["launchd KeepAlive", "LaunchAgents plist", "ThrottleInterval respawn interval", "macOS service management", "commandrun"]
 timestamp: 2026-12-04T12:49:48.877300+00:00
 source: agentmemory
 session_id: local-0c628ac5f26080359a45c7c82648bc5e2d00c05e60f65ea1fe0d54261b7c2c1d
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":333,"error_message":null,"is_error":false,"status":"ok","task_id":"local-0c628ac5f26080359a45c7c82648bc5e2d00c05e60f65ea1fe0d54261b7c2c1d","tool_call_id":"call_5adb670901dd","tool_input":{"command":"hostname; whoami; echo \"---\"; cat ~/Library/LaunchAgents/ai.hermes.gateway.plist 2>/dev/null | grep -iE \"keepalive|throttle|label\" "},"tool_name":"terminal","tool_output":"{\"output…
+The agent ran a diagnostic command on macOS to determine the machine identity and inspect its Hermes gateway launchd configuration for restart behavior. The findings show KeepAlive is enabled with a custom ThrottleInterval, which is relevant to understanding why or how the gateway respawns after a crash or token renewal.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Hostname is Mini.local and the logged-in user is davec on macOS.
+- The LaunchAgents plist ai.hermes.gateway.plist contains a Label key and a KeepAlive key set to true, which causes the agent to respawn after exit.
+- KeepAlive=true honors RestartPreventExitStatus, so exits with a restart-prevented status will not respawn.
+- ThrottleInterval raises launchd's default 10s minimum respawn interval, controlling how quickly the gateway restarts.
+
+## Concepts
+- launchd KeepAlive
+- LaunchAgents plist
+- ThrottleInterval respawn interval
+- macOS service management
+
+## Files
+- `~/Library/LaunchAgents/ai.hermes.gateway.plist`
+
+_Importance: 5 · Confidence: 1_

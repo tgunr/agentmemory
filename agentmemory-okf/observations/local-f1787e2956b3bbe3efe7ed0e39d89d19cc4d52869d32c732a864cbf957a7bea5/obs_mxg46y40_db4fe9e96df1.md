@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH passwordless sudo check on pro.local
+description: Post-tool-call output from terminal command execution
 resource: agentmemory://observation/obs_mxg46y40_db4fe9e96df1
-tags: ["observation"]
+tags: ["SSH passwordless sudo", "remote host access", "network diagnostics", "commandrun"]
 timestamp: 2026-12-09T12:38:48.624135+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":23694,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_f2646a30b68dd122d8c71859","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=8 pro.local 'sudo -n true 2>&1; echo \"sudo_n_exit=$?\"' 2>&1; echo ---IMACMAC---; grep -rniE 'imac' ~/.ssh/config /etc/hosts 2>/dev…
+The agent ran a diagnostic command to verify passwordless SSH and sudo access to pro.local, and searched local files for 'imac' references and MAC addresses. The sudo check succeeded (exit code 0), confirming passwordless sudo is configured on the remote host, while the local grep searches found no matches for 'imac' or MAC addresses.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- SSH to pro.local with BatchMode=yes and ConnectTimeout=8 succeeded
+- sudo -n true on pro.local returned exit code 0 (passwordless sudo works)
+- grep for 'imac' in ~/.ssh/config and /etc/hosts returned no matches
+- grep for MAC addresses in ~/.hermes/memories returned no matches
+- Command duration was 23694ms, exit code 0, no error
+
+## Concepts
+- SSH passwordless sudo
+- remote host access
+- network diagnostics
+
+## Files
+- `~/.ssh/config`
+- `/etc/hosts`
+- `~/.hermes/memories`
+
+_Importance: 5 · Confidence: 1_

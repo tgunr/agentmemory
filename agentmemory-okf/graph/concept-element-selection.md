@@ -3,9 +3,9 @@ type: GraphConcept
 title: element selection
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.824Z
+timestamp: 2026-12-19T10:50:19.247Z
 source: agentmemory
-graph_id: gn_mxu9l9a0_05a5a479b4d1
+graph_id: gn_mxuapy3z_ba258e946527
 ---
 # Node
 

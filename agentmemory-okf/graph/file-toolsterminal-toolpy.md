@@ -3,9 +3,9 @@ type: GraphFile
 title: tools/terminal_tool.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-20T22:50:07.182Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_998b501d3d75
+graph_id: gn_mxuapw2w_2160562e9024
 ---
 # Node
 

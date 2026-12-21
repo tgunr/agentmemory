@@ -27,6 +27,6 @@ session_id: local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a
 * [Start HTTP server in background](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yy7cr_c0e962dfba39.md)
 * [Inspect local server headers and main.js](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yy9tk_9b24f2208656.md)
 * [Verify local server status](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yynkf_e1c490f21e55.md)
-* [post_tool_call](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yyqxw_496a72b1aa9e.md)
-* [post_tool_call](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yyumb_c1f8308687a9.md)
+* [Tool search found desktop_ui preview tools](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yyqxw_496a72b1aa9e.md)
+* [Opened desktop preview at localhost:8765](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yyumb_c1f8308687a9.md)
 * [drive_preview tool execution failed](observations/local-fb7ec01b0e4b08eccaba5c417cd606fac7d4b2920058476ead264d48d6bd3a9e/obs_mx8yyy9s_71189040231a.md)

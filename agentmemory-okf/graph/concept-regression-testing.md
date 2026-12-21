@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Regression testing
+title: regression testing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:41.021Z
+timestamp: 2026-12-17T07:12:37.939Z
 source: agentmemory
-graph_id: gn_mxu9l9fh_d24c89726548
+graph_id: gn_mwtz2aih_761339b3cd41
 ---
 # Node
 

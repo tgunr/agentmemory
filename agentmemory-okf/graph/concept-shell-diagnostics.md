@@ -3,9 +3,9 @@ type: GraphConcept
 title: shell diagnostics
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_b0c911fe68d6
+graph_id: gn_mxuapw2z_8cae40318c08
 ---
 # Node
 

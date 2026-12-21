@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Found 4 status-related API path triggers in api.ts
+description: search_files pattern "api_path.*status|status.*api_path" on *.ts files
 resource: agentmemory://observation/obs_mwutxx4t_3b3c8ef3b137
-tags: ["observation"]
+tags: ["HTTP trigger registration", "status API endpoints", "API path configuration", "search"]
 timestamp: 2026-11-24T15:08:41.597093+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":939,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-2fb74fb1-dc5f-42d2-b5d2-b3aecd786462","tool_input":{"file_glob":"*.ts","limit":10,"path":"/Users/davec/MCP_Local/agentmemory/src/triggers/api.ts","pattern":"api_path.*status|status.*api_path"},"tool_name":"search_files","too…
+A search_files query scanned TypeScript files for configurations pairing api_path with status and found four HTTP GET trigger registrations in a single triggers file, exposing status endpoints for graph indexing, general status, consolidation, and routines.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- search_files returned 4 matches, all in /Users/davec/MCP_Local/agentmemory/src/triggers/api.ts
+- Line 579: sdk.registerTrigger type "http", function_id "api::graph-index-status", api_path "/agentmemory/graph/index", method GET
+- Line 717: config api_path "/agentmemory/status", method GET
+- Line 2954: config api_path "/agentmemory/consolidation/status", method GET
+- Line 3490: config api_path "/agentmemory/routines/status", method GET
+
+## Concepts
+- HTTP trigger registration
+- status API endpoints
+- API path configuration
+
+## Files
+- `/Users/davec/MCP_Local/agentmemory/src/triggers/api.ts`
+
+_Importance: 5 · Confidence: 1_

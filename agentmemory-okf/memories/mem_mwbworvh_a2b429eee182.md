@@ -11,7 +11,7 @@ session_id: local-f54c1db39bd5376aacf6824ac99e3f179b978a827dd316745b803dfce16cd5
 resource: hermes://session/local-f54c1db39bd5376aacf6824a
 resource: agentmemory://memory/mem_mwbworvh_a2b429eee182
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Work/spotlights/DXF"]
-timestamp: 2026-11-11T09:17:56.232Z
+timestamp: 2026-12-19T11:23:35.875Z
 source: agentmemory
 strength: 7
 ---

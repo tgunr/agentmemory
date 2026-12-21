@@ -15,7 +15,7 @@ resource: hermes://session/claude__879fdb4f-bdff-41d8-99b4-51805af637af
 - **Session ID
 resource: agentmemory://memory/mem_mu9jneao_93fbd11e79d0
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec"]
-timestamp: 2026-09-20T08:17:59.911Z
+timestamp: 2026-12-19T10:05:11.394Z
 source: agentmemory
 strength: 7
 ---

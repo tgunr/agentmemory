@@ -3,9 +3,9 @@ type: GraphConcept
 title: dark theme UI
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.824Z
+timestamp: 2026-12-19T10:50:19.247Z
 source: agentmemory
-graph_id: gn_mxu9l9a0_5825e7602e92
+graph_id: gn_mxuapy3z_8ca59248f6df
 ---
 # Node
 

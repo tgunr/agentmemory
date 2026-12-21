@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: AgentMemory compression
+title: agentmemory compression
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T22:35:27.103Z
+timestamp: 2026-12-20T23:49:24.563Z
 source: agentmemory
-graph_id: gn_mwwpcb27_d2078b0db057
+graph_id: gn_mxwhzpp0_17e1c7523d87
 ---
 # Node
 

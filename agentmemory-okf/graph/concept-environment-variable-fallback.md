@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Environment variable fallback
+title: environment variable fallback
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.825Z
+timestamp: 2026-12-20T21:49:28.540Z
 source: agentmemory
-graph_id: gn_mwtz26xl_622862aa3617
+graph_id: gn_mxwdph7h_5d420c1eebcb
 ---
 # Node
 

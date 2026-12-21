@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Viewed network-infrastructure skill documentation
+description: skill_view call for MikroTik RouterOS networking tasks
 resource: agentmemory://observation/obs_mx9io7z1_3a03ad8450e3
-tags: ["observation"]
+tags: ["MikroTik RouterOS", "hairpin NAT", "dst-nat port forwarding", "firewall rule ordering place-before", "nftables", "discovery"]
 timestamp: 2026-12-04T21:49:45.949576+00:00
 source: agentmemory
 session_id: 20261204_154937_0baf33
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":318,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-b3f21736","tool_call_id":"call_2ab5aca5b7274316ac2a7111507ad1f1","tool_input":{"name":"network-infrastructure"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"network-infrastructure\", \"description\": \"Networking tasks: MikroTik RouterOS port forwarding, firewall rules, hairpin NAT, W…
+The agent retrieved the network-infrastructure skill documentation (v1.3.0) via skill_view, which documents MikroTik RouterOS networking procedures including WAN port forwarding, hairpin NAT, and firewall rule ordering. This matters because it establishes the canonical procedures for exposing WAN services and enabling LAN-to-public-IP access, with explicit warnings that forward accept rules must use place-before to avoid being shadowed by drop rules.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill: network-infrastructure v1.3.0, author Hermes Agent, status ok, duration 318ms
+- Tags: mikrotik, routeros, firewall, nat, port-forward, networking, nftables, samba, smb, connectivity, tcpdump
+- SSH access: `ssh mikrotik` alias in ~/.ssh/config
+- WAN port forwarding requires dst-nat rule plus forward accept rule with explicit place-before ordering above the WAN drop rule
+- Hairpin NAT requires both dst-nat (LAN subnet to WAN IP) and src-nat masquerade so internal clients can reach services via the public IP
+- Masquerade is critical because without it the server replies directly to the LAN client with a mismatched source address
+
+## Concepts
+- MikroTik RouterOS
+- hairpin NAT
+- dst-nat port forwarding
+- firewall rule ordering place-before
+- nftables
+
+## Files
+- `~/.ssh/config`
+
+_Importance: 4 · Confidence: 1_

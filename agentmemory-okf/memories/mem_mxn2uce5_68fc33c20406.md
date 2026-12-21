@@ -16,7 +16,7 @@ resource: hermes://session/20260817_160156_9ffefc
 - **Sourc
 resource: agentmemory://memory/mem_mxn2uce5_68fc33c20406
 tags: ["okf", "okf-hermes", "hermes", "hermes://session/20260817_160156_9ffefc"]
-timestamp: 2026-12-14T09:35:22.601Z
+timestamp: 2026-12-19T09:06:55.708Z
 source: agentmemory
 strength: 7
 ---

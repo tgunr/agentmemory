@@ -3,9 +3,9 @@ type: GraphConcept
 title: git staged diff
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.882Z
+timestamp: 2026-12-19T10:51:09.513Z
 source: agentmemory
-graph_id: gn_mxu9l9bm_389733b2da5e
+graph_id: gn_mxuar0w9_fd246e8c297a
 ---
 # Node
 

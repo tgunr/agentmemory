@@ -16,7 +16,7 @@ resource: hermes://session/20261213_084704_10fa10
 - **So
 resource: agentmemory://memory/mem_mxn304h8_9caa0b9451f7
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Desktop"]
-timestamp: 2026-12-14T09:39:51.243Z
+timestamp: 2026-12-19T09:39:48.101Z
 source: agentmemory
 strength: 7
 ---

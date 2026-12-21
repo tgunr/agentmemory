@@ -3,9 +3,9 @@ type: GraphFile
 title: website/docs/user-guide/tui.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_9689528a5040
+graph_id: gn_mxuapw2w_cb1eec80d80d
 ---
 # Node
 

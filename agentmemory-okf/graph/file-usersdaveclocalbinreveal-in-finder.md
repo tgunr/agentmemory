@@ -3,9 +3,9 @@ type: GraphFile
 title: /Users/davec/.local/bin/reveal-in-finder
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:54.848Z
+timestamp: 2026-12-19T10:50:49.788Z
 source: agentmemory
-graph_id: gn_mxu9l994_16eb365645fb
+graph_id: gn_mxuaqloc_81993c8cd3ab
 ---
 # Node
 

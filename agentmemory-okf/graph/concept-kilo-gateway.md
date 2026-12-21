@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Kilo Gateway
+title: Kilo gateway
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T15:02:04.132Z
+timestamp: 2026-12-20T19:06:42.224Z
 source: agentmemory
-graph_id: gn_mwtz03v9_5d6c5d8247af
+graph_id: gn_mxw5mdj8_8bce870739d1
 ---
 # Node
 

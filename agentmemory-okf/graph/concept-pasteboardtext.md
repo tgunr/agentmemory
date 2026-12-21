@@ -1,0 +1,15 @@
+---
+type: GraphConcept
+title: pasteboard.text
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-12-20T12:50:42.856Z
+source: agentmemory
+graph_id: gn_mxvugmjs_752ad0b6f3c0
+---
+# Node
+
+- **Type:** concept
+
+## Properties
+- `description`: PopClip API for clipboard/selected text access

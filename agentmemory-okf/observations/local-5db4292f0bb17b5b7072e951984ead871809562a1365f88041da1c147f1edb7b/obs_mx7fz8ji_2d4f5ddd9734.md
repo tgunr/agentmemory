@@ -1,17 +1,42 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Explored Apple Mail V10 directory structure
+description: Terminal command listing MailData, account folder, and plist files
 resource: agentmemory://observation/obs_mx7fz8ji_2d4f5ddd9734
-tags: ["observation"]
+tags: ["Apple Mail", "mbox", "plist", "SQLite", "Envelope Index", "mail data directory", "commandrun"]
 timestamp: 2026-12-03T10:58:48.702877+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":115,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-bad1afe4-8e74-4caa-842f-87291cb0d74f","tool_input":{"command":"ls ~/Library/Mail/V10/MailData/ 2>&1; echo ===; ls ~/Library/Mail/V10/C6E3F5E0-5850-4E8C-A3FE-6F6C3F3BF71F/ | head; echo ===; find ~/Library/Mail/V10 -maxdepth 2 -name \"*.plist\" 2…
+A terminal command explored the local Apple Mail V10 storage layout to inventory mailbox data files. It listed the MailData support files, the contents of a specific account folder including mbox files, and located property list files across the directory tree. This matters for understanding where Apple Mail stores messages, rules, VIPs, and metadata on macOS.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: ls ~/Library/Mail/V10/MailData/, head of account directory C6E3F5E0-5850-4E8C-A3FE-6F6C3F3BF71F, and find for *.plist maxdepth 2
+- Exit code 0, no error, duration 115 ms
+- MailData contains Envelope Index SQLite files (Envelope Index, -shm, -wal), ExternalUpdates.storedata, and multiple plist files
+- Account directory contains mbox folders: 3D.mbox, Amazon.mbox, Apple Mail To Do.mbox, Archive.mbox, CNC.mbox, CTC.mbox, Coupons .mbox, DIY.mbox, Deleted Messages.mbox, Drafts.mbox
+- Found .mboxCache.plist files in multiple account directories under /Users/davec/Library/Mail/V10/
+- Key plist files include VIPs.plist, RulesActiveState.plist, VIPMailboxes.plist, FlagMailboxes.plist, UnsyncedRules.plist, SmartMailboxesLocalProperties.plist
+- User home directory is /Users/davec; Mail data lives in ~/Library/Mail/V10/
+
+## Concepts
+- Apple Mail
+- mbox
+- plist
+- SQLite
+- Envelope Index
+- mail data directory
+
+## Files
+- `/Users/davec/Library/Mail/V10/MailData/`
+- `/Users/davec/Library/Mail/V10/C6E3F5E0-5850-4E8C-A3FE-6F6C3F3BF71F/`
+- `/Users/davec/Library/Mail/V10/MailData/Envelope Index`
+- `/Users/davec/Library/Mail/V10/MailData/VIPs.plist`
+- `/Users/davec/Library/Mail/V10/MailData/RulesActiveState.plist`
+- `/Users/davec/Library/Mail/V10/MailData/VIPMailboxes.plist`
+
+_Importance: 3 · Confidence: 1_

@@ -16,7 +16,7 @@ resource: hermes://session/20260618_115718_3d3fce
 - **Sour
 resource: agentmemory://memory/mem_mxom7tfp_152f82be5d1f
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/AI/Servers/MCP/mcp-ollama-router"]
-timestamp: 2026-12-15T11:25:31.246Z
+timestamp: 2026-12-19T09:22:47.441Z
 source: agentmemory
 strength: 7
 ---

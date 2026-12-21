@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email-unsubscribe
+title: email unsubscribe
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:13.002Z
+timestamp: 2026-12-20T14:49:21.303Z
 source: agentmemory
-graph_id: gn_mwtz272i_7d2520559bc3
+graph_id: gn_mxvyp76f_c966f7147129
 ---
 # Node
 

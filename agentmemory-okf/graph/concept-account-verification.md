@@ -3,9 +3,9 @@ type: GraphConcept
 title: account verification
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:49.428Z
+timestamp: 2026-12-19T11:27:13.768Z
 source: agentmemory
-graph_id: gn_mxu9l95n_04a214886256
+graph_id: gn_mxuaq4mn_026508ceb75d
 ---
 # Node
 

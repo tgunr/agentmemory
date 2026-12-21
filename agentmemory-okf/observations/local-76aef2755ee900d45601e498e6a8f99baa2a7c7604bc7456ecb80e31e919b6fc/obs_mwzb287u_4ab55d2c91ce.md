@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Query project_folders for Designs project
+description: SQLite lookup for p_57da9a23
 resource: agentmemory://observation/obs_mwzb287u_4ab55d2c91ce
-tags: ["observation"]
+tags: ["SQLite", "project_folders", "iCloud path", "mounted volume", "commandrun"]
 timestamp: 2026-11-27T18:19:00.762126+00:00
 source: agentmemory
 session_id: local-76aef2755ee900d45601e498e6a8f99baa2a7c7604bc7456ecb80e31e919b6fc
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":101,"error_message":null,"is_error":false,"status":"ok","task_id":"local-76aef2755ee900d45601e498e6a8f99baa2a7c7604bc7456ecb80e31e919b6fc","tool_call_id":"toolu_vrtx_01AG5H8hT9NSayZ9R6XJHREM","tool_input":{"command":"# Check existing project_folders entries for Designs\nsqlite3 ~/.hermes/projects.db \"SELECT rowid, project_id, path, label, is_primary FROM project_folders WHERE proj…
+A terminal SQLite query checked existing project folder registrations for the Designs project p_57da9a23. It found a primary iCloud/Designs directory and a secondary /Volumes/design mount, which can guide folder selection or deduplication.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Query selected rowid, project_id, path, label, and is_primary from project_folders WHERE project_id = 'p_57da9a23'.
+- Returned 2 entries: rowid 33 path /Users/davec/Library/Mobile Documents/com~apple~CloudDocs/3CL/design with empty label and is_primary=1.
+- Returned rowid 34 path /Volumes/design with empty label and is_primary=0.
+- Command exited 0 with no error.
+
+## Concepts
+- SQLite
+- project_folders
+- iCloud path
+- mounted volume
+
+## Files
+- `~/.hermes/projects.db`
+- `/Users/davec/Library/Mobile Documents/com~apple~CloudDocs/3CL/design`
+- `/Volumes/design`
+
+_Importance: 2 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Session Pruning
+title: session pruning
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.703Z
+timestamp: 2026-12-20T21:49:28.540Z
 source: agentmemory
-graph_id: gn_mwtz2ap3_76a65a8c9ce9
+graph_id: gn_mxwdph7h_eaffe5991118
 ---
 # Node
 

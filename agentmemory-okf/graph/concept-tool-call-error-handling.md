@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: tool_call error handling
+title: tool call error handling
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:52.161Z
+timestamp: 2026-12-20T23:49:20.114Z
 source: agentmemory
-graph_id: gn_mwtyzuqr_620c5df37f6d
+graph_id: gn_mxwhzm9e_95d062bd6690
 ---
 # Node
 

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for StatusbarProject in hermes-agent directory
+description: No matches found (total_count: 0)
 resource: agentmemory://observation/obs_mxaeknfp_9e9da07ba95b
-tags: ["observation"]
+tags: ["file search", "pattern matching", "hermes-agent", "search"]
 timestamp: 2026-12-05T12:42:47.077739+00:00
 source: agentmemory
 session_id: local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":3046,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9","tool_call_id":"call-6209abfe-f582-4442-ae7f-b451c57fc452","tool_input":{"path":"/Users/davec/.hermes/hermes-agent","pattern":"StatusbarProject"},"tool_name":"search_files","tool_output":"{\"total_count\": 0}","turn_id":"local-fb26e7290401df67a…
+A file search was performed in the hermes-agent directory looking for the pattern "StatusbarProject" but returned zero results, indicating the term does not exist in that location.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: search_files
+- Search path: /Users/davec/.hermes/hermes-agent
+- Pattern: StatusbarProject
+- Total count: 0
+- Duration: 3046ms
+- Status: ok, no error
+
+## Concepts
+- file search
+- pattern matching
+- hermes-agent
+
+## Files
+- `/Users/davec/.hermes/hermes-agent`
+
+_Importance: 3 · Confidence: 1_

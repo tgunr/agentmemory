@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Downloads
+title: ~/Downloads
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:35.539Z
+timestamp: 2026-12-20T22:49:27.618Z
 source: agentmemory
-graph_id: gn_mwtz03v9_c4bd59f9b335
+graph_id: gn_mxwfum9u_59d71be83c79
 ---
 # Node
 

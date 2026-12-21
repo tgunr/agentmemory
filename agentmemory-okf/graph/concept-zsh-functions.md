@@ -3,9 +3,9 @@ type: GraphConcept
 title: zsh functions
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.882Z
+timestamp: 2026-12-19T10:51:09.513Z
 source: agentmemory
-graph_id: gn_mxu9l9bm_c909fd6fc636
+graph_id: gn_mxuar0w9_c70d4e9ae03a
 ---
 # Node
 

@@ -3,9 +3,9 @@ type: GraphConcept
 title: empty state
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.824Z
+timestamp: 2026-12-19T10:50:19.247Z
 source: agentmemory
-graph_id: gn_mxu9l9a0_e08a7be30963
+graph_id: gn_mxuapy3z_36f7bba96a67
 ---
 # Node
 

@@ -11,7 +11,7 @@ session_id: local-bdeff4a0d071d5405a3452ad4cc18e46de7b4432361b37e2cc7e464d310f00
 resource: hermes://session/local-bdeff4a0d071d5405a3452a
 resource: agentmemory://memory/mem_mwlwr4il_363d05bed4fc
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Ideas"]
-timestamp: 2026-11-18T09:17:27.686Z
+timestamp: 2026-12-19T11:11:22.306Z
 source: agentmemory
 strength: 7
 ---

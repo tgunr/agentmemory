@@ -16,7 +16,7 @@ resource: hermes://session/dfee42c5de01
 - **Source:** webui
 resource: agentmemory://memory/mem_mxn36ofr_1af149cfe683
 tags: ["okf", "okf-hermes", "hermes", "hermes://session/dfee42c5de01"]
-timestamp: 2026-12-14T09:44:58.455Z
+timestamp: 2026-12-19T10:18:15.613Z
 source: agentmemory
 strength: 7
 ---

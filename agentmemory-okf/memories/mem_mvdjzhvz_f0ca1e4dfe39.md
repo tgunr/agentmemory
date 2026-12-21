@@ -17,7 +17,7 @@ resource: hermes://session/20261008_123109_5e5bc2
 - **Source:** d
 resource: agentmemory://memory/mem_mvdjzhvz_f0ca1e4dfe39
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Work/spotlights/DXF"]
-timestamp: 2026-10-18T08:18:11.529Z
+timestamp: 2026-12-19T09:34:13.340Z
 source: agentmemory
 strength: 7
 ---

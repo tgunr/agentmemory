@@ -19,10 +19,10 @@ session_id: local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca84694
 
 ## Observations
 
-* [post_tool_call](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxju93p_1523e7fcf39c.md)
-* [post_tool_call](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjubx9_6b1335367d1e.md)
-* [post_tool_call](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjuhjs_fa3dcc6b0f8a.md)
-* [post_tool_call](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjulbq_c004a9b4d02f.md)
+* [Tool search for session history finds session_search plugin](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxju93p_1523e7fcf39c.md)
+* [session_search tool schema returned by tool_describe](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjubx9_6b1335367d1e.md)
+* [session_search failed: around_message_id 1 not in session](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjuhjs_fa3dcc6b0f8a.md)
+* [Session search: nested project switch/restart/rebuild context](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjulbq_c004a9b4d02f.md)
 * [Inspect Git branches and worktrees](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjuspr_accad8d8481c.md)
 * [Remove Git Worktree](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjv6mg_fab1eec9b1e5.md)
 * [Switch to projects/nesting branch and view history](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjv98w_7b1066a5204a.md)
@@ -33,5 +33,5 @@ session_id: local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca84694
 * [Attempted gateway restart via launchctl](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjw18g_362d04be10e1.md)
 * [Identify Hermes gateway service name](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjw4z0_b66302968658.md)
 * [Restart Hermes Gateway via launchctl](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjw8pj_90de7d9d25a2.md)
-* [post_tool_call](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjwf60_017fc7674104.md)
-* [post_tool_call](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjx1yq_1fdc925344e2.md)
+* [Verify Hermes gateway launchd service is running](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjwf60_017fc7674104.md)
+* [Hermes macOS arm64 packaging completed](observations/local-fd7ec92a198fbcf1addee07ed1758832fd940d6bd8b710c47adeeabca8469491/obs_mwxjx1yq_1fdc925344e2.md)

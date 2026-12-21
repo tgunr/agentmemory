@@ -3,9 +3,9 @@ type: GraphFile
 title: /etc/apache2/sites-available/
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bv_fe74e9159c0f
+graph_id: gn_mxuapw2w_c55096cdfae4
 ---
 # Node
 

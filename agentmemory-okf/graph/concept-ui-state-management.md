@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: UI state management
+title: ui state management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.948Z
+timestamp: 2026-11-24T00:44:12.919Z
 source: agentmemory
-graph_id: gn_mxu9l9dg_ad893c1a391b
+graph_id: gn_mwtz2707_2e33d2197cac
 ---
 # Node
 

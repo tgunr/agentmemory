@@ -16,7 +16,7 @@ resource: hermes://session/20260613_080042_f01b03
 - 
 resource: agentmemory://memory/mem_mspdyzls_b7611c9a3e12
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/AI/Servers/MCP"]
-timestamp: 2026-08-12T01:03:57.337Z
+timestamp: 2026-12-19T09:02:55.536Z
 source: agentmemory
 strength: 7
 ---

@@ -3,9 +3,9 @@ type: GraphConcept
 title: iframe content access
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.824Z
+timestamp: 2026-12-19T10:50:19.247Z
 source: agentmemory
-graph_id: gn_mxu9l9a0_389b6834ad35
+graph_id: gn_mxuapy3z_fc652252da6a
 ---
 # Node
 

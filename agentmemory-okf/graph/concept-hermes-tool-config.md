@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: hermes-tool-config
+title: Hermes tool config
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:18.249Z
+timestamp: 2026-12-20T22:49:27.618Z
 source: agentmemory
-graph_id: gn_mwtyzqix_94a58abe9148
+graph_id: gn_mxwfum9w_c1c0bdf385b3
 ---
 # Node
 

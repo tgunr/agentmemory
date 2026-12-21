@@ -3,9 +3,9 @@ type: GraphFile
 title: /Users/davec/.local/share/sheldon/repos/github.com/wting/autojump/bin/autojump.zsh
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.882Z
+timestamp: 2026-12-19T10:51:09.513Z
 source: agentmemory
-graph_id: gn_mxu9l9bm_135823315ff2
+graph_id: gn_mxuar0w9_88440a1be21a
 ---
 # Node
 

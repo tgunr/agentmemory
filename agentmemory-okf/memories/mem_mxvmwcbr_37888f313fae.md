@@ -1,0 +1,47 @@
+---
+type: Fact
+title: # Xtool P3 80w black powder coating settings
+
+source: hermes
+session_id: local-3
+description: # Xtool P3 80w black powder coating settings
+
+source: hermes
+session_id: local-3fb2e095bf95d6257e8142d8afb2bcf14253e385f473736b12a1e93d28994062
+resource: hermes://session/local-3fb2e095bf95d6257e8142d
+resource: agentmemory://memory/mem_mxvmwcbr_37888f313fae
+tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Equipment/P3"]
+timestamp: 2026-12-20T09:18:57.927Z
+source: agentmemory
+strength: 7
+---
+# Content
+
+# Xtool P3 80w black powder coating settings
+
+source: hermes
+session_id: local-3fb2e095bf95d6257e8142d8afb2bcf14253e385f473736b12a1e93d28994062
+resource: hermes://session/local-3fb2e095bf95d6257e8142d8afb2bcf14253e385f473736b12a1e93d28994062
+
+# Conversation
+
+- **Session ID:** `local-3fb2e095bf95d6257e8142d8afb2bcf14253e385f473736b12a1e93d28994062`
+- **Source:** local
+- **Model:** subquadratic/subq-savant-1.4
+- **Started:** 2026-12-18T18:07:23Z
+- **Ended:** 2026-12-19T10:29:17Z
+- **Messages:** 19
+- **CWD:** `/Volumes/projects/Equipment/P3`
+- **Tokens:** 75859 in / 9420 out
+
+---
+
+### 👤 User — 2026-12-18T18:07:35Z
+
+What settings on xtool P3 80w laser to use to fuse black powder coating in a etched pattern?
+
+### 🤖 Assistant — 2026-12-18T18:08:07Z
+
+<details><summary>Reasoning</summary>
+
+rt1.prd1.LPesmTztZmV/5VCf4EB0Galwci/bpmaxC351YS2r0fPT5ggIpTwC2RQmE1Zk1paA1TX36q5rIKktJOxnpI6y0r3MzZoUUhMQn/8wyLCDDiIH1gCbOkKBN8tgkJr9qde8o0elnnsnPRMc2r/QmQQ8AIOTWu1FpP0zeeQjGhX07vGDJ+6k7qD1RgpnUbIsT2cloD/YooNEnjQPEzHRJM83oC2+28nHlSB0Ro8Jo2kFonq5+kx13x4M+KpWAFgye49uQG3Oy7089+/rx5nl2zoDoBF2AFdaVjLgW+jUNK2nYVxqpcLYo5lGveIVMZLydlOy+pCEW2OUlcRU4+2jpipStmSEu6PytxxBv1VSK748L7zgha3XCR5QMm6rix/X4ihD9bpFRMqiFqeyJmTu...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

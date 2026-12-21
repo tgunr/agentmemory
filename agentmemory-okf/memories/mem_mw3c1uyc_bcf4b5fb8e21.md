@@ -11,7 +11,7 @@ session_id: local-0a9137e7c546315901cb94023c668db3d91910c2152362023aca71d72dbbad
 resource: hermes://session/local-0a9137e7c546315901cb94023c668db3d
 resource: agentmemory://memory/mem_mw3c1uyc_bcf4b5fb8e21
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Library/CloudStorage/Nextcloud-cloud.polymicro.net-Dave/CTC"]
-timestamp: 2026-11-05T09:18:05.400Z
+timestamp: 2026-12-19T10:19:36.120Z
 source: agentmemory
 strength: 7
 ---

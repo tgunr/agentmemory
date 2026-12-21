@@ -11,7 +11,7 @@ session_id: local-227287bb3c31dc937d851072a3c5aa92fb5ee9a921f912e5e8e136e39d98c0
 resource: hermes://session/local-227287bb3c31dc937
 resource: agentmemory://memory/mem_mxehopn0_2a22523ebfc9
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/www"]
-timestamp: 2026-12-08T09:20:58.655Z
+timestamp: 2026-12-19T10:39:12.851Z
 source: agentmemory
 strength: 7
 ---

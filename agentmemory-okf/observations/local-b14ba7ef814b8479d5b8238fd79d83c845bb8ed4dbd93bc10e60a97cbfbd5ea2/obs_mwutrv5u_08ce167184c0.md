@@ -1,17 +1,37 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read compression-recovery.ts scope parsing logic
+description: Reading cursor-based pagination scope validation for compression recovery
 resource: agentmemory://observation/obs_mwutrv5u_08ce167184c0
-tags: ["observation"]
+tags: ["TypeScript scope validation", "cursor pagination", "compression recovery", "base64url encoding", "fileread"]
 timestamp: 2026-11-24T15:03:59.106109+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":23,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-521feeb8-00e0-4d10-953f-3cf39797b66b","tool_input":{"limit":80,"path":"/Users/davec/MCP_Local/agentmemory/src/functions/compression-recovery.ts"},"tool_name":"read_file","tool_output":"{\"content\": \"1|import type { IIIClien…
+Read the compression-recovery.ts source file to inspect its scope parsing and cursor pagination implementation. The file handles validation of compression scope options, cursor encoding/decoding with base64url and hashing fallback, and enforces limits on cursor length and integer range. This is part of the agent memory compression subsystem.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /Users/davec/MCP_Local/agentmemory/src/functions/compression-recovery.ts
+- Tool: read_file, duration: 23ms, status: ok
+- Defines CompressionScope interface with sessionId, project, agentId, limit, cursor fields
+- MAX_CURSOR_LENGTH = 32 * 1024; limit validated as integer 1 to 100
+- Cursor encoded as base64url JSON array; falls back to hashed session/observation IDs when exceeding max length
+- parseCompressionScope validates unknown keys reject input, requires sessionId or project
+- Imports from iii-sdk, ./compress.js, ./compression-state.js, ./audit.js, ../state/frame-guard.js
+- Functions visible: parseCompressionScope, scopeKey, writeCursor, readCursor
+- Tool output was truncated; full file contents not captured
+
+## Concepts
+- TypeScript scope validation
+- cursor pagination
+- compression recovery
+- base64url encoding
+
+## Files
+- `/Users/davec/MCP_Local/agentmemory/src/functions/compression-recovery.ts`
+
+_Importance: 5 · Confidence: 1_

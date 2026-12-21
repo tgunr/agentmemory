@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Probe Ollama endpoints on localhost and 192.168.88.7
+description: curl chat completions test for gemma4-12b model
 resource: agentmemory://observation/obs_mxk13lwo_6ec5072d3f17
-tags: ["observation"]
+tags: ["Ollama API", "OpenAI-compatible chat completions", "LLM endpoint probing", "curl health check", "commandrun"]
 timestamp: 2026-12-12T06:23:18.696441+00:00
 source: agentmemory
 session_id: local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":6752,"error_message":null,"is_error":false,"status":"ok","task_id":"local-bfcf2f1306cbc65a0b5400b45e32b6b84fab5a90dcbf640a80db9681cb7db9f4","tool_call_id":"call_1f82173348dd0d43d66abd7e","tool_input":{"command":"for h in 127.0.0.1 192.168.88.7; do echo \"== $h\"; curl -s -m 90 http://$h:11434/v1/chat/completions -H 'Content-Type: application/json' -d '{\"model\":\"satgeze/gemma4-12…
+Both the local and LAN Ollama servers responded successfully to a minimal chat completion request. The empty content output was caused by the 8-token limit being exhausted by model reasoning, not by a connectivity failure, so endpoint connectivity is confirmed.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Model queried: satgeze/gemma4-12b-uncensored-1.5m:latest
+- Endpoints tested: http://127.0.0.1:11434 and http://192.168.88.7:11434
+- Both endpoints returned HTTP 200 with chatcmpl responses (system_fingerprint fp-ollama)
+- Both responses had finish_reason "length" with empty content because max_tokens=8 was consumed by the reasoning field
+- Command exit code 0, duration 6752ms
+
+## Concepts
+- Ollama API
+- OpenAI-compatible chat completions
+- LLM endpoint probing
+- curl health check
+
+_Importance: 4 · Confidence: 1_

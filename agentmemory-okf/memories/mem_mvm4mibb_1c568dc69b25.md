@@ -11,7 +11,7 @@ session_id: local-287c0e31cf7b726b31fc310036b790fe57a8623aba93bae1d5f2a2b1c9b9d8
 resource: hermes://session/local-287c0e31cf7b726
 resource: agentmemory://memory/mem_mvm4mibb_1c568dc69b25
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/alpha/private/zx"]
-timestamp: 2026-10-24T08:18:06.888Z
+timestamp: 2026-12-19T10:40:01.097Z
 source: agentmemory
 strength: 7
 ---

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Searched hermes-agent for "projects popup" with no results
+description: post_tool_call hook output
 resource: agentmemory://observation/obs_mxaeknfo_51c96557c64b
-tags: ["observation"]
+tags: ["file search", "pattern matching", "hermes-agent", "search"]
 timestamp: 2026-12-05T12:42:47.076573+00:00
 source: agentmemory
 session_id: local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":3046,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fb26e7290401df67aa3558aeea6e9355faf74ba95c487ef01d820b32cbb282c9","tool_call_id":"call-2107a142-079a-4519-8cd4-be8dd01e1bc1","tool_input":{"path":"/Users/davec/.hermes/hermes-agent","pattern":"projects popup"},"tool_name":"search_files","tool_output":"{\"total_count\": 0}","turn_id":"local-fb26e7290401df67aa3…
+The agent performed a file search in /Users/davec/.hermes/hermes-agent for the pattern "projects popup" but found zero matching files. The search completed successfully without errors in approximately 3 seconds.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: search_files
+- Path searched: /Users/davec/.hermes/hermes-agent
+- Pattern: projects popup
+- Total count: 0 (no matches found)
+- Duration: 3046 ms
+- Status: ok, no error
+
+## Concepts
+- file search
+- pattern matching
+- hermes-agent
+
+## Files
+- `/Users/davec/.hermes/hermes-agent`
+
+_Importance: 2 · Confidence: 1_

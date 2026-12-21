@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Patch voipms-sms skill description and usage guidance
+description: skill_manage patch applied to the voipms-sms skill (1 operation)
 resource: agentmemory://observation/obs_mxemxllt_1646bcb3aeaa
-tags: ["observation"]
+tags: ["skill management", "skill frontmatter", "VoIP.ms API", "SMS send/receive", "DID settings", "file_edit"]
 timestamp: 2026-12-08T11:47:52.865583+00:00
 source: agentmemory
 session_id: local-d255b70850d6c9e114680c1c90aafc06f9863a1a6c2232a514bc9cbfaa37e354
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":38,"error_message":null,"is_error":false,"status":"ok","task_id":"31eca0c3-4b48-4372-bf2e-3157c7e3dc56","tool_call_id":"call_ebfb8fe430a1ad53526c9eec","tool_input":{"operations":[{"action":"patch","name":"voipms-sms","new_string":"---\nname: voipms-sms\ndescription: VoIP.ms API - SMS send/receive and DID settings.\n---\n\n# VoIP.ms SMS Skill\n\nUse this skill to send and retrieve S…
+A skill management call patched the voipms-sms skill, updating its frontmatter description and expanding its usage guidance around VoIP.ms SMS sending, receiving, and DID settings. The operation completed successfully.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- skill_manage patch operation on skill "voipms-sms" succeeded with operations_applied: 1.
+- Frontmatter description changed from "OpenClaw skill for sending and retrieving SMS messages via the VoIP.ms API (no Bitwarden dependency)." to "VoIP.ms API - SMS send/receive and DID settings."
+- Added a "## When to Use" section covering sending/reading SMS via a VoIP.ms DID, debugging why texts don't arrive, and changing inbound SMS delivery (email, forward, webhook, SIP account).
+
+## Concepts
+- skill management
+- skill frontmatter
+- VoIP.ms API
+- SMS send/receive
+- DID settings
+
+_Importance: 4 · Confidence: 1_

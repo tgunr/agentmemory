@@ -3,9 +3,9 @@ type: GraphConcept
 title: event simulation
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.824Z
+timestamp: 2026-12-19T10:50:19.247Z
 source: agentmemory
-graph_id: gn_mxu9l9a0_95cf07c084fd
+graph_id: gn_mxuapy3z_5af7fe4949d1
 ---
 # Node
 

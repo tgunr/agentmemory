@@ -3,9 +3,9 @@ type: GraphFile
 title: /tmp/update-phone.sh
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.816Z
+timestamp: 2026-12-19T10:50:43.586Z
 source: agentmemory
-graph_id: gn_mxu9l99s_6eee33277713
+graph_id: gn_mxuaqgw2_ee870473f0b7
 ---
 # Node
 

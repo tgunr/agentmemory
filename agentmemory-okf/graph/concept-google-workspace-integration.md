@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: google workspace integration
+title: Google Workspace integration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T19:53:50.638Z
+timestamp: 2026-12-20T14:49:21.303Z
 source: agentmemory
-graph_id: gn_mxp4dijy_31c2ae59223e
+graph_id: gn_mxvyp76f_495136ee7ad6
 ---
 # Node
 

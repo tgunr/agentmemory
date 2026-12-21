@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya folder list fails with unrecognized subcommand
+description: Terminal command to list email folders for default and gmail accounts
 resource: agentmemory://observation/obs_mxua1tnm_0f3e112afbdc
-tags: ["observation"]
+tags: ["himalaya CLI", "email folder listing", "command-line subcommand error", "commandrun"]
 timestamp: 2026-12-19T10:31:33.730852+00:00
 source: agentmemory
 session_id: local-9c1f182b0ecd67359b627a3631fda2d02eaf5c26648a9a24ae83117931472d8b
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":513,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:932a325799194e3cbbe8400e9760f7af","tool_call_id":"call_605a3a802df180de0e90ae57","tool_input":{"command":"export PATH=/opt/homebrew/bin:$PATH\necho \"=== default folders ===\"; himalaya folder list --account default 2>&1 | head -30\necho \"=== gmail folders ===\"; himalaya folder list --account gma…
+A terminal command attempted to list email folders using himalaya CLI for both 'default' and 'gmail' accounts. The 'folder' subcommand is not recognized by himalaya, causing both invocations to print usage information and fail. This indicates the expected CLI syntax or available subcommands differ from the actual himalaya installation.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: export PATH=/opt/homebrew/bin:$PATH; himalaya folder list --account default; himalaya folder list --account gmail
+- Both accounts returned: error: unrecognized subcommand 'folder'
+- himalaya CLI does not recognize the 'folder' subcommand
+- Exit code 0, duration 513ms, status ok despite himalaya usage errors
+
+## Concepts
+- himalaya CLI
+- email folder listing
+- command-line subcommand error
+
+_Importance: 4 · Confidence: 1_

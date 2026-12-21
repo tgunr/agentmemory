@@ -11,7 +11,7 @@ session_id: local-f83d47a5eba11397de3d2eb47aa1a2ac8f640512ae3c7df960feb7623d455e
 resource: hermes://session/local-f83d47a5eba11397de3d2eb47aa1a2ac
 resource: agentmemory://memory/mem_mw66wwlf_20bab5c14212
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec"]
-timestamp: 2026-11-07T09:17:34.659Z
+timestamp: 2026-12-19T11:24:30.976Z
 source: agentmemory
 strength: 7
 ---

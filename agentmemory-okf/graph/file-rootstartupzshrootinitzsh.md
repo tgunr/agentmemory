@@ -3,9 +3,9 @@ type: GraphFile
 title: /root/.startup/zsh/root/init.zsh
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:18:40.737Z
+timestamp: 2026-12-19T10:50:32.579Z
 source: agentmemory
-graph_id: gn_mxu9l97l_d7963182ec4c
+graph_id: gn_mxuaq8eb_aeddfceff98c
 ---
 # Node
 

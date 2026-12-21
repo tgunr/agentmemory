@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for manifest files under /Volumes/www timed out
+description: post_tool_call hook for search_files
 resource: agentmemory://observation/obs_mx9jnsg8_8115af7e78e9
-tags: ["observation"]
+tags: ["file search", "manifest files", "search timeout", "search"]
 timestamp: 2026-12-04T22:17:25.448128+00:00
 source: agentmemory
 session_id: 20261204_161600_762e10
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":60315,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-1-b0c456e1","tool_call_id":"call_RN7YqfvL7PyA9jue2FfL16PP","tool_input":{"limit":100,"path":"/Volumes/www","pattern":"*manifest*","target":"files"},"tool_name":"search_files","tool_output":"{\"total_count\": 0, \"truncated\": true, \"total_count_is_lower_bound\": true, \"limit_reason\": \"search_timeout\", \"_h…
+A file search for manifest files under /Volumes/www timed out after approximately 60 seconds without returning results. The search hit the result limit and was truncated, indicating the directory scan was too broad or slow; narrowing the pattern or using file_glob is recommended.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: search_files, target: files, path: /Volumes/www, pattern: *manifest*, limit: 100
+- Duration: 60315 ms, status: ok, no error
+- Result: total_count 0, truncated true, limit_reason: search_timeout
+- Hint suggests using offset=100 or narrowing pattern/file_glob to avoid timeout
+- Task ID: sa-1-b0c456e1, turn ID: 20261204_161600_762e10:sa-1-b0c456e1:651c1193
+
+## Concepts
+- file search
+- manifest files
+- search timeout
+
+## Files
+- `/Volumes/www`
+
+_Importance: 4 · Confidence: 1_

@@ -11,7 +11,7 @@ session_id: local-809603915d76a94867ca84ba378e25690ce720b560a15602b342808506964d
 resource: hermes://session/local-809603915d76a94867ca84ba378e2569
 resource: agentmemory://memory/mem_mvxm9o2j_99f6c13a0ee0
 tags: ["okf", "okf-hermes", "hermes", "/Users/davec/Desktop/BoxLocator"]
-timestamp: 2026-11-01T09:17:28.823Z
+timestamp: 2026-12-19T10:57:35.197Z
 source: agentmemory
 strength: 7
 ---

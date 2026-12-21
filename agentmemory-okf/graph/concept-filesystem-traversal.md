@@ -3,9 +3,9 @@ type: GraphConcept
 title: filesystem traversal
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T10:18:40.890Z
+timestamp: 2026-12-19T10:50:16.613Z
 source: agentmemory
-graph_id: gn_mxu9l9bw_d8c62b088b59
+graph_id: gn_mxuapw30_98f0a5adc1ba
 ---
 # Node
 
