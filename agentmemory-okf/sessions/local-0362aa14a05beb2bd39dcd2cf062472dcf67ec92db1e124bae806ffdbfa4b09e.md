@@ -3,7 +3,7 @@ type: Session
 title: Session local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e
 description: AgentMemory session (40 observations)
 resource: agentmemory://session/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-20T16:30:09.214Z
 source: agentmemory
 session_id: local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e
@@ -12,7 +12,7 @@ session_id: local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b0
 
 - **Project:** /home/davec/.hermes/kanban/workspaces/t_c9a13b5c
 - **CWD:** /home/davec/.hermes/kanban/workspaces/t_c9a13b5c
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 40
 - **Started:** 2026-12-20T16:17:17.363Z
 - **Updated:** 2026-12-20T16:30:09.214Z
@@ -23,7 +23,7 @@ session_id: local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b0
 * [kanban_show returned task t_8742a3cd details](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1ug03_04895a10ca3a.md)
 * [Kanban task t_88f1e873: Daily job scanner status](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1ug3u_ba3d70fb7232.md)
 * [Listed Hermes kanban workspace and attachments directories](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1uhk7_8cfd8e86b41f.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1unv3_aae56d92fd17.md)
+* [Extracted opportunity-scanner config layer archive into kanban workspace](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1unv3_aae56d92fd17.md)
 * [Read example config.yaml for opportunity scanner](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1uo2e_7ef6967368c2.md)
 * [Read opportunity_scanner/config.py configuration module](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1uqoo_3a2bda9521d5.md)
 * [Read opportunity_scanner package __init__.py](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1uwra_70fadf063f93.md)
@@ -37,17 +37,17 @@ session_id: local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b0
 * [Read pyproject.toml for opportunity-scanner project](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw1y2gr_808793323a47.md)
 * [opportunity_scanner.reddit module written](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw23vai_e4fc23cb0af0.md)
 * [Replaced with-block with try/finally for HTTPError cleanup](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw24epc_b6da8302ad2a.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw25qo3_08a51b083b65.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw25zaw_1d0a88f4bfdf.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw266gf_81ba43e7f961.md)
+* [Reddit collector unit tests with fake HTTP opener](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw25qo3_08a51b083b65.md)
+* [Python unittest suite fails 4 of 66 tests in test_reddit.py](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw25zaw_1d0a88f4bfdf.md)
+* [Add headers dict conversion in Reddit request handling](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw266gf_81ba43e7f961.md)
 * [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26b68_668911a3f26b.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26lrm_c13a968e6dc5.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26w4n_945ac9f91e73.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26wfj_b7440924c0f7.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw271pk_72045aa66288.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw27chb_7cca4d104092.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw27hfv_0d5b59666e5f.md)
-* [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw2842m_082ef9422063.md)
+* [Unittest discovery found two failing Reddit tests](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26lrm_c13a968e6dc5.md)
+* [Update listing_urls test assertions in test_reddit.py](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26w4n_945ac9f91e73.md)
+* [Update URL assertion logic in test_reddit.py](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw26wfj_b7440924c0f7.md)
+* [Unittest suite fails test_real_http_two_runs_no_duplicates](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw271pk_72045aa66288.md)
+* [Make Reddit test URL assertions order-independent](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw27chb_7cca4d104092.md)
+* [Python unit test suite passes: 66 tests OK](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw27hfv_0d5b59666e5f.md)
+* [Reddit collector CLI demo with local fixture server](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw2842m_082ef9422063.md)
 * [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw28e78_9835f04814e7.md)
 * [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw28eo9_9a662fcabc35.md)
 * [post_tool_call](observations/local-0362aa14a05beb2bd39dcd2cf062472dcf67ec92db1e124bae806ffdbfa4b09e/obs_mxw28l18_09c96a3d5c8c.md)

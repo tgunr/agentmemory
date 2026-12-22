@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya message read --help
+description: Ran terminal command to view himalaya email CLI help
 resource: agentmemory://observation/obs_mxub4boe_aa78bde939a7
-tags: ["observation"]
+tags: ["himalaya email CLI", "MIME parts", "RFC 5322", "JSON output", "commandrun"]
 timestamp: 2026-12-19T11:01:30.014236+00:00
 source: agentmemory
 session_id: local-25e100af32f03aa6ebdd48d2926728efb35d449e18918c8cc4fa84b8612571e0
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1340,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:33050fc5da09473fac2e564b8ba27333","tool_call_id":"call_ecd50e03f1f7f4001a4ded0c","tool_input":{"command":"/opt/homebrew/bin/himalaya message read --help 2>&1 | head -25"},"tool_name":"terminal","tool_output":"{\"output\": \"Read a message from the active account (built-in flag reader).\\n\\nRender…
+The agent inspected the help output for himalaya message read to learn how to read email messages from the active account. The command succeeded and revealed MIME part handling, part ID usage for attachment downloads, and output options including raw RFC 5322 and JSON formats.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Executed: /opt/homebrew/bin/himalaya message read --help 2>&1 | head -25
+- Tool: terminal, exit code: 0, duration: 1340 ms, status: ok
+- himalaya message read renders Date, From, To, Cc, Subject headers then walks MIME parts with one-line summaries
+- Each part is prefixed with [ID], matching attachments list ids used by attachments download <ID>
+- --raw dumps original RFC 5322 bytes; --json emits full parsed message as JSON
+- Usage: himalaya message read [OPTIONS] <ID>; option -m, --mailbox <NAME>
+
+## Concepts
+- himalaya email CLI
+- MIME parts
+- RFC 5322
+- JSON output
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: PopClip test harness documentation extracted via grep
+description: Searched /tmp/pc-js.md for "test harness" context
 resource: agentmemory://observation/obs_mxuehdmh_f84b5db062d0
-tags: ["observation"]
+tags: ["PopClip test harness", "JavaScriptCore", "command-line execution", "commandrun"]
 timestamp: 2026-12-19T12:35:37.913277+00:00
 source: agentmemory
 session_id: local-47860c1ef7c7ccac4f84a5f1cb30703a83f01900df40262eafef7fc3d099c3ad
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":125,"error_message":null,"is_error":false,"status":"ok","task_id":"95b237b5-d313-4eeb-abc6-383bc93ac0d7","tool_call_id":"call_d423f30243bb8363604443cf","tool_input":{"command":"grep -n -i -B3 -A15 \"test harness\" /tmp/pc-js.md | head -60"},"tool_name":"terminal","tool_output":"{\"output\": \"111-[`print()`](https://www.popclip.app/dev/api/functions/print.html) for\\n112-debug outp…
+A terminal grep command located the Test Harness section in PopClip's JavaScript documentation at /tmp/pc-js.md. The output describes how to run JavaScript files in PopClip's environment via command line, including execution syntax, exit codes, print() usage, and popclip object limitations. This matters for understanding how to test PopClip extensions outside the GUI.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: grep -n -i -B3 -A15 "test harness" /tmp/pc-js.md | head -60
+- Exit code 0, no error; duration 125ms
+- Test Harness section starts at line 353 of /tmp/pc-js.md
+- Activation: /Applications/PopClip.app/Contents/MacOS/PopClip run myfile.js myfunc
+- Exit status: 0 on success, 1 on error/exception
+- Test harness scripts use global print(), not console.log()
+- popclip object properties return blank data in test harness
+- JavaScript engine is JavaScriptCore; ES2023 features available on macOS 13+
+
+## Concepts
+- PopClip test harness
+- JavaScriptCore
+- command-line execution
+
+## Files
+- `/tmp/pc-js.md`
+
+_Importance: 5 · Confidence: 1_

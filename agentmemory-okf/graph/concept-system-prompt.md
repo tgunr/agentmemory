@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: system-prompt
+title: system prompt
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:18.144Z
+timestamp: 2026-12-21T16:49:48.934Z
 source: agentmemory
-graph_id: gn_mwtyzqg0_4d9660539b6b
+graph_id: gn_mxxifypz_182d73db0326
 ---
 # Node
 

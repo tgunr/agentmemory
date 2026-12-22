@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: mcp-server configuration
+title: MCP server configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.634Z
+timestamp: 2026-12-21T14:49:32.262Z
 source: agentmemory
-graph_id: gn_mwtyzrle_f919f3aa3a53
+graph_id: gn_mxxe5aav_604a353663a5
 ---
 # Node
 

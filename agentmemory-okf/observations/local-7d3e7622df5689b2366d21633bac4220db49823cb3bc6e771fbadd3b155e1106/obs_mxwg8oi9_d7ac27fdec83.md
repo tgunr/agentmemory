@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope search help displayed
+description: Terminal command /opt/homebrew/bin/himalaya envelope search --help
 resource: agentmemory://observation/obs_mxwg8oi9_d7ac27fdec83
-tags: ["observation"]
+tags: ["himalaya CLI", "email envelope search", "query DSL", "command-line help", "commandrun"]
 timestamp: 2026-12-20T23:00:23.697492+00:00
 source: agentmemory
 session_id: local-7d3e7622df5689b2366d21633bac4220db49823cb3bc6e771fbadd3b155e1106
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":202,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:51640bf626604ed591600999b5fb6d6f","tool_call_id":"call_beba93628f611ec457870e13","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --help 2>&1 | head -40","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"Search envelopes for the active account using the shared se…
+A terminal command was run to view the help for `himalaya envelope search`. The output documents the subcommand's query DSL for filtering and sorting email envelopes, including condition patterns, boolean operators, and available CLI options. The command completed successfully with exit code 0.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope search --help 2&gt;1 | head -40
+- Exit code: 0, status ok, no error
+- envelope search searches envelopes for the active account using a shared query DSL
+- Query conditions: date, after, from, to, subject, body, flag (seen|answered|flagged|draft); combined with and, or, not; grouped with parentheses
+- Sort syntax: order by <date|from|to|subject> [asc|desc]
+- Options: -m/--mailbox, -p/--page (default 1), -s/--page-size (fallback 25), -w/--max-width, -r/--recipient
+
+## Concepts
+- himalaya CLI
+- email envelope search
+- query DSL
+- command-line help
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 2 · Confidence: 1_

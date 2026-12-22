@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope list help output retrieved
+description: Ran `/opt/homebrew/bin/himalaya envelope list --help` via terminal
 resource: agentmemory://observation/obs_mxwbyy5e_14cc62b7c3ce
-tags: ["observation"]
+tags: ["CLI email client", "himalaya envelope list", "command-line help output", "commandrun"]
 timestamp: 2026-12-20T21:00:51.170271+00:00
 source: agentmemory
 session_id: local-b2467e248e78f94954ba383770de442808d63a26a7f1b6a91375354b7533feee
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":199,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:69fa1393cb5c4d878e04e2ec2c3fddf9","tool_call_id":"call_ed5c73ba33eb2783a2cb0721","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --help 2>&1 | head -40","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"List envelopes for the active account, regardless of the unde…
+A terminal command was run to display the help for `himalaya envelope list`, a CLI email tool. The output documents options for mailbox selection, pagination, table width, recipient/sender rendering, and attachment population. The command succeeded with exit code 0.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: /opt/homebrew/bin/himalaya envelope list --help 2&>1 | head -40
+- Exit code: 0, status: ok, no error
+- Envelopes are ordered by date descending (most recent first)
+- Default page size is 25 when neither `envelope.list.page-size` config nor `--page-size` flag is set
+- `--has-attachment` flag is opt-in because it may cost an extra lookup per envelope depending on backend
+- `--recipient` renders recipients (To:) instead of senders (From:), useful for sent folders
+
+## Concepts
+- CLI email client
+- himalaya envelope list
+- command-line help output
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: imap email
+title: IMAP email
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.716Z
+timestamp: 2026-12-21T19:49:24.490Z
 source: agentmemory
-graph_id: gn_mwtz0chp_5a43d7ceab0f
+graph_id: gn_mxxoux6z_a89edb380020
 ---
 # Node
 

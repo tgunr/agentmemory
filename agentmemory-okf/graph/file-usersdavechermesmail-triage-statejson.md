@@ -3,10 +3,14 @@ type: GraphFile
 title: /Users/davec/.hermes/mail-triage-state.json
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:42.553Z
+timestamp: 2026-12-22T02:50:20.165Z
 source: agentmemory
 graph_id: gn_mwtz09a1_e08ce5a18995
 ---
 # Node
 
 - **Type:** file
+
+## Properties
+- `last_run`: 2026-12-20 15:30 UTC
+- `purpose`: mail triage state persistence

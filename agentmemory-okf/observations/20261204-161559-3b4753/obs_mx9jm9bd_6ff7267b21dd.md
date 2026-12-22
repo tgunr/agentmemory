@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Viewed dxf-vector-files skill definition
+description: skill_view tool returned skill metadata and workflow content
 resource: agentmemory://observation/obs_mx9jm9bd_6ff7267b21dd
-tags: ["observation"]
+tags: ["DXF vector drawings", "ezdxf", "CAD colorization", "matplotlib rendering", "file type detection", "discovery"]
 timestamp: 2026-12-04T22:16:13.993438+00:00
 source: agentmemory
 session_id: 20261204_161559_3b4753
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":419,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-5807cddf","tool_call_id":"call_744f81d13b6b4298881f46d3aa30a4aa","tool_input":{"name":"dxf-vector-files"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"dxf-vector-files\", \"description\": \"Colorize DXF drawings with ezdxf; detect DXF-as-image.\", \"tags\": [\"dxf\", \"ezdxf\", \"cad\…
+The agent retrieved the dxf-vector-files skill definition via skill_view. The skill documents how to inspect, recolor, transform, and preview DXF vector drawings using ezdxf, including detecting DXF files disguised as images, per-entity colorization rules, matplotlib preview rendering, and delivering colorized variants non-destructively.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_view with name "dxf-vector-files", status ok, task_id sa-0-5807cddf
+- Skill name: dxf-vector-files, version 1.0.0, author hermes-curator, license MIT
+- Tags: dxf, ezdxf, cad, vector, colorize, preview
+- Related skills: openscad-printable, openscad-cad
+- Skill describes colorizing DXF drawings with ezdxf and detecting DXF-as-image uploads
+- Workflow covers: file type identification, entity structure survey, per-entity true colorization, raster preview, round-trip verification, non-destructive variant delivery
+- Images with DXF content may land in /Users/davec/.hermes/images/ under image extensions regardless of true type
+
+## Concepts
+- DXF vector drawings
+- ezdxf
+- CAD colorization
+- matplotlib rendering
+- file type detection
+
+_Importance: 4 · Confidence: 1_

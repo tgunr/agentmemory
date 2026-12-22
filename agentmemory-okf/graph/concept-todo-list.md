@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: todo_list
+title: todo list
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.783Z
+timestamp: 2026-12-21T16:49:48.934Z
 source: agentmemory
-graph_id: gn_mwtz041z_d11b6ce0604a
+graph_id: gn_mxxifypz_59fa32a47b63
 ---
 # Node
 

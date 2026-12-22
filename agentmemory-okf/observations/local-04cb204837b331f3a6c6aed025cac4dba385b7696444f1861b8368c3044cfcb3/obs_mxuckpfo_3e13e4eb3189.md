@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read Hermes PopClip smoke-test.js
+description: Offline Node.js test stubbing PopClip globals for hermes.js entry point
 resource: agentmemory://observation/obs_mxuckpfo_3e13e4eb3189
-tags: ["observation"]
+tags: ["smoke testing", "stubbed globals", "PopClip extension", "endpoint validation", "clipboard fallback", "fileread"]
 timestamp: 2026-12-19T11:42:13.956416+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":48,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_9c7e870e6174478f761c16a2","tool_input":{"path":"/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js"},"tool_name":"read_file","tool_output":"{\"content\": \"1|#!/usr/bin/env node\\n2|// Offline smoke test for the Hermes PopClip scaffold.\\n3|…
+Read the smoke-test.js file which exercises the real Hermes PopClip extension entry point (hermes.js) in Node without macOS or PopClip by stubbing globals. The test suite validates option reading, input resolution (selection vs clipboard fallback), endpoint normalization, and error handling for missing input or API key.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js
+- Tool: read_file, status: ok, duration: 48ms, no error
+- Tests stub global.pasteboard, global.popclip (input, options, showText, settingsRequiredError), and global.print
+- ENTRY resolved to ../Hermes.popclipext/hermes.js relative to test file
+- Test cases cover: selection sent to /v1/runs, clipboard fallback, fallback-disabled error, empty-input error, missing API key settings error
+- Token leakage guard asserted: printed output must not include test-key
+- Endpoint normalization tested (trailing slash removed)
+
+## Concepts
+- smoke testing
+- stubbed globals
+- PopClip extension
+- endpoint validation
+- clipboard fallback
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js`
+
+_Importance: 3 · Confidence: 1_

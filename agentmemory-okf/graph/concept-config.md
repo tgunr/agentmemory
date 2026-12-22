@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: config
+title: ~/.config
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:16.974Z
+timestamp: 2026-12-21T23:49:25.343Z
 source: agentmemory
-graph_id: gn_mwtyzrw5_de3aa1aff7b8
+graph_id: gn_mxxxfkyo_1b1fb7800f5e
 ---
 # Node
 

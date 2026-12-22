@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: curl, HTTP request
+title: curl HTTP request
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.362Z
+timestamp: 2026-12-21T14:49:45.081Z
 source: agentmemory
-graph_id: gn_mwtz2afm_be131e590530
+graph_id: gn_mxx3f8x0_ec990061b6b4
 ---
 # Node
 

@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: volumes
+title: /Volumes/
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:47.285Z
+timestamp: 2026-12-21T16:50:28.560Z
 source: agentmemory
-graph_id: gn_mwtz0cxi_9ef39677ab25
+graph_id: gn_mxxigtao_34a720ee6175
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `pattern_type`: macOS_path

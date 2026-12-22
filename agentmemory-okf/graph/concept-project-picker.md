@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Project Picker
+title: project picker
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.601Z
+timestamp: 2026-12-21T16:49:46.399Z
 source: agentmemory
-graph_id: gn_mwtz09bd_67717de3e169
+graph_id: gn_mxxifwrk_3134e9430f46
 ---
 # Node
 

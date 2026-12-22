@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read CircuitBreaker TypeScript implementation
+description: post_tool_call hook output for read_file on circuit-breaker.ts
 resource: agentmemory://observation/obs_mwuuihrj_573cc6b76868
-tags: ["observation"]
+tags: ["Circuit breaker pattern", "TypeScript", "故障容错 / fault tolerance", "fileread"]
 timestamp: 2026-11-24T15:24:41.455381+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":33,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-8e04d504-5858-4950-9a33-193f23b2dd1a","tool_input":{"path":"/Users/davec/MCP_Local/agentmemory/src/providers/circuit-breaker.ts"},"tool_name":"read_file","tool_output":"{\"content\": \"1|import type { CircuitBreakerState } fr…
+A read_file tool call successfully retrieved the CircuitBreaker source file. The file contains a TypeScript fault-tolerance pattern with three breaker states, configurable failure windows, and recovery timeouts. This is a core resilience component in the agentmemory provider layer.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /Users/davec/MCP_Local/agentmemory/src/providers/circuit-breaker.ts
+- Tool: read_file, status: ok, duration: 33ms, 87 lines, 2455 bytes
+- CircuitBreaker class implements closed, open, and half-open states
+- Default options: failureThreshold=3, failureWindowMs=60000, recoveryTimeoutMs=30000
+- Exposes isAllowed getter, recordSuccess(), recordFailure(), and getState() methods
+- Imports CircuitBreakerState type from ../types.js
+
+## Concepts
+- Circuit breaker pattern
+- TypeScript
+- 故障容错 / fault tolerance
+
+## Files
+- `/Users/davec/MCP_Local/agentmemory/src/providers/circuit-breaker.ts`
+
+_Importance: 5 · Confidence: 1_

@@ -3,7 +3,7 @@ type: GraphFile
 title: ~/.config/himalaya
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T12:49:34.656Z
+timestamp: 2026-12-21T12:49:37.181Z
 source: agentmemory
 graph_id: gn_mxvnzh0x_874e01e3fe59
 ---
@@ -14,6 +14,8 @@ graph_id: gn_mxvnzh0x_874e01e3fe59
 ## Properties
 - `check`: ls -d
 - `check_command`: ls -d ~/.config/himalaya 2>/dev/null || echo MISSING_HIMALAYA_CONFIG
+- `context`: himalaya email client configuration directory
+- `exists`: false
 - `observed_status`: MISSING
 - `path`: ~/.config/himalaya
 - `path_type`: config directory checked

@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List Gmail envelopes via himalaya CLI
+description: Ran terminal command to list recent Gmail envelopes, filtered and truncated
 resource: agentmemory://observation/obs_mxvz3hlb_3b024d2736fc
-tags: ["observation"]
+tags: ["himalaya CLI", "Gmail envelope listing", "email terminal client", "commandrun"]
 timestamp: 2026-12-20T15:00:27.983952+00:00
 source: agentmemory
 session_id: local-2e45850c6e6918be38187dd93f01ad0de13a5a09a82de102ce583b8025797c93
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":729,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:9160e4edf5834e80b9193134a469bf9c","tool_call_id":"call_a64e4af85e273ca984f9da81","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --account gmail --page-size 50 2>&1 | grep -v \"Re: Hermes Agent\" | tail -50"},"tool_name":"terminal","tool_output":"{\"output\": \"┌────────┬───────┬─…
+The terminal ran a himalaya CLI command to list the most recent 50 Gmail envelopes, excluding any with "Re: Hermes Agent" in the subject and showing the last 50 results. The command succeeded in 729 ms, returning a formatted table of email metadata including IDs, senders, dates, and sizes for messages from sources like Quora, Apple, Microsoft, and Ollama.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope list --account gmail --page-size 50 2>&1 | grep -v "Re: Hermes Agent" | tail -50
+- Command completed successfully with status ok, duration 729 ms, no error message
+- Output is a table of email envelopes with columns ID, FLAGS, SUBJECT, FROM, DATE, SIZE
+- Sample subjects include Quora Digest, Microsoft Rewards, VoIP.ms Low Balance, Ollama Muse 30B, Apple account unlock, Shop sign-in code
+- Filter excluded emails with subject containing "Re: Hermes Agent"
+
+## Concepts
+- himalaya CLI
+- Gmail envelope listing
+- email terminal client
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Web search for Conroe/Montgomery breweries, wineries, distilleries
+description: post_tool_call hook output for web_search query
 resource: agentmemory://observation/obs_mxubueqp_05a1840f800b
-tags: ["observation"]
+tags: ["brewery", "winery", "distillery", "Montgomery County Texas", "Conroe Texas", "commandrun"]
 timestamp: 2026-12-19T11:21:47.041364+00:00
 source: agentmemory
 session_id: local-fb429fe609c3769e330da2bbe2286cf5654eb1619640298e64ffd42905e56eb8
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":819,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fb429fe609c3769e330da2bbe2286cf5654eb1619640298e64ffd42905e56eb8","tool_call_id":"call_6a89363075e2da2091fcedad","tool_input":{"query":"distillery brewery winery Montgomery County Texas Conroe"},"tool_name":"web_search","tool_output":"{\n  \"success\": true,\n  \"data\": {\n    \"web\": [\n      {\n        \"t…
+A web search was executed to identify breweries, wineries, and distilleries in Conroe and Montgomery County, Texas. The results returned multiple establishments with addresses, phone numbers, and websites in both Conroe and Montgomery, plus regional context from Barrelmap.xyz showing statewide counts of alcohol producers.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: web_search, query: "distillery brewery winery Montgomery County Texas Conroe", duration: 819ms, status: ok
+- Conroe results: B-52 Brewing (12470 Milroy Ln), Bartletts Distillery LLC (1303 Beach Airport Rd), Copperhead Brewery (822 N Frazier St), Epiphany Lounge at Grand Pines / formerly B.E. Winery (400 Bryant Rd), Southern Star Brewing (3525 N Frazier St)
+- Montgomery results: Cycler's Brewing, DeepRoots Vineyards, H Wines, Mulberry Lane Orchard & Wine Vineyard, Texas Bluebonnet Wine Trail, Texas Star Winery, Whitley Vineyards
+- Additional mentions: B E Winery at 336 North Main St, Conroe; Bernhardt Winery in Plantersville
+- Barrelmap.xyz lists Texas totals: 658 wineries, 286 breweries, 157 distilleries, 4 cideries
+
+## Concepts
+- brewery
+- winery
+- distillery
+- Montgomery County Texas
+- Conroe Texas
+
+## Files
+- `https://www.barrelmap.xyz/texas`
+- `https://www.independencetitle.com/wp-content/uploads/pdfs/ConroeTexas.pdf`
+- `https://koa.com/campgrounds/lake-conroe/local-area/attractions/`
+
+_Importance: 2 · Confidence: 1_

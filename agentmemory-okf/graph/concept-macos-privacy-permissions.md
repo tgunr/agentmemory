@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: macOS Privacy permissions
+title: macOS privacy permissions
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.497Z
+timestamp: 2026-12-21T16:23:22.707Z
 source: agentmemory
-graph_id: gn_mwtz26oi_73808dbc14f0
+graph_id: gn_mxxf6kwp_d02dc844e620
 ---
 # Node
 

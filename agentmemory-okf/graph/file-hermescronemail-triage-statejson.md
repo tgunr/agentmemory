@@ -3,7 +3,7 @@ type: GraphFile
 title: ~/.hermes/cron/email-triage-state.json
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-17T06:55:32.882Z
+timestamp: 2026-12-22T06:50:37.475Z
 source: agentmemory
 graph_id: gn_mxp8qy8f_119f3e168c3f
 ---
@@ -12,5 +12,5 @@ graph_id: gn_mxp8qy8f_119f3e168c3f
 - **Type:** file
 
 ## Properties
-- `description`: Email triage state file
+- `description`: email triage persistent state JSON
 - `role`: state management

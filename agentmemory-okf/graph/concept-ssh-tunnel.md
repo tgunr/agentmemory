@@ -3,7 +3,7 @@ type: GraphConcept
 title: ssh tunnel
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:16.974Z
+timestamp: 2026-12-21T14:49:45.081Z
 source: agentmemory
 graph_id: gn_mwtz08zv_8c18394b6394
 ---

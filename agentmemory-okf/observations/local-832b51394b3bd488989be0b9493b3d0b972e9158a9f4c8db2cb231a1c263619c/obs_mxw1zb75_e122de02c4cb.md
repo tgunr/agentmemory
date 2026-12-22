@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Hermes Agent CLI help displayed
+description: Executed hermes --help in /home/davec/.hermes/hermes-agent
 resource: agentmemory://observation/obs_mxw1zb75_e122de02c4cb
-tags: ["observation"]
+tags: ["Hermes Agent CLI", "command-line interface", "AI agent tool-calling", "commandrun"]
 timestamp: 2026-12-20T16:21:11.921832+00:00
 source: agentmemory
 session_id: local-832b51394b3bd488989be0b9493b3d0b972e9158a9f4c8db2cb231a1c263619c
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":4100,"error_message":null,"is_error":false,"status":"ok","task_id":"a6e7c928-02a0-49ff-99ff-3c796c031d9d","tool_call_id":"call-e1f535e4-f4a8-40c0-844e-446b36ab0389","tool_input":{"command":"cd /home/davec/.hermes/hermes-agent && .hermes/bin/hermes --help 2>&1 | head -40"},"tool_name":"terminal","tool_output":"{\"output\": \"usage: hermes [-h] [--version] [-z PROMPT] [--usage-file P…
+The Hermes Agent CLI was invoked with --help to enumerate its commands and options. The terminal command completed successfully (exit code 0) in 4100ms, listing 20 subcommands for AI assistant capabilities such as interactive chat, model management, browser automation, secrets handling, and platform integrations.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: cd /home/davec/.hermes/hermes-agent && .hermes/bin/hermes --help 2>&1 | head -40
+- Exit code: 0, duration: 4100 ms, status: ok, no error
+- Available subcommands: chat, model, moa, fallback, worktree, browser, secrets, egress, migrate, codex-runtime, gateway, proxy, lsp, setup, whatsapp, whatsapp-cloud, slack, send, logout
+- CLI flags include: --version, -z PROMPT, --usage-file, --cpu-profile, -m MODEL, --provider, --reasoning, -t TOOLSETS, --resume, --continue, --worktree, --accept-hooks, --skills, --yolo, --tui, --native, --cli, --dev
+
+## Concepts
+- Hermes Agent CLI
+- command-line interface
+- AI agent tool-calling
+
+## Files
+- `/home/davec/.hermes/hermes-agent`
+- `/home/davec/.hermes/hermes-agent/.hermes/bin/hermes`
+
+_Importance: 4 · Confidence: 1_

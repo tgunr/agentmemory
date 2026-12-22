@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Grep search for session key parsing and concurrency function in api_server_runs.py
+description: Searched /home/davec/.hermes/hermes-agent/gateway/platforms/api_server_runs.py for two function patterns
 resource: agentmemory://observation/obs_mxuci8bn_c5de5cabdf71
-tags: ["observation"]
+tags: ["API server runs", "session key parsing", "idempotency key handling", "room dispatch normalization", "code search via grep", "commandrun"]
 timestamp: 2026-12-19T11:40:18.467524+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":119,"error_message":"exit 1","is_error":true,"status":"error","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_241f2ca3cdc6549e3e506420","tool_input":{"command":"cd /tmp && grep -n \"_parse_session_key_header\" -A 25 /home/davec/.hermes/hermes-agent/gateway/platforms/api_server_runs.py | head -45; echo ----; grep -n \"def _concurrency_limited_response\" -A 20 /…
+A terminal command searched the API server runs platform file for `_parse_session_key_header` (found at line 809 within request handling logic) and `def _concurrency_limited_response` (not found). The exit code 1 reflects only the second grep's lack of matches; the first grep successfully revealed session key validation, idempotency key checks, and room dispatch normalization code.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran via terminal tool with duration 119ms, overall status error (exit 1)
+- First grep found `_parse_session_key_header` usage starting at line 809, showing session key validation, JSON body parsing, room dispatch normalization, and idempotency key handling (lines 809-834+)
+- Second grep for `def _concurrency_limited_response` returned no matches (exit code 1, "No matches found (not an error)")
+- File path: /home/davec/.hermes/hermes-agent/gateway/platforms/api_server_runs.py
+
+## Concepts
+- API server runs
+- session key parsing
+- idempotency key handling
+- room dispatch normalization
+- code search via grep
+
+## Files
+- `/home/davec/.hermes/hermes-agent/gateway/platforms/api_server_runs.py`
+
+_Importance: 3 · Confidence: 1_

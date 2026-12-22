@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Users/davec/Desktop/
+title: /Users/davec/Desktop
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:46:00.830Z
+timestamp: 2026-12-21T15:49:18.720Z
 source: agentmemory
-graph_id: gn_mwtz0644_752c433f430b
+graph_id: gn_mxxga5mo_3cc4d2c78031
 ---
 # Node
 

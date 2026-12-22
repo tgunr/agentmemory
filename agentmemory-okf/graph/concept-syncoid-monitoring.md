@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Syncoid monitoring
+title: syncoid monitoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:28.935Z
+timestamp: 2026-12-21T22:49:22.102Z
 source: agentmemory
-graph_id: gn_mwtyzyrr_007d71ec5f5e
+graph_id: gn_mxxvacom_d57d045bda26
 ---
 # Node
 

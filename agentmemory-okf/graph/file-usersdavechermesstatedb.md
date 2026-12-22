@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/state.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-16T00:46:37.383Z
+timestamp: 2026-12-21T16:50:46.588Z
 source: agentmemory
 graph_id: gn_mrtd1b5z_6969c70070ac
 ---

@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: opportunity_scanner CLI module (__main__.py)
+description: Python -m entry point with config validation and classify subcommand
 resource: agentmemory://observation/obs_mxw29kpm_eab5fafa986c
-tags: ["observation"]
+tags: ["Python CLI", "argparse", "JSONL classification", "opportunity scanner", "model client abstraction", "fileread"]
 timestamp: 2026-12-20T16:29:10.810441+00:00
 source: agentmemory
 session_id: local-832b51394b3bd488989be0b9493b3d0b972e9158a9f4c8db2cb231a1c263619c
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":170,"error_message":null,"is_error":false,"status":"ok","task_id":"a6e7c928-02a0-49ff-99ff-3c796c031d9d","tool_call_id":"call_c5c2b285002c51a028220d0d","tool_input":{"content":"\"\"\"Command-line interface for the opportunity scanner.\n\nTwo entry points share the ``python -m opportunity_scanner`` command:\n\n* ``python -m opportunity_scanner [config.yaml]`` -- validate a config\n …
+Observed the CLI module for the opportunity_scanner package, which implements the python -m opportunity_scanner command. The classify subcommand reads normalized JSONL items, scores them via a selectable model client, and emits ranked leads with optional debug and JSON summary output.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Defines two entry points under python -m opportunity_scanner: config validation (backwards compat) and classify subcommand
+- classify_main uses argparse with --input, --output, --config, --threshold (default 40), --prompt-version (default v1), --offline, --limit, --now, --debug, --json
+- Selects HeuristicModelClient when --offline is set, otherwise HermesModelClient
+- Loads config via load_config or falls back to _default_config() using CORE_TOPICS and placeholder web source
+- Returns exit code 2 on ConfigError or missing input file
+- Parses --now as ISO-8601 timestamp, defaulting to UTC if naive
+
+## Concepts
+- Python CLI
+- argparse
+- JSONL classification
+- opportunity scanner
+- model client abstraction
+
+## Files
+- `opportunity_scanner/__main__.py`
+
+_Importance: 5 · Confidence: 1_

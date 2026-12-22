@@ -3,7 +3,7 @@ type: GraphConcept
 title: macOS launchd
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:49.406Z
+timestamp: 2026-12-21T14:49:45.081Z
 source: agentmemory
 graph_id: gn_mrtd292x_1e69f080d5a3
 ---

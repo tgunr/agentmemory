@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: desktop_projects
+title: desktop projects
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.463Z
+timestamp: 2026-12-21T16:49:46.399Z
 source: agentmemory
-graph_id: gn_mwtz2aig_95aa4e12e1ad
+graph_id: gn_mxxifwrj_ca1d3ce6e2ad
 ---
 # Node
 

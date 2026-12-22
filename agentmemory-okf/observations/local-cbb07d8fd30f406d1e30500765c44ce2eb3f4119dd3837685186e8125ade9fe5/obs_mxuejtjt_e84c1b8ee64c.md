@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_write
+title: Write locks module for single-flight run lock
+description: amazon-access locks.py via write_file hook
 resource: agentmemory://observation/obs_mxuejtjt_e84c1b8ee64c
-tags: ["observation"]
+tags: ["fcntl.flock file locking", "single-flight run lock", "context manager", "file_write"]
 timestamp: 2026-12-19T12:37:31.865681+00:00
 source: agentmemory
 session_id: local-cbb07d8fd30f406d1e30500765c44ce2eb3f4119dd3837685186e8125ade9fe5
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":106,"error_message":null,"is_error":false,"status":"ok","task_id":"c4e37d0a-851b-49ec-afc9-c31973de716a","tool_call_id":"call_46fe8b64861785239b9fd263","tool_input":{"content":"\"\"\"File locks: single-flight run lock (GR-10) and mutation locks.\n\n``fcntl.flock`` is advisory and works on macOS and Linux. Locks are held on an\nopen file description, so a second ``flock`` call from …
+A locks.py module was written implementing file-based locking for the amazon-access project. It provides an exclusive_lock context manager and a RunLock class that enforces single-flight execution (one ordering run at a time) via advisory fcntl.flock locks, raising BusyError on contention. The write succeeded with lint passing.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Path: /home/davec/.hermes/kanban/workspaces/t_f40bd249/amazon-access/src/amazon_access/locks.py
+- Tool: write_file, bytes_written: 1759, lint status: ok, verified: true
+- Defines exclusive_lock context manager using fcntl.flock (LOCK_EX, optional LOCK_NB) on files created 0600
+- Defines RunLock class: non-blocking single-flight lock raising BusyError when another run holds the lock
+- fcntl.flock is advisory, works on macOS and Linux, held on open file description
+
+## Concepts
+- fcntl.flock file locking
+- single-flight run lock
+- context manager
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_f40bd249/amazon-access/src/amazon_access/locks.py`
+
+_Importance: 5 · Confidence: 1_

@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope list --help
+description: Inspected email CLI options via terminal
 resource: agentmemory://observation/obs_mxwlldiq_7d3a610f1cb9
-tags: ["observation"]
+tags: ["himalaya CLI", "email envelope list", "terminal command help", "commandrun"]
 timestamp: 2026-12-21T01:30:14.066014+00:00
 source: agentmemory
 session_id: local-03c774395329fad06c0d1f394c193ffaa98399e24964101111875c54597a8705
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":188,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:4b966ff24dd14d2babf3cdf27d7ff003","tool_call_id":"call_cab664af01ad2abe86fd139d","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --help 2>&1 | head -50"},"tool_name":"terminal","tool_output":"{\"output\": \"List envelopes for the active account, regardless of the underlying backen…
+A terminal command displayed the help output for `himalaya envelope list`, confirming its CLI flags and behavior for listing email envelopes. The command completed successfully with exit code 0 in 188ms.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope list --help 2>&1 | head -50
+- Exit code: 0, duration: 188ms, status: ok
+- Lists envelopes for the active account, ordered by date descending; filtering/sorting uses `envelope search` DSL
+- Options include -m/--mailbox, -p/--page, -s/--page-size, -w/--max-width, -r/--recipient, --has-attachment, -c/--config, -a/--account
+- Default page size fallback is 25; HIMALAYA_CONFIG env var supported
+
+## Concepts
+- himalaya CLI
+- email envelope list
+- terminal command help
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 2 · Confidence: 1_

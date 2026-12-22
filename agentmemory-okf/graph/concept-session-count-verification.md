@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Session count verification
+title: session count verification
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.853Z
+timestamp: 2026-12-21T14:49:32.262Z
 source: agentmemory
-graph_id: gn_mwtz26yd_3dad63e5c3f6
+graph_id: gn_mxxe5aau_6b4740740a84
 ---
 # Node
 

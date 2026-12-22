@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Gmail integration
+title: gmail integration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T21:56:15.951Z
+timestamp: 2026-12-22T03:49:33.897Z
 source: agentmemory
-graph_id: gn_mxp8qy8f_41cf663324b4
+graph_id: gn_mxy60eo9_3da2e6421719
 ---
 # Node
 

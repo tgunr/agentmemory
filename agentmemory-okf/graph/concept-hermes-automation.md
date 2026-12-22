@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Hermes automation
+title: hermes automation
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-20T23:49:20.114Z
+timestamp: 2026-12-22T02:49:27.750Z
 source: agentmemory
-graph_id: gn_mxwhzm9e_d8cb4bc18440
+graph_id: gn_mxy3v45i_2db7730e2210
 ---
 # Node
 

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Updated README grep pattern for API server env vars
+description: popclip-hermes README.md line 127
 resource: agentmemory://observation/obs_mxuek635_ff02f3648cd3
-tags: ["observation"]
+tags: ["shell script environment variable filtering", "grep extended regex", "README documentation", "file_edit"]
 timestamp: 2026-12-19T12:37:48.113217+00:00
 source: agentmemory
 session_id: local-47860c1ef7c7ccac4f84a5f1cb30703a83f01900df40262eafef7fc3d099c3ad
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":322,"error_message":null,"is_error":false,"status":"ok","task_id":"95b237b5-d313-4eeb-abc6-383bc93ac0d7","tool_call_id":"call_4db457edd1653e8170e5aa4d","tool_input":{"new_string":"KEY=$(openssl rand -hex 32)\ntouch ~/.hermes/.env\ngrep -v -E '^API_SERVER_(ENABLED|KEY)=' ~/.hermes/.env > ~/.hermes/.env.tmp\nmv ~/.hermes/.env.tmp ~/.hermes/.env\nprintf 'API_SERVER_ENABLED=true\\nAPI_…
+A patch tool modified the README.md documentation for popclip-hermes, tightening the grep pattern used when writing API server credentials to ~/.hermes/.env. The old pattern matched any variable starting with API_SERVER_, while the new extended regex only matches API_SERVER_ENABLED or API_SERVER_KEY specifically. This prevents unintended removal of other API_SERVER_ prefixed variables.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Changed grep command in README.md from grep -v '^API_SERVER_' to grep -v -E '^API_SERVER_(ENABLED|KEY)='
+- File path: /home/davec/.hermes/kanban/workspaces/t_73196033/popclip-hermes/README.md
+- Patch succeeded with diff showing exact line change
+- The command filters out existing API_SERVER_ENABLED and API_SERVER_KEY lines before appending new ones
+
+## Concepts
+- shell script environment variable filtering
+- grep extended regex
+- README documentation
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_73196033/popclip-hermes/README.md`
+
+_Importance: 4 · Confidence: 1_

@@ -1,15 +1,12 @@
 ---
 type: GraphFile
-title: ~/.hermes/skills/integrations/amazon-access/
+title: ~/.hermes/skills/integrations/amazon-access
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T13:49:57.409Z
+timestamp: 2026-12-21T16:49:36.477Z
 source: agentmemory
-graph_id: gn_mxvwkt9e_ff050f999b3a
+graph_id: gn_mxxifp3x_902c130c6b85
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `context`: amazon-access skill installation directory

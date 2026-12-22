@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read Carlton Creation panel designs gallery index.php
+description: post_tool_call hook for read_file on /tmp/hermes-verify-panel-audit/index.php
 resource: agentmemory://observation/obs_mx9ioc5f_bd315b441040
-tags: ["observation"]
+tags: ["PHP gallery", "manifest.json cache", "Apache Alias", "自然排序 / natural sort", "Carlton Creation", "fileread"]
 timestamp: 2026-12-04T21:49:51.363292+00:00
 source: agentmemory
 session_id: 20261204_154937_0baf33
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":45,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-b3f21736","tool_call_id":"call_jbaTxJ9usdPEetgi2DZ0peGF","tool_input":{"path":"/tmp/hermes-verify-panel-audit/index.php"},"tool_name":"read_file","tool_output":"{\"content\": \"1|<?php\\n2|// Carlton Creation — Panel Designs gallery.\\n3|// Reads the live render cache (/beta/design/PanelWebcache) — no design fil…
+A PHP gallery page for Carlton Creation panel designs was read. It loads category data from a JSON manifest cache, supports category filtering via query string, and renders design thumbnails served through an Apache Alias rather than copying files into the webroot. The page includes custom CSS and helper utilities for safe HTML output and Unicode path encoding.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: read_file, path: /tmp/hermes-verify-panel-audit/index.php, status: ok, duration: 45ms
+- Task ID: sa-0-b3f21736, Tool call ID: call_jbaTxJ9usdPEetgi2DZ0peGF
+- PHP script reads live render cache at /beta/design/PanelWebcache/manifest.json, no design files copied into webroot
+- Thumbnails served via Apache Alias mapping to /panels
+- Gallery loads categories from manifest, filters by ?cat= GET parameter, naturally sorts designs by display name
+- Helper functions: esc() for HTML escaping, urlenc() for segment-wise URL encoding, dispName() for underscore-to-space conversion
+
+## Concepts
+- PHP gallery
+- manifest.json cache
+- Apache Alias
+- 自然排序 / natural sort
+- Carlton Creation
+
+## Files
+- `/tmp/hermes-verify-panel-audit/index.php`
+
+_Importance: 3 · Confidence: 1_

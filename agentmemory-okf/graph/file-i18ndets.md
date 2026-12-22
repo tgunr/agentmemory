@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /i18n/de.ts
+title: i18n/de.ts
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:42.187Z
+timestamp: 2026-12-21T16:49:46.399Z
 source: agentmemory
-graph_id: gn_mwtz0900_5b8d6f18ea37
+graph_id: gn_mxxifwrk_96e512201eb4
 ---
 # Node
 

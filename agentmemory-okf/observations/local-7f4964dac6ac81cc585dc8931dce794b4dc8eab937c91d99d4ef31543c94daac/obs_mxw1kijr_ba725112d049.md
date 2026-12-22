@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Listed Hermes kanban workspace and directory contents
+description: Terminal ls command on /home/davec/.hermes/kanban paths
 resource: agentmemory://observation/obs_mxw1kijr_ba725112d049
-tags: ["observation"]
+tags: ["directory listing", "kanban workspace structure", "commandrun"]
 timestamp: 2026-12-20T16:09:41.607652+00:00
 source: agentmemory
 session_id: local-7f4964dac6ac81cc585dc8931dce794b4dc8eab937c91d99d4ef31543c94daac
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":3143,"error_message":null,"is_error":false,"status":"ok","task_id":"c256015a-b8c2-4860-ba2b-562a750c9f83","tool_call_id":"call_2f7d86a5dc59efa692b43bee","tool_input":{"command":"ls -la /home/davec/.hermes/kanban/workspaces/t_5539956c; echo ---; ls -la /home/davec/.hermes/kanban/"},"tool_name":"terminal","tool_output":"{\"output\": \"total 9\\ndrwxrwxr-x  2 davec davec  2 Dec 20 10:…
+A terminal command listed the contents of a specific kanban workspace directory and the parent kanban directory. The workspace t_5539956c is empty, while the kanban directory structure includes attachments, boards, logs, workspaces, and a scratch migration directory. The command executed successfully with exit code 0.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Executed: ls -la /home/davec/.hermes/kanban/workspaces/t_5539956c; echo ---; ls -la /home/davec/.hermes/kanban/
+- Workspace t_5539956c contains only . and .. entries (empty directory)
+- Kanban parent directory contains: attachments, boards, logs, scratch-am-migrate-20261219, workspaces subdirectories and .dispatcher.lock file
+- Command completed successfully with exit code 0 and no error
+
+## Concepts
+- directory listing
+- kanban workspace structure
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_5539956c`
+- `/home/davec/.hermes/kanban`
+
+_Importance: 3 · Confidence: 1_

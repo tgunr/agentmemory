@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Fallback Providers documentation read
+description: Read first 120 lines of fallback-providers.md via terminal
 resource: agentmemory://observation/obs_mxudijnb_dfbd16df01f9
-tags: ["observation"]
+tags: ["Fallback Providers", "LLM provider failover", "config.yaml", "fileread"]
 timestamp: 2026-12-19T12:08:32.759245+00:00
 source: agentmemory
 session_id: local-e309da6313138da251d3b471a031a88b77a44982b5906762c2858db3eb0e7755
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":175,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e309da6313138da251d3b471a031a88b77a44982b5906762c2858db3eb0e7755","tool_call_id":"call_cf9ec59a302deda9d64913bf","tool_input":{"command":"cd ~/.hermes/hermes-agent && sed -n '1,120p' apps/docs/content/en/user-guide/features/fallback-providers.md"},"tool_name":"terminal","tool_output":"{\"output\": \"---\\ntitl…
+Read the Fallback Providers documentation for Hermes Agent, which describes automatic failover to backup LLM providers. The document covers credential pools, primary model fallback with provider:model chains, and auxiliary task fallback, along with YAML configuration under fallback_providers and the min_switch_reset_seconds setting.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: apps/docs/content/en/user-guide/features/fallback-providers.md
+- Three resilience layers: credential pools, primary model fallback, auxiliary task fallback
+- Configuration via `hermes fallback` CLI or YAML `fallback_providers:` list in ~/.hermes/config.yaml
+- Each fallback entry requires `provider` and `model` fields; missing fields are ignored with warnings
+- `fallback.min_switch_reset_seconds` config key defaults to 0, controls when to skip fallback switch
+- Legacy `fallback_model` singular key is still honored for backward compatibility
+- Gemini fallback accepts provider names: gemini, google, google-gemini, google-ai-studio
+
+## Concepts
+- Fallback Providers
+- LLM provider failover
+- config.yaml
+
+## Files
+- `apps/docs/content/en/user-guide/features/fallback-providers.md`
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,38 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH check of PHP path and syntax
+description: Remote diagnostic on 10.1.2.1 for /www/html/cc and /alpha/sites/cc
 resource: agentmemory://observation/obs_mxf06lfz_1f17a71b5b68
-tags: ["observation"]
+tags: ["SSH", "PHP syntax linting", "path resolution", "symlink canonicalization", "web server directory layout", "commandrun"]
 timestamp: 2026-12-08T17:58:47.567218+00:00
 source: agentmemory
 session_id: local-87b19e787e0df075e2431149ef544ec9417eb902a6b4fdf37fd691383558340f
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1741,"error_message":null,"is_error":false,"status":"ok","task_id":"local-87b19e787e0df075e2431149ef544ec9417eb902a6b4fdf37fd691383558340f","tool_call_id":"call_bbf75b2edf7831d4fa67adf5","tool_input":{"command":"ssh -o ConnectTimeout=8 root@10.1.2.1 'readlink -f /www/html/cc 2>/dev/null; ls -ld /www/html/cc /alpha/sites/cc 2>/dev/null; php -l /alpha/sites/cc/designs/index.php'","ti…
+A remote SSH diagnostic resolved /www/html/cc to /var/www/html/cc and confirmed both site directories exist under www-data ownership. PHP syntax validation of the designs index file passed with no errors, indicating the checked file is syntactically valid.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- SSH command ran successfully via terminal tool with exit_code 0 and no error.
+- Command used root@10.1.2.1 with SSH ConnectTimeout=8 and tool timeout=60.
+- readlink -f /www/html/cc returned /var/www/html/cc.
+- ls -ld showed /alpha/sites/cc as drwxrwxr-x owned by www-data:www-data, dated Dec 4 07:26.
+- ls -ld showed /www/html/cc as drwxrwxr-x owned by www-data:www-data, dated Dec 4 06:47.
+- php -l /alpha/sites/cc/designs/index.php reported no syntax errors.
+
+## Concepts
+- SSH
+- PHP syntax linting
+- path resolution
+- symlink canonicalization
+- web server directory layout
+
+## Files
+- `/www/html/cc`
+- `/var/www/html/cc`
+- `/alpha/sites/cc`
+- `/alpha/sites/cc/designs/index.php`
+
+_Importance: 2 · Confidence: 1_

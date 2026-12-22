@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH status check on iMacM1.local
+description: Ran hostname, whoami, and tmutil status via SSH
 resource: agentmemory://observation/obs_mxg4govo_38d6903ef76b
-tags: ["observation"]
+tags: ["SSH remote execution", "Time Machine / tmutil", "commandrun"]
 timestamp: 2026-12-09T12:46:23.220633+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":564,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_90ee9c074cd1e9e8d451088d","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=20 imacm1.local 'hostname; whoami; tmutil status | head -6' 2>&1 | head -10","timeout":120},"tool_name":"terminal","tool_output":"{\"o…
+Executed a non-interactive SSH command to imacm1.local to verify remote host identity and Time Machine backup state. The backup daemon is not currently running on the remote machine.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Connected to imacm1.local via SSH with BatchMode and 20s ConnectTimeout
+- Remote hostname: iMacM1.local; remote user: davec
+- Time Machine backup status: Running = 0, Percent = -1 (backup not running)
+- Command exit code: 0, duration 564ms, no error
+
+## Concepts
+- SSH remote execution
+- Time Machine / tmutil
+
+## Files
+- `terminal`
+
+_Importance: 2 · Confidence: 1_

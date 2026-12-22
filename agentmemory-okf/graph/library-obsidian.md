@@ -3,7 +3,7 @@ type: GraphLibrary
 title: Obsidian
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-15T15:51:36.963Z
+timestamp: 2026-12-22T01:50:10.898Z
 source: agentmemory
 graph_id: gn_mxovq0as_efc356a48b3a
 ---
@@ -12,4 +12,5 @@ graph_id: gn_mxovq0as_efc356a48b3a
 - **Type:** library
 
 ## Properties
+- `description`: Productivity integration
 - `platform`: Note-taking

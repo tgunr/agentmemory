@@ -3,7 +3,7 @@ type: Session
 title: Session local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14
 description: AgentMemory session (13 observations)
 resource: agentmemory://session/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-21T00:31:38.487Z
 source: agentmemory
 session_id: local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14
@@ -12,7 +12,7 @@ session_id: local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 13
 - **Started:** 2026-12-21T00:30:15.844Z
 - **Updated:** 2026-12-21T00:31:38.487Z
@@ -26,7 +26,7 @@ session_id: local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f
 * [Himalaya gmail envelope search after 2026-12-17](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjghep_6302176d9ccc.md)
 * [himalaya email search query failed to parse](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjgq6f_2ca7ad58d5a6.md)
 * [Himalaya email search query failed due to syntax error](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjgqpw_dc37d661a388.md)
-* [post_tool_call](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjgw6t_5906e4be5097.md)
+* [himalaya envelope search for emails after 2026-12-18](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjgw6t_5906e4be5097.md)
 * [Himalaya Gmail envelope search after 2026-12-18](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjgx0u_1078e7ae82c5.md)
 * [Read emails via himalaya CLI for message IDs](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjhdcw_537c2d1e2335.md)
 * [post_tool_call](observations/local-2814a9d36deaa12237bb17b6c1cad46c90cc32fead3ac63a5a1d9b062aca1f14/obs_mxwjhdy9_e69d8cdb5b94.md)

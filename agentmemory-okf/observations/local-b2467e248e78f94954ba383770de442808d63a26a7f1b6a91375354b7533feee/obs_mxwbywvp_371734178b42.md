@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope list fails with --folder argument
+description: Terminal command attempted to list email envelopes for default and gmail accounts
 resource: agentmemory://observation/obs_mxwbywvp_371734178b42
-tags: ["observation"]
+tags: ["himalaya CLI", "email envelope listing", "command-line argument validation", "commandrun"]
 timestamp: 2026-12-20T21:00:49.525735+00:00
 source: agentmemory
 session_id: local-b2467e248e78f94954ba383770de442808d63a26a7f1b6a91375354b7533feee
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":210,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:69fa1393cb5c4d878e04e2ec2c3fddf9","tool_call_id":"call_31e16dec5ee186d810d353a6","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --account default --folder Junk --page-size 8 2>&1 | tail -12; echo \"=== GMAIL SPAM ===\"; /opt/homebrew/bin/himalaya envelope list --account gmail --f…
+A terminal command tried to list email envelopes from the default Junk folder and Gmail Spam folder using himalaya, but the CLI rejected the --folder flag because envelope list only accepts --account. The command completed with exit code 0 but produced usage errors for both accounts, indicating the wrong subcommand or flags were used for folder-scoped listing.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope list --account default --folder Junk --page-size 8 and /opt/homebrew/bin/himalaya envelope list --account gmail --folder "[Gmail]/Spam" --page-size 8
+- Error: unexpected argument '--folder' found; usage is himalaya envelope list --account <NAME>
+- Exit code: 0, status: ok, duration: 210 ms, no error_message
+- Task ID: cron:4146a8cc1cca:69fa1393cb5c4d878e04e2ec2c3fddf9
+
+## Concepts
+- himalaya CLI
+- email envelope listing
+- command-line argument validation
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 4 · Confidence: 1_

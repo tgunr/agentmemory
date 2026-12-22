@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: skill_registry
+title: skill registry
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.698Z
+timestamp: 2026-12-21T19:50:21.747Z
 source: agentmemory
-graph_id: gn_mwtz2aoy_4fd61ffb8080
+graph_id: gn_mxxow5dg_96fc275978e2
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `context`: skill_view lookup

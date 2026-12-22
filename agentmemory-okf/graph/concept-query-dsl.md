@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: Query DSL
+title: query DSL
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-17T06:29:17.057Z
+timestamp: 2026-12-21T20:49:38.125Z
 source: agentmemory
-graph_id: gn_mxp4d5ai_8068f09edb27
+graph_id: gn_mxxr0dhp_e10da8b5301c
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `usage`: Used by himalaya for envelope search filtering

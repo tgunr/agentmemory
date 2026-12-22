@@ -3,7 +3,7 @@ type: GraphFile
 title: references/daily-brief.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T14:50:16.009Z
+timestamp: 2026-12-21T14:49:30.295Z
 source: agentmemory
 graph_id: gn_mxp25b58_16f8217a44de
 ---
@@ -14,3 +14,4 @@ graph_id: gn_mxp25b58_16f8217a44de
 ## Properties
 - `description`: Procedural documentation for google-workspace skill
 - `observation`: 2
+- `role`: google-workspace skill reference

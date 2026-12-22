@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_write
+title: Write Amazon access error classes with exit codes
+description: Wrote typed failure exceptions for Amazon integration at errors.py
 resource: agentmemory://observation/obs_mxuejtjs_1b0265d95218
-tags: ["observation"]
+tags: ["exception hierarchy", "exit codes", "Amazon access errors", "typed failures", "file_write"]
 timestamp: 2026-12-19T12:37:31.864444+00:00
 source: agentmemory
 session_id: local-cbb07d8fd30f406d1e30500765c44ce2eb3f4119dd3837685186e8125ade9fe5
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":117,"error_message":null,"is_error":false,"status":"ok","task_id":"c4e37d0a-851b-49ec-afc9-c31973de716a","tool_call_id":"call_1cda8a164405cb6446fbeba2","tool_input":{"content":"\"\"\"Typed failures for the Amazon integration, each carrying its exit code.\n\nExit codes are part of the CLI contract (DESIGN.md section 9):\n0 ok, 2 disabled, 3 auth/session, 4 secret-store, 5 busy, 6 re…
+A Python module defining a typed exception hierarchy for Amazon access failures was written. Each exception carries an exit code matching the CLI contract in DESIGN.md section 9, enabling consistent error handling and exit code propagation across the integration.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: write_file, duration_ms: 117, status: ok, bytes_written: 2942
+- Path: /home/davec/.hermes/kanban/workspaces/t_f40bd249/amazon-access/src/amazon_access/errors.py
+- Base class AmazonAccessError with exit_code = 1
+- Exit codes: 2 disabled, 3 auth, 4 secret-store, 5 busy, 6 refusal, 7 layout, 8 unknown order state
+- RefusedError subclasses include PriceChanged, CapExceeded, AddressNotAllowed, PaymentMismatch, DuplicateOrder, TokenInvalid, TokenExpired, TokenReused, SummaryIncomplete, AuditWriteError
+- Lint status: ok, verified: true
+
+## Concepts
+- exception hierarchy
+- exit codes
+- Amazon access errors
+- typed failures
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_f40bd249/amazon-access/src/amazon_access/errors.py`
+
+_Importance: 5 · Confidence: 1_

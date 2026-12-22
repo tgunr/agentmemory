@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Grep search on PopClip options documentation
+description: Searched popclip-options.md and popclip-config.md for option field types
 resource: agentmemory://observation/obs_mxuclip3_e1cc7c0a64f8
-tags: ["observation"]
+tags: ["PopClip extension options", "PopClip configuración de opciones", "commandrun"]
 timestamp: 2026-12-19T11:42:51.879022+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":120,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_34c7f58c50e96f0cfbc50f08","tool_input":{"command":"cd /tmp && grep -n \"secret\\|heading\\|multiple\\|boolean\" popclip-options.md | head -40; echo ====; grep -n \"type:\\|identifier\\|defaultValue\\|values\" popclip-config.md | head -40"},"tool_name":"termi…
+A terminal grep was run against PopClip extension documentation to confirm option field types, default values, and constraints across boolean, multiple, secret, and heading option kinds. The results clarify which fields are required/optional per type and how secrets are persisted via keychain.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command searched /tmp/popclip-options.md for secret|heading|multiple|boolean and /tmp/popclip-config.md for type:|identifier|defaultValue|values
+- defaultValue is String Optional; boolean defaults to true, multiple defaults to top item, secret may not have default value
+- values Array is Required for multiple type; valueLabels Array is Optional human-friendly display strings
+- icon String Optional is for boolean options only; allowOther and allowNone Booleans Optional are for multiple options only
+- keychain String Optional is for secret options only with sync (iCloud default) or local scope
+- Option types documented: boolean (checkbox), multiple (list), secret (keychain), heading (text heading, no value)
+
+## Concepts
+- PopClip extension options
+- PopClip configuración de opciones
+
+## Files
+- `/tmp/popclip-options.md`
+- `/tmp/popclip-config.md`
+
+_Importance: 2 · Confidence: 1_

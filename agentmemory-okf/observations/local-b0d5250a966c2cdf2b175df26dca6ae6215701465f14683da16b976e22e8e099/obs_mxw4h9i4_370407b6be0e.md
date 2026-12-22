@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope list fails with unsupported --folder flag
+description: Terminal command attempted to list Junk folder envelopes for gmail and default accounts
 resource: agentmemory://observation/obs_mxw4h9i4_370407b6be0e
-tags: ["observation"]
+tags: ["himalaya CLI", "command-line argument validation", "commandrun"]
 timestamp: 2026-12-20T17:31:08.764515+00:00
 source: agentmemory
 session_id: local-b0d5250a966c2cdf2b175df26dca6ae6215701465f14683da16b976e22e8e099
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":244,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:b57c760355074883adfd4e4d996eda90","tool_call_id":"call_eb895dceae378e63c3ef6337","tool_input":{"command":"cd ~; echo \"== gmail Junk ==\"; /opt/homebrew/bin/himalaya envelope list --account gmail --folder Junk --page-size 15 2>&1 | head -25; echo; echo \"== default Junk ==\"; /opt/homebrew/bin/hima…
+A terminal command tried to list envelopes from the Junk folder for both gmail and default accounts using the himalaya CLI, but both invocations failed because himalaya envelope list does not accept a --folder argument; it only accepts --account <NAME>. The error was returned by himalaya itself, while the shell wrapper reported success.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: himalaya envelope list --account gmail --folder Junk --page-size 15 and same for default account
+- Error: unexpected argument '--folder' found
+- Correct usage: himalaya envelope list --account <NAME> (no --folder support)
+- Both gmail and default accounts produced the same error
+- Command duration: 244ms; wrapper status: ok; exit_code: 0
+
+## Concepts
+- himalaya CLI
+- command-line argument validation
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_
