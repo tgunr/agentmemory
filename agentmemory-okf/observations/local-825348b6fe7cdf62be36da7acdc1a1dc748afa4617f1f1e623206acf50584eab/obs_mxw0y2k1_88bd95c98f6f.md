@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Fixed invalid dictionary key in cli.py
+description: Removed dead conditional expression from dict key
 resource: agentmemory://observation/obs_mxw0y2k1_88bd95c98f6f
-tags: ["observation"]
+tags: ["Python dictionary syntax", "code refactoring", "invalid syntax fix", "file_edit"]
 timestamp: 2026-12-20T15:52:14.449688+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":692,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-fecd182ac2934048a2fbf787950ef224","tool_input":{"new_string":"    \"kilo\": \"kilo\",\n    \"kilo code\": \"kilo\",\n    \"local\": \"ollama\",\n    \"demo\": \"fake\",","old_string":"    \"kilo\": \"kilo\",\n    \"…
+A patch removed a redundant Python conditional expression used as a dictionary key in cli.py, replacing "localhost" if False else "local": "ollama" with the valid key "local": "ollama". The edit succeeded and passed linting.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: patch on /Users/davec/Work/freefall/src/freefall/cli.py
+- Line 405 changed from "localhost" if False else "local": "ollama" to "local": "ollama"
+- Status: ok, lint status: ok, duration 692ms
+
+## Concepts
+- Python dictionary syntax
+- code refactoring
+- invalid syntax fix
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/cli.py`
+
+_Importance: 5 · Confidence: 1_

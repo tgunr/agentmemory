@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspected mirror log and searched bundle for session IDs
+description: Terminal command checked /Users/davec/data/hermes-okf/bundle for local-3fb and local-8db and tailed mirror.log
 resource: agentmemory://observation/obs_mxxyg106_6cd04dde2382
-tags: ["observation"]
+tags: ["OKF bundle", "mirror log", "session count", "disk size", "terminal command", "commandrun"]
 timestamp: 2026-12-22T00:17:45.750121+00:00
 source: agentmemory
 session_id: local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":131,"error_message":null,"is_error":false,"status":"ok","task_id":"local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45","tool_call_id":"call_f80d76d673ef8f878962692c","tool_input":{"command":"ls /Users/davec/data/hermes-okf/bundle | grep -i \"local-3fb\\|local-8db\"; ls -la ~/data/hermes-okf/mirror.log; tail -20 ~/data/hermes-okf/mirror.log","timeout":30},"tool_n…
+The terminal check looked for specific session-related bundle names and reviewed the mirror log snapshot history. The bundle grep produced no matches, while the log shows a clear disk and session-count decrease around mid-December before recovering. This helps assess whether the target bundle data is missing or whether the mirror log reflects a storage/session reset.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The grep for local-3fb or local-8db in /Users/davec/data/hermes-okf/bundle returned no matching bundle entries.
+- /Users/davec/data/hermes-okf/mirror.log is 5110 bytes, last modified Dec 21 03:00.
+- The log records daily session counts and sizes from 2026-12-03 through 2026-12-21.
+- Early entries show 2464 sessions/212M on 2026-12-03 rising to 2591 sessions/219M on 2026-12-13.
+- A sharp drop occurred on 2026-12-14 to 1296 sessions/137M, followed by 1169/120M on 2026-12-15, then recovery to 1534 sessions/120M by 2026-12-21.
+- Command completed with exit code 0 in about 131 ms.
+
+## Concepts
+- OKF bundle
+- mirror log
+- session count
+- disk size
+- terminal command
+
+## Files
+- `/Users/davec/data/hermes-okf/bundle`
+- `/Users/davec/data/hermes-okf/mirror.log`
+
+_Importance: 2 · Confidence: 1_

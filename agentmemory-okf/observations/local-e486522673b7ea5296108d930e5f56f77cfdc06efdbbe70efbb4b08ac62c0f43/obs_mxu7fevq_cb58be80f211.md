@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_write
+title: Monthly pve backup monitoring script
+description: Python script checks sanoid, syncoid, tank pool, and offsite target
 resource: agentmemory://observation/obs_mxu7fevq_cb58be80f211
-tags: ["observation"]
+tags: ["ZFS backup monitoring", "sanoid", "syncoid", "systemd timer", "cross-platform notifications", "file_write"]
 timestamp: 2026-12-19T09:18:08.918225+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1333,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_f3c1da56770439d96a7cb82e","tool_input":{"content":"#!/usr/bin/env python3\n\"\"\"\nMonthly backup system check for pve (runs ON pve, native ZFS/systemctl).\n\nChecks:\n  - sanoid timer active + recent autosnapshots\n  - syn…
+The script implements monthly backup monitoring for pve by querying sanoid, syncoid, the tank ZFS pool, and the offsite target. It includes activity thresholds, critical error reporting, pool health checks, and cross-platform notification delivery.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Script runs on pve and uses native ZFS/systemctl commands.
+- Sanoid check verifies sanoid.timer is active and lists latest autosnapshots for alpha/data, alpha/root, alpha/save, alpha/vz, alpha/www, and alpha/photo.
+- Syncoid check counts logs modified within 48 hours, CRITICAL errors within 7 days, top 3 logs by critical count, running syncoid-runner processes, and logs modified within 30 minutes.
+- Tank check reports pool health, used capacity, and missing expected parents: tank/dpool, tank/alpha/media, tank/alpha/sites.
+- Offsite check connects as root to syncoid.polymicro.net using /root/.ssh/id_rsa.pve.root and queries the data1 pool.
+- Alert delivery is cross-platform: macOS uses osascript, Linux uses notify-send with logger fallback.
+
+## Concepts
+- ZFS backup monitoring
+- sanoid
+- syncoid
+- systemd timer
+- cross-platform notifications
+
+_Importance: 5 · Confidence: 1_

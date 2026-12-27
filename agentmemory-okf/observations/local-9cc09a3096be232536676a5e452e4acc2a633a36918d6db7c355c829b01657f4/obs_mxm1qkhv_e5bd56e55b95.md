@@ -1,17 +1,35 @@
 ---
 type: Observation
-title: post_tool_call
-description: 
+title: Skill view: web-scraping
+description: viewed skill documentation for authenticated web scraping and file download
 resource: agentmemory://observation/obs_mxm1qkhv_e5bd56e55b95
-tags: ["observation"]
+tags: ["web scraping authenticated sites", "Cloudflare bypass", "Playwright Chrome profile", "browser automation download", "observation"]
 timestamp: 2026-12-13T16:16:42.307072+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":116,"error_message":null,"is_error":false,"status":"ok","task_id":"10bcee23-e6f6-4331-a915-80cf1c4a7e6a","tool_call_id":"call_01a27031317f727291deede2","tool_input":{"name":"web-scraping"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"web-scraping\", \"description\": \"Scrape login-walled sites and download files behind auth.\\n\", \"tags\": [\"scraping\",…
+Viewed the web-scraping skill documentation which outlines a validated workflow for scraping authenticated, Cloudflare-protected sites. The key recommendation is using computer_use for interactive login to establish Cloudflare clearance in a Chrome profile, then Playwright with that profile for crawling and file downloads via page.on("download"). Direct curl/requests are blocked by Cloudflare TLS fingerprinting.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: web-scraping, version 0.1.0, author: Hermes Agent
+- Description: Scrape login-walled sites and download files behind auth
+- Tags: scraping, authenticated, download, browser, files
+- Related skills: computer-use, dogfood
+- Critical finding: browser_exec cannot download files on Cloudflare-protected sites due to TLS fingerprint 403 and JS evaluation timeouts
+- Recommended approach: computer_use for login → Playwright with Chrome user data directory (~/.Chrome/Default) for scrape+download
+- curl/wget/requests blocked by Cloudflare on homemadetools.net with HTTP 403
+
+## Concepts
+- web scraping authenticated sites
+- Cloudflare bypass
+- Playwright Chrome profile
+- browser automation download
+
+## Files
+- `web-scraping`
+
+_Importance: 5 · Confidence: 1_

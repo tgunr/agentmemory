@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: zfs mounts
+title: ZFS mounts
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:38.023Z
+timestamp: 2026-12-25T14:26:24.678Z
 source: agentmemory
-graph_id: gn_mwtz05s7_64cc118bb3c6
+graph_id: gn_my332yav_615c507a948a
 ---
 # Node
 

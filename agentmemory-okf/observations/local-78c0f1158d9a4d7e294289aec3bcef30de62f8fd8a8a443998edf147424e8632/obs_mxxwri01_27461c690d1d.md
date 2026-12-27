@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Read Gmail message via himalaya CLI showing Google Payments removal
+description: Terminal command read email 114846 from Gmail account
 resource: agentmemory://observation/obs_mxxwri01_27461c690d1d
-tags: ["observation"]
+tags: ["himalaya CLI email retrieval", "Google Payments profile removal notification", "commandrun"]
 timestamp: 2026-12-21T23:30:41.761110+00:00
 source: agentmemory
 session_id: local-78c0f1158d9a4d7e294289aec3bcef30de62f8fd8a8a443998edf147424e8632
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":707,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:bad147fc71c3403eaed641c429b913be","tool_call_id":"call_2fb1091c0aa861fafc446be8","tool_input":{"command":"/opt/homebrew/bin/himalaya message read --account gmail 114846 2>&1 | head -50"},"tool_name":"terminal","tool_output":"{\"output\": \"Date: Mon, 21 Dec 2026 07:07:44 -0800\\nFrom: Google Paymen…
+A terminal command used the himalaya CLI to read Gmail message 114846, returning a Google Payments service announcement that the recipient was removed from payments profile DAVID ALAN CARLTON (ID 2358-4140-4552). The change was initiated by Google Payments, and the command exited successfully.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya message read --account gmail 114846 2&>1 | head -50
+- Email from Google Payments notifying davec@polymicro.net was removed as a payments user for DAVID ALAN CARLTON
+- Payments profile ID: 2358-4140-4552; change made by Google Payments
+- Command completed successfully with exit code 0 in 707 ms
+
+## Concepts
+- himalaya CLI email retrieval
+- Google Payments profile removal notification
+
+_Importance: 3 · Confidence: 1_

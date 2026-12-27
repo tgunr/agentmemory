@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Privilege Escalation
+title: privilege escalation
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.505Z
+timestamp: 2026-12-25T14:26:24.678Z
 source: agentmemory
-graph_id: gn_mwtz0cbu_ed36225f312b
+graph_id: gn_my332yay_fae86e967f9d
 ---
 # Node
 

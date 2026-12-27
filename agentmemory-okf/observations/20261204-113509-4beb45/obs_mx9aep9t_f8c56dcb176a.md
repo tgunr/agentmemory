@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_write
+title: Wrote aa_comparison.py image investigation script
+description: Created scratch script to compare prototype vs comparison images using pixel metrics
 resource: agentmemory://observation/obs_mx9aep9t_f8c56dcb176a
-tags: ["observation"]
+tags: ["image pixel comparison", "true positive false positive false negative metrics", "blue channel thresholding", "inlay investigation", "file_write"]
 timestamp: 2026-12-04T17:58:24.881167+00:00
 source: agentmemory
 session_id: 20261204_113509_4beb45
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":35,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-16794fa9","tool_call_id":"call_kWhPQsohHUGC9bvpJkFIneJc","tool_input":{"content":"from pathlib import Path\nfrom PIL import Image\nimport numpy as np\nD=Path('/Users/davec/.hermes/cache/scratch/inlay_investigation')\nfor name in ['1','12','13']:\n    c=np.asarray(Image.open(D/('comparison_'+name+'.png')).convert…
+A Python scratch script was written to investigate anti-aliasing in image inlays. It loads comparison PNGs and prototype solid PNGs, classifies pixels by color and blue-channel threshold, and reports TP/FP/FN with recall, precision, and IoU metrics. The file was created successfully and passed linting.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Wrote 841 bytes to /Users/davec/.hermes/cache/scratch/inlay_investigation/aa_comparison.py
+- Script uses PIL and numpy to load RGB images and compute true positives, false positives, false negatives
+- Compares source pixels (green [50,180,70] or red [230,70,55]) against prototype exterior ([31,32,44])
+- Iterates blue channel thresholds (1, 16, 32, 64, 128, 200) and prints recall, precision, IoU
+- Tool call succeeded with no errors; lint status ok
+
+## Concepts
+- image pixel comparison
+- true positive false positive false negative metrics
+- blue channel thresholding
+- inlay investigation
+
+## Files
+- `/Users/davec/.hermes/cache/scratch/inlay_investigation/aa_comparison.py`
+
+_Importance: 4 · Confidence: 1_

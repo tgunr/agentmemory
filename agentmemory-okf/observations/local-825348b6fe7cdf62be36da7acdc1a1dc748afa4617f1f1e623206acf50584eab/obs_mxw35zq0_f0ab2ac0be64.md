@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for Permissions.open and readiness references
+description: Routine codebase search in freefall Swift sources
 resource: agentmemory://observation/obs_mxw35zq0_f0ab2ac0be64
-tags: ["observation"]
+tags: ["grep search", "permissions", "readiness", "popover", "search"]
 timestamp: 2026-12-20T16:54:23.256172+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":643,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-ad0d28e758cd433a9bad4e37acec57d6","tool_input":{"command":"cd /Users/davec/Work/freefall && grep -rn \"Permissions.open(\" app/Sources --include=*.swift | head -12; echo \"=== readiness banner ===\"; grep -rn \"Inpu…
+A terminal search checked for permission-opening call sites and readiness references. It found no Permissions.open calls and no readiness strings in PopoverView.swift; the only matching app source file by name was PopoverView.swift.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- grep for "Permissions.open(" in app/Sources/*.swift returned no matches
+- grep for "InputReadiness" or "readiness" in app/Sources/FreefallApp/PopoverView.swift returned no matches
+- ls of app/Sources/FreefallApp matched only PopoverView.swift for popover/readiness/permission terms
+
+## Concepts
+- grep search
+- permissions
+- readiness
+- popover
+
+## Files
+- `app/Sources/FreefallApp/PopoverView.swift`
+
+_Importance: 2 · Confidence: 1_

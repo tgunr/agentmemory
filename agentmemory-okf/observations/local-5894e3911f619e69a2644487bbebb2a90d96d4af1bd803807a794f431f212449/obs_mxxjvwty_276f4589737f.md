@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope search help output
+description: Ran `/opt/homebrew/bin/himalaya envelope search --help` to inspect CLI search capabilities
 resource: agentmemory://observation/obs_mxxjvwty_276f4589737f
-tags: ["observation"]
+tags: ["himalaya CLI", "email envelope search", "query DSL", "TOML config", "commandrun"]
 timestamp: 2026-12-21T17:30:12.598302+00:00
 source: agentmemory
 session_id: local-5894e3911f619e69a2644487bbebb2a90d96d4af1bd803807a794f431f212449
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":215,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:8e4e92841afc4085a15f9d0b48f884bd","tool_call_id":"call_e76980bd2f68c73a66d5c0a3","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --help 2>&1 | head -60"},"tool_name":"terminal","tool_output":"{\"output\": \"Search envelopes for the active account using the shared search query DS…
+Retrieved help text for the `himalaya envelope search` command to understand its query syntax and options. The output documents the DSL for filtering/sorting email envelopes and the available CLI flags, including mailbox, pagination, width, recipient rendering, attachment population, config override, and account selection.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool used: terminal; exit code 0; no error
+- Command searches envelopes for the active account using a shared search query DSL
+- Supported conditions: date, after, from, to, subject, body, flag (seen|answered|flagged|draft)
+- Logical operators: and, or, not; grouping with parentheses; sort with order by date|from|to|subject [asc|desc]
+- Options: -m/--mailbox, -p/--page, -s/--page-size (default fallback 25), -w/--max-width, -r/--recipient, --has-attachment, -c/--config (env HIMALAYA_CONFIG), -a/--account
+- Config is TOML with account entries at root level; mailbox aliases are case-insensitive
+
+## Concepts
+- himalaya CLI
+- email envelope search
+- query DSL
+- TOML config
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 2 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Kilo configuration
+title: kilo configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:41.905Z
+timestamp: 2026-12-24T20:52:53.357Z
 source: agentmemory
-graph_id: gn_mwtz08s1_958f7c899ecc
+graph_id: gn_my21g44t_ec81e0961f99
 ---
 # Node
 

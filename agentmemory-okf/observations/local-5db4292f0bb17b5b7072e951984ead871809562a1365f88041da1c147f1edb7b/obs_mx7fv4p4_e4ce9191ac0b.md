@@ -1,17 +1,26 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check himalaya CLI availability and version
+description: Verified installed CLI for email management
 resource: agentmemory://observation/obs_mx7fv4p4_e4ce9191ac0b
-tags: ["observation"]
+tags: ["himalaya CLI", "email client", "commandrun"]
 timestamp: 2026-12-03T10:55:37.096377+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":148,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-efc93405-d4af-437a-ac14-330f910f6a03","tool_input":{"command":"which himalaya && himalaya --version 2>&1 | head -5"},"tool_name":"terminal","tool_output":"{\"output\": \"/opt/homebrew/bin/himalaya\\nhimalaya v2.1.0 +smtp +imap +jmap +gmail +m2d…
+A terminal check confirmed the himalaya email CLI is installed and available on PATH. Version 2.1.0 supports multiple backends including IMAP, JMAP, Gmail, and Microsoft Graph.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- himalaya binary located at /opt/homebrew/bin/himalaya
+- Version v2.1.0 built for macos aarch64
+- Supported features: smtp, imap, jmap, gmail, m2dir, rustls-ring, msgraph, maildir, pimdir
+
+## Concepts
+- himalaya CLI
+- email client
+
+_Importance: 2 · Confidence: 1_

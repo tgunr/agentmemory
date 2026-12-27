@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: file search
+title: File search
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T05:50:14.868Z
+timestamp: 2026-12-24T23:52:53.767Z
 source: agentmemory
-graph_id: gn_mwtyzqqh_2e7735fe289f
+graph_id: gn_my27vls8_b8f1f2e165c6
 ---
 # Node
 

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked agentmemory data dir and running processes
+description: Directory missing; agentmemory processes present
 resource: agentmemory://observation/obs_mxud0abj_5b8ba47757aa
-tags: ["observation"]
+tags: ["agentmemory", "process inspection", "commandrun"]
 timestamp: 2026-12-19T11:54:20.863453+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":477,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_3db68d3961e543372f07211a","tool_input":{"command":"ls -la /opt/mcp/agentmemory/data/ 2>&1 | head; pgrep -fl 'iii:c|iii:e|dist/index.mjs' | cut -c1-120"},"tool_name":"terminal","tool_output":"{\"output\": \"ls: cannot access …
+A diagnostic command checked whether the agentmemory data directory exists and listed relevant processes. The data directory is absent, while agentmemory-related iii:c and iii:e processes plus a node main thread are running.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- /opt/mcp/agentmemory/data/ does not exist
+- Process 3218017: iii:c:ag~841a6e running
+- Process 3218091: iii:e:ag~841a6e running
+- Process 3218501: node-MainThread running
+- Command exit code 0
+
+## Concepts
+- agentmemory
+- process inspection
+
+## Files
+- `/opt/mcp/agentmemory/data/`
+
+_Importance: 2 · Confidence: 1_

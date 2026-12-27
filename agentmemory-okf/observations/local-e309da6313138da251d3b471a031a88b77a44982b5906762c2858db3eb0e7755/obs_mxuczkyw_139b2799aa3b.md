@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect kanban directory, dispatcher process, and logs
+description: Diagnostic check of ~/.hermes/kanban/ state
 resource: agentmemory://observation/obs_mxuczkyw_139b2799aa3b
-tags: ["observation"]
+tags: ["kanban worker", "dispatcher lock", "commandrun"]
 timestamp: 2026-12-19T11:53:48.008242+00:00
 source: agentmemory
 session_id: local-e309da6313138da251d3b471a031a88b77a44982b5906762c2858db3eb0e7755
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":7328,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e309da6313138da251d3b471a031a88b77a44982b5906762c2858db3eb0e7755","tool_call_id":"call_c73c07e665a240d0f0e4ab5a","tool_input":{"command":"ls -la ~/.hermes/kanban/ 2>&1; echo ---; ps aux | grep -i -E 'kanban|dispatch' | grep -v grep; echo ---; ls -lat ~/.hermes/kanban/*.log ~/.hermes/logs/*kanban* 2>/dev/null …
+Checked the kanban state directory and running processes to diagnose dispatcher status. A single kanban_worker_client process is active, but no log files were found under the queried paths, and the dispatcher lock file is empty.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- ~/.hermes/kanban/ contains attachments, boards, logs, workspaces, and scratch-am-migrate-20261219 directories
+- .dispatcher.lock exists but is empty (0 bytes)
+- One kanban_worker_client process running as PID 3149717, started 05:34
+- No kanban log files matched the glob patterns queried
+
+## Concepts
+- kanban worker
+- dispatcher lock
+
+## Files
+- `~/.hermes/kanban/.dispatcher.lock`
+
+_Importance: 3 · Confidence: 1_

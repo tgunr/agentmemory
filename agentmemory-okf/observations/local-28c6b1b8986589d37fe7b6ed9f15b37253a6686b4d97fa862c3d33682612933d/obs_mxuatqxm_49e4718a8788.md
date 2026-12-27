@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Health endpoint implementation found in api_server.py
+description: grep output showing route registrations and async handler methods
 resource: agentmemory://observation/obs_mxuatqxm_49e4718a8788
-tags: ["observation"]
+tags: ["health check endpoint", "API route registration", "Bearer authentication", "async web request handler", "commandrun"]
 timestamp: 2026-12-19T10:53:16.570997+00:00
 source: agentmemory
 session_id: local-28c6b1b8986589d37fe7b6ed9f15b37253a6686b4d97fa862c3d33682612933d
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":120,"error_message":null,"is_error":false,"status":"ok","task_id":"6e4e76fb-812b-40d9-81bf-159287c396ea","tool_call_id":"call_3cbdbf5c9771896e8ecfbe6a","tool_input":{"command":"cd ~/.hermes/hermes-agent/gateway/platforms && grep -n \"\\\"/health\\\"\\|'/health'\\|_handle_health\" api_server.py | head -10; echo ===; grep -n \"def _handle_health\" -A 12 api_server.py | head -30"},"to…
+A terminal grep command inspected api_server.py to locate health endpoint handling. It found route registrations for /health, /health/detailed, and /v1/health, plus the async handler implementations: a simple unauthenticated health check returning status ok, and an authenticated detailed handler exposing gateway state for dashboard probing.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File: /home/davec/.hermes/hermes-agent/gateway/platforms/api_server.py
+- Health routes registered at lines 62 and 1520-1522: /health, /health/detailed, /v1/health
+- _handle_health at line 2213 returns simple JSON: {"status": "ok", "platform": "hermes-agent", "version": _hermes_version()}
+- _handle_health_detailed at line 2218 requires @_require_auth Bearer auth and returns gateway state, platforms, PID for dashboard probing
+- Detailed handler imports from gateway.status: derive_gateway_busy, derive_gateway_drainable, normalize_updated_at, parse_active_agents, read_runtime_status
+- Command exit code 0, no error
+
+## Concepts
+- health check endpoint
+- API route registration
+- Bearer authentication
+- async web request handler
+
+## Files
+- `/home/davec/.hermes/hermes-agent/gateway/platforms/api_server.py`
+
+_Importance: 5 · Confidence: 1_

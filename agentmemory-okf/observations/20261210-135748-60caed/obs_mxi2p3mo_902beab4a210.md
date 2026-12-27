@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List available macOS rounded fonts
+description: Search for kid-friendly/chalk/marker style fonts installed on the system
 resource: agentmemory://observation/obs_mxi2p3mo_902beab4a210
-tags: ["observation"]
+tags: ["macOS fonts", "SF Rounded", "font availability", "commandrun"]
 timestamp: 2026-12-10T21:32:28.704680+00:00
 source: agentmemory
 session_id: 20261210_135748_60caed
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1602,"error_message":null,"is_error":false,"status":"ok","task_id":"20261210_135748_60caed","tool_call_id":"call_220e58ccc1ccfc132fe9917e","tool_input":{"command":"ls /System/Library/Fonts /Library/Fonts ~/Library/Fonts 2>/dev/null | grep -iE 'round|chalk|comic|marker|hand|fred|baloo|cooper|snell|noteworthy' | head"},"tool_name":"terminal","tool_output":"{\"output\": \"SF-Compact-R…
+A terminal command searched installed macOS font directories for kid-friendly fonts (rounded, chalk, comic, marker, handwriting styles). Only Apple's SF-Compact-Rounded and SF-Pro-Rounded families matched, indicating no chalkboard/marker-style fonts are installed system-wide.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command searched /System/Library/Fonts, /Library/Fonts, and ~/Library/Fonts for fonts matching round/chalk/comic/marker/hand/etc.
+- Found SF-Compact-Rounded family (Black, Bold, Heavy, Light, Medium, Regular, Semibold, Thin, Ultralight)
+- Found SF-Pro-Rounded family (Black, and likely others)
+- No chalk, comic, marker, or handwriting fonts found among installed system fonts
+
+## Concepts
+- macOS fonts
+- SF Rounded
+- font availability
+
+_Importance: 2 · Confidence: 1_

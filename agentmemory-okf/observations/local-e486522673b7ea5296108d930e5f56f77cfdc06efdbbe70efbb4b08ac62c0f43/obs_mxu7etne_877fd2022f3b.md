@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Monthly backup check script for pve.root
+description: Python script in systems profile checking sanoid, syncoid, tank pool, rsync.net
 resource: agentmemory://observation/obs_mxu7etne_877fd2022f3b
-tags: ["observation"]
+tags: ["backup monitoring", "sanoid", "syncoid", "ZFS tank pool", "rsync.net offsite", "fileread"]
 timestamp: 2026-12-19T09:17:41.402917+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":29,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_b7a96f9e9e0d2d1d664b90f4","tool_input":{"path":"/home/davec/.hermes/profiles/systems/scripts/backup-check-monthly.py"},"tool_name":"read_file","tool_output":"{\"content\": \"1|#!/usr/bin/env python3\\n2|\\\"\\\"\\\"\\n3|Month…
+Read the monthly backup system check script used for pve.root infrastructure. It aggregates health signals from sanoid, syncoid, tank pool, and rsync.net offsite storage, then notifies via macOS and himalaya email. The displayed portion covers sanoid, syncoid, and the start of tank checks; the rest was truncated.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /home/davec/.hermes/profiles/systems/scripts/backup-check-monthly.py
+- Checks sanoid.timer active status and last autosnap per dataset (alpha/data, root, save, vz, www, photo)
+- check_syncoid counts recent logs within 48h, CRITICAL errors within last 7 days, top 3 offending logs, in-progress syncoid-runner processes, and fresh zfs-send activity within 30 min
+- check_tank parses zpool list for tank: ONLINE health, used percent, and missing_parents via check_missing_parents()
+- Sends macOS notification and email via himalaya with status
+- Output was truncated; remainder of file not shown
+
+## Concepts
+- backup monitoring
+- sanoid
+- syncoid
+- ZFS tank pool
+- rsync.net offsite
+
+## Files
+- `/home/davec/.hermes/profiles/systems/scripts/backup-check-monthly.py`
+
+_Importance: 4 · Confidence: 1_

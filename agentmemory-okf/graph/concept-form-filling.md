@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Form filling
+title: form filling
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.611Z
+timestamp: 2026-12-23T13:29:50.129Z
 source: agentmemory
-graph_id: gn_mwtz03x8_48c4a5b70b0b
+graph_id: gn_my066hpw_5c5bc55df6d8
 ---
 # Node
 

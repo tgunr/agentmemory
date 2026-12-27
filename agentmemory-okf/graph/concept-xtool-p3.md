@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: xTool P3
+title: Xtool P3
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T22:35:24.468Z
+timestamp: 2026-12-23T00:49:25.731Z
 source: agentmemory
-graph_id: gn_mwwfk4mw_e8b04f9ee5e9
+graph_id: gn_mxzf0lpg_a0366b456be4
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `type`: CO2 laser cutter

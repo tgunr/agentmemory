@@ -3,7 +3,7 @@ type: GraphConcept
 title: Hermes CLI configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:41.905Z
+timestamp: 2026-12-23T13:30:50.347Z
 source: agentmemory
 graph_id: gn_mwtz08s1_bdb66644209f
 ---

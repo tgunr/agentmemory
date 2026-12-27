@@ -3,7 +3,7 @@ type: GraphConcept
 title: email reading via terminal
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T01:49:29.388Z
+timestamp: 2026-12-26T16:25:05.548Z
 source: agentmemory
 graph_id: gn_mxy1pzn1_63480669a7db
 ---

@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/cache/blocked-scripts/
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:50:16.613Z
+timestamp: 2026-12-25T14:26:04.876Z
 source: agentmemory
 graph_id: gn_mxuapw32_f19ae3149127
 ---

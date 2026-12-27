@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Browser configuration
+title: browser configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.611Z
+timestamp: 2026-12-23T13:29:50.129Z
 source: agentmemory
-graph_id: gn_mwtz03x7_cb732a283237
+graph_id: gn_my066hpw_75758f823ba7
 ---
 # Node
 

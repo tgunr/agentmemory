@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH hostname check to 10.1.2.1 succeeded
+description: Non-interactive SSH remote command execution verified connectivity
 resource: agentmemory://observation/obs_mx99lnyd_faeb09d05a43
-tags: ["observation"]
+tags: ["SSH connectivity", "remote hostname command", "BatchMode authentication", "commandrun"]
 timestamp: 2026-12-04T17:35:50.149319+00:00
 source: agentmemory
 session_id: 20261204_113509_4beb45
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1299,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-16794fa9","tool_call_id":"call_pX4xrNSawgyxuR9O6dFfrfyP","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=8 root@10.1.2.1 hostname","timeout":15},"tool_name":"terminal","tool_output":"{\"output\": \"pve\", \"exit_code\": 0, \"error\": null}","turn_id":"20261204_113509_4beb45:sa-0-16794fa9:e397aa…
+A non-interactive SSH connection to root@10.1.2.1 succeeded and the remote hostname was reported as pve. This confirms basic SSH reachability and remote command execution for that host.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Executed ssh -o BatchMode=yes -o ConnectTimeout=8 root@10.1.2.1 hostname with a 15 second timeout.
+- Remote command returned hostname "pve" with exit code 0.
+- Tool status was ok with no error message; duration was 1299 ms.
+
+## Concepts
+- SSH connectivity
+- remote hostname command
+- BatchMode authentication
+
+_Importance: 2 · Confidence: 1_

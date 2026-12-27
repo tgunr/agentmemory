@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: gmail account access
+title: Gmail account access
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T20:49:23.130Z
+timestamp: 2026-12-26T18:25:05.855Z
 source: agentmemory
-graph_id: gn_mxxr01x7_78bf20be87c7
+graph_id: gn_mxyxv8yu_7c6e1f9fa084
 ---
 # Node
 

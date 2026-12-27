@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Xcode command-line tools
+title: Xcode command line tools
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:41.563Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtz08ij_50516a63ae61
+graph_id: gn_mxyvrofc_aa9bc9fbe252
 ---
 # Node
 

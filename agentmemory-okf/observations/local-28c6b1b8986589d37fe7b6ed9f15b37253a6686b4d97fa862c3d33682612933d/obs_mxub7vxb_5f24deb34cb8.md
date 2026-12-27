@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Web search: PopClip extension Config.json options and environment variables
+description: Documentation for PopClip shell script extensions
 resource: agentmemory://observation/obs_mxub7vxb_5f24deb34cb8
-tags: ["observation"]
+tags: ["PopClip extension", "Config.json", "shell script environment variables", "POPCLIP_TEXT", "POPCLIP_OPTION", "search"]
 timestamp: 2026-12-19T11:04:16.223659+00:00
 source: agentmemory
 session_id: local-28c6b1b8986589d37fe7b6ed9f15b37253a6686b4d97fa862c3d33682612933d
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":829,"error_message":null,"is_error":false,"status":"ok","task_id":"6e4e76fb-812b-40d9-81bf-159287c396ea","tool_call_id":"call_9c7027a566b560984e62ab75","tool_input":{"query":"PopClip extension Config.json options shell script POPCLIP_TEXT POPCLIP_OPTION environment variables"},"tool_name":"web_search","tool_output":"{\n  \"success\": true,\n  \"data\": {\n    \"web\": [\n      {\n …
+A web search returned documentation for PopClip extensions covering Config file structure, shell script action types, environment variables (POPCLIP_TEXT, POPCLIP_OPTION_*), and testing procedures. The results confirm how to pass selected text and user-configured options to shell scripts.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- PopClip extension requires a Config file (Config.json/Config.yaml/Config.plist) in a .popclipext directory
+- Shell scripts access selected text via $POPCLIP_TEXT environment variable
+- Options defined in Config produce POPCLIP_OPTION_* env vars (uppercase), one per option identifier
+- Boolean options yield string values "0" or "1" in POPCLIP_OPTION_* variables
+- Shell script file is passed as parameter to /bin/sh and must exist in extension package
+- Scripts can be tested from command line by exporting POPCLIP_TEXT and POPCLIP_OPTION_* variables
+- Other script fields available include {popclip text} for AppleScript
+
+## Concepts
+- PopClip extension
+- Config.json
+- shell script environment variables
+- POPCLIP_TEXT
+- POPCLIP_OPTION
+
+_Importance: 4 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: ~/Library/Application Support/com.apple.TCC/TCC.db
+title: /Library/Application Support/com.apple.TCC/TCC.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:44:12.497Z
+timestamp: 2026-12-25T13:25:25.158Z
 source: agentmemory
-graph_id: gn_mwtz26oj_a9b070bc77bc
+graph_id: gn_my30will_2bc4ebbbb9cb
 ---
 # Node
 

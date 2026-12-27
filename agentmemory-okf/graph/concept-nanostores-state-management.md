@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Nanostores state management
+title: nanostores state management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T16:49:46.399Z
+timestamp: 2026-12-23T10:29:36.052Z
 source: agentmemory
-graph_id: gn_mxxifwrk_a3df4d6d8385
+graph_id: gn_mxzzqpit_b68e49e3b9c3
 ---
 # Node
 

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Verified indexed document count after process cleanup
+description: Ran in /home/davec; killed process 2664658 and counted docs in indexed.json
 resource: agentmemory://observation/obs_mxu8nlps_0d522d587d75
-tags: ["observation"]
+tags: ["document indexing", "process management", "okf_to_agentmemory", "commandrun"]
 timestamp: 2026-12-19T09:52:30.640232+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1631,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_8a719020ddfea522466141f0","tool_input":{"command":"cd /home/davec && kill 2664658 2>/dev/null; sleep 1; ps -eo pid,args | grep '[o]kf_to_agentmemory' | cut -c1-80; python3 -c \"\nimport json; d=json.load(open('/home/davec/d…
+A terminal command cleaned up a background process (PID 2664658), checked for any remaining okf_to_agentmemory processes, then counted the documents in the indexed.json file. The index contains 165 documents and the command completed successfully with exit code 0.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command killed process 2664658, slept 1 second, then checked for okf_to_agentmemory processes
+- Python script loaded /home/davec/data/okf/indexed.json and printed indexed docs count
+- indexed docs kept: 165
+- Command exit code: 0, no error, duration 1631ms
+
+## Concepts
+- document indexing
+- process management
+- okf_to_agentmemory
+
+## Files
+- `/home/davec/data/okf/indexed.json`
+
+_Importance: 4 · Confidence: 1_

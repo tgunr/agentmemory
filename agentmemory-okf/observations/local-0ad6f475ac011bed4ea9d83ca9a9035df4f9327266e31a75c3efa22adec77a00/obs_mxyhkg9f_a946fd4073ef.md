@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Searched workspace folder/project picker logic and page files
+description: Ran grep and ls in web/src while investigating project folder handling
 resource: agentmemory://observation/obs_mxyhkg9f_a946fd4073ef
-tags: ["observation"]
+tags: ["TypeScript", "workspace picker", "project folder mapping", "path deduplication", "React pages", "commandrun"]
 timestamp: 2026-12-22T09:13:04.851415+00:00
 source: agentmemory
 session_id: local-0ad6f475ac011bed4ea9d83ca9a9035df4f9327266e31a75c3efa22adec77a00
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":161,"error_message":null,"is_error":false,"status":"ok","task_id":"local-0ad6f475ac011bed4ea9d83ca9a9035df4f9327266e31a75c3efa22adec77a00","tool_call_id":"call_4b80f912db3d5a6598853b6a","tool_input":{"command":"cd ~/.hermes/hermes-agent/web/src && grep -rn \"folder\" --include=*.tsx --include=*.ts . | grep -i project | head -30; ls pages 2>/dev/null | head -30"},"tool_name":"termin…
+The agent searched for project/folder-related code in the web frontend and listed available pages. The key finding is workspace picker logic in chat-workspaces.ts that prioritizes explicit project folders over discovered repositories and deduplicates by folder path.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran in /Users/davec/.hermes/hermes-agent/web/src with exit code 0.
+- Found lib/chat-workspaces.ts:48-73 describing flattening workspaces payload into picker rows: explicit project folders first, one row per folder for multi-folder projects, then discovered repos not covered by a project folder ordered by recency, deduplicated by path.
+- Found lib/chat-workspaces.test.ts:15 with test titled lists project folders first, then repos by recency, deduped on path.
+- pages directory includes AnalyticsPage.tsx, ChannelsCatalog.tsx, ChannelsPage tests and components, ChatPage tests and component, ConfigPage.tsx, CronPage.tsx, DocsPage.tsx, EnvPage.tsx, FilesPage.tsx, LogsPage.tsx, McpPage.tsx, ModelsPage.tsx, PairingPage.tsx, PluginsPage and tests, ProfileBuilderPage.tsx, ProfileCreationReceipt.tsx, ProfilesNotices.tsx, ProfilesPage.tsx and related tests.
+
+## Concepts
+- TypeScript
+- workspace picker
+- project folder mapping
+- path deduplication
+- React pages
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/web/src/lib/chat-workspaces.ts`
+- `/Users/davec/.hermes/hermes-agent/web/src/lib/chat-workspaces.test.ts`
+
+_Importance: 4 · Confidence: 1_

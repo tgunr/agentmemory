@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya Gmail envelope search executed
+description: Searched Gmail INBOX for emails after 2026-12-19 excluding davec
 resource: agentmemory://observation/obs_mxy6esk2_9364a7944c7a
-tags: ["observation"]
+tags: ["himalaya CLI", "Gmail envelope search", "terminal command execution", "commandrun"]
 timestamp: 2026-12-22T04:00:45.074667+00:00
 source: agentmemory
 session_id: local-0642ac7123d73f632d861321f3f0333db3ba6f7aa95c5e8adb050a4ced389897
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1067,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:c9979828e46547079e747539d456ca59","tool_call_id":"call_9bef14b8681890abc3bd9fac","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --account gmail -m INBOX -s 40 -- 'after 2026-12-19 and not from davec' 2>&1 | grep -v 'Hermes Agent' | tail -45"},"tool_name":"terminal","tool_outpu…
+A terminal command ran himalaya to search the Gmail INBOX for messages after 2026-12-19 excluding sender davec. The command completed successfully in 1067ms, returning a formatted table of recent emails with IDs, subjects, senders, dates, and sizes. Output was filtered to remove Hermes Agent messages and limited to the last 45 results.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope search --account gmail -m INBOX -s 40 -- 'after 2026-12-19 and not from davec'
+- Output filtered with grep -v 'Hermes Agent' and tail -45
+- Status: ok, duration: 1067ms, no error
+- Task ID: cron:4146a8cc1cca:c9979828e46547079e747539d456ca59
+- Results included emails from Ground News, WebCatalog, MyMiniFactory, Quora Digest, Starlink, Google AI Studio, Nextdoor, Link, and Google Payments
+
+## Concepts
+- himalaya CLI
+- Gmail envelope search
+- terminal command execution
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 5 · Confidence: 1_

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Replace custom _StringBuffer with io.StringIO in CSV writer
+description: opportunity_scanner/runner.py refactor via patch tool
 resource: agentmemory://observation/obs_mxw2w6c7_76e14f9009dc
-tags: ["observation"]
+tags: ["io.StringIO", "custom buffer replacement", "CSV writer refactoring", "標準ライブラリによるバッファ置換", "file_edit"]
 timestamp: 2026-12-20T16:46:45.271650+00:00
 source: agentmemory
 session_id: local-65caae594be4f335607465b9bcd81e42fc2acf25557cce807a49bf214d467f3b
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":65,"error_message":null,"is_error":false,"status":"ok","task_id":"67259add-11f7-4dcd-8262-6165450b096f","tool_call_id":"call_5cba4db394bb9c74b96636a6","tool_input":{"new_string":"    csv_buffer = io.StringIO()\n    writer = csv.writer(csv_buffer)","old_string":"    csv_lines: list[str] = []\n    buffer = _StringBuffer()\n    writer = csv.writer(buffer)","path":"/home/davec/.hermes/…
+A patch edit replaced a custom _StringBuffer helper and a list accumulator with Python's standard io.StringIO for CSV writing in the opportunity scanner runner. The change simplifies buffer handling by using the standard library instead of a custom buffer class. The edit applied cleanly and passed linting with no errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File modified: /home/davec/.hermes/kanban/workspaces/t_8742a3cd/base/opportunity_scanner/runner.py
+- Removed: csv_lines: list[str] = [], buffer = _StringBuffer(), writer = csv.writer(buffer)
+- Added: csv_buffer = io.StringIO(), writer = csv.writer(csv_buffer)
+- Patch succeeded, lint status ok, no errors
+- Tool: patch, turn_id: local-65caae594be4f335607465b9bcd81e42fc2acf25557cce807a49bf214d467f3b
+
+## Concepts
+- io.StringIO
+- custom buffer replacement
+- CSV writer refactoring
+- 標準ライブラリによるバッファ置換
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_8742a3cd/base/opportunity_scanner/runner.py`
+
+_Importance: 5 · Confidence: 1_

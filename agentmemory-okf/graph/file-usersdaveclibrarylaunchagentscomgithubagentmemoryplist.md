@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/Library/LaunchAgents/com.github.agentmemory.plist
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-15T05:53:30.129Z
+timestamp: 2026-12-22T09:50:34.210Z
 source: agentmemory
 graph_id: gn_mrtd1oj9_eecf3f30e5fc
 ---

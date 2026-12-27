@@ -3,7 +3,7 @@ type: GraphConcept
 title: disk usage monitoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:20.060Z
+timestamp: 2026-12-25T14:27:12.882Z
 source: agentmemory
 graph_id: gn_mwtyzrx9_1a39b4a8fc89
 ---

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Started background watch script
+description: bash /tmp/hermes-watch-tm.sh
 resource: agentmemory://observation/obs_mxgpi32c_dbf74c57904d
-tags: ["observation"]
+tags: ["background process", "bash watch script", "process management", "commandrun"]
 timestamp: 2026-12-09T22:35:20.196208+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":83,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_08ce7904e8763c5e2e70cf5e","tool_input":{"background":true,"command":"bash /tmp/hermes-watch-tm.sh","notify":true},"tool_name":"terminal","tool_output":"{\"output\": \"Background process started\", \"session_id\": \"proc_08632…
+A background process was launched running /tmp/hermes-watch-tm.sh with PID 87633. The process started successfully and is configured to notify on completion.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Background process started successfully with exit code 0
+- Process ID: 87633
+- Session ID: proc_0863244d7a40
+- notify_on_complete enabled
+
+## Concepts
+- background process
+- bash watch script
+- process management
+
+## Files
+- `/tmp/hermes-watch-tm.sh`
+
+_Importance: 3 · Confidence: 1_

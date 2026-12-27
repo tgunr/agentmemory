@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Gestión de estado de triaje de correo
+title: gestión de estado de triaje de correo
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T19:49:24.490Z
+timestamp: 2026-12-23T12:29:14.231Z
 source: agentmemory
-graph_id: gn_mxxoux6z_578188c24f13
+graph_id: gn_my040k8o_69d46478c241
 ---
 # Node
 

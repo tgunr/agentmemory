@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Added Kilo Code provider entry to dispatch mapping
+description: patch applied to dispatch.py inserting \"kilo\": \"Kilo Code\" after \"vercel\" entry
 resource: agentmemory://observation/obs_mxw0xted_eec71abe7b86
-tags: ["observation"]
+tags: ["provider dispatch mapping", "AI gateway configuration", "file_edit"]
 timestamp: 2026-12-20T15:52:02.581289+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":165,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_15ace17aa672","tool_input":{"new_string":"    \"vercel\": \"Vercel AI Gateway\",\n    \"kilo\": \"Kilo Code\",\n    \"typesafe\": \"Typesafe\",","old_string":"    \"vercel\": \"Vercel AI Gateway\",\n    \"typesafe\": \"Types…
+A patch tool inserted a new \"kilo\": \"Kilo Code\" mapping entry into the provider dictionary in dispatch.py, positioned after the vercel entry and before typesafe. The edit succeeded with lint passing, registering Kilo Code as an available provider.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: patch, status ok, duration 165ms
+- Modified file: /Users/davec/Work/freefall/src/freefall/server/dispatch.py
+- Added line: \"kilo\": \"Kilo Code\", between vercel and typesafe entries
+- Lint check passed, no errors
+
+## Concepts
+- provider dispatch mapping
+- AI gateway configuration
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/server/dispatch.py`
+
+_Importance: 4 · Confidence: 1_

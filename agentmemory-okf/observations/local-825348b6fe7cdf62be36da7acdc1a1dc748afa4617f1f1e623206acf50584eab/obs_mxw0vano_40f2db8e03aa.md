@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read OnboardingAgentStep.swift (Freefall onboarding Step 1)
+description: OnboardingView extension: provider selection, key checking, demo model, first-look hint
 resource: agentmemory://observation/obs_mxw0vano_40f2db8e03aa
-tags: ["observation"]
+tags: ["SwiftUI onboarding", "keychain draft", "provider selection", "fileread"]
 timestamp: 2026-12-20T15:50:04.980770+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":31,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_b75d5393ea9f","tool_input":{"path":"/Users/davec/Work/freefall/app/Sources/FreefallApp/OnboardingAgentStep.swift"},"tool_name":"read_file","tool_output":"{\"content\": \"1|import FreefallClient\\n2|import FreefallCore\\n3|imp…
+Read the onboarding Step 1 (Agent) view code. It handles provider selection (signed-in CLIs first, then manual providers), key draft/checking flow, disclosure data-line computation, and demo/first-look affordances.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File: /Users/davec/Work/freefall/app/Sources/FreefallApp/OnboardingAgentStep.swift
+- KeyCheckPhase enum: idle, checking, done(KeyCheck.Verdict)
+- manualProviders: OpenAI, Anthropic, Gemini, OpenRouter, DeepSeek, Local (Ollama)
+- showManual folds when signed-in CLIs exist; opens when nothing signed in or manual provider already has key
+- dataLine computes disclosure recipients per provider using Disclosure.recipients
+- pick changes provider via state.chooseModel, resets keyDraft and keyCheck on provider change
+- demoLine: "Demo runs on this Mac and never acts..."
+- firstLookHint describes dry run with no model/key/permission
+
+## Concepts
+- SwiftUI onboarding
+- keychain draft
+- provider selection
+
+## Files
+- `/Users/davec/Work/freefall/app/Sources/FreefallApp/OnboardingAgentStep.swift`
+
+_Importance: 3 · Confidence: 1_

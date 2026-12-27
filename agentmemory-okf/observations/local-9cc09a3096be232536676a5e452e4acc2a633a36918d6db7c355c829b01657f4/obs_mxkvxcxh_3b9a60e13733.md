@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Searched JS bundles for print-related code
+description: Terminal grep in /tmp/atomm for print context in *.js
 resource: agentmemory://observation/obs_mxkvxcxh_3b9a60e13733
-tags: ["observation"]
+tags: ["JavaScript bundle inspection", "grep regex search", "craft category mapping", "minified code analysis", "exposure data logic", "commandrun"]
 timestamp: 2026-12-12T20:46:15.221481+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":13534,"error_message":null,"is_error":false,"status":"ok","task_id":"local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4","tool_call_id":"call_01a26c0168e479938dcdec81","tool_input":{"command":"cd /tmp/atomm && grep -ohE '.{160}`print`.{160}' *.js | head -4"},"tool_name":"terminal","tool_output":"{\"output\": \"craft_category_qie_ge:`cutting`,craft_category_diao_…
+A terminal inspection searched JavaScript files in /tmp/atomm for occurrences of print with surrounding context. The results revealed bundled code linking print to a craft category and conditional exposure-data logic, which helps locate how print-specific behavior is implemented.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Ran command: cd /tmp/atomm && grep -ohE '.{160}`print`.{160}' *.js | head -4
+- Command completed with exit_code 0, status ok, and no error; duration was 13534 ms.
+- Output included minified/bundled JavaScript snippets around print-related identifiers, showing craft category mappings: qie_ge to cutting, diao_ke to engraving, fu_diao to relief, nei_diao to 3d, ping_mian_da_yin to print, and ci_xiu to embroidery.
+- Output also showed functions Z6 and Q6 that map craft codes through a lookup table and filter/collect exposure makings, tools, collections, and hubs when the project type is projects, sort type is relevance, and crafts are not exactly the single print category.
+
+## Concepts
+- JavaScript bundle inspection
+- grep regex search
+- craft category mapping
+- minified code analysis
+- exposure data logic
+
+## Files
+- `/tmp/atomm`
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Freefall macOS app launched and verified running
+description: Opened built app bundle and confirmed process via pgrep
 resource: agentmemory://observation/obs_mxvzokua_20b6f044aa1a
-tags: ["observation"]
+tags: ["macOS application launch", "process verification", "pgrep", "アプリ起動確認", "commandrun"]
 timestamp: 2026-12-20T15:16:51.970390+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":12498,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-62383d4bdf6b4986a5d2b3c56b227952","tool_input":{"command":"cd /Users/davec/Work/freefall && open app/build/Freefall.app && sleep 12 && pgrep -lf -i \"Freefall|freefall\" | head -20"},"tool_name":"terminal","tool_o…
+The Freefall application bundle was opened from the local build directory and a 12-second sleep allowed it to launch. A subsequent pgrep confirmed the macOS binary process (PID 40167) is running, verifying the app starts correctly from the built artifact.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command opened /Users/davec/Work/freefall/app/build/Freefall.app on macOS
+- Process 40167 confirmed running: Freefall.app/Contents/MacOS/Freefall
+- Command completed successfully with exit code 0 after ~12.5 seconds
+- pgrep pattern matched both "Freefall" and "freefall" case-insensitively
+
+## Concepts
+- macOS application launch
+- process verification
+- pgrep
+- アプリ起動確認
+
+## Files
+- `/Users/davec/Work/freefall/app/build/Freefall.app`
+
+_Importance: 3 · Confidence: 1_

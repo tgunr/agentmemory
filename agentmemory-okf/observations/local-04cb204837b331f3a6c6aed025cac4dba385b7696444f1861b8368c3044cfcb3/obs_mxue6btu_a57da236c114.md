@@ -1,17 +1,46 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: task
+title: Completed PopClip→Hermes action implementation (t_910c8483)
+description: End-to-end PopClip extension capturing selection, calling Hermes API, with feedback and error handling
 resource: agentmemory://observation/obs_mxue6btu_a57da236c114
-tags: ["observation"]
+tags: ["PopClip extension", "Idempotency-Key", "retry with Retry-After", "redacted logging", "transport injection for testability", "task"]
 timestamp: 2026-12-19T12:27:02.370108+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 8
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":104,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_ca0b92bcdd8556d969d6f43a","tool_input":{"artifacts":["/home/davec/.hermes/kanban/workspaces/t_910c8483/Hermes.popclipext.zip"],"metadata":{"artifacts":["/home/davec/.hermes/kanban/workspaces/t_910c8483/Hermes.popclipext.zip"],"changed_files":["Hermes.popclip…
+Implemented the PopClip→Hermes action end to end across hermes.js, lib/hermes-client.js, Config.plist, and README. Verified offline with 37 passing checks, plist schema validation, and node --check on both JS files. Only the PopClip UI install/run remains for the macOS E2E task.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Task t_910c8483 completed successfully (run_id 164), artifact Hermes.popclipext.zip uploaded (10747 bytes)
+- hermes.js captures selection or read-only clipboard, validates endpoint/API key, POSTs to /v1/runs (send) or /v1/chat/completions (ask) with Bearer auth, Idempotency-Key, optional X-Hermes-Session-Key
+- lib/hermes-client.js holds transport-agnostic logic: request building, status→message mapping, one retry on 429/503 honoring Retry-After ≤5s with same key; timeouts and other 5xx never retried
+- Authorization header never logged; debug prints only method/url/body length/auth=set
+- Clipboard is only read, never written; failures preserve original text
+- Config.plist gained contract options: conversation, mode, replyDisplay, stripWhitespace, model, provider, timeoutSeconds
+- 401 → settingsRequiredError (settings UI); feedback: send → showSuccess, ask → bar/paste/copy/silent per replyDisplay
+- Transport uses PopClip-bundled axios over XMLHttpRequest, injected into sendRequest for testability
+- Tests: 37/37 pass with mock server (31 without), plist schema PASS, both JS files pass node --check
+- Left for followup: macOS PopClip E2E matrix (t_cfb53eb2), user-facing README (t_73196033), Hermes API server deployment (INTEGRATION.md)
+
+## Concepts
+- PopClip extension
+- Idempotency-Key
+- retry with Retry-After
+- redacted logging
+- transport injection for testability
+
+## Files
+- `Hermes.popclipext/hermes.js`
+- `Hermes.popclipext/lib/hermes-client.js`
+- `Hermes.popclipext/Config.plist`
+- `Hermes.popclipext/README.md`
+- `tools/smoke-test.js`
+- `tools/validate-config.py`
+- `tools/mock_hermes.py`
+- `Hermes.popclipext.zip`
+
+_Importance: 8 · Confidence: 1_

@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Add Kilo to service provider list in config.py
+description: Docstring updated to include Kilo alongside OpenRouter and Vercel
 resource: agentmemory://observation/obs_mxw0xof8_48bea103aa95
-tags: ["observation"]
+tags: ["provider resolution", "service routing", "Kilo provider", "file_edit"]
 timestamp: 2026-12-20T15:51:56.132939+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":44,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_26520b2635cf","tool_input":{"new_string":"    Through OpenRouter, Vercel or Kilo the service is the model's company.\"\"\"","old_string":"    Through OpenRouter or Vercel the service is the model's company.\"\"\"","path":"/Us…
+A docstring in config.py was updated to recognize Kilo as a service where the service is the model's company, alongside OpenRouter and Vercel. This reflects expanded support for Kilo as a routing provider in the provider resolution logic.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File edited: /Users/davec/Work/freefall/src/freefall/config.py
+- Changed text from "Through OpenRouter or Vercel the service is the model's company." to "Through OpenRouter, Vercel or Kilo the service is the model's company."
+- Context involves provider resolution logic comparing user config vs app provider via _service()
+
+## Concepts
+- provider resolution
+- service routing
+- Kilo provider
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/config.py`
+
+_Importance: 4 · Confidence: 1_

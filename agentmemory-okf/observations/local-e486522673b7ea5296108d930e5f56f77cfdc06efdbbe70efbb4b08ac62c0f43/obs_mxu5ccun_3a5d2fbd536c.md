@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List cron jobs from Hermes system config
+description: Terminal python command read jobs.json and printed job details
 resource: agentmemory://observation/obs_mxu5ccun_3a5d2fbd536c
-tags: ["observation"]
+tags: ["cron job", "system profile", "JSON config", "terminal command execution", "commandrun"]
 timestamp: 2026-12-19T08:19:47.087347+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":188,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_8b2d90dab88848c4f6f7961a","tool_input":{"command":"cd /home/davec && python3 -c \"\nimport json\nd=json.load(open('/home/davec/.hermes/profiles/systems/cron/jobs.json')); jobs=d if isinstance(d,list) else d.get('jobs',d)\npr…
+A terminal command inspected the Hermes cron job configuration stored in jobs.json. It returned a single enabled monthly backup system check job scheduled for the 15th of each month at 10:00, confirming the job exists and is active.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Executed python3 to load /home/davec/.hermes/profiles/systems/cron/jobs.json and iterate jobs
+- Found 1 cron job: id 90fe00e4e84b, enabled True, name backup-system-monthly-check
+- Schedule: kind cron, expr 0 10 15 * * *, display 0 10 15 * * * (monthly on 15th at 10:00)
+- Exit code 0, no error; command was flagged for -c script execution and auto-approved by saved 'always' approval
+
+## Concepts
+- cron job
+- system profile
+- JSON config
+- terminal command execution
+
+## Files
+- `/home/davec/.hermes/profiles/systems/cron/jobs.json`
+
+_Importance: 3 · Confidence: 1_

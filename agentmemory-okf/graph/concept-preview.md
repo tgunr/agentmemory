@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: Preview
+title: --preview
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.193Z
+timestamp: 2026-12-24T10:53:01.003Z
 source: agentmemory
-graph_id: gn_mwtz2aax_503cb9bc600d
+graph_id: gn_my1g0o97_7ad110ee9c2c
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `status`: unsupported flag for himalaya message read

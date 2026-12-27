@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Triage
+title: triage
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.716Z
+timestamp: 2026-12-23T00:49:42.082Z
 source: agentmemory
-graph_id: gn_mwtz0chp_39879e4d15c8
+graph_id: gn_mxzf0ybm_83f9fe978196
 ---
 # Node
 

@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_write
+title: Skill manage wrote AI product image generation guide
+description: references/ai-product-images.md via media-tools skill
 resource: agentmemory://observation/obs_mxm1r1f7_bf8ab098cacc
-tags: ["observation"]
+tags: ["AI product image generation", "fal.ai backend", "prompt engineering for product photography", "lettering failure modes", "contact sheet review workflow", "honesty constraint (AI mockups vs real photos)", "file_write"]
 timestamp: 2026-12-13T16:17:04.243120+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":50,"error_message":null,"is_error":false,"status":"ok","task_id":"10bcee23-e6f6-4331-a915-80cf1c4a7e6a","tool_call_id":"call_01a27031772c743180a20382","tool_input":{"operations":[{"action":"write_file","file_content":"# AI Product & Mockup Images (`image_generate`)\n\nHow to get usable photoreal product/category shots from the built-in `image_generate`\ntool (fal.ai backend). Used …
+A skill_manage operation created a markdown reference guide for generating AI product images using the fal.ai backend. The document details prompt engineering best practices, common failure modes (especially garbled text), a contact-sheet review workflow using PIL, web export specifications, and an honesty constraint requiring AI mockups to be replaced with real photos before paid promotion.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_manage, action: write_file, status: ok
+- File path: references/ai-product-images.md
+- Skill name: media-tools
+- Guide covers fal.ai-backed image_generate prompting for photoreal product/category shots
+- Topics: prompt shape (subject/setting/light/grade), lettering failure modes, contact sheet review workflow, web sizing (center-crop to 1.35, ~1400px wide, progressive JPEG ~85), editing existing images via image_url, honesty constraint
+- Tool call duration: 50 ms, no error
+
+## Concepts
+- AI product image generation
+- fal.ai backend
+- prompt engineering for product photography
+- lettering failure modes
+- contact sheet review workflow
+- honesty constraint (AI mockups vs real photos)
+
+## Files
+- `references/ai-product-images.md`
+
+_Importance: 4 · Confidence: 1_

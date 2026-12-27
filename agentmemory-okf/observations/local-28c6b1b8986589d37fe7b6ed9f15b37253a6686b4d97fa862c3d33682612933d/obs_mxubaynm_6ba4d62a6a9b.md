@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: WebFetch
+title: PopClip config format documentation fetched
+description: Reading https://www.popclip.app/dev/config
 resource: agentmemory://observation/obs_mxubaynm_6ba4d62a6a9b
-tags: ["observation"]
+tags: ["PopClip extension config", "YAML 1.2", "localized strings", "webfetch"]
 timestamp: 2026-12-19T11:06:39.730595+00:00
 source: agentmemory
 session_id: local-28c6b1b8986589d37fe7b6ed9f15b37253a6686b4d97fa862c3d33682612933d
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1293,"error_message":null,"is_error":false,"status":"ok","task_id":"6e4e76fb-812b-40d9-81bf-159287c396ea","tool_call_id":"call_9bd827c247ba2bc4f5317820","tool_input":{"code":"# Reading PopClip config + action properties docs\nfor url in [\"https://www.popclip.app/dev/config\", \"https://www.popclip.app/dev/actions\", \"https://www.popclip.app/dev/top-level-properties\"]:\n    goto_…
+Fetched the PopClip config format documentation. The page confirms three supported config formats with YAML recommended, describes file naming conventions, YAML 1.2 parsing, and localized string handling. Output was truncated before covering action properties and top-level properties pages.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- PopClip extensions are defined by a configuration dictionary provided via snippet or package
+- Supported config formats: YAML (recommended), JSON, plist
+- YAML config file must be named Config.yaml; JSON config file must be named Config.json
+- PopClip's YAML parser expects YAML 1.2
+- Localized string fields may be a plain string or a dictionary mapping language codes to strings
+- Localized dictionaries require an en fallback string
+- Example extension config shown for Yoink (at.EternalStorms.Yoink.PopClipExtension)
+
+## Concepts
+- PopClip extension config
+- YAML 1.2
+- localized strings
+
+_Importance: 4 · Confidence: 1_

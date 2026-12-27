@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: Hermes Kanban
+title: Hermes kanban
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-17T07:12:37.939Z
+timestamp: 2026-12-23T14:30:34.698Z
 source: agentmemory
-graph_id: gn_mxpcxyco_67955acd8111
+graph_id: gn_my01vsp3_1a7d2020df2a
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `role`: task orchestration and management

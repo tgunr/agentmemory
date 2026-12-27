@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: DXF vector files skill overview
+description: ezdxf-based inspection, colorization, and rendering of DXF drawings
 resource: agentmemory://observation/obs_mx9a02ac_d4dba30075d3
-tags: ["observation"]
+tags: ["ezdxf", "DXF colorization", "CAD vector drawings", "matplotlib Agg backend", "discovery"]
 timestamp: 2026-12-04T17:47:01.908758+00:00
 source: agentmemory
 session_id: local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":233,"error_message":null,"is_error":false,"status":"ok","task_id":"9fcff2af-36b2-4176-967e-72328b0a485f","tool_call_id":"call_MPvgZtLiaIEVvlPUCno1W0zp","tool_input":{"name":"dxf-vector-files"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"dxf-vector-files\", \"description\": \"Colorize DXF drawings with ezdxf; detect DXF-as-image.\", \"tags\": [\"dxf\", \"…
+Viewed the dxf-vector-files skill, which documents the full workflow for inspecting, colorizing, and rendering DXF vector drawings with ezdxf. Key guidance includes identifying DXF-as-image uploads, per-entity true-color colorization schemes, dark-background previews, round-trip verification, and non-destructive variant delivery.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill "dxf-vector-files" v1.0.0 by hermes-curator; tags: dxf, ezdxf, cad, vector, colorize, preview
+- Chat uploads land in /Users/davec/.hermes/images/ with image extensions regardless of true file type; always run `file` and `head` to identify DXF before image tools
+- Workflow: survey entity types via ezdxf Counter, colorize per entity with true color (rgb2int), preview via ezdxf.addons.drawing or flattened splines in matplotlib
+- Render on dark background when source colors are light; verify round-trip by re-reading saved DXF
+- Deliver variants as <name>_colorized_<scheme>.dxf alongside source; never modify original
+- Headless batch rendering uses matplotlib Agg backend before importing pyplot
+
+## Concepts
+- ezdxf
+- DXF colorization
+- CAD vector drawings
+- matplotlib Agg backend
+
+## Files
+- `/Users/davec/.hermes/images/`
+
+_Importance: 4 · Confidence: 1_

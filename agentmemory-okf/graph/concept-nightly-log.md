@@ -3,7 +3,7 @@ type: GraphConcept
 title: nightly log
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T09:49:25.612Z
+timestamp: 2026-12-27T09:25:59.035Z
 source: agentmemory
 graph_id: gn_mxx3fca4_c7240d82f0c1
 ---

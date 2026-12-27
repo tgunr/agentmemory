@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Gateway restart API call returned 401 session expired
+description: POST /api/gateway/restart on 127.0.0.1:9120
 resource: agentmemory://observation/obs_mxyffkli_08f602f6d7ec
-tags: ["observation"]
+tags: ["session authentication", "gateway restart", "401 unauthorized", "commandrun"]
 timestamp: 2026-12-22T08:13:17.958824+00:00
 source: agentmemory
 session_id: local-b04bac732b44aa80d85598403a98d8d3023ea7fb38f0f3af30cdaf65f76145c0
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":188,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b04bac732b44aa80d85598403a98d8d3023ea7fb38f0f3af30cdaf65f76145c0","tool_call_id":"call_22747393dad57041c1b1758d","tool_input":{"command":"TOKEN=$(cat ~/.hermes/webapp/session-token); curl -s -m 30 -i -X POST -H \"Authorization: Bearer $TOKEN\" -H \"Origin: http://127.0.0.1:9120\" -H \"Host: 127.0.0.1:9120\" ht…
+A gateway restart was attempted via the local webapp API using a bearer token from ~/.hermes/webapp/session-token, but the server rejected it as an expired/invalid session. The token likely needs refreshing (re-login) before the restart endpoint can be invoked.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command read session token from ~/.hermes/webapp/session-token and POSTed to http://127.0.0.1:9120/api/gateway/restart
+- Response: HTTP/1.1 401 Unauthorized, error session_expired, reason invalid_or_expired_session
+- curl exit code 0 (request completed but HTTP auth failed)
+- Server: uvicorn on port 9120 with CORS origin http://127.0.0.1:9120
+
+## Concepts
+- session authentication
+- gateway restart
+- 401 unauthorized
+
+## Files
+- `~/.hermes/webapp/session-token`
+
+_Importance: 4 · Confidence: 1_

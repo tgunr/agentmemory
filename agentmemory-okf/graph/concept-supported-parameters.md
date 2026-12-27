@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: supported parameters
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-12-22T15:50:36.647Z
+source: agentmemory
+graph_id: gn_mxyvrofg_69821cea72d5
+---
+# Node
+
+- **Type:** concept

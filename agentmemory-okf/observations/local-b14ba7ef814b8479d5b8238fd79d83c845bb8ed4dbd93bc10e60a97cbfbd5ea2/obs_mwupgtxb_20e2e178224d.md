@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Disable automatic memory compression in agentmemory config
+description: Updated ~/.agentmemory/.env and created a backup
 resource: agentmemory://observation/obs_mwupgtxb_20e2e178224d
-tags: ["observation"]
+tags: ["agentmemory configuration", "environment variables", "memory compression", "file_edit"]
 timestamp: 2026-11-24T13:03:25.823902+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":290,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-41c64766-8c81-4aef-a7dc-a0a37be52951","tool_input":{"command":"sed -i.bak -E 's/^AGENTMEMORY_AUTO_COMPRESS=.*$/AGENTMEMORY_AUTO_COMPRESS=false/' ~/.agentmemory/.env && grep '^AGENTMEMORY_AUTO_COMPRESS=' ~/.agentmemory/.env &…
+The terminal command edited the agentmemory environment file to disable automatic compression, while preserving the original configuration as ~/.agentmemory/.env.bak. This changes memory behavior so observations are no longer auto-compressed.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Set AGENTMEMORY_AUTO_COMPRESS=false in ~/.agentmemory/.env
+- Created backup at ~/.agentmemory/.env.bak
+- Command completed successfully with exit code 0
+
+## Concepts
+- agentmemory configuration
+- environment variables
+- memory compression
+
+## Files
+- `~/.agentmemory/.env`
+- `~/.agentmemory/.env.bak`
+
+_Importance: 4 · Confidence: 1_

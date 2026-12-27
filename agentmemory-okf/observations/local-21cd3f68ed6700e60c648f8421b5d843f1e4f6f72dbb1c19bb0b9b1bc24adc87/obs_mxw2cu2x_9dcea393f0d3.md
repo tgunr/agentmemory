@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: HTML link extraction test on fixture page
+description: Validated html_extract link scoring on tests/fixtures/page.html
 resource: agentmemory://observation/obs_mxw2cu2x_9dcea393f0d3
-tags: ["observation"]
+tags: ["HTML extraction", "link scoring", "boilerplate detection", "main content detection", "commandrun"]
 timestamp: 2026-12-20T16:31:42.921033+00:00
 source: agentmemory
 session_id: local-21cd3f68ed6700e60c648f8421b5d843f1e4f6f72dbb1c19bb0b9b1bc24adc87
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":325,"error_message":null,"is_error":false,"status":"ok","task_id":"3eee67bf-4fc3-4fe1-ae29-a918ecec4ac1","tool_call_id":"call_14905d9fede387901b12ba8a","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_a432cdc0 && python3 - <<'EOF'\nfrom opportunity_scanner.html_extract import extract_html\npage = extract_html(open('tests/fixtures/page.html').read(), base_url='htt…
+Ran the opportunity_scanner HTML extractor against a fixture page to verify link classification. Main-content blog posts scored highly and were marked in_main, while navigation, footer, sidebar promo, and privacy links were correctly flagged as boilerplate with negative/low scores.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran extract_html on tests/fixtures/page.html with base_url https://shop.example/notes
+- Three main-content blog links scored 7.0-8.0 with in_main=True and boilerplate=False
+- Seven boilerplate links (nav, tags, footer, sidebar promo, privacy) scored -7.5 to 2.0 with in_main=False and boilerplate=True
+- Exit code 0, no errors
+
+## Concepts
+- HTML extraction
+- link scoring
+- boilerplate detection
+- main content detection
+
+## Files
+- `opportunity_scanner/html_extract.py`
+- `tests/fixtures/page.html`
+
+_Importance: 4 · Confidence: 1_

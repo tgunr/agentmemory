@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: ~/hermes/kanban/boards/defaultboard.json
+title: ~/.hermes/kanban/boards/default/board.json
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:42.746Z
+timestamp: 2026-12-23T13:29:50.129Z
 source: agentmemory
-graph_id: gn_mwtz09fe_de3e95c4ab64
+graph_id: gn_my066hpu_fe29ca56c885
 ---
 # Node
 

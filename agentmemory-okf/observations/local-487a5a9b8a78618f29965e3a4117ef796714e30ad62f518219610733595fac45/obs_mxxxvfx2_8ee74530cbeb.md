@@ -1,17 +1,26 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked hermes sessions list help
+description: Discovered available CLI filters for listing sessions
 resource: agentmemory://observation/obs_mxxxvfx2_8ee74530cbeb
-tags: ["observation"]
+tags: ["CLI session management", "hermes sessions", "commandrun"]
 timestamp: 2026-12-22T00:01:45.302291+00:00
 source: agentmemory
 session_id: local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2606,"error_message":null,"is_error":false,"status":"ok","task_id":"local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45","tool_call_id":"call_2e0fe44b2b248e61b8c92c63","tool_input":{"command":"hermes sessions list --help 2>&1 | head -50","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"usage: hermes sessions list [-h] [--source SOURCE] [--all] […
+Ran the hermes sessions list help to discover filtering options. The command supports source filtering, showing all sources, limiting results, and workspace-based filtering by path or basename.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: hermes sessions list --help
+- Options: --source SOURCE (filter by source like cli, telegram, discord), --all (show all sources incl. cron, webhook, push, kanban, tool, one-shot and empty sessions), --limit LIMIT (max sessions), --workspace NEEDLE (filter by git repo root or project dir via path substring or basename)
+- Exit code: 0, no error
+
+## Concepts
+- CLI session management
+- hermes sessions
+
+_Importance: 2 · Confidence: 1_

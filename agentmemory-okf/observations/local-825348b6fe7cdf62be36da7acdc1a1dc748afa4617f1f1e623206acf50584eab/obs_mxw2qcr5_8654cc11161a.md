@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Freefall/Kilo config and keychain verification
+description: Terminal command checked macOS defaults and keychain for AI provider settings
 resource: agentmemory://observation/obs_mxw2qcr5_8654cc11161a
-tags: ["observation"]
+tags: ["macOS defaults", "macOS keychain", "AI provider configuration", "Kilo", "Freefall", "commandrun"]
 timestamp: 2026-12-20T16:42:13.649581+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":716,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-4d65d62106ff45a2837c9c9d54215a24","tool_input":{"command":"pgrep -lf -i freefall | head -3; echo \"=== defaults provider ===\"; defaults read ai.freefall.app provider 2>/dev/null; defaults read ai.freefall.app model…
+A terminal command verified the Freefall/Kilo AI configuration on macOS by reading user defaults for provider and model and confirming a keychain entry for KILO_API_KEY under service ai.freefall.app. The command completed successfully with exit code 0, confirming both configuration defaults and stored credentials are present.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command checked for freefall processes and read ai.freefall.app defaults for provider and model
+- defaults provider returned "Kilo" and model returned "kilo-auto/efficient"
+- Keychain generic password exists: class "genp", acct "KILO_API_KEY", svce "ai.freefall.app"
+- Command exit code 0, status ok, no error
+
+## Concepts
+- macOS defaults
+- macOS keychain
+- AI provider configuration
+- Kilo
+- Freefall
+
+_Importance: 4 · Confidence: 1_

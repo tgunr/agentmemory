@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Library/Caches/ms-playwright
+title: ~/Library/Caches/ms-playwright
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:24.727Z
+timestamp: 2026-12-25T12:25:33.978Z
 source: agentmemory
-graph_id: gn_mwtyzviv_8000bf0ddf15
+graph_id: gn_my2yrjmj_ee1fe79ea943
 ---
 # Node
 

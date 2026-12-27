@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check Ollama version, models, and storage usage
+description: Local Ollama instance and installed embedding models
 resource: agentmemory://observation/obs_mxucsk09_d79d8a0563ef
-tags: ["observation"]
+tags: ["Ollama", "embedding models", "commandrun"]
 timestamp: 2026-12-19T11:48:20.169460+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1040,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_53c3be77f0d47bbb2908ff6d","tool_input":{"command":"ollama --version; curl -s -m 5 http://localhost:11434/api/tags | python3 -c 'import sys,json; print([m[\"name\"] for m in json.load(sys.stdin)[\"models\"]])'; df -h /usr/sh…
+The command checked the local Ollama installation and confirmed version 0.9.6 with three embedding models installed. It also reported filesystem capacity and used space for the Ollama and home directories.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Ollama version is 0.9.6
+- Installed models: qwen3-embedding:latest (4.7 GB), nomic-embed-text:latest (274 MB), mxbai-embed-large:latest (669 MB)
+- /beta/ai/ollama filesystem size is 1.2T with 6.4G used and 1.2T available
+- /home/davec filesystem size is 3.8T with 457G used and 3.3T available
+
+## Concepts
+- Ollama
+- embedding models
+
+_Importance: 3 · Confidence: 1_

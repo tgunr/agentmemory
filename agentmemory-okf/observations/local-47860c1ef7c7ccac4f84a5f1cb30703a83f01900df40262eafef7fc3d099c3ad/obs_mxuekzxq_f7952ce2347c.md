@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Inspected README.md line 81 with hex dump
+description: Checked for hidden characters in popclip-hermes README.md
 resource: agentmemory://observation/obs_mxuekzxq_f7952ce2347c
-tags: ["observation"]
+tags: ["hex dump inspection", "README documentation", "fileread"]
 timestamp: 2026-12-19T12:38:26.798243+00:00
 source: agentmemory
 session_id: local-47860c1ef7c7ccac4f84a5f1cb30703a83f01900df40262eafef7fc3d099c3ad
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":109,"error_message":null,"is_error":false,"status":"ok","task_id":"95b237b5-d313-4eeb-abc6-383bc93ac0d7","tool_call_id":"call_6eaa57d277e0d56b9f625285","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_73196033 && sed -n '81p' popclip-hermes/README.md | xxd | head -6"},"tool_name":"terminal","tool_output":"{\"output\": \"00000000: 332e 202a 2a42 7569 6c64 2e2a 2a2…
+A hex dump of line 81 of the popclip-hermes README.md was inspected, likely to verify encoding or hidden characters. The line describes a build step involving a JSON body with Authorization Bearer token and an Idempotency-Key header.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran sed -n '81p' on popclip-hermes/README.md piped through xxd
+- Line 81 contains: "3. **Build.** JSON body, `Authorization: Bearer ...`, a fresh `Idempotency-Key`."
+- Exit code 0, no errors
+- File path: /home/davec/.hermes/kanban/workspaces/t_73196033/popclip-hermes/README.md
+
+## Concepts
+- hex dump inspection
+- README documentation
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_73196033/popclip-hermes/README.md`
+
+_Importance: 2 · Confidence: 1_

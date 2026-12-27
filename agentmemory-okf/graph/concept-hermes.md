@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: ~/.hermes
+title: .hermes
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T23:49:25.343Z
+timestamp: 2026-12-24T07:29:23.692Z
 source: agentmemory
-graph_id: gn_mxxxfkyo_45b877b7a47d
+graph_id: gn_my18qtbg_e4170c5b4cb2
 ---
 # Node
 

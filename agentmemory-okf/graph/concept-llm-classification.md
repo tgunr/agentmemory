@@ -3,7 +3,7 @@ type: GraphConcept
 title: LLM classification
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T16:49:48.934Z
+timestamp: 2026-12-27T02:25:05.737Z
 source: agentmemory
 graph_id: gn_mxxifypz_3ebf3dab7ca2
 ---

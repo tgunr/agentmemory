@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Created and switched to git branch 'compatible'
+description: Terminal command in /Users/davec/Work/freefall
 resource: agentmemory://observation/obs_mxw0pyci_8c0dcafc8cba
-tags: ["observation"]
+tags: ["git branch", "git switch", "version control", "commandrun"]
 timestamp: 2026-12-20T15:45:55.746526+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":180,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-7fdbdeb5f1de42149268243c27d25da8","tool_input":{"command":"cd /Users/davec/Work/freefall && git branch --list compatible; git switch -c compatible main && git status -sb | head -2 && git log -1 --oneline"},"tool_nam…
+A terminal command created and switched to a new git branch named 'compatible' based on main in the freefall repository. The operation succeeded, leaving the working tree on commit 67d3757 which describes background open behavior for the app.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Created new branch 'compatible' from main using git switch -c
+- Repository working directory: /Users/davec/Work/freefall
+- Current commit: 67d3757 "Background open tells the model the app stays behind; an everyday requests bench"
+- Command exit code 0, no error, status ok
+
+## Concepts
+- git branch
+- git switch
+- version control
+
+## Files
+- `/Users/davec/Work/freefall`
+
+_Importance: 4 · Confidence: 1_

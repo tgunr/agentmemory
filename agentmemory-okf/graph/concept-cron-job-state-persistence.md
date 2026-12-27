@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: cron job state persistence
+title: Cron job state persistence
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T02:49:24.610Z
+timestamp: 2026-12-24T23:52:51.814Z
 source: agentmemory
-graph_id: gn_mxy3v1qb_2f83239af38e
+graph_id: gn_my27vk9y_572da1455174
 ---
 # Node
 

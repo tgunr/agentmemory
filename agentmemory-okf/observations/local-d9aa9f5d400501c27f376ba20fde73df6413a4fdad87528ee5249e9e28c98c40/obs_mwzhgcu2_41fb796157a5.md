@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Verified BTT F1 trigger still exists
+description: osascript query confirmed key code 122 maps to Categorize Panel Voice app
 resource: agentmemory://observation/obs_mwzhgcu2_41fb796157a5
-tags: ["observation"]
+tags: ["BetterTouchTool", "AppleScript", "osascript", "macOS keyboard shortcut", "automation verification", "commandrun"]
 timestamp: 2026-11-27T21:17:57.626593+00:00
 source: agentmemory
 session_id: local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1503,"error_message":null,"is_error":false,"status":"ok","task_id":"local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40","tool_call_id":"toolu_vrtx_01XQdi1M4cBFzLTcqNA1fYq7","tool_input":{"command":"# Check if the BTT trigger still exists\nosascript -e 'tell application \"BetterTouchTool\" to get_triggers' 2>&1 | python3 -c \"\nimport json, sys\ndata = json.load(…
+A terminal command used osascript and Python to query BetterTouchTool triggers and confirmed an F1 keyboard shortcut still exists. The trigger launches the Categorize Panel Voice application, verifying voice panel automation remains configured. The command ran successfully with exit code 0 and was auto-approved.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- F1 trigger (BTTShortcutKeyCode 122) found in BetterTouchTool
+- Trigger UUID: 4A79BB84-BE60-4D4A-A62E-4E76D53D63D8
+- Action script launches "$HOME/Applications/Categorize Panel Voice.app"
+- Total BTT triggers: 74
+- Command exit code: 0, no error
+- Auto-approved via saved 'always' approval
+
+## Concepts
+- BetterTouchTool
+- AppleScript
+- osascript
+- macOS keyboard shortcut
+- automation verification
+
+_Importance: 3 · Confidence: 1_

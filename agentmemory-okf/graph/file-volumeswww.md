@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Volumes/www/
+title: /Volumes/www
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:31.469Z
+timestamp: 2026-12-25T14:26:24.678Z
 source: agentmemory
-graph_id: gn_mwtz00q5_defc7b3054d4
+graph_id: gn_my332yaw_2e87539b0edf
 ---
 # Node
 

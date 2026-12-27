@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Sanoid Syncoid monitoring
+title: Sanoid syncoid monitoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T07:49:18.426Z
+timestamp: 2026-12-23T10:29:28.474Z
 source: agentmemory
-graph_id: gn_mxyekpui_310d658421c9
+graph_id: gn_mxzzqjoa_58f3fced467c
 ---
 # Node
 

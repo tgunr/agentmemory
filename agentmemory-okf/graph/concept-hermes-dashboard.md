@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: hermes dashboard
+title: Hermes dashboard
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:45:38.323Z
+timestamp: 2026-12-25T20:25:16.448Z
 source: agentmemory
-graph_id: gn_mwtyzrrr_076f86c60c7d
+graph_id: gn_my3fwgbl_07e9f91c1774
 ---
 # Node
 

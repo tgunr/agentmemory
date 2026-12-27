@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: FFmpeg
+title: ffmpeg
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:18.787Z
+timestamp: 2026-12-25T14:27:12.882Z
 source: agentmemory
-graph_id: gn_mwtyzvnp_f95433492742
+graph_id: gn_my01vsp5_6825f8684bdd
 ---
 # Node
 

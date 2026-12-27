@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Viewed google-workspace daily brief skill reference
+description: references/daily-brief.md via skill_view tool
 resource: agentmemory://observation/obs_mxxcf4nf_3df5e91c1817
-tags: ["observation"]
+tags: ["daily brief procedure", "Gmail Calendar integration", "skill reference", "fileread"]
 timestamp: 2026-12-21T14:01:12.267605+00:00
 source: agentmemory
 session_id: local-f79cf6366e27d1f6b2560adf9cb6adb7c4262d1edb8d43df7d192f5357a8fa14
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":254,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:47af670df0da40da89c88de894dcf79f","tool_call_id":"call_f8a027fbd7e14fd989e14af56427552b","tool_input":{"file_path":"references/daily-brief.md","name":"google-workspace"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"google-workspace\", \"file\": \"references/daily-brief.md…
+The agent viewed the google-workspace skill reference at references/daily-brief.md, which defines a procedure for composing action-oriented daily briefs from Gmail and Google Calendar. The reference covers calendar fetching, Gmail thread linking by participant/subject/project, brief composition ranking by consequence, pitfalls around timezone handling and tentative meetings, and a verification checklist requiring user approval before any mutations.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: google-workspace
+- File: references/daily-brief.md
+- Tool: skill_view, status: ok, duration: 254ms
+- Procedure defines 6 steps: resolve day/identity, fetch calendar events, fetch Gmail threads, link mail to meetings, build brief, offer bounded actions
+- Uses half-open window [day_start, next_day_start) in account timezone
+- Brief order: schedule at a glance, conflicts/tight transitions, meetings requiring preparation, urgent mail/deadlines, follow-ups owed, waiting on others, data coverage failures
+- Credit: Ben Barclay (benbarclay)
+- Verification requires no mutation without presentation and approval; approved writes must be read back
+
+## Concepts
+- daily brief procedure
+- Gmail Calendar integration
+- skill reference
+
+## Files
+- `references/daily-brief.md`
+
+_Importance: 3 · Confidence: 1_

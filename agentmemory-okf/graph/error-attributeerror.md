@@ -3,7 +3,7 @@ type: GraphError
 title: AttributeError
 description: AgentMemory graph node (error)
 tags: ["error"]
-timestamp: 2026-12-17T00:50:34.949Z
+timestamp: 2026-12-23T22:29:33.651Z
 source: agentmemory
 graph_id: gn_mxp8p8ua_79528ddc463d
 ---

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: last-run timestamp tracking
+title: Last run timestamp tracking
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T17:49:28.503Z
+timestamp: 2026-12-25T17:25:17.637Z
 source: agentmemory
-graph_id: gn_mxxkkoqf_bd85ddf30c20
+graph_id: gn_my39gzwm_39aef7a53f8f
 ---
 # Node
 

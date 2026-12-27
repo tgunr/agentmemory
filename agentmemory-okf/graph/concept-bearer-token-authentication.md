@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Bearer token authentication
+title: bearer token authentication
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T14:49:45.081Z
+timestamp: 2026-12-26T10:25:14.199Z
 source: agentmemory
-graph_id: gn_mwtz26xl_427a901736aa
+graph_id: gn_my49wnh3_6505e8a7e756
 ---
 # Node
 

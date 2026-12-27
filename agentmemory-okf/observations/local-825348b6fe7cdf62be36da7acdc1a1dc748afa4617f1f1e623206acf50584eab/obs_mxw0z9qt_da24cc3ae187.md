@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Grep search for KeyCheckPhase usage in FreefallApp onboarding
+description: Ran in /Users/davec/Work/freefall/app; searched Sources/FreefallApp/*.swift excluding OnboardingAgentStep
 resource: agentmemory://observation/obs_mxw0z9qt_da24cc3ae187
-tags: ["observation"]
+tags: ["Swift property declarations", "KeyCheckPhase state enum", "onboarding flow state management", "commandrun"]
 timestamp: 2026-12-20T15:53:10.421366+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":104,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-dafd72b11c2143eda0de498929cd8ab6","tool_input":{"command":"cd /Users/davec/Work/freefall/app && grep -rn \"KeyCheckPhase\\|keyCheck ==\\|Check and save\\|KeyCheck\\.\" Sources/FreefallApp/*.swift | grep -v Onboardin…
+A terminal grep command searched Swift sources for KeyCheckPhase references in the FreefallApp onboarding code. It found three declarations of a keyCheck property typed as KeyCheckPhase initialized to .idle across OnboardingRender.swift and OnboardingView.swift, indicating a shared onboarding state-management pattern.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: grep -rn "KeyCheckPhase\|keyCheck ==\|Check and save\|KeyCheck\." Sources/FreefallApp/*.swift | grep -v OnboardingAgentStep | head -20
+- Match 1: Sources/FreefallApp/OnboardingRender.swift:20: var keyCheck: KeyCheckPhase = .idle
+- Match 2: Sources/FreefallApp/OnboardingView.swift:24: @ViewState var keyCheck: KeyCheckPhase = .idle
+- Match 3: Sources/FreefallApp/OnboardingView.swift:45: previewGrants: [Bool]? = nil, speechPreview: SpeechInstall? = nil, keyCheck: KeyCheckPhase = .idle,
+- Exit code 0, status ok, no error; duration 104ms
+
+## Concepts
+- Swift property declarations
+- KeyCheckPhase state enum
+- onboarding flow state management
+
+## Files
+- `Sources/FreefallApp/OnboardingRender.swift`
+- `Sources/FreefallApp/OnboardingView.swift`
+
+_Importance: 3 · Confidence: 1_

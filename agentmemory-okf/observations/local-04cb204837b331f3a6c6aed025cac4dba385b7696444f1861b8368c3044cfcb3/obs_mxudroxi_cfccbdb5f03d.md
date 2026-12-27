@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Grep originalLoad in smoke-test.js
+description: Inspected axios module replacement logic in the smoke test
 resource: agentmemory://observation/obs_mxudroxi_cfccbdb5f03d
-tags: ["observation"]
+tags: ["Node.js module mocking", "require cache invalidation", "axios transport replacement", "commandrun"]
 timestamp: 2026-12-19T12:15:39.510378+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":259,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_98dcf89c51188b92ac877acf","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_910c8483 && grep -n \"const originalLoad\" -B2 -A 8 tools/smoke-test.js"},"tool_name":"terminal","tool_output":"{\"output\": \"115-\\n116-  // Replace the bundled \…
+The grep output shows how the smoke test replaces the bundled axios module for one run by overriding Node's Module._load and clearing the library require cache. This is relevant when debugging module mocking or test isolation in the PopClip JavaScript action.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command searched for "const originalLoad" in /home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js
+- Lines 117-121 monkeypatch Module._load to return a transport object when request is "axios"
+- Line 122 deletes the cached LIB module before requiring it again
+
+## Concepts
+- Node.js module mocking
+- require cache invalidation
+- axios transport replacement
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js`
+
+_Importance: 4 · Confidence: 1_

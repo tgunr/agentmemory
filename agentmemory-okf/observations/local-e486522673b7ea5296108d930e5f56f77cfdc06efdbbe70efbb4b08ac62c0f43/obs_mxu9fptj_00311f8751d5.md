@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check process runtime and indexed document count
+description: Terminal command executed in /home/davec
 resource: agentmemory://observation/obs_mxu9fptj_00311f8751d5
-tags: ["observation"]
+tags: ["process monitoring", "JSON indexed documents", "terminal command execution", "commandrun"]
 timestamp: 2026-12-19T10:14:22.327414+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":387,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_124df61b5b995976fe5ea4a6","tool_input":{"command":"cd /home/davec && ps -p 2789466 -o pid,etime --no-headers; python3 -c \"\nimport json; print('indexed docs:', len(json.load(open('/home/davec/data/okf/indexed.json'))))\""},…
+A terminal command checked the elapsed runtime of process 2789466 and counted indexed documents in a JSON file. The process has been running for 1 minute 39 seconds, and 529 indexed documents were found. Both operations completed without errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Process PID 2789466 has been running for 01:39 (1 minute 39 seconds)
+- Indexed documents count: 529 in /home/davec/data/okf/indexed.json
+- Command completed successfully with exit code 0 and no error
+- Command duration was 387ms
+
+## Concepts
+- process monitoring
+- JSON indexed documents
+- terminal command execution
+
+## Files
+- `/home/davec/data/okf/indexed.json`
+
+_Importance: 3 · Confidence: 1_

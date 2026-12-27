@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: OpenAI-compatible provider
+title: openai_compatible provider
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T16:50:46.588Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mxxf6kwp_47508add590c
+graph_id: gn_mxyvrofh_8d6dcb9dd948
 ---
 # Node
 

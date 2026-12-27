@@ -3,7 +3,7 @@ type: GraphFile
 title: references/himalaya.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T14:50:16.009Z
+timestamp: 2026-12-26T19:25:04.118Z
 source: agentmemory
 graph_id: gn_mwtz0308_4ea4b8a6002e
 ---
@@ -13,5 +13,5 @@ graph_id: gn_mwtz0308_4ea4b8a6002e
 
 ## Properties
 - `content`: Himalaya CLI documentation
-- `description`: Productivity-tools skill documentation for Himalaya Email CLI
+- `description`: Himalaya CLI reference markdown in productivity-tools catalog
 - `observation`: 6

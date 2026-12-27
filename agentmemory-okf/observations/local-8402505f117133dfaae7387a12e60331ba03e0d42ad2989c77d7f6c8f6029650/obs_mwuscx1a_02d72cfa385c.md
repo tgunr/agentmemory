@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: AgentMemory upgrade procedure (7 steps)
+description: Reference doc for upgrading the agentmemory service via launchd
 resource: agentmemory://observation/obs_mwuscx1a_02d72cfa385c
-tags: ["observation"]
+tags: ["launchd service management", "AgentMemory upgrade procedure", "iii registry cache", "fileread"]
 timestamp: 2026-11-24T14:24:22.078806+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":329,"error_message":null,"is_error":false,"status":"ok","task_id":"0751993e-1776-48ff-8ed9-bb4ad2f6ae6f","tool_call_id":"call-c34d7145-16e0-456a-9367-41c75c1c2380","tool_input":{"file_path":"references/upgrade-procedure.md","name":"agent-memory-infrastructure"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"agent-memory-infrastructure\", \"file\": \"referen…
+Read the upgrade-procedure reference for the agent-memory-infrastructure skill. It documents the full 7-step process for stopping, upgrading, rebuilding, and restarting the agentmemory service, including Node PATH fixes and iii cache cleanup.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Service managed by launchd plist at ~/Library/LaunchAgents/com.github.agentmemory.plist
+- Upgrade requires stopping service, checking out v0.9.xx, rebuilding, cleaning iii registry cache, and restarting
+- iii-config.yaml is untracked and may be removed by git checkout; restore from references/iii-config-template.md
+- Node PATH must prefer .hermes/node/bin (Node 22) over /opt/homebrew/bin (Node 26) in plist and launchd-wrapper.sh using absolute paths
+- Health check endpoint is http://127.0.0.1:3111/agentmemory/health expecting health:200
+- 404 indicates worker not booted; inspect /tmp/agentmemory.stderr.log for state::list_keys or @iii-dev/helpers errors
+
+## Concepts
+- launchd service management
+- AgentMemory upgrade procedure
+- iii registry cache
+
+## Files
+- `references/upgrade-procedure.md`
+
+_Importance: 4 · Confidence: 1_

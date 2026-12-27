@@ -3,7 +3,7 @@ type: GraphPerson
 title: davec@carltontc.com
 description: AgentMemory graph node (person)
 tags: ["person"]
-timestamp: 2026-12-22T01:50:03.066Z
+timestamp: 2026-12-25T08:53:53.078Z
 source: agentmemory
 graph_id: gn_mxxxghd9_f233bee96991
 ---
@@ -12,4 +12,6 @@ graph_id: gn_mxxxghd9_f233bee96991
 - **Type:** person
 
 ## Properties
-- `role`: Email sender in Important-mail monitor summary
+- `description`: Frequent email sender identified in sender aggregation
+- `email`: davec@carltontc.com
+- `role`: Sender of recurring emails in default Himalaya inbox

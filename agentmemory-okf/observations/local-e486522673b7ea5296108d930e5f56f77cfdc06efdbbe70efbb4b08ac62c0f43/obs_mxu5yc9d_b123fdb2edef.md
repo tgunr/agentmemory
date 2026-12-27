@@ -1,17 +1,36 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Patched agentmemory-reorg-recovery skill with data migration pitfalls
+description: skill_manage patch added multi-section pitfalls to agentmemory-reorg-recovery
 resource: agentmemory://observation/obs_mxu5yc9d_b123fdb2edef
-tags: ["observation"]
+tags: ["AM data directory migration", "AGENTMEMORY_DATA_DIR", "mem%3A<scope>.bin store format", "engine-state.json", "skill patch", "zsh glob #", "file_edit"]
 timestamp: 2026-12-19T08:36:52.753312+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1561,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_0f9c4c21bebeda63a96a9196","tool_input":{"operations":[{"action":"patch","name":"agentmemory-reorg-recovery","new_string":"## Pitfalls\n- **Moving AM's data dir (Linux/iii compose):** the data path is baked into THREE places…
+A skill_manage patch operation added detailed pitfalls documentation to the agentmemory-reorg-recovery skill. The new content covers the three locations where the AM data directory path is configured, the binary trailer format of store files, rsync ownership requirements, and zsh globbing restrictions on # characters. This matters because moving AM's data directory incorrectly can corrupt index state or break service startup.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_manage, action: patch, name: agentmemory-reorg-recovery, success: true
+- AM data path is baked into three places: EnvironmentFile AGENTMEMORY_DATA_DIR, data/compose/worker-compose.yaml, and ~/.agentmemory/engine-state.json
+- Store is a directory of mem%3A<scope>.bin files containing JSON plus an 8-byte binary trailer (sequence number)
+- rsync --delete into a store directory requires chown -R davec:davec on the target first to avoid Permission denied
+- zsh treats # as a glob; inline comments must be avoided in pasted blocks
+- Task ID: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
+
+## Concepts
+- AM data directory migration
+- AGENTMEMORY_DATA_DIR
+- mem%3A<scope>.bin store format
+- engine-state.json
+- skill patch
+- zsh glob #
+
+## Files
+- `agentmemory-reorg-recovery`
+
+_Importance: 5 · Confidence: 1_

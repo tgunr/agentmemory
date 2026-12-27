@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Ran himalaya envelope list with invalid date argument
+description: Post-tool output from terminal command invoking himalaya CLI
 resource: agentmemory://observation/obs_mxxn3n6o_e18b6155cca0
-tags: ["observation"]
+tags: ["himalaya", "email CLI", "command-line argument parsing", "commandrun"]
 timestamp: 2026-12-21T19:00:12.192346+00:00
 source: agentmemory
 session_id: local-41d39e66a3489b9c7d8511937efb61ede10c6de6023835647314ffec8df59a5a
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":887,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e6b220a6c719404f9d40b47540541f9c","tool_call_id":"call_10b99ebea5b48c4c5dde780c","tool_input":{"command":"/opt/homebrew/bin/himalaya --version; echo \"---\"; /opt/homebrew/bin/himalaya envelope list --account default date 2026-12-21 2>&1 | head -60"},"tool_name":"terminal","tool_output":"{\"output\…
+The terminal hook recorded a command that first printed himalaya v2.1.0 version info and then tried to list envelopes for 2026-12-21 using a 'date' argument. The CLI rejected the command because 'envelope list' does not accept a positional date argument, though the shell command itself exited successfully.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- himalaya version is v2.1.0 built for macos aarch64
+- Enabled features include smtp, imap, jmap, gmail, m2dir, rustls-ring, msgraph, maildir, pimdir
+- Command attempted: /opt/homebrew/bin/himalaya envelope list --account default date 2026-12-21
+- Error returned: unexpected argument 'date' found for 'envelope list'
+- Command exit code was 0 with duration 887ms
+
+## Concepts
+- himalaya
+- email CLI
+- command-line argument parsing
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Update RSS feed item count assertion in test
+description: test_web.py assertion corrected from 4 to 3 items_found
 resource: agentmemory://observation/obs_mxw2bb8i_92f4f8c9d7f3
-tags: ["observation"]
+tags: ["test assertion", "RSS feed parsing", "pytest", "file_edit"]
 timestamp: 2026-12-20T16:30:31.842780+00:00
 source: agentmemory
 session_id: local-21cd3f68ed6700e60c648f8421b5d843f1e4f6f72dbb1c19bb0b9b1bc24adc87
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":86,"error_message":null,"is_error":false,"status":"ok","task_id":"3eee67bf-4fc3-4fe1-ae29-a918ecec4ac1","tool_call_id":"call_5973a04301e495e91b5719bf","tool_input":{"new_string":"        self.assertEqual(report.items_found, 3)  # 5 entries: 1 has no link, 2 share a canonical URL","old_string":"        self.assertEqual(report.items_found, 4)  # 5 entries, 2 share a canonical URL","p…
+A patch edit modified a test assertion in test_web.py, correcting the expected RSS feed items_found from 4 to 3 and clarifying the comment to note that 1 of 5 entries has no link while 2 share a canonical URL. The edit succeeded and lint passed cleanly.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Changed expected report.items_found from 4 to 3
+- Updated comment to: "5 entries: 1 has no link, 2 share a canonical URL"
+- Edit applied at line 62 of /home/davec/.hermes/kanban/workspaces/t_a432cdc0/tests/test_web.py
+- Lint check passed after modification
+
+## Concepts
+- test assertion
+- RSS feed parsing
+- pytest
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_a432cdc0/tests/test_web.py`
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: README.md FAQ updated with Kilo Code API key info
+description: Patch applied to /Users/davec/Work/freefall/README.md
 resource: agentmemory://observation/obs_mxw12kq2_6ae5e33c2cec
-tags: ["observation"]
+tags: ["API key configuration", "Kilo Code", "README documentation", "patch", "file_edit"]
 timestamp: 2026-12-20T15:55:44.618574+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":659,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_d79d3d55ffc7","tool_input":{"new_string":"**Do I need an API key?** Not to try it: the Demo model is scripted and runs offline, and a local model through Ollama needs no key. For real work, one OpenRouter key gives you most …
+A patch successfully updated the FAQ in freefall/README.md, adding Kilo Code key documentation alongside existing OpenRouter, OpenAI, Anthropic, and Gemini key options. The edit explains that a Kilo Code key enables Auto Kilo routes and gateway-listed models, expanding the API key setup information for users.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: patch, status ok, duration 659ms
+- File modified: /Users/davec/Work/freefall/README.md
+- Added: "a Kilo Code key gives you the Auto Kilo routes (kilo-auto/efficient by default) and the models its gateway lists."
+- Change located in FAQ section around line 531
+
+## Concepts
+- API key configuration
+- Kilo Code
+- README documentation
+- patch
+
+## Files
+- `/Users/davec/Work/freefall/README.md`
+
+_Importance: 4 · Confidence: 1_

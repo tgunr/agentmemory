@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check OKF indexing processes and indexed state
+description: Verify whether okf_to_agentmemory / nightly_okf_index are running and inspect indexed.json
 resource: agentmemory://observation/obs_mxu8akm2_157c68e6441b
-tags: ["observation"]
+tags: ["OKF indexing", "process monitoring", "commandrun"]
 timestamp: 2026-12-19T09:42:22.682604+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 0.9
 ---
 # Summary
 
-{"duration_ms":1054,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_9bdb95014b0a7a7738032a9e","tool_input":{"command":"cd /home/davec && ps -eo pid,args | grep '[o]kf_to_agentmemory' | grep -v 'grep\\|pgrep' | cut -c1-160; echo '---'; ps -eo pid,args | grep '[n]ightly_okf_index' | grep -v '…
+A status check found no active OKF indexing processes and only one file recorded as indexed in indexed.json. This suggests the nightly indexing is not currently running and indexing progress is minimal.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- No running processes matched 'okf_to_agentmemory' or 'nightly_okf_index'
+- /home/davec/data/okf/indexed.json contains 1 entry: hermes__00b4fd68f194.md
+
+## Concepts
+- OKF indexing
+- process monitoring
+
+## Files
+- `/home/davec/data/okf/indexed.json`
+
+_Importance: 4 · Confidence: 0.9_

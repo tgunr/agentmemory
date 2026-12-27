@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: hermes_tools terminal
+title: hermes-tools terminal
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T14:49:32.262Z
+timestamp: 2026-12-23T13:29:50.129Z
 source: agentmemory
-graph_id: gn_mxxe5aav_493ab85f400d
+graph_id: gn_my066hpw_de543691bb06
 ---
 # Node
 

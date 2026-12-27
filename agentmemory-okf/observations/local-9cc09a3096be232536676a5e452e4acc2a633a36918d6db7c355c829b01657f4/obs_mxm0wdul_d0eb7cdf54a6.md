@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: AI image generation of product tumbler photograph
+description: post_tool_call hook for image_generate with landscape aspect ratio
 resource: agentmemory://observation/obs_mxm0wdul_d0eb7cdf54a6
-tags: ["observation"]
+tags: ["AI image generation", "product photography prompt", "text-to-image", "commandrun"]
 timestamp: 2026-12-13T15:53:14.013912+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2355,"error_message":null,"is_error":false,"status":"ok","task_id":"local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4","tool_call_id":"call_2cf8c4412d2b","tool_input":{"aspect_ratio":"landscape","prompt":"Professional product photograph of a matte black insulated stainless steel tumbler standing on a light oak table, wrapped with a vivid full-color printed wild…
+A post_tool_call observation recorded a successful image_generate invocation that produced a photorealistic product photograph of a matte black tumbler with a colorful wildflower and monarch butterfly design. The call completed in 2355ms with no errors and returned a fal.media image URL. The output is not upscaled and uses text modality.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: image_generate, duration: 2355ms, status: ok, no error
+- Task ID: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4, Tool call ID: call_2cf8c4412d2b
+- Prompt requests photorealistic matte black stainless steel tumbler with wildflower and monarch butterfly print on light oak table, 35mm lens, shallow depth of field
+- Generated image URL: https://v3b.fal.media/files/b/0ab64657/ufQkJqSAozHSVnRSSJh-F_rVPoLgaD.png
+- Aspect ratio: landscape, modality: text, upscaled: false
+
+## Concepts
+- AI image generation
+- product photography prompt
+- text-to-image
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,35 @@
 ---
 type: Observation
-title: post_tool_call
-description: 
+title: Viewed productivity-tools skill documentation for Himalaya Email CLI
+description: references/himalaya.md via skill_view tool
 resource: agentmemory://observation/obs_mxxce8c4_c521ed58479d
-tags: ["observation"]
+tags: ["Himalaya CLI", "email client IMAP SMTP", "folder aliases v1.2.0", "Hermes integration", "productivity-tools skill", "observation"]
 timestamp: 2026-12-21T14:00:30.388086+00:00
 source: agentmemory
 session_id: local-20b4b6f128ccbfa3201ace029180b7216f531a7b177987ba9c34fa516b0d7b72
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":42,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:bbae22f4e2a140f19def2ee6d09a9e67","tool_call_id":"call_d8ccdea700ad45b8bda66ad941775897","tool_input":{"file_path":"references/himalaya.md","name":"productivity-tools"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"productivity-tools\", \"file\": \"references/himalaya.md\",…
+The agent retrieved the productivity-tools skill documentation describing the Himalaya Email CLI. The notes cover installation, configuration, a critical v1.2.0 folder alias syntax change that can cause duplicate emails on Gmail, and Hermes integration patterns for reading versus composing mail.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- skill_view returned success for the productivity-tools skill at references/himalaya.md
+- Himalaya is a terminal email client supporting IMAP, SMTP, Notmuch, and Sendmail backends
+- It is separate from the Hermes Email gateway adapter and requires the external himalaya CLI
+- Config lives at ~/.config/himalaya/config.toml; installation via curl script, Homebrew, or cargo
+- himalaya v1.2.0+ uses folder.aliases.X dotted keys; the old singular [accounts.NAME.folder.alias] form is silently ignored, breaking Gmail save-to-Sent and causing duplicate emails on retry
+- Hermes integration supports read/list/search/move/delete directly; composing via piped input is recommended over interactive editor mode
+
+## Concepts
+- Himalaya CLI
+- email client IMAP SMTP
+- folder aliases v1.2.0
+- Hermes integration
+- productivity-tools skill
+
+## Files
+- `references/himalaya.md`
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Added Kilo vendor name aliases in freefall CLI
+description: Patch applied to /Users/davec/Work/freefall/src/freefall/cli.py
 resource: agentmemory://observation/obs_mxw0xy7h_ae1dfc658ae6
-tags: ["observation"]
+tags: ["vendor mapping", "CLI configuration", "Kilo integration", "file_edit"]
 timestamp: 2026-12-20T15:52:08.813553+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":70,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_3eb39afeb481","tool_input":{"new_string":"        \"qwen\": \"dashscope\",\n        \"qwen-omni\": \"dashscope\",\n        \"kilocode\": \"kilo\",\n        \"kilo-code\": \"kilo\",\n        \"kilo-gateway\": \"kilo\",\n    }.…
+A patch added three new vendor name aliases (kilocode, kilo-code, kilo-gateway), all mapping to "kilo", in the vendor resolution dictionary within freefall/cli.py. The edit was applied successfully with lint passing, extending vendor normalization to support additional Kilo-related identifiers.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Path: /Users/davec/Work/freefall/src/freefall/cli.py
+- Added "kilocode": "kilo", "kilo-code": "kilo", "kilo-gateway": "kilo" to vendor mapping dictionary
+- Patch succeeded, lint status ok, files_modified: 1
+- Tool call ID: call_3eb39afeb481
+
+## Concepts
+- vendor mapping
+- CLI configuration
+- Kilo integration
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/cli.py`
+
+_Importance: 5 · Confidence: 1_

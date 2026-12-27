@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Verified AM worker processes and port 3111 listener
+description: Post-tool output from terminal command checking service status
 resource: agentmemory://observation/obs_mxx2e9sd_c676a594dd81
-tags: ["observation"]
+tags: ["process monitoring", "port listening check", "pgrep", "lsof", "commandrun"]
 timestamp: 2026-12-21T09:20:36.109584+00:00
 source: agentmemory
 session_id: local-875f9572a8f8724aa2208d2951b4f2235b455907c40ef0e442d272cd8476dbe9
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":457,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:df2ba22a5941:fc0d7dbf2d3f4a84aa5c8410138b152d","tool_call_id":"call-73a9853d-1071-41e0-9f78-af3e7087dfcf","tool_input":{"command":"pgrep -fl 'dist/index.mjs' || echo \"AM worker NOT RUNNING\"; lsof -nP -iTCP:3111 -sTCP:LISTEN 2>&1 || echo \"port 3111 not listening\""},"tool_name":"terminal","tool_output":"{\"ou…
+A terminal command checked whether the AM worker (dist/index.mjs) was running and whether port 3111 was accepting connections. Both checks succeeded: worker processes were found and port 3111 is listening, confirming the service is operational.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- pgrep found processes matching dist/index.mjs: PID 1856863 (bash), PID 2060665 (sh), PID 2060666 (MainThread)
+- lsof shows TCP port 3111 is LISTENing by process http PID 2060549 user davec on IPv4
+- Command exit code was 0, status ok, duration 457ms
+- Task ID: cron:df2ba22a5941:fc0d7dbf2d3f4a84aa5c8410138b152d
+
+## Concepts
+- process monitoring
+- port listening check
+- pgrep
+- lsof
+
+## Files
+- `dist/index.mjs`
+
+_Importance: 3 · Confidence: 1_

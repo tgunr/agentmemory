@@ -1,15 +1,15 @@
 ---
 type: GraphConcept
-title: email triage
+title: Email triage
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T06:50:37.475Z
+timestamp: 2026-12-25T04:53:35.550Z
 source: agentmemory
-graph_id: gn_mwtz08vn_aa898318abff
+graph_id: gn_my27wikb_b742852be07f
 ---
 # Node
 
 - **Type:** concept
 
 ## Properties
-- `description`: automated email inbox triage pipeline driven by cron and himalaya
+- `description`: Sorting and flagging of inbox activity

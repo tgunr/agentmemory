@@ -1,17 +1,37 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Listed .mjs files in agentmemory dist directory
+description: Searched for compression engine strings and listed bundled modules
 resource: agentmemory://observation/obs_mxugrk22_ebcb5fd25f5f
-tags: ["observation"]
+tags: ["memory compression engine", "agent memory", "MJS modules", "commandrun"]
 timestamp: 2026-12-19T13:39:32.042077+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":767,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_19d445b500e64a34434d32db","tool_input":{"command":"cd /opt/mcp/agentmemory/dist && grep -l 'parseCompressionXml' *.mjs 2>/dev/null; grep -l 'You are a memory compression engine' *.mjs 2>/dev/null; ls *.mjs | head -20"},"tool…
+A terminal command searched the agentmemory dist directory for .mjs files containing compression engine marker strings ('parseCompressionXml' and 'You are a memory compression engine') and then listed all .mjs files. No files matched the grep patterns, but the directory listing revealed bundled modules including entry points (index.mjs, cli.mjs, standalone.mjs) and feature modules for images, sessions, secrets, and config.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran in /opt/mcp/agentmemory/dist
+- grep for 'parseCompressionXml' and 'You are a memory compression engine' found no matches
+- ls revealed 14 .mjs files: index.mjs, cli.mjs, compression-recovery-BAXxGCnA.mjs, standalone.mjs, standalone-Bgz8jDYK.mjs, config-O331hYC1.mjs, connect-B0AcLUBw.mjs, image-refs-BaT-9oMU.mjs, image-refs-t7On_QU6.mjs, image-store-_3_Jvx12.mjs, keyed-mutex-DCUh7PG-.mjs, secret-store-BTOdAMGi.mjs, session-arguments-DktpqF22.mjs, src-B6Iknke5.mjs
+- Exit code 0, status ok
+
+## Concepts
+- memory compression engine
+- agent memory
+- MJS modules
+
+## Files
+- `/opt/mcp/agentmemory/dist/index.mjs`
+- `/opt/mcp/agentmemory/dist/cli.mjs`
+- `/opt/mcp/agentmemory/dist/standalone.mjs`
+- `/opt/mcp/agentmemory/dist/compression-recovery-BAXxGCnA.mjs`
+- `/opt/mcp/agentmemory/dist/image-store-_3_Jvx12.mjs`
+- `/opt/mcp/agentmemory/dist/session-arguments-DktpqF22.mjs`
+- `/opt/mcp/agentmemory/dist/secret-store-BTOdAMGi.mjs`
+
+_Importance: 3 · Confidence: 1_

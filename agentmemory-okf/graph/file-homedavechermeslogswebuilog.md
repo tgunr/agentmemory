@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /home/davec/.hermes/logs/webui.log
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-12-23T11:29:32.678Z
+source: agentmemory
+graph_id: gn_my01vsp6_9a52f5e23a73
+---
+# Node
+
+- **Type:** file

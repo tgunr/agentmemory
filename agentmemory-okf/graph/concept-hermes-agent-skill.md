@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Hermes agent skill
+title: Hermes Agent skill
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T21:49:27.491Z
+timestamp: 2026-12-26T14:25:03.593Z
 source: agentmemory
-graph_id: gn_mxxt5b2b_5b32bdcb9b01
+graph_id: gn_my4ih2eh_82e30f9a61af
 ---
 # Node
 

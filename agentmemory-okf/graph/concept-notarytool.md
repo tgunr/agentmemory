@@ -3,7 +3,7 @@ type: GraphConcept
 title: notarytool
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T18:19:40.174Z
+timestamp: 2026-12-22T17:50:52.805Z
 source: agentmemory
 graph_id: gn_mxxlnimn_da5335dd1b6f
 ---

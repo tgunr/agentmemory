@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read gateway/config.py config loading section
+description: Inspected load_gateway_config and related layering/validation helpers
 resource: agentmemory://observation/obs_mxma943h_edbb68dbd639
-tags: ["observation"]
+tags: ["gateway config loading", "YAML fallback", "env overrides", "placeholder token validation", "fileread"]
 timestamp: 2026-12-13T20:15:04.445538+00:00
 source: agentmemory
 session_id: local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":103,"error_message":null,"is_error":false,"status":"ok","task_id":"local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5","tool_call_id":"call_01a2710b6da37cd1af7fd5b3","tool_input":{"command":"cd ~/.hermes/hermes-agent && sed -n 938,1060p gateway/config.py","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"def load_gateway_config(*, strict: bool =…
+The command read part of gateway/config.py covering gateway configuration loading and validation. It shows layered configuration construction with YAML overlay fallback, environment overrides, version tracking, and token validation. This is routine source inspection and does not indicate a code change.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- load_gateway_config prioritizes env, then ~/.hermes/config.yaml, legacy gateway.json, then defaults.
+- strict=True raises config.yaml failures instead of falling back to env plus gateway.json.
+- Config loading uses a yaml_env_transaction and sets loaded_version on each platform config.
+- _load_gateway_config_layers deep-copies legacy data before overlaying YAML, then applies env overrides and validates.
+- _validate_gateway_config warns on empty enabled platform tokens and rejects placeholder tokens when has_usable_secret is available.
+
+## Concepts
+- gateway config loading
+- YAML fallback
+- env overrides
+- placeholder token validation
+
+## Files
+- `gateway/config.py`
+
+_Importance: 3 · Confidence: 1_

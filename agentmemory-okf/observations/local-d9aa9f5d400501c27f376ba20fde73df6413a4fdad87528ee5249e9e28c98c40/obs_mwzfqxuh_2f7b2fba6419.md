@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read categorize-panel.scpt AppleScript
+description: Finder script that moves selected files into category folders
 resource: agentmemory://observation/obs_mwzfqxuh_2f7b2fba6419
-tags: ["observation"]
+tags: ["AppleScript", "Finder automation", "file categorization", "fileread"]
 timestamp: 2026-11-27T20:30:12.185628+00:00
 source: agentmemory
 session_id: local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":23,"error_message":null,"is_error":false,"status":"ok","task_id":"local-d9aa9f5d400501c27f376ba20fde73df6413a4fdad87528ee5249e9e28c98c40","tool_call_id":"toolu_vrtx_01D4Bm8s2cakeVdeYnt4vduW","tool_input":{"path":"/Users/davec/Applications/categorize-panel.scpt"},"tool_name":"read_file","tool_output":"{\"content\": \"1|tell application \\\"Finder\\\"\\n2|\\tset selectedFiles to sele…
+Read the full AppleScript that categorizes panel files by moving Finder-selected files into folders under the Categories directory. It supports selecting an existing category or creating a new one, sanitizes category names by replacing spaces with underscores, and reports results via notifications.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /Users/davec/Applications/categorize-panel.scpt (81 lines, 2628 bytes)
+- Operates on Finder's current selection; aborts if no files selected
+- Categories are subfolders of /Volumes/design/Laser/Panels/Categories, sorted alphabetically
+- Presents "➕ New Category..." option allowing creation of a new category folder
+- Category names have spaces replaced with underscores for folder names
+- Uses do shell script with mv to move files; reports moved count via notification
+- Contains sortList and replaceText helper handlers
+
+## Concepts
+- AppleScript
+- Finder automation
+- file categorization
+
+## Files
+- `/Users/davec/Applications/categorize-panel.scpt`
+
+_Importance: 3 · Confidence: 1_

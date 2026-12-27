@@ -3,7 +3,7 @@ type: GraphConcept
 title: Python subprocess
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:52.461Z
+timestamp: 2026-12-23T19:29:33.663Z
 source: agentmemory
 graph_id: gn_mwtz03yj_c047401ff17e
 ---

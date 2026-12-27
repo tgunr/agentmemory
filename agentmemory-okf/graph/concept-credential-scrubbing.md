@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: credential scrubbing
+title: Credential scrubbing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T17:51:19.873Z
+timestamp: 2026-12-23T13:29:50.129Z
 source: agentmemory
-graph_id: gn_mxozzyo1_1a40f62a2566
+graph_id: gn_my066hpv_c038e70a8a15
 ---
 # Node
 

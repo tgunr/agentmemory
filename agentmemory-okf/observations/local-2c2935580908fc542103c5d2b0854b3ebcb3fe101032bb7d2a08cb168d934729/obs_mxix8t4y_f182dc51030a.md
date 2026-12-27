@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Resolved merge conflict in session_commands.py handler controls
+description: Patch merged _HANDLER_CONTROLS from the feat(projects) branch by dropping subgoal/heartbeat and adding projects
 resource: agentmemory://observation/obs_mxix8t4y_f182dc51030a
-tags: ["observation"]
+tags: ["merge conflict resolution", "frozenset handler controls", "Python sets", "projects feature", "file_edit"]
 timestamp: 2026-12-11T11:47:36.706392+00:00
 source: agentmemory
 session_id: local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":138,"error_message":null,"is_error":false,"status":"ok","task_id":"local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729","tool_call_id":"call_d650a1db22e51defd027302b","tool_input":{"new_string":"_HANDLER_CONTROLS = frozenset({'goal', 'loop', 'review', 'refine', 'debug', 'curator',\n                               'login', 'autoprune', 'pause', 'projects'})","old_s…
+A patch resolved a Git merge conflict in session_commands.py by consolidating two versions of the _HANDLER_CONTROLS set. The result merges the local handler controls with 'projects' from the projects feature branch, producing a valid frozenset. This ensures the /projects command is recognized as a handler control across TUI, CLI, and Desktop.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Patched /Users/davec/.hermes/hermes-agent/gateway/session_commands.py to remove a conflicted HEAD/139be47311 block
+- Final _HANDLER_CONTROLS frozenset contains: goal, loop, review, refine, debug, curator, login, autoprune, pause, projects
+- Rejected 'subgoal' and 'heartbeat' from incoming commit 139be47311 and kept the local 'pause' control
+- Patch succeeded with lint status ok and no errors
+
+## Concepts
+- merge conflict resolution
+- frozenset handler controls
+- Python sets
+- projects feature
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/gateway/session_commands.py`
+
+_Importance: 5 · Confidence: 1_

@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Grep createReminder function in Edit.swift
+description: Extracted Swift reminder creation logic from reminders-kanban plugin
 resource: agentmemory://observation/obs_mxu4wk9c_fe275fe5fd9d
-tags: ["observation"]
+tags: ["Swift", "EventKit", "EKReminder", "token validation", "reminder creation verification", "commandrun"]
 timestamp: 2026-12-19T08:07:30.192967+00:00
 source: agentmemory
 session_id: local-8654eefcbdf9fa83c0a305106bc693eee5f4911b487360925c127405b8d8fa7e
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":115,"error_message":null,"is_error":false,"status":"ok","task_id":"local-8654eefcbdf9fa83c0a305106bc693eee5f4911b487360925c127405b8d8fa7e","tool_call_id":"call_b17b334d8b2effa24defc731","tool_input":{"command":"cd /home/davec/.hermes/plugins/reminders-kanban && grep -n -B3 -A20 'create' native/reminders-helper/Edit.swift | head -60"},"tool_name":"terminal","tool_output":"{\"output\…
+The agent ran a terminal grep to inspect the createReminder implementation in the reminders-kanban plugin's Edit.swift. The output revealed token-based request validation, calendar restrictions to "RK Test" fixtures, and a verification step comparing desired vs saved snapshots while tolerating EventKit's nil/false isLeapMonth toggle on Gregorian dates.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command searched for 'create' in native/reminders-helper/Edit.swift within /home/davec/.hermes/plugins/reminders-kanban
+- Function createReminder spans lines 109-146 of Edit.swift
+- Validates calendarId, fields, and token-bearing notes; requires calendar title "RK Test"
+- Uses EKReminder, EKEventStore, proofList, applyPatch, saveAndRead, and snapshot comparison
+- verifiedEqual special-cases isLeapMonth for Gregorian calendar due components, tolerating nil/false toggles
+- Command exit code 0, duration 115ms, no errors
+
+## Concepts
+- Swift
+- EventKit
+- EKReminder
+- token validation
+- reminder creation verification
+
+## Files
+- `/home/davec/.hermes/plugins/reminders-kanban/native/reminders-helper/Edit.swift`
+
+_Importance: 4 · Confidence: 1_

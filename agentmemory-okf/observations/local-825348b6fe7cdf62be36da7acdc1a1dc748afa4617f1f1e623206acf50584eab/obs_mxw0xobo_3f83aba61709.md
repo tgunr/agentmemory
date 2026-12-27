@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Add Kilo to providers that never send reasoning_effort
+description: Comment update in config.py reasoning_effort field documentation
 resource: agentmemory://observation/obs_mxw0xobo_3f83aba61709
-tags: ["observation"]
+tags: ["reasoning_effort", "provider configuration", "OpenAI-compatible servers", "file_edit"]
 timestamp: 2026-12-20T15:51:56.004903+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":52,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_51c72e41be2d","tool_input":{"new_string":"    # not sent. OpenRouter, DeepSeek, Vercel and Kilo never send it.","old_string":"    # not sent. OpenRouter, DeepSeek and Vercel never send it.","path":"/Users/davec/Work/freefall/…
+A one-line comment edit in the freefall config.py file documenting that the Kilo provider (in addition to OpenRouter, DeepSeek, and Vercel) never sends the reasoning_effort parameter. This keeps the configuration documentation consistent with supported providers.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File edited: /Users/davec/Work/freefall/src/freefall/config.py
+- Line ~285: comment updated to include "Kilo" alongside OpenRouter, DeepSeek, and Vercel as providers that never send reasoning_effort
+- Old text: "not sent. OpenRouter, DeepSeek and Vercel never send it."
+- New text: "not sent. OpenRouter, DeepSeek, Vercel and Kilo never send it."
+
+## Concepts
+- reasoning_effort
+- provider configuration
+- OpenAI-compatible servers
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/config.py`
+
+_Importance: 2 · Confidence: 1_

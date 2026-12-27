@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Hermes Gateway Logs
+title: hermes-gateway logs
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.701Z
+timestamp: 2026-12-23T10:29:27.138Z
 source: agentmemory
-graph_id: gn_mwtyzrn9_298c5dca9a8b
+graph_id: gn_mxzzqin8_01c8c9404f4b
 ---
 # Node
 

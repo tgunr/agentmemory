@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: .dotfile configuration
+title: dotfile configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T14:01:57.573Z
+timestamp: 2026-12-23T14:29:43.473Z
 source: agentmemory
-graph_id: gn_mwtyzqsb_3bf1c9cd2570
+graph_id: gn_my08bicy_b2793d3e57df
 ---
 # Node
 

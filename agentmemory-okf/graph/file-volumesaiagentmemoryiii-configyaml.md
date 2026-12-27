@@ -3,7 +3,7 @@ type: GraphFile
 title: /Volumes/AI/agentmemory/iii-config.yaml
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T15:39:39.050Z
+timestamp: 2026-12-22T09:50:31.509Z
 source: agentmemory
 graph_id: gn_mrtd1oj9_7aa7863cb3b4
 ---

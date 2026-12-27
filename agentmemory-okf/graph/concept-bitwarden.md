@@ -3,7 +3,7 @@ type: GraphConcept
 title: Bitwarden
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T17:51:19.873Z
+timestamp: 2026-12-23T13:30:50.347Z
 source: agentmemory
 graph_id: gn_mxozzyo1_7f8f1aa83a29
 ---

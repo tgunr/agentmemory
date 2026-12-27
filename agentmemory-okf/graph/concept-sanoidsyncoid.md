@@ -3,7 +3,7 @@ type: GraphConcept
 title: Sanoid/Syncoid
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T06:50:21.873Z
+timestamp: 2026-12-27T07:25:03.983Z
 source: agentmemory
 graph_id: gn_mxxvacon_221a9308b1ff
 ---
@@ -12,5 +12,5 @@ graph_id: gn_mxxvacon_221a9308b1ff
 - **Type:** concept
 
 ## Properties
-- `description`: ZFS monitoring tools generating critical error alerts delivered by email
+- `description`: backup tools related to pve
 - `role`: ZFS replication monitoring tool generating critical alerts

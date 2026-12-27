@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH connectivity check to localhost as davec
+description: Verified passwordless SSH access to pve host
 resource: agentmemory://observation/obs_mxyf5c4g_7a092d651a29
-tags: ["observation"]
+tags: ["SSH connectivity", "passwordless authentication", "Proxmox host (pve)", "commandrun"]
 timestamp: 2026-12-22T08:05:20.416644+00:00
 source: agentmemory
 session_id: local-b04bac732b44aa80d85598403a98d8d3023ea7fb38f0f3af30cdaf65f76145c0
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":880,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b04bac732b44aa80d85598403a98d8d3023ea7fb38f0f3af30cdaf65f76145c0","tool_call_id":"call_bbbec4316083afe9683b6716","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=5 -o StrictHostKeyChecking=accept-new davec@127.0.0.1 'echo OK; hostname' 2>&1 | tail -5"},"tool_name":"terminal","tool_output":"{\"ou…
+Verified passwordless SSH connectivity to localhost (127.0.0.1) as user davec. The connection succeeded and returned hostname "pve", confirming the SSH key-based authentication is working. The host key was added to known hosts during this first connection.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: ssh -o BatchMode=yes -o ConnectTimeout=5 -o StrictHostKeyChecking=accept-new davec@127.0.0.1 'echo OK; hostname'
+- Exit code: 0
+- Output: OK, hostname pve
+- Known hosts updated with 127.0.0.1 ED25519 key
+- Duration: 880ms
+
+## Concepts
+- SSH connectivity
+- passwordless authentication
+- Proxmox host (pve)
+
+_Importance: 3 · Confidence: 1_

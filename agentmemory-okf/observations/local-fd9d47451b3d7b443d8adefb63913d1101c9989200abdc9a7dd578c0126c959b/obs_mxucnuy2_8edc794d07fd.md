@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked .env API keys and local inference endpoint availability
+description: Ran terminal diagnostic via post_tool_call hook
 resource: agentmemory://observation/obs_mxucnuy2_8edc794d07fd
-tags: ["observation"]
+tags: ["environment variables", "API key configuration", "ollama", "local inference endpoint", "commandrun"]
 timestamp: 2026-12-19T11:44:41.066290+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":623,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_0d1bf1f4f43ccce7eef9c92a","tool_input":{"command":"grep -oE '^[A-Z0-9_]*(API_KEY|_KEY)=' /home/davec/.hermes/.env | sort -u | sed 's/=$//'; echo '--- local inference reachable?'; for u in http://localhost:11434/api/tags http…
+A diagnostic terminal command enumerated API_KEY variables from the user's .env file and probed local LLM inference endpoints. It confirmed ollama is installed and responding on port 11434, while two other model-serving ports are not listening. This matters for understanding which local inference backend is active and what API credentials are configured.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- 14 API key environment variables found in /home/davec/.hermes/.env including ABACUS_API_KEY, BRAVE_API_KEY, GEMINI_API_KEY, OPENAI_API_KEY, and TERMINAL_SSH_KEY
+- Ollama is reachable at http://localhost:11434/api/tags returning HTTP 200
+- Endpoints http://localhost:8080/v1/models and http://localhost:8000/v1/models are unreachable (HTTP 000)
+- ollama binary exists at /usr/local/bin/ollama; llama-server not found
+- Command completed successfully with exit_code 0
+
+## Concepts
+- environment variables
+- API key configuration
+- ollama
+- local inference endpoint
+
+## Files
+- `/home/davec/.hermes/.env`
+- `/usr/local/bin/ollama`
+
+_Importance: 5 · Confidence: 1_

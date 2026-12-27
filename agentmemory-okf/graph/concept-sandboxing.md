@@ -3,7 +3,7 @@ type: GraphConcept
 title: sandboxing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.362Z
+timestamp: 2026-12-26T14:25:20.004Z
 source: agentmemory
 graph_id: gn_mwtz2afm_25717678deec
 ---

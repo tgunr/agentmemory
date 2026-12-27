@@ -3,7 +3,7 @@ type: GraphFile
 title: hermes_cli/projects_db.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-14T18:53:49.525Z
+timestamp: 2026-12-23T10:30:36.228Z
 source: agentmemory
 graph_id: gn_mwwrhgv2_522ccc8d1286
 ---

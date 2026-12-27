@@ -1,17 +1,26 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Listed 15 software-development skills available
+description: skills_list(category="software-development") returned successfully
 resource: agentmemory://observation/obs_mwzabhfc_bba2dc136c00
-tags: ["observation"]
+tags: ["skills discovery", "agent skill registry", "discovery"]
 timestamp: 2026-11-27T17:58:12.984216+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":91,"error_message":null,"is_error":false,"status":"ok","task_id":"a1906186-e8bf-4234-a4e8-85a3afea8763","tool_call_id":"call-3abe33cb-d0f1-482e-977d-f731718c7eae","tool_input":{"category":"software-development"},"tool_name":"skills_list","tool_output":"{\"success\": true, \"skills\": [{\"name\": \"cad-pattern-classifier\", \"description\": \"Classify DXF drawings in batch. Digests …
+A skills_list call enumerated the 15 skills available in the software-development category, covering DXF/CAD work, git/GitHub workflows, Hermes desktop/UI, OpenSCAD, planning, debugging, and software methodology. No errors occurred.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- skills_list with category "software-development" returned 15 skills successfully.
+- Available skills: cad-pattern-classifier, dxf-vector-files, factor-build, git-recovery, git-workflows, github, hermes-desktop, hermes-ui, okf-agentmemory-index, openscad-printable, plan, project-context, service-debugging, software-methodology, systematic-debugging.
+- Hint: use skill_view(name) to see full content, tags, and linked files.
+
+## Concepts
+- skills discovery
+- agent skill registry
+
+_Importance: 2 · Confidence: 1_

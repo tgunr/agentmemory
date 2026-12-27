@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: Docmost
+title: docmost
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-17T05:16:27.139Z
+timestamp: 2026-12-23T19:29:33.395Z
 source: agentmemory
-graph_id: gn_mwtyzrs9_f977a2b43f7c
+graph_id: gn_my0j13h0_376fc6ceb9b8
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `type`: MCP server

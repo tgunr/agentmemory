@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Pass globals into smoke-test Function wrapper
+description: tools/smoke-test.js — PopClip action execution shim
 resource: agentmemory://observation/obs_mxudqbdh_6c9fa179a23a
-tags: ["observation"]
+tags: ["PopClip JavaScript action", "Function constructor scoping", "async wrapper", "smoke test harness", "file_edit"]
 timestamp: 2026-12-19T12:14:35.285254+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":370,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_a3bb95a4574c59a01ea1dc6d","tool_input":{"new_string":"    // PopClip wraps a JavaScript action in an async function; do the same so\n    // top-level await works and the run settles before assertions. `require`\n    // is passed in because it is not a global…
+The smoke-test harness wraps the PopClip JavaScript action source in an async Function to emulate PopClip's execution model. It was edited to pass require, print, popclip, and pasteboard into that Function scope, since they are not automatically globals inside a Function body. This ensures top-level await and assertions in the action run with the same environment PopClip provides.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File: /home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js
+- new Function now declares "require", "print", "popclip", "pasteboard" as formal parameters
+- wrapped() is now invoked with require, global.print, global.popclip, global.pasteboard
+- Reason: these identifiers are not globals inside a Function scope, so the action code could not resolve them previously
+- Patch applied successfully; lint ok
+
+## Concepts
+- PopClip JavaScript action
+- Function constructor scoping
+- async wrapper
+- smoke test harness
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js`
+
+_Importance: 5 · Confidence: 1_

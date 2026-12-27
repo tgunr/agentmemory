@@ -3,7 +3,7 @@ type: GraphConcept
 title: IMAP/SMTP
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-19T11:27:13.768Z
+timestamp: 2026-12-27T09:25:28.880Z
 source: agentmemory
 graph_id: gn_mwtz0dd0_952cabc5766f
 ---
@@ -12,4 +12,4 @@ graph_id: gn_mwtz0dd0_952cabc5766f
 - **Type:** concept
 
 ## Properties
-- `role`: Email protocols supported by Himalaya
+- `role`: mail backend protocol

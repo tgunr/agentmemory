@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read OnboardingManualProvidersTests.swift
+description: Regression tests for manual onboarding key providers (#759)
 resource: agentmemory://observation/obs_mxw10axy_04c8add9b68a
-tags: ["observation"]
+tags: ["Swift Testing framework", "Regression test", "Onboarding manual providers", "BrainLaunch providers", "fileread"]
 timestamp: 2026-12-20T15:53:58.630083+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":11,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_b9b81c1fffd5","tool_input":{"path":"/Users/davec/Work/freefall/app/Tests/FreefallAppTests/OnboardingManualProvidersTests.swift"},"tool_name":"read_file","tool_output":"{\"content\": \"1|import FreefallCore\\n2|import Testing\…
+Read a Swift test file containing regression tests for issue #759, where DeepSeek was missing from the onboarding's Configure manually list. The tests verify that every key provider can be configured manually, that DeepSeek is offered, and that every manual choice maps to a known BrainLaunch provider.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /Users/davec/Work/freefall/app/Tests/FreefallAppTests/OnboardingManualProvidersTests.swift
+- File size: 1054 bytes, 28 lines total
+- Tests DeepSeek was missing from Configure manually list regression (#759)
+- Three test functions: everyKeyProviderCanBeConfiguredManuallyInOnboarding, configureManuallyOffersDeepSeek, everyManualChoiceIsAKnownProvider
+- Uses @MainActor and @Test from Swift Testing framework
+- Tests that all BrainLaunch providers with keyAccount appear in OnboardingView.manualProviders
+
+## Concepts
+- Swift Testing framework
+- Regression test
+- Onboarding manual providers
+- BrainLaunch providers
+
+## Files
+- `/Users/davec/Work/freefall/app/Tests/FreefallAppTests/OnboardingManualProvidersTests.swift`
+
+_Importance: 2 · Confidence: 1_

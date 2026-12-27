@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /home/davec/.hermes/skills/
+title: /home/davec/.hermes/skills
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-21T16:49:48.934Z
+timestamp: 2026-12-23T13:30:50.347Z
 source: agentmemory
-graph_id: gn_mxxifypy_50850dc171ec
+graph_id: gn_mxzcvqz0_f57fb5db482f
 ---
 # Node
 

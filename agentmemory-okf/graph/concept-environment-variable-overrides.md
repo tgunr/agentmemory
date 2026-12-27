@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Environment variable overrides
+title: environment variable overrides
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:24.977Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtyzvpt_75a6f091be71
+graph_id: gn_mxyvrofh_685c95c19ff1
 ---
 # Node
 

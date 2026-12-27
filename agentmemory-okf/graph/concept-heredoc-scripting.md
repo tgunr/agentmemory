@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Heredoc scripting
+title: heredoc scripting
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.497Z
+timestamp: 2026-12-25T12:25:33.978Z
 source: agentmemory
-graph_id: gn_mwtz26oj_7e9311cca4c7
+graph_id: gn_my2yrjml_0803458589ba
 ---
 # Node
 

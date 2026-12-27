@@ -3,7 +3,7 @@ type: GraphConcept
 title: plugin management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-16T18:23:24.370Z
+timestamp: 2026-12-23T10:30:26.462Z
 source: agentmemory
 graph_id: gn_mwtz2afm_4664bfb0d00b
 ---

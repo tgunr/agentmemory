@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: Nginx
+title: NGINX
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.597Z
+timestamp: 2026-12-24T16:52:53.162Z
 source: agentmemory
-graph_id: gn_mwtz0cee_e425e45796ad
+graph_id: gn_my1ol7m6_6715ac5b67bf
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `role`: web server

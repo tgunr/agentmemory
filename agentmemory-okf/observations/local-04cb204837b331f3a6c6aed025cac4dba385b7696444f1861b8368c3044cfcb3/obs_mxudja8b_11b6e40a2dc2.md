@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Node.js environment check: axios missing, fetch available
+description: Verified axios availability, fetch type, and global npm packages from /tmp
 resource: agentmemory://observation/obs_mxudja8b_11b6e40a2dc2
-tags: ["observation"]
+tags: ["Node.js environment check", "global npm packages", "fetch API", "axios library availability", "commandrun"]
 timestamp: 2026-12-19T12:09:07.211679+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":21426,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_ad77174dcfbc016fe72405af","tool_input":{"command":"cd /tmp && node -e \"try{require('axios');console.log('axios available', require('axios/package.json').version)}catch(e){console.log('no axios:', e.code)}\"; node -e \"console.log(typeof fetch)\"; npm ls -…
+A terminal command checked whether axios and fetch are available in the Node.js environment and listed globally installed npm packages. axios is missing while fetch is natively available; several AI CLI and MCP-related packages are installed globally. This environment probe helps determine which HTTP client and tools can be relied upon for subsequent tasks.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- axios is not available: MODULE_NOT_FOUND
+- fetch is available as a native function (typeof fetch = "function")
+- Global npm packages include @agentmemory/agentmemory@0.9.27, @anthropic-ai/claude-code@1.0.61, @google/gemini-cli@0.1.7, @kilocode/cli@0.0.15, multiple @modelcontextprotocol servers, and @motesoftware/nanocoder@1.11.2
+- Command completed successfully with exit code 0 after 21426ms
+- Working directory was /tmp
+
+## Concepts
+- Node.js environment check
+- global npm packages
+- fetch API
+- axios library availability
+
+## Files
+- `/tmp`
+
+_Importance: 2 · Confidence: 1_

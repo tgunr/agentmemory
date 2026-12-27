@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Web automation
+title: web automation
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T23:53:41.160Z
+timestamp: 2026-12-23T13:29:50.129Z
 source: agentmemory
-graph_id: gn_mxpcxycp_912f901bd257
+graph_id: gn_my066hpw_57824276b92d
 ---
 # Node
 

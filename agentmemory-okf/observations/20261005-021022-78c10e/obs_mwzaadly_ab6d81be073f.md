@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read server.py startup and log download helpers
+description: Lines 880-918 of /Users/davec/Desktop/DXF/imgtagplus/imgtagplus/server.py
 resource: agentmemory://observation/obs_mwzaadly_ab6d81be073f
-tags: ["observation"]
+tags: ["FastAPI", "uvicorn startup", "environment configuration", "fileread"]
 timestamp: 2026-11-27T17:57:21.382018+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":15,"error_message":null,"is_error":false,"status":"ok","task_id":"20261005_021022_78c10e","tool_call_id":"call_06fa7f606010404883420da4","tool_input":{"limit":45,"offset":880,"path":"/Users/davec/Desktop/DXF/imgtagplus/imgtagplus/server.py"},"tool_name":"read_file","tool_output":"{\"content\": \"880|async def download_log():\\n881|    \\\"\\\"\\\"Download the newest CLI log file fo…
+The read captured the tail of server.py, including log download behavior and environment-controlled uvicorn startup defaults. This confirms host/port overrides and the default port choice of 5002 to avoid AirPlay conflicts.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- download_log() finds imgtagplus_*.log files in DEFAULT_LOG_DIR and returns the newest by modification time as a FileResponse.
+- _server_host() returns 127.0.0.1 when IMGTAGPLUS_LOOPBACK=1, otherwise IMGTAGPLUS_HOST or 0.0.0.0.
+- _server_port() returns IMGTAGPLUS_PORT as an integer, defaulting to 5002 and falling back to 5002 on invalid values.
+- start_server() runs the FastAPI app with uvicorn, using resolved host/port and log_level warning.
+
+## Concepts
+- FastAPI
+- uvicorn startup
+- environment configuration
+
+## Files
+- `/Users/davec/Desktop/DXF/imgtagplus/imgtagplus/server.py`
+
+_Importance: 3 · Confidence: 1_

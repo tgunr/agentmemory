@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Hermes state database
+title: hermes state database
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.463Z
+timestamp: 2026-12-23T00:49:25.731Z
 source: agentmemory
-graph_id: gn_mwtz2aig_61daa94e199e
+graph_id: gn_mxzf0lpf_69a8e7f8e796
 ---
 # Node
 

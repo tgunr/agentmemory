@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: himalaya CLI supports --json output flag
+description: Checked envelope list help for JSON output option
 resource: agentmemory://observation/obs_mxws1a25_b5eb04b7f58e
-tags: ["observation"]
+tags: ["himalaya CLI", "JSON output flag", "email envelope listing", "discovery"]
 timestamp: 2026-12-21T04:30:33.773597+00:00
 source: agentmemory
 session_id: local-19aeea2a780e5b9b4d4950e858a2c9d0e14bec6b44ec4cc1ce3e3312747d8de1
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":196,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:218a9ed98260403092a46d69fd7c271e","tool_call_id":"call_6df2ed83bbced5077e95bc52","tool_input":{"command":"cd /Users/davec; /opt/homebrew/bin/himalaya envelope list --help 2>&1 | grep -iA3 'output\\|json' | head -20"},"tool_name":"terminal","tool_output":"{\"output\": \"--json\\n          Enable JSO…
+The himalaya email CLI supports a --json flag that outputs command results (including errors) as JSON strings. This is useful for programmatic parsing of email envelope listings in automated workflows.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: himalaya envelope list --help, filtered for "output" and "json"
+- Flag --json enables JSON output for command data and errors
+- Log output can be filtered with --log-level and appended via --log-file
+- Exit code 0, no error
+
+## Concepts
+- himalaya CLI
+- JSON output flag
+- email envelope listing
+
+_Importance: 3 · Confidence: 1_

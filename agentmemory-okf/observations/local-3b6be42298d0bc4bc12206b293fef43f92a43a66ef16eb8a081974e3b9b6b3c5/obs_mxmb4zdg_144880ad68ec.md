@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Hermes gateway status check via terminal
+description: Verified gateway process and app boot time on 2026-12-13
 resource: agentmemory://observation/obs_mxmb4zdg_144880ad68ec
-tags: ["observation"]
+tags: ["Hermes gateway", "process status check", "system service vs manual mode", "commandrun"]
 timestamp: 2026-12-13T20:39:51.316236+00:00
 source: agentmemory
 session_id: local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":5044,"error_message":null,"is_error":false,"status":"ok","task_id":"local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5","tool_call_id":"call_function_bsqqztorqxge_1","tool_input":{"command":"echo \"== gateway process:\"; pgrep -fl \"hermes\" | grep -iE \"gateway\" | head -3 | cut -c1-120; echo \"== status:\"; hermes gateway status 2>&1 | head -6; echo \"== boot …
+A terminal command checked the Hermes gateway status, listing matching processes, running hermes gateway status, and showing the boot time/uptime of PID 74409. The gateway is confirmed running manually (PID 27429) and the app has been up for about 31 seconds, indicating a recent start or restart.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran with exit_code 0 and no error; duration 5044 ms
+- Hermes gateway is running (PID: 27429), running manually not as a system service
+- pgrep for hermes/gateway returned only unrelated ssh processes; no gateway process matched
+- Service install hints: hermes gateway install, sudo hermes gateway install --system
+- App boot time (PID 74409): Sun Dec 13 14:39:20 2026, etime 00:31
+- Task ID: local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5
+
+## Concepts
+- Hermes gateway
+- process status check
+- system service vs manual mode
+
+## Files
+- `terminal`
+
+_Importance: 4 · Confidence: 1_

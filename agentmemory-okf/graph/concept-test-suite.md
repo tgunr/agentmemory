@@ -3,7 +3,7 @@ type: GraphConcept
 title: test suite
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.719Z
+timestamp: 2026-12-22T17:50:52.805Z
 source: agentmemory
 graph_id: gn_mwtz09en_86c9cbf687bd
 ---

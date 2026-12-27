@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Himalaya email search on Gmail INBOX
+description: Searched unflagged seen emails after 2026-12-10 via terminal
 resource: agentmemory://observation/obs_mxwt53b2_0c05837ca1f7
-tags: ["observation"]
+tags: ["himalaya email CLI", "Gmail IMAP search", "email header enumeration", "commandrun"]
 timestamp: 2026-12-21T05:01:31.262809+00:00
 source: agentmemory
 session_id: local-715e281d1d1f07d6f2fee558a2067f39086af1f7eb0539d706a42a7a01b68041
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1128,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:6ed585e85cde42cca6e8393e5f9f86f6","tool_call_id":"call_f928fdfa68542c7a0448d721","tool_input":{"command":"cd ~ && /opt/homebrew/bin/himalaya envelope search --account gmail -m INBOX -s 30 -w 200 'not flag seen and after 2026-12-10' 2>&1; echo \"=== exit $? ===\""},"tool_name":"terminal","tool_outp…
+A terminal command ran the himalaya email client to search a Gmail INBOX for unflagged, seen messages after December 10, 2026. The search succeeded and returned email headers showing active "Re: Hermes Agent" threads from davec@mac.com along with various marketing and digest emails clustered around December 20, 2026.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Executed himalaya CLI envelope search against Gmail INBOX account
+- Search query: 'not flag seen and after 2026-12-10' with size limit 30 and width 200
+- Command completed successfully (status: ok, duration: 1128ms)
+- Results included multiple 'Re: Hermes Agent' threads from davec@mac.com dated 2026-12-20
+- Other senders in results: Quora Digest, MyMiniFactory, Kilo Code, Nextdoor, History
+
+## Concepts
+- himalaya email CLI
+- Gmail IMAP search
+- email header enumeration
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

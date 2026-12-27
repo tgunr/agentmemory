@@ -1,12 +1,15 @@
 ---
 type: GraphFile
-title: .hermes/memories/MEMORY.md
+title: ~/.hermes/memories/MEMORY.md
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:20.440Z
+timestamp: 2026-12-25T23:26:20.743Z
 source: agentmemory
-graph_id: gn_mwtyzs7s_ecb80a947f85
+graph_id: gn_mxzcvqz1_c57207bcfd0c
 ---
 # Node
 
 - **Type:** file
+
+## Properties
+- `description`: Hermes memory file

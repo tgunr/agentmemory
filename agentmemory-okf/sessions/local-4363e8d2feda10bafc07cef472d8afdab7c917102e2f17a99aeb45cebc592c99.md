@@ -1,0 +1,63 @@
+---
+type: Session
+title: Session local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99
+description: AgentMemory session (42 observations)
+resource: agentmemory://session/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99
+tags: ["session", "active"]
+timestamp: 2026-12-27T09:28:32.193Z
+source: agentmemory
+session_id: local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99
+---
+# Session
+
+- **Project:** /Users/davec/.hermes
+- **CWD:** /Users/davec/.hermes
+- **Status:** active
+- **Observations:** 42
+- **Started:** 2026-12-27T09:05:08.947Z
+- **Updated:** 2026-12-27T09:28:32.193Z
+
+## Observations
+
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mhifp_0b002f02d80d.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mhl55_f38c2dfd9a97.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mhnh7_19489d76c79f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mhq6t_0f7cb02cf36f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mhsf5_8ea294552b8f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mhuf4_2e76f2a67833.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mlr01_50b774bbc5c9.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mlukr_9eb0d6227b1f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mpsvd_9370150998a3.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mtqtb_65c37d0d8531.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mttr9_2a2f392ffffa.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mtxco_cb2738b5d37d.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mu0pd_a65ef0fc561d.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mu3tm_40616fa4596f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5mu6by_6e37ade0493f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n2elm_ecf911fb83df.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n6djx_5e2c9aec81f1.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n6gme_d1dfdbc8c950.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n6lxq_267ca04bebba.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n8f8l_616df0f44f41.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n8i0t_54b21c172e7a.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n8mbb_354eac85a7da.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n8w4l_38557944aedd.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n8zuo_5673fa8d8cde.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n951r_4708fdcdd527.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n98xf_22fd881d5fe6.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n9ctt_bd95223a40d1.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n9okx_b140c721b199.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n9s2u_e74c81c2e6d2.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5n9vdc_a09aa603eed3.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5na1d1_a9bead18e1f4.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5na4ug_fb9799ee8c78.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5na74f_3b5d6b375ec7.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5naa5i_1a7acea4c26a.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5naetx_163c66c5fa08.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5nahhg_96d39a5f0911.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5nak3y_2adac1c3287a.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5nav9v_cfcf3eaf3863.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5naykb_5869c2fce251.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5nbce8_a3cb63ac686f.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5nbhwr_fd60e12f345c.md)
+* [post_tool_call](observations/local-4363e8d2feda10bafc07cef472d8afdab7c917102e2f17a99aeb45cebc592c99/obs_my5nbl45_6bea119799c7.md)

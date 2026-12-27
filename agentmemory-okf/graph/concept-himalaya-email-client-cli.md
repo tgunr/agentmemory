@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: himalaya email client CLI
+title: Himalaya email client CLI
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T01:49:18.313Z
+timestamp: 2026-12-23T18:29:31.963Z
 source: agentmemory
-graph_id: gn_mxy1pr3d_35d20939e42b
+graph_id: gn_my0gvpx8_3101abf779a1
 ---
 # Node
 

@@ -3,7 +3,7 @@ type: GraphConcept
 title: hermes-cron
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T05:50:05.241Z
+timestamp: 2026-12-25T14:26:04.876Z
 source: agentmemory
 graph_id: gn_mxp25b5c_23079a47c084
 ---

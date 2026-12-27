@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Add kilo provider to config base URLs
+description: Inserted kilo entry in provider URL mapping
 resource: agentmemory://observation/obs_mxw0xk3a_7a6dbb4706a4
-tags: ["observation"]
+tags: ["provider configuration", "base URL mapping", "AI gateway", "file_edit"]
 timestamp: 2026-12-20T15:51:50.518048+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":43,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_bec54acc0e60","tool_input":{"new_string":"    \"vercel\": \"https://ai-gateway.vercel.sh/v1\",\n    \"kilo\": \"https://api.kilo.ai/api/gateway\",\n    \"ollama\": \"http://localhost:11434/v1\",","old_string":"    \"vercel\":…
+A new "kilo" provider was registered in the provider base URL mapping in config.py, pointing at https://api.kilo.ai/api/gateway. This expands supported AI gateway providers so the app can route requests to Kilo's gateway alongside existing providers like vercel and ollama.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File modified: /Users/davec/Work/freefall/src/freefall/config.py
+- Added "kilo": "https://api.kilo.ai/api/gateway" to provider base URL dict
+- Entry placed between "vercel" and "ollama" entries
+- Lint status ok, patch applied successfully
+
+## Concepts
+- provider configuration
+- base URL mapping
+- AI gateway
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/config.py`
+
+_Importance: 5 · Confidence: 1_

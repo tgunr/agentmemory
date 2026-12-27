@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Located useWorkspaceStatusbarItem usage in statusbar hook
+description: Grep across shell hooks found import and call site, but no local export definition
 resource: agentmemory://observation/obs_mxixdjcb_0e11305ce76c
-tags: ["observation"]
+tags: ["React hooks", "workspace statusbar item", "search"]
 timestamp: 2026-12-11T11:51:17.291199+00:00
 source: agentmemory
 session_id: local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":105,"error_message":null,"is_error":false,"status":"ok","task_id":"local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729","tool_call_id":"call_a00fb08f7679dc1e23f3b481","tool_input":{"command":"cd ~/.hermes/hermes-agent && grep -rn \"function useWorkspaceStatusbarItem\\|useWorkspaceStatusbarItem\" apps/desktop/src/app/shell/hooks/*.tsx apps/desktop/src/app/shell/ho…
+A search of the desktop shell hooks found the hook is consumed in use-statusbar-items.tsx but not defined there; its implementation likely lives in the referenced workspace-statusbar-item module. This narrows the next inspection target for understanding statusbar workspace item behavior.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- apps/desktop/src/app/shell/hooks/use-statusbar-items.tsx imports useWorkspaceStatusbarItem from '@/app/shell/workspace-statusbar-item'.
+- apps/desktop/src/app/shell/hooks/use-statusbar-items.tsx calls useWorkspaceStatusbarItem around line 396.
+- The attempted grep for an exported definition in apps/desktop/src/app/shell/hooks/ returned no matching lines.
+
+## Concepts
+- React hooks
+- workspace statusbar item
+
+## Files
+- `apps/desktop/src/app/shell/hooks/use-statusbar-items.tsx`
+- `apps/desktop/src/app/shell/workspace-statusbar-item`
+
+_Importance: 2 · Confidence: 1_

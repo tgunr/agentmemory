@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Korean 존댓말 (합니다/해요)
+title: Korean 존댓말 합니다/해요
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-17T07:12:37.939Z
+timestamp: 2026-12-23T14:29:43.473Z
 source: agentmemory
-graph_id: gn_mxp8njkz_cb75081ff91b
+graph_id: gn_my08bicy_9cd6baf3aabe
 ---
 # Node
 

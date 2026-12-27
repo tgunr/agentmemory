@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: ~/usr/bin
+title: ~/usrbin
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:46.369Z
+timestamp: 2026-12-23T19:29:25.496Z
 source: agentmemory
-graph_id: gn_mwtz0c81_bcce443e6451
+graph_id: gn_my0j0xdk_bb2e4199f9ee
 ---
 # Node
 

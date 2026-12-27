@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect Hermes project metadata in default and develop profiles
+description: SQLite query of ~/.hermes/projects.db and ~/.hermes/profiles/develop/projects.db comparing repo discovery settings
 resource: agentmemory://observation/obs_mxyhfs42_c6d6729b6dba
-tags: ["observation"]
+tags: ["Hermes project metadata", "repo discovery policy", "SQLite project_folders", "development profile configuration", "commandrun"]
 timestamp: 2026-12-22T09:09:26.930641+00:00
 source: agentmemory
 session_id: local-0ad6f475ac011bed4ea9d83ca9a9035df4f9327266e31a75c3efa22adec77a00
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":115,"error_message":null,"is_error":false,"status":"ok","task_id":"local-0ad6f475ac011bed4ea9d83ca9a9035df4f9327266e31a75c3efa22adec77a00","tool_call_id":"call_ffb5c5dbcf09dc209e44721d","tool_input":{"command":"sqlite3 -header -column ~/.hermes/projects.db \"select * from project_meta;\"; echo \"--- develop profile meta:\"; sqlite3 -header -column ~/.hermes/profiles/develop/project…
+A terminal command queried SQLite databases storing Hermes project metadata to compare configuration across profiles. It revealed that repository discovery is disabled by default but enabled in the develop profile, which also registers the freefall project as primary. This helps confirm which profile settings and registered paths are active.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Default profile ~/.hermes/projects.db project_meta shows repo_discovery_policy enabled=false with empty exclude_paths and roots; active_id=p_b4b1cb2e.
+- develop profile ~/.hermes/profiles/develop/projects.db project_meta shows repo_discovery_policy enabled=true.
+- develop profile project_folders contains project p_6ba23579 at path /Users/davec/Work/freefall with is_primary=1, added_at=1797780104, and an empty label.
+
+## Concepts
+- Hermes project metadata
+- repo discovery policy
+- SQLite project_folders
+- development profile configuration
+
+## Files
+- `~/.hermes/projects.db`
+- `~/.hermes/profiles/develop/projects.db`
+
+_Importance: 3 · Confidence: 1_

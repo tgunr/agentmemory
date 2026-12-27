@@ -3,7 +3,7 @@ type: GraphConcept
 title: password reset
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.716Z
+timestamp: 2026-12-27T07:25:03.983Z
 source: agentmemory
 graph_id: gn_mwtz0chp_29167b43d25a
 ---

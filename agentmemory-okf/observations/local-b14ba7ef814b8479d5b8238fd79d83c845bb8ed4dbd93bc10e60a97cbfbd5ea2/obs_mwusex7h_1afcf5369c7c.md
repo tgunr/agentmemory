@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Memory patch failed: missing content
+description: Attempted to patch a memory entry for old_text "kilo-auto/small"
 resource: agentmemory://observation/obs_mwusex7h_1afcf5369c7c
-tags: ["observation"]
+tags: ["memory patch", "operation validation", "all-or-nothing batch", "error"]
 timestamp: 2026-11-24T14:25:55.613629+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":10,"error_message":"Operation 1 (patch): content is required — set this operation object's own 'content' to the new text for the old_text span. To drop text inside an entry, patch a longer span that contains it; 'remove' deletes the whole entry. No operations were applied (batch is all-or-nothing).","is_error":true,"status":"error","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c84…
+The agent attempted a memory patch but supplied an empty content field, so the operation was rejected. Because memory edits are all-or-nothing, no changes were made.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool call used memory with target "memory" and one patch operation.
+- The patch operation had old_text "kilo-auto/small" but empty/missing content.
+- Error: content is required for the patch operation's new text; no operations were applied because the batch is all-or-nothing.
+- To remove text, patch a longer span containing it or use remove; memory usage reported 4,030/4,096.
+
+## Concepts
+- memory patch
+- operation validation
+- all-or-nothing batch
+
+_Importance: 2 · Confidence: 1_

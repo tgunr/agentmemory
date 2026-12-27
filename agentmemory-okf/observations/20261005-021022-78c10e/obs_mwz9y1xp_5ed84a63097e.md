@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Terminal command failed with git mmap deadlock error
+description: grep __version__ in imgtagplus files then git show HEAD
 resource: agentmemory://observation/obs_mwz9y1xp_5ed84a63097e
-tags: ["observation"]
+tags: ["git mmap resource deadlock", "__version__", "terminal command", "commandrun"]
 timestamp: 2026-11-27T17:47:46.381908+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":182,"error_message":"exit 128","is_error":true,"status":"error","task_id":"20261005_021022_78c10e","tool_call_id":"call-16c23b34-ae09-4437-ab4f-227dc23ca08a","tool_input":{"command":"grep -n \"__version__\" imgtagplus/cli.py imgtagplus/__init__.py 2>&1; echo \"=== git show __init__ ===\"; git show HEAD:imgtagplus/__init__.py 2>&1","workdir":"/Users/davec/Desktop/DXF/imgtagplus"},"t…
+A terminal command searched for __version__ references in imgtagplus/cli.py and imgtagplus/__init__.py, then attempted git show on __init__.py. The grep succeeded, showing __version__ is imported and used in cli.py, but git show failed with an mmap resource deadlock error (exit 128), causing the overall command to error.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: grep -n "__version__" imgtagplus/cli.py imgtagplus/__init__.py 2&1; echo "=== git show __init__ ==="; git show HEAD:imgtagplus/__init__.py 2&1
+- Workdir: /Users/davec/Desktop/DXF/imgtagplus
+- Grep found __version__ import at imgtagplus/cli.py:18 and usage at cli.py:255
+- git show HEAD:imgtagplus/__init__.py failed with "fatal: mmap failed: Resource deadlock avoided"
+- Exit code 128, is_error true, status error, duration 182ms
+
+## Concepts
+- git mmap resource deadlock
+- __version__
+- terminal command
+
+## Files
+- `imgtagplus/cli.py`
+- `imgtagplus/__init__.py`
+
+_Importance: 4 · Confidence: 1_

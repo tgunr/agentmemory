@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: python constants
+title: Python constants
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-25T23:35:27.134Z
+timestamp: 2026-12-22T17:49:52.577Z
 source: agentmemory
-graph_id: gn_mwwrhgv2_d788568047cb
+graph_id: gn_mxz011z6_f5f686013e54
 ---
 # Node
 

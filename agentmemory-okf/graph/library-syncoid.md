@@ -1,15 +1,18 @@
 ---
 type: GraphLibrary
-title: Syncoid
+title: syncoid
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-22T08:50:31.734Z
+timestamp: 2026-12-25T10:26:14.529Z
 source: agentmemory
-graph_id: gn_mxyelesj_00c3bb44dc52
+graph_id: gn_my0y13ta_3cc20c4f150d
 ---
 # Node
 
 - **Type:** library
 
 ## Properties
-- `role`: ZFS replication
+- `component`: syncoid-runner cleanup cron job
+- `context`: backup cron reports appearing in inbox listings
+- `description`: ZFS replication tool generating cron job notifications and monitoring alerts
+- `role`: ZFS replication tool whose snapshots fail deletion during cleanup jobs

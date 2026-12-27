@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect Hermes config.yaml model and fallback settings
+description: Checked current model provider and fallback configuration
 resource: agentmemory://observation/obs_mxudijxm_a0030bb53204
-tags: ["observation"]
+tags: ["Hermes agent configuration", "model provider setup", "fallback providers", "commandrun"]
 timestamp: 2026-12-19T12:08:33.130054+00:00
 source: agentmemory
 session_id: local-e309da6313138da251d3b471a031a88b77a44982b5906762c2858db3eb0e7755
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":215,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e309da6313138da251d3b471a031a88b77a44982b5906762c2858db3eb0e7755","tool_call_id":"call_e6ce88d0bafe1676834c042d","tool_input":{"command":"cd ~/.hermes && grep -n -i \"fallback\" config.yaml | head -20; echo ---; grep -n -A12 '^model:' config.yaml"},"tool_name":"terminal","tool_output":"{\"output\": \"297:fallb…
+Inspected ~/.hermes/config.yaml to review the active model configuration and fallback-related settings. The primary model is subq-savant-1.4 via the kilocode provider, with fallback_providers defined elsewhere in the file.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Model default: subquadratic/subq-savant-1.4
+- Model provider: kilocode
+- Model base_url: https://api.kilo.ai/api/gateway
+- Model api_mode: chat_completions
+- model_catalog enabled: false
+- fallback_providers defined at line 297 of config.yaml
+- paste_collapse_threshold_fallback: 5
+
+## Concepts
+- Hermes agent configuration
+- model provider setup
+- fallback providers
+
+## Files
+- `~/.hermes/config.yaml`
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: AI image generation of wooden wall panel completed
+description: post_tool_call hook for image_generate tool
 resource: agentmemory://observation/obs_mxm20vrk_d41e073216ad
-tags: ["observation"]
+tags: ["image generation", "AI image generation", "epoxy resin inlay", "product photography", "commandrun"]
 timestamp: 2026-12-13T16:24:43.472488+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2317,"error_message":null,"is_error":false,"status":"ok","task_id":"local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4","tool_call_id":"call_01a2703878937f129f21e161","tool_input":{"aspect_ratio":"landscape","prompt":"Professional product photograph of a large layered wooden wall panel in a cabin living room: silhouetted mountain range carved from dark walnut, w…
+The image_generate tool successfully produced a photorealistic product photograph of a layered wooden wall panel featuring a carved mountain range and epoxy resin sky inlay. The generation completed in 2317 ms with no errors, returning a hosted PNG image URL. This was triggered via the post_tool_call hook.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: image_generate, status: ok, success: true
+- Image URL: https://v3b.fal.media/files/b/0ab64714/gfY4GRkGC-KVSUPe_7l1q_qrXZ3XaK.png
+- Aspect ratio: landscape
+- Duration: 2317 ms
+- Task ID: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
+- Prompt describes wooden wall panel with dark walnut mountain carving and turquoise/seafoam epoxy resin inlay
+
+## Concepts
+- image generation
+- AI image generation
+- epoxy resin inlay
+- product photography
+
+_Importance: 3 · Confidence: 1_

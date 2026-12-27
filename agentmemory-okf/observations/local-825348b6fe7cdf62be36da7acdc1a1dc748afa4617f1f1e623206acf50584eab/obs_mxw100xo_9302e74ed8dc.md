@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Added missing switch case in KeyCheck.swift
+description: Patch tool applied to /Users/davec/Work/freefall/app/Sources/FreefallCore/KeyCheck.swift
 resource: agentmemory://observation/obs_mxw100xo_9302e74ed8dc
-tags: ["observation"]
+tags: ["Swift switch statement", "case handling", "file_edit"]
 timestamp: 2026-12-20T15:53:45.660459+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":281,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_5111cab4b9b9","tool_input":{"new_string":"        switch plan(provider: provider, key: key, baseURL: baseURL, allowCleartext: allowCleartext) {\n        case .none: return .unreachable\n        case .saveUnchecked: return .n…
+A patch added the previously missing `.noFreeCheck` case to a switch statement in KeyCheck.swift, ensuring the `noFreeCheck` plan case is handled explicitly rather than falling through. The edit was applied successfully with no errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: patch, status: ok, duration: 281ms, success: true
+- Added case `.noFreeCheck: return .noFreeCheck` to switch on `plan(...)` result
+- Inserted between `.saveUnchecked` and `.send` cases around line 156
+- Lint skipped: no linter for .swift files
+
+## Concepts
+- Swift switch statement
+- case handling
+
+## Files
+- `/Users/davec/Work/freefall/app/Sources/FreefallCore/KeyCheck.swift`
+
+_Importance: 5 · Confidence: 1_

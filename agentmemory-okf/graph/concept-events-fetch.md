@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: events fetch
+title: events_fetch
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T23:49:21.615Z
+timestamp: 2026-12-26T23:25:05.941Z
 source: agentmemory
-graph_id: gn_mxxxfi33_dfb65def75e4
+graph_id: gn_my3mbz8k_8b5f16cf27b8
 ---
 # Node
 

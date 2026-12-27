@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Hermes env and project list verification across directories
+description: Terminal check of HERMES_* variables and `hermes project list` from three working directories
 resource: agentmemory://observation/obs_mxyhj5mr_2c88a76cc9a5
-tags: ["observation"]
+tags: ["Hermes configuration and profiles", "environment variables HERMES_HOME / HERMES_REAL_HOME / HERMES_SESSION_PROFILE", "project listing discovery", "terminal execution", "commandrun"]
 timestamp: 2026-12-22T09:12:04.419897+00:00
 source: agentmemory
 session_id: local-0ad6f475ac011bed4ea9d83ca9a9035df4f9327266e31a75c3efa22adec77a00
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":8677,"error_message":null,"is_error":false,"status":"ok","task_id":"local-0ad6f475ac011bed4ea9d83ca9a9035df4f9327266e31a75c3efa22adec77a00","tool_call_id":"call_4d3ed2684c46a0e540b5ec53","tool_input":{"command":"pwd; env | grep -iE \"hermes.*(home|profile)|profile\" ; echo \"--- run in cwd:\"; hermes project list | head -3; echo \"--- run in /Users/davec:\"; (cd /Users/davec && her…
+A terminal command inspected the shell environment and tested `hermes project list` from three different directories. All invocations consistently reported the single project "freefall" with one folder, confirming project discovery is location-independent and the development profile resolves correctly.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran with exit code 0 and no errors (duration ~8.7s).
+- HERMES_HOME=/Users/davec/.hermes/profiles/develop and HERMES_REAL_HOME=/Users/davec.
+- HERMES_SESSION_PROFILE=develop and HERMES_GATEWAY_PROFILE_PIN=1.
+- `hermes project list` output "freefall Freefall [1 folder(s)]" identically from current cwd (/Users/davec/.hermes/hermes-agent/apps/desktop/dist/assets), from /Users/davec, and from ~/.hermes/hermes-agent.
+
+## Concepts
+- Hermes configuration and profiles
+- environment variables HERMES_HOME / HERMES_REAL_HOME / HERMES_SESSION_PROFILE
+- project listing discovery
+- terminal execution
+
+## Files
+- `/Users/davec/.hermes/profiles/develop`
+
+_Importance: 2 · Confidence: 1_

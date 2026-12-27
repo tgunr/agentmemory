@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read metadata.py XMP tag functions
+description: imgtagplus project, lines 188-227 of 449
 resource: agentmemory://observation/obs_mwza4gvi_17eeec35e2d6
-tags: ["observation"]
+tags: ["XMP metadata", "XMP sidecar", "image tagging", "dc:subject bag", "メタデータ管理", "fileread"]
 timestamp: 2026-11-27T17:52:45.678786+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":10,"error_message":null,"is_error":false,"status":"ok","task_id":"20261005_021022_78c10e","tool_call_id":"call-9828b114-aa3c-4dc7-904f-a844bb220c14","tool_input":{"limit":40,"offset":188,"path":"/Users/davec/Desktop/DXF/imgtagplus/imgtagplus/metadata.py"},"tool_name":"read_file","tool_output":"{\"content\": \"188|def read_xmp_tags(image_path: Path, output_dir: Path | None = None) -…
+Read lines 188-227 of metadata.py showing read_xmp_tags and remove_xmp_tags functions that manage XMP sidecar metadata for images. The functions handle missing sidecars gracefully and use case-insensitive keyword matching for removal operations.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /Users/davec/Desktop/DXF/imgtagplus/imgtagplus/metadata.py
+- File size: 17757 bytes, total lines: 449, read was truncated
+- read_xmp_tags returns sorted tags from XMP sidecar, falls back to legacy <stem>.xmp, treats missing sidecars as empty
+- remove_xmp_tags removes keywords from XMP sidecar dc:subject bag with case- and whitespace-insensitive matching
+- remove_xmp_tags returns None when no sidecar, no match, or nothing removed
+- Read succeeded with no error
+
+## Concepts
+- XMP metadata
+- XMP sidecar
+- image tagging
+- dc:subject bag
+- メタデータ管理
+
+## Files
+- `/Users/davec/Desktop/DXF/imgtagplus/imgtagplus/metadata.py`
+
+_Importance: 3 · Confidence: 1_

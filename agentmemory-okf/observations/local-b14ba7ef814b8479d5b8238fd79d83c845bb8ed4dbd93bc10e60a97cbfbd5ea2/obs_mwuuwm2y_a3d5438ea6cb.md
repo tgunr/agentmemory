@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read OpenAI shared URL builder module
+description: /Users/davec/MCP_Local/agentmemory/src/providers/_openai-shared.ts lines 105-134
 resource: agentmemory://observation/obs_mwuuwm2y_a3d5438ea6cb
-tags: ["observation"]
+tags: ["Azure OpenAI URL construction", "TypeScript API endpoint routing", "fileread"]
 timestamp: 2026-11-24T15:35:40.234762+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":53,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-f9a84149-1b8f-4b13-a5d9-f35abc6ad8a4","tool_input":{"limit":30,"offset":105,"path":"/Users/davec/MCP_Local/agentmemory/src/providers/_openai-shared.ts"},"tool_name":"read_file","tool_output":"{\"content\": \"105|export functi…
+Read a portion of the OpenAI shared provider module showing URL construction logic for chat and embedding endpoints. The code distinguishes Azure (legacy vs v1) from standard OpenAI-compatible endpoints, and documents authentication header differences. This matters for understanding how the agent memory system routes LLM requests across different providers.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File contains buildChatUrl and buildEmbeddingUrl functions that route to Azure legacy, Azure v1, or standard OpenAI-compatible endpoints based on isAzure and azureStyleOf(baseUrl)
+- Azure paths use /chat/completions and /embeddings; non-Azure calls appendOpenAIRoute with those same paths
+- Comment notes Azure key-auth uses api-key header while OpenAI-compatible endpoints use Bearer; Azure also accepts Bearer with upstream AAD-auth
+- File is 153 lines total, 5556 bytes; read was truncated at offset 105 with hint to continue at offset 135
+
+## Concepts
+- Azure OpenAI URL construction
+- TypeScript API endpoint routing
+
+## Files
+- `/Users/davec/MCP_Local/agentmemory/src/providers/_openai-shared.ts`
+
+_Importance: 5 · Confidence: 1_

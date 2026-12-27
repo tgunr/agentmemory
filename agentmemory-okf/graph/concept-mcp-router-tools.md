@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: MCP Router tools
+title: MCP router tools
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.683Z
+timestamp: 2026-12-23T19:29:25.381Z
 source: agentmemory
-graph_id: gn_mwtyzrmr_1f7dca9a2270
+graph_id: gn_my0j0xae_ffa5e14fcd78
 ---
 # Node
 

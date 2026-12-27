@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspected DEFAULT_KEY_ENVS and api_key_source in freefall.config
+description: Ran Python one-liner in /Users/davec/Work/freefall to print provider API key env vars
 resource: agentmemory://observation/obs_mxw1nkmc_f86476e07dbf
-tags: ["observation"]
+tags: ["API key configuration", "environment variables", "config loading", "commandrun"]
 timestamp: 2026-12-20T16:12:04.260002+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":243,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-69f90d5b7f894a61ab9008a6fa87d92b","tool_input":{"command":"cd /Users/davec/Work/freefall && PYTHONPATH= .venv/bin/python -c \"\nfrom freefall.config import DEFAULT_KEY_ENVS, Config\nprint('ollama:', DEFAULT_KEY_ENVS…
+Executed a Python command in the freefall project to inspect the DEFAULT_KEY_ENVS mapping and the api_key_source for ollama. The output confirms which environment variables each provider reads and shows that ollama currently has no configured API key source.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- DEFAULT_KEY_ENVS['ollama'] = ['OLLAMA_API_KEY']
+- DEFAULT_KEY_ENVS['kilo'] = ['KILO_API_KEY', 'KILOCODE_API_KEY']
+- DEFAULT_KEY_ENVS['vercel'] = ['AI_GATEWAY_API_KEY']
+- DEFAULT_KEY_ENVS['openai'] = ['OPENAI_API_KEY']
+- Config().api_key_source('ollama') returned None
+- Command exit code was 0, duration 243ms
+
+## Concepts
+- API key configuration
+- environment variables
+- config loading
+
+## Files
+- `freefall/config.py`
+
+_Importance: 5 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: stale write protection
+title: stale-write protection
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T19:50:24.646Z
+timestamp: 2026-12-24T02:29:22.263Z
 source: agentmemory
-graph_id: gn_mxp4cqlc_3ea3fef317fc
+graph_id: gn_my0y0zbr_fef3a6bb2e32
 ---
 # Node
 

@@ -3,7 +3,7 @@ type: GraphConcept
 title: LaunchAgent
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T14:49:45.081Z
+timestamp: 2026-12-22T09:50:34.210Z
 source: agentmemory
 graph_id: gn_mwtyzqco_53aeed9e4892
 ---

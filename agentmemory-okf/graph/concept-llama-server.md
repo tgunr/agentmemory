@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Llama server
+title: llama-server
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:18.024Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtyzqco_e6b06fbf4716
+graph_id: gn_mxyvrofd_41ed3607f588
 ---
 # Node
 

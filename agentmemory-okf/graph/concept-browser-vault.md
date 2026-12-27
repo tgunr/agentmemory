@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: browser_vault
+title: browser vault
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T16:50:46.588Z
+timestamp: 2026-12-25T12:26:34.297Z
 source: agentmemory
-graph_id: gn_mwtz03x8_45d32cf14fcc
+graph_id: gn_my066hpw_946a283d289d
 ---
 # Node
 

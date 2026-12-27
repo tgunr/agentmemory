@@ -3,7 +3,7 @@ type: GraphLibrary
 title: mcp
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-15T19:54:10.384Z
+timestamp: 2026-12-24T04:29:31.305Z
 source: agentmemory
 graph_id: gn_mxp4dxsg_0c491534237c
 ---
@@ -12,4 +12,5 @@ graph_id: gn_mxp4dxsg_0c491534237c
 - **Type:** library
 
 ## Properties
+- `description`: Schema cache used by Hermes
 - `type`: Model Context Protocol

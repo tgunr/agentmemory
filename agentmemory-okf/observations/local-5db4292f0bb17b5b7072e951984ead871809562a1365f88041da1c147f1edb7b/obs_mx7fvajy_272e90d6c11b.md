@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read Hermes config.yaml (lines 1-60)
+description: Partial read of agent configuration; file is 1359 lines total
 resource: agentmemory://observation/obs_mx7fvajy_272e90d6c11b
-tags: ["observation"]
+tags: ["Hermes config", "YAML configuration", "fileread"]
 timestamp: 2026-12-03T10:55:44.686016+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":18,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-848b16f4-18c8-4dff-8050-86739eb0194f","tool_input":{"limit":60,"offset":1,"path":"/Users/davec/.hermes/config.yaml"},"tool_name":"read_file","tool_output":"{\"content\": \"1|_config_version: 54\\n2|_left_core_installed:\\n3|  - homeassistant\\n4…
+Read the first 60 lines of the Hermes configuration file. Captured agent behavior settings, approval policy, and auxiliary model provider assignments. The file is large (1359 lines) and the read was truncated, so more sections remain unread.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File path: /Users/davec/.hermes/config.yaml
+- Config version: 54
+- Agent settings: max_turns 100, reasoning_effort medium, clarify_timeout 600, api_max_retries 3, verbose false
+- Approvals: cron_mode deny, mode smart, timeout 600
+- Auxiliary providers mostly use kilocode (approval, compression, kanban_decomposer)
+- File truncated at 60/1359 lines; continue with offset=61
+
+## Concepts
+- Hermes config
+- YAML configuration
+
+## Files
+- `/Users/davec/.hermes/config.yaml`
+
+_Importance: 2 · Confidence: 1_

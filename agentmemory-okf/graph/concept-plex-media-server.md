@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Plex Media Server
+title: Plex media server
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:19.941Z
+timestamp: 2026-12-23T11:29:32.678Z
 source: agentmemory
-graph_id: gn_mwtz04xu_a5b15f8109bc
+graph_id: gn_my01vsp5_045345b70abb
 ---
 # Node
 

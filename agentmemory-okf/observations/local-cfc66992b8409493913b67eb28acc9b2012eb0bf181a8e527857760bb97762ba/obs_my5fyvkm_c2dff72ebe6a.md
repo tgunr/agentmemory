@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_my5fyvkm_c2dff72ebe6a
+tags: ["observation"]
+timestamp: 2026-12-27T06:02:41.878250+00:00
+source: agentmemory
+session_id: local-cfc66992b8409493913b67eb28acc9b2012eb0bf181a8e527857760bb97762ba
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":16,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:4271677a49d3417b89fa75a1da3ba996","tool_call_id":"call_25fe548e672fcb06c02df81c","tool_input":{"content":"import json, subprocess\nH = \"/opt/homebrew/bin/himalaya\"\ntargets = {\n  (\"default\", \"INBOX\"): 370341,\n  (\"default\", \"Junk\"): 267934,\n  (\"default\", \"DIY\"): 423,\n  (\"default\",…
+
+_Importance: 5 · Confidence: 0.3_

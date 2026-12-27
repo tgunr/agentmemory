@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: email envelope listing
+title: Email envelope listing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T06:50:37.475Z
+timestamp: 2026-12-25T04:53:35.550Z
 source: agentmemory
-graph_id: gn_mxp8qy8f_4f0403ce9dd2
+graph_id: gn_my0gvukk_55136187c2f9
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `description`: Retrieval of recent email envelopes

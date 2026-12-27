@@ -3,7 +3,7 @@ type: GraphFile
 title: ~/.hermes/agentmemory_observer_debug.log
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-21T14:49:45.081Z
+timestamp: 2026-12-25T14:26:04.876Z
 source: agentmemory
 graph_id: gn_mrtd29ge_7b39f6bd8a58
 ---

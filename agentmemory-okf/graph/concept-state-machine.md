@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: state machine
+title: State machine
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.592Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtz26r5_379fa03627c4
+graph_id: gn_mxyvrofi_0dc7d05ebb2b
 ---
 # Node
 

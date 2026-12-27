@@ -3,7 +3,7 @@ type: GraphLibrary
 title: Sanoid/Syncoid
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-22T05:50:05.050Z
+timestamp: 2026-12-25T01:53:31.683Z
 source: agentmemory
 graph_id: gn_mxyabe9n_b4b941c0aa76
 ---
@@ -12,4 +12,7 @@ graph_id: gn_mxyabe9n_b4b941c0aa76
 - **Type:** library
 
 ## Properties
-- `description`: ZFS replication monitoring tool
+- `context`: cron syncoid-runner email monitoring
+- `description`: ZFS replication/backup monitoring source appearing in email alerts
+- `function`: ZFS snapshot synchronization
+- `purpose`: ZFS replication monitoring

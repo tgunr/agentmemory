@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Google Calendar integration
+title: Google calendar integration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:47.917Z
+timestamp: 2026-12-26T14:25:03.402Z
 source: agentmemory
-graph_id: gn_mwtz2y0d_ec717ae90b21
+graph_id: gn_my4ih296_425635a02f0a
 ---
 # Node
 

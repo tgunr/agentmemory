@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: curl request to Ollama API timed out
+description: post_tool_call hook reported exit 124 after 30s
 resource: agentmemory://observation/obs_mwupt5ws_f6b813101c8f
-tags: ["observation"]
+tags: ["HTTP API request timeout", "Ollama local LLM API", "terminal command execution", "commandrun"]
 timestamp: 2026-11-24T13:13:01.228288+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":54473,"error_message":"exit 124","is_error":true,"status":"error","task_id":"local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650","tool_call_id":"toolu_vrtx_01Nqfv2wEm8Un4RoWudCce6e","tool_input":{"command":"curl -s http://192.168.88.7:11434/api/tags 2>&1 | grep -o '\"name\":\"[^\"]*\"'","timeout":30},"tool_name":"terminal","tool_output":"{\"output\": \"[Command …
+A terminal command querying the Ollama API tags endpoint at 192.168.88.7:11434 exceeded its 30-second timeout and exited with code 124. The post_tool_call hook recorded the failure, suggesting the Ollama service may be unreachable or slow to respond. The user is advised to increase the foreground timeout limit or run the command in the background with notification.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: terminal, command: curl -s http://192.168.88.7:11434/api/tags 2&>1 | grep -o '"name":"[^"]*"'
+- Timeout: 30s, exit code: 124 (command timed out)
+- Duration: 54473ms, status: error, is_error: true
+- Target: http://192.168.88.7:11434/api/tags (Ollama tags endpoint on local network)
+- Hint: Raise timeout= (foreground max 600s) or run with background=true and notify_on_complete=true
+
+## Concepts
+- HTTP API request timeout
+- Ollama local LLM API
+- terminal command execution
+
+_Importance: 4 · Confidence: 1_

@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: http transport
+title: HTTP transport
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-16T23:52:09.089Z
+timestamp: 2026-12-26T14:25:03.591Z
 source: agentmemory
-graph_id: gn_mxp25b58_3c7937154058
+graph_id: gn_my331vi4_bba4a6cbeaca
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `usage`: MCP connection method.

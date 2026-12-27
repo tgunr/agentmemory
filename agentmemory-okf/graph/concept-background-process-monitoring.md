@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: background process monitoring
+title: Background process monitoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T16:23:22.707Z
+timestamp: 2026-12-23T14:29:34.487Z
 source: agentmemory
-graph_id: gn_mxw16pmd_93d9116caa4c
+graph_id: gn_my08bbfb_7aec37f62510
 ---
 # Node
 

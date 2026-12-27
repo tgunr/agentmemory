@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: conversation
+title: Product Research skill viewed via skill_view
+description: Skill version 0.3.0 by Hermes Agent, MIT license
 resource: agentmemory://observation/obs_mxkwa7e0_e689d6f0035b
-tags: ["observation"]
+tags: ["product research", "skill_view", "vendor sourcing", "cost estimation", "conversation"]
 timestamp: 2026-12-12T20:56:14.568869+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":103,"error_message":null,"is_error":false,"status":"ok","task_id":"3abf5be8-a361-4362-8f73-313960582cee","tool_call_id":"call_01a26c0ac2a07bd3a2cec668","tool_input":{"name":"product-research"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"product-research\", \"description\": \"Verify sources and costs; price a product to make.\", \"tags\": [\"Shopping\", \…
+The post_tool_call observation returned the full product-research skill definition through skill_view. It documents when to use the skill for vendor/cost research and lays out a multi-step procedure to avoid recommending incompatible parts by resolving specs, machine models, and mount types first.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: product-research; description: Verify sources and costs; price a product to make.
+- Tags: Shopping, Research, Sourcing, Vendors, Materials; related skill: product-price-monitor.
+- Version 0.3.0, author Hermes Agent, license MIT, platforms linux/macos/windows.
+- Use case: find real sources, URLs, and costs for purchasable items, components, materials, consumables, or app alternatives.
+- Procedure emphasizes resolving category/spec term before searching, confirming host machine model and consumable mount type, and treating "compatible with brand" as brand-level not model-level.
+- Do not use for monitoring price changes over time (use product-price-monitor instead).
+
+## Concepts
+- product research
+- skill_view
+- vendor sourcing
+- cost estimation
+
+_Importance: 3 · Confidence: 1_

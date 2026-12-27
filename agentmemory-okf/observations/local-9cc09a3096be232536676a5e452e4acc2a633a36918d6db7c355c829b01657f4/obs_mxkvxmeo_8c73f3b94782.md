@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: xcs-api community search returns code 10000 with empty results
+description: Terminal curl POST to xTool community API from /tmp/atomm
 resource: agentmemory://observation/obs_mxkvxmeo_8c73f3b94782
-tags: ["observation"]
+tags: ["REST API search", "curl JSON POST", "xTool community API", "commandrun"]
 timestamp: 2026-12-12T20:46:27.504312+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":3423,"error_message":null,"is_error":false,"status":"ok","task_id":"local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4","tool_call_id":"call_01a26c01be677c739809ff38","tool_input":{"command":"cd /tmp/atomm && for body in '{\"current\":1,\"pageSize\":1,\"type\":\"projects\",\"types\":[\"projects\"],\"crafts\":[\"print\"],\"machines\":[\"DT002\"]}' '{\"current\":1…
+A terminal command searched the xTool community project API for print and laser projects on specific machines. Both queries returned code 10000 with no pagination total and empty lists, indicating no matching projects were found or the filter combination was not accepted. This was an exploratory read with no files modified.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Ran two curl POST requests to https://xcs-api.xtool.com/community/v2/web/allpage/search with JSON bodies: crafts print/machine DT002 and crafts laser/machine ZY015
+- Both responses returned code 10000, total None, and empty result lists
+- Command exit code 0, duration 3423 ms, no error_message in hook output
+
+## Concepts
+- REST API search
+- curl JSON POST
+- xTool community API
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: task
+title: Kanban task t_68d87b6d: Scaffold PopClip extension bundle for Hermes action
+description: Ready task, priority 0, scratch workspace, assignee default, two children
 resource: agentmemory://observation/obs_mxub7s9o_9ff0eaddfdac
-tags: ["observation"]
+tags: ["PopClip extension", ".popclipext bundle", "Config.plist", "Hermes action", "Kanban task", "task"]
 timestamp: 2026-12-19T11:04:11.484927+00:00
 source: agentmemory
 session_id: local-28c6b1b8986589d37fe7b6ed9f15b37253a6686b4d97fa862c3d33682612933d
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":21,"error_message":null,"is_error":false,"status":"ok","task_id":"6e4e76fb-812b-40d9-81bf-159287c396ea","tool_call_id":"call_83f3201b11e64e847c34b510","tool_input":{"task_id":"t_68d87b6d"},"tool_name":"kanban_show","tool_output":"{\"task\": {\"id\": \"t_68d87b6d\", \"title\": \"Scaffold PopClip extension bundle and settings\", \"body\": \"Create the installable PopClip extension sk…
+Retrieved Kanban task t_68d87b6d, a ready scaffolding task for a PopClip extension bundle exposing a Hermes action. The task specifies bundle structure, Config.plist metadata, three user settings, thin script entrypoint, and TODO stubs without implementing the network call. Two child tasks exist; no blockers.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Task id t_68d87b6d, title "Scaffold PopClip extension bundle and settings", status ready, assignee default, priority 0, workspace scratch (unresolved path)
+- Requires a .popclipext bundle with Config.plist (name, identifier, description, icon, action title, requirements), a script entrypoint, and a README
+- User-configurable settings: Hermes endpoint URL, auth token, and behavior when no selection exists (use clipboard / show error)
+- Script should stay thin; reusable logic in a separate file if PopClip's interpreter supports it
+- Acceptance: bundle validates/loads in PopClip on macOS, shows a Hermes action, reads config values, contains TODO stubs for send logic; do not implement network call unless trivial
+- Created by auto-decomposer; has children t_025d5325 and t_910c8483; no parents or unsatisfied parents
+- Recent worker history includes VoIP outbound caller ID changes, FreePBX inbound route fix, Ollama router enablement, and Docmost deployment
+
+## Concepts
+- PopClip extension
+- .popclipext bundle
+- Config.plist
+- Hermes action
+- Kanban task
+
+_Importance: 5 · Confidence: 1_

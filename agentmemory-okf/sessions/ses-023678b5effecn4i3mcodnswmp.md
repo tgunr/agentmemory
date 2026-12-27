@@ -21,5 +21,5 @@ session_id: ses_023678b5effeCN4i3mcODNSWMp
 
 * [Updated server-side API endpoint](observations/ses-023678b5effecn4i3mcodnswmp/obs_msj17sq5_c2beb796c7bd.md)
 * [Fine-tuning React components](observations/ses-023678b5effecn4i3mcodnswmp/obs_msj1h9kr_a79dfe483a4f.md)
-* [Post-Tool use observation](observations/ses-023678b5effecn4i3mcodnswmp/obs_msj1h9ks_8306b968364d.md)
 * [Edit tool usage log](observations/ses-023678b5effecn4i3mcodnswmp/obs_msj1h9ks_98e71b463945.md)
+* [Post-Tool use observation](observations/ses-023678b5effecn4i3mcodnswmp/obs_msj1h9ks_8306b968364d.md)

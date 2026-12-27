@@ -1,17 +1,16 @@
 ---
 type: GraphLibrary
-title: himalaya email client
+title: Himalaya email client
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-21T22:50:03.633Z
+timestamp: 2026-12-23T01:50:00.216Z
 source: agentmemory
-graph_id: gn_mxxvb8q9_d5bb1b27d026
+graph_id: gn_mxzh6i3c_a192b54da579
 ---
 # Node
 
 - **Type:** library
 
 ## Properties
-- `features`: IMAP, JMAP, Gmail
 - `platform`: macOS aarch64
 - `version`: v2.1.0

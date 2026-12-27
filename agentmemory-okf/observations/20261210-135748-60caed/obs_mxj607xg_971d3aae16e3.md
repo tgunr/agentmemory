@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: conversation
+title: Viewed art-sheet-splitting skill documentation
+description: skill_view returned skill metadata and splitting procedure
 resource: agentmemory://observation/obs_mxj607xg_971d3aae16e3
-tags: ["observation"]
+tags: ["art sheet splitting", "SVG production files", "pixel profile grid detection", "data URI embedding", "conversation"]
 timestamp: 2026-12-11T15:52:52.516504+00:00
 source: agentmemory
 session_id: 20261210_135748_60caed
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":129,"error_message":null,"is_error":false,"status":"ok","task_id":"9669ec92-8702-420d-8a8e-3b65c7cc7d16","tool_call_id":"call_3ae0cc0f4d6e35cf54e0dc79","tool_input":{"name":"art-sheet-splitting"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"art-sheet-splitting\", \"description\": \"Use when splitting a sheet of artwork into per-item files.\", \"tags\": [\…
+The agent retrieved the art-sheet-splitting skill documentation via skill_view. The skill describes how to split a grid of repeated artwork items into per-item production files, including pixel-profile grid detection, canvas fitting, transparent-background SVG emission with data URI images, and verification steps.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: art-sheet-splitting, version 1.0.0, author Hermes Agent, license MIT
+- Tags: svg, raster, print, laser, uv-print, production
+- Related skills: svg-cut-screen, dxf-vector-files, project-new
+- Procedure: take geometry from CUT file, detect grid via pixel profiles (column/row dark pixel sums), crop/rotate/mask/trim, fit to canvas with uniform scale, emit self-contained SVG with mm width/height/viewBox and base64-embedded PNG image
+- Pitfall: macOS screenshot filenames contain U+202F narrow no-break space before AM/PM; use globs or repr(), never retype paths
+- Tool call duration: 129ms, status ok, no error
+
+## Concepts
+- art sheet splitting
+- SVG production files
+- pixel profile grid detection
+- data URI embedding
+
+_Importance: 3 · Confidence: 1_

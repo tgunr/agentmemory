@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Scratch scripts
+title: scratch scripts
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:32.934Z
+timestamp: 2026-12-25T14:26:24.678Z
 source: agentmemory
-graph_id: gn_mwtz01uu_18737fe53616
+graph_id: gn_my332yb0_514727f63d25
 ---
 # Node
 

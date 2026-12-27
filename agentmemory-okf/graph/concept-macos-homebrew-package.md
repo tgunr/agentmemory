@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: macOS Homebrew package
+title: macOS homebrew package
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T07:49:18.429Z
+timestamp: 2026-12-23T08:49:19.499Z
 source: agentmemory
-graph_id: gn_mxyekpul_2fec43fb62b1
+graph_id: gn_mxzw5r4b_d0300f2a4e2d
 ---
 # Node
 

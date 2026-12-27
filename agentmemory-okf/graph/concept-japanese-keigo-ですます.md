@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Japanese keigo (です/ます)
+title: Japanese keigo です/ます
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-17T07:12:37.939Z
+timestamp: 2026-12-23T14:29:43.473Z
 source: agentmemory
-graph_id: gn_mxp8njkz_76cecbfd9704
+graph_id: gn_my08bicy_cad1d838a25c
 ---
 # Node
 

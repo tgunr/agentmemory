@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Pytest log tailed after 240-second sleep
+description: Terminal command completed with exit code 0
 resource: agentmemory://observation/obs_mxw1i7h1_9b5145827bbc
-tags: ["observation"]
+tags: ["pytest", "terminal command", "log tailing", "commandrun"]
 timestamp: 2026-12-20T16:07:53.941165+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":240797,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-c0dd2d9f40be46779fb0b813581f1eee","tool_input":{"command":"sleep 240; tail -c 400 /tmp/ff-pytest-after.log","timeout":300},"tool_name":"terminal","tool_output":"{\"output\": \"........... [ 87%]\\n...............…
+A terminal command slept for 240 seconds then tailed the last 400 bytes of /tmp/ff-pytest-after.log. The output displays pytest test progress dots advancing from 87% through 93%, indicating active or recently completed test execution. The command succeeded with exit code 0 and no error message.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: sleep 240; tail -c 400 /tmp/ff-pytest-after.log
+- Duration: 240797 ms (~240 seconds)
+- Exit code: 0, no error
+- Output shows pytest progress from 87% to 93%
+
+## Concepts
+- pytest
+- terminal command
+- log tailing
+
+## Files
+- `/tmp/ff-pytest-after.log`
+
+_Importance: 5 · Confidence: 1_

@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/cron/
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-22T02:50:20.165Z
+timestamp: 2026-12-27T01:25:06.470Z
 source: agentmemory
 graph_id: gn_mxy3v45i_e2a378bcca6b
 ---
@@ -12,4 +12,4 @@ graph_id: gn_mxy3v45i_e2a378bcca6b
 - **Type:** file
 
 ## Properties
-- `description`: cron directory for email triage automation
+- `description`: Cron job directory containing email triage system

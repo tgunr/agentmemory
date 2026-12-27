@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: API endpoint connectivity test via curl
+description: Verified GET and POST responses on pve.polymicro.net/apple-all
 resource: agentmemory://observation/obs_mx90ny9d_5f59685ebf38
-tags: ["observation"]
+tags: ["HTTP status codes", "REST API endpoint testing", "curl", "authentication enforcement", "commandrun"]
 timestamp: 2026-12-04T13:25:40.273266+00:00
 source: agentmemory
 session_id: local-666bd5c326e79c475c227883066cd9a683b6c3dd9fbb83dedcc3779efbc10a53
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":142,"error_message":null,"is_error":false,"status":"ok","task_id":"local-666bd5c326e79c475c227883066cd9a683b6c3dd9fbb83dedcc3779efbc10a53","tool_call_id":"call_a541682a4b2fbbe2c8ea391b","tool_input":{"command":"curl -s -o /dev/null -w \"index: %{http_code}\\n\" https://pve.polymicro.net/apple-all/ ; curl -s -o /dev/null -w \"add-all no token: %{http_code}\\n\" -X POST https://pve.p…
+Ran curl commands to verify API endpoint availability and authentication behavior. The index endpoint is reachable (200 OK), while the add-all endpoint correctly rejects unauthenticated POST requests with a 400 status. This confirms the service is running and authentication is enforced on the write endpoint.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- GET https://pve.polymicro.net/apple-all/ returned HTTP 200
+- POST https://pve.polymicro.net/apple-all/api/add-all without auth token returned HTTP 400
+- Command executed via terminal tool with 120s timeout, completed in 142ms
+- Exit code was 0 with no errors
+
+## Concepts
+- HTTP status codes
+- REST API endpoint testing
+- curl
+- authentication enforcement
+
+_Importance: 5 · Confidence: 1_

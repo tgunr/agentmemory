@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: ./hermes_cli/kanban_db.py
+title: hermes_cli/kanban_db.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:44:51.003Z
+timestamp: 2026-12-23T11:29:32.678Z
 source: agentmemory
-graph_id: gn_mwtz30e3_b3475c42a254
+graph_id: gn_my01vsp5_4a57bbd67f21
 ---
 # Node
 

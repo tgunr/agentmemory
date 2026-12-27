@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: OpenAI API key
+title: OPENAI_API_KEY
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-20T17:21:05.195Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mxw44bsb_c382496440e7
+graph_id: gn_mxyvroff_6a3ea642aef9
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `source`: observation 2

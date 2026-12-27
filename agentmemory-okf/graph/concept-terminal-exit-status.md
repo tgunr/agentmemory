@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Terminal exit status
+title: terminal exit status
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.187Z
+timestamp: 2026-12-22T15:49:31.500Z
 source: agentmemory
-graph_id: gn_mwtz0900_d8f3ca538177
+graph_id: gn_mxyvqa5u_878b020bb247
 ---
 # Node
 

@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: powder coat engraving
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-12-23T00:49:25.731Z
+source: agentmemory
+graph_id: gn_mxzf0lpf_957b5a81a87e
+---
+# Node
+
+- **Type:** concept

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya email CLI commands fail with invalid arguments
+description: Terminal execution of himalaya envelope list and folder list commands
 resource: agentmemory://observation/obs_mxybrq5x_26f29a38ce98
-tags: ["observation"]
+tags: ["CLI email client", "himalaya", "command-line argument validation", "commandrun"]
 timestamp: 2026-12-22T06:30:46.581985+00:00
 source: agentmemory
 session_id: local-38a7df66857316e40a6cccc5d99d583facdbec603135b00b5d56a9a468a61b88
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":269,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:1ea317e05cab4a87ace5f0562377fc68","tool_call_id":"call_ef627821b452517651bf4755","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --account gmail --page-size 12 --folder INBOX 2>&1 | head -5; echo ---; /opt/homebrew/bin/himalaya folder list --account gmail 2>&1 | head -30; echo ---…
+A terminal command batch attempted to list email envelopes and folders using the himalaya CLI, but all three invocations failed due to invalid arguments and unrecognized subcommands. The envelope list command does not accept --folder, and folder is not a valid himalaya subcommand. Despite the errors, the shell exit code was 0.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command attempted: /opt/homebrew/bin/himalaya envelope list --account gmail --page-size 12 --folder INBOX
+- Command attempted: /opt/homebrew/bin/himalaya folder list --account gmail
+- Command attempted: /opt/homebrew/bin/himalaya envelope list --account gmail --folder '[Gmail]/Spam' --page-size 10
+- Error: unexpected argument '--folder' found for envelope list
+- Error: unrecognized subcommand 'folder'
+- Exit code was 0 despite command errors
+
+## Concepts
+- CLI email client
+- himalaya
+- command-line argument validation
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Refactor smoke-test module loading to use entryRequire instead of global Module._load patch
+description: tools/smoke-test.js in kanban workspace t_910c8483
 resource: agentmemory://observation/obs_mxudskro_e5988658ad0e
-tags: ["observation"]
+tags: ["module loading interception", "relative require resolution", "PopClip extension bundle", "smoke testing", "file_edit"]
 timestamp: 2026-12-19T12:16:20.772044+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":310,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_f1a38efb3e15b42813bebf05","tool_input":{"new_string":"  // Replace the bundled \"axios\" module for this run. Relative requires are\n  // resolved from the extension bundle, as PopClip resolves them from the\n  // package root.\n  const originalLoad = Module…
+The smoke test previously monkey-patched Module._load globally to swap in a fake axios transport, which could leak across runs and broke relative requires. The edit introduces an entryRequire closure that keeps the axios substitution scoped to the wrapped action and resolves relative requires from the extension bundle root (BUNDLE/hermes.js), matching PopClip's resolution behavior. The global patch and its finally restoration were removed.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File edited: /home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js
+- Replaced global Module._load monkey-patch with a custom entryRequire function
+- entryRequire intercepts "axios" specifier to return transport, and resolves relative (dot-prefixed) specifiers via Module.createRequire from BUNDLE/hermes.js
+- Non-relative specifiers fall through to the standard require()
+- Removed the finally block that restored original Module._load, since it is no longer patched
+- Wrapped action now receives entryRequire instead of the default require
+- Original unused `originalLoad` variable declaration remains
+
+## Concepts
+- module loading interception
+- relative require resolution
+- PopClip extension bundle
+- smoke testing
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js`
+
+_Importance: 5 · Confidence: 1_

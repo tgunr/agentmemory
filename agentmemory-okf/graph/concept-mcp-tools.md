@@ -1,16 +1,12 @@
 ---
 type: GraphConcept
-title: MCP tools
+title: mcp tools
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T18:52:02.751Z
+timestamp: 2026-12-25T14:26:24.678Z
 source: agentmemory
-graph_id: gn_mwtyzrrl_4354ce43b07f
+graph_id: gn_my332yb5_e70cf48dd808
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `description`: Available tools for interaction
-- `function`: calendar, events, reminders

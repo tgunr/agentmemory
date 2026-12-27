@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH check confirms projects-2 volume absent on mini.local
+description: Terminal search for projects-2 share on local volumes and mini.local via SSH
 resource: agentmemory://observation/obs_mxhzruca_fc009a9b8ac7
-tags: ["observation"]
+tags: ["Samba share mount", "macOS /Volumes", "SSH remote volume inspection", "commandrun"]
 timestamp: 2026-12-10T20:10:37.786722+00:00
 source: agentmemory
 session_id: 20261210_135748_60caed
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":882,"error_message":null,"is_error":false,"status":"ok","task_id":"20261210_135748_60caed","tool_call_id":"call_3e47dff2edf2f68565fe885a","tool_input":{"command":"ls -d /Volumes/*/projects-2 2>/dev/null; grep -rn \"projects-2\" ~/bin/mount-samba-shares.sh /etc/fstab 2>/dev/null; echo \"---mini---\"; ssh -o ConnectTimeout=5 -o BatchMode=yes mini.local 'ls -d /Volumes/projects-2 2>&1…
+The agent ran a terminal command to locate a projects-2 share, checking local mount points and config files before SSHing into mini.local. The result confirmed /Volumes/projects-2 is absent on mini.local, while a projects directory does exist there. This indicates the target Samba share is not mounted or is named differently on the remote host.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command searched local /Volumes, ~/bin/mount-samba-shares.sh, and /etc/fstab for "projects-2", then SSH'd to mini.local
+- /Volumes/projects-2 does not exist on mini.local ("No such file or directory")
+- mini.local /Volumes contains: 3cl, 4TB, Backups of Mini, Macintosh HD, Time Machine, ai, alpha, beta, com.apple.TimeMachine.localsnapshots, davec, design, mcp, projects, www, zips
+- A projects directory exists on mini.local but projects-2 does not
+- Command duration 882ms, exit code 0, status ok
+
+## Concepts
+- Samba share mount
+- macOS /Volumes
+- SSH remote volume inspection
+
+## Files
+- `~/bin/mount-samba-shares.sh`
+- `/etc/fstab`
+
+_Importance: 4 · Confidence: 1_

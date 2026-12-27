@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Platform configuration
+title: platform configuration
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:41.925Z
+timestamp: 2026-12-23T10:29:27.138Z
 source: agentmemory
-graph_id: gn_mwtz08sl_a9320003bf49
+graph_id: gn_mxzzqin8_ed0fc7054c84
 ---
 # Node
 

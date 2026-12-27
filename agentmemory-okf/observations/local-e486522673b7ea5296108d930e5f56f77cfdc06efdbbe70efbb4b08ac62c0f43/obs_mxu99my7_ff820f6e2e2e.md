@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Killed process 2709955 and verified 453 indexed docs
+description: Terminal command execution via post_tool_call hook
 resource: agentmemory://observation/obs_mxu99my7_ff820f6e2e2e
-tags: ["observation"]
+tags: ["process management", "JSON indexed documents", "terminal command auto-approval", "commandrun"]
 timestamp: 2026-12-19T10:09:38.671898+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2539,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_5cf547236ce237d3adad0248","tool_input":{"command":"cd /home/davec && kill 2709955; sleep 2; ps -p 2709955 -o pid --no-headers || echo stopped; python3 -c \"\nimport json; print('indexed docs saved:', len(json.load(open('/ho…
+A terminal command terminated process 2709955, verified it had stopped, then loaded /home/davec/data/okf/indexed.json and reported 453 indexed documents. The inline Python execution triggered a script-execution flag but was auto-approved based on a prior user setting.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Process 2709955 was killed with `kill 2709955` and confirmed stopped via `ps -p 2709955`
+- File /home/davec/data/okf/indexed.json contains 453 indexed documents
+- Command exit code was 0 with no error output
+- The `python3 -c` script execution was flagged but auto-approved by a saved 'always' approval
+- Command duration was 2539 ms
+
+## Concepts
+- process management
+- JSON indexed documents
+- terminal command auto-approval
+
+## Files
+- `/home/davec/data/okf/indexed.json`
+
+_Importance: 5 · Confidence: 1_

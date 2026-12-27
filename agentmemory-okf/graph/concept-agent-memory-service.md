@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Agent memory service
+title: agent memory service
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:12.825Z
+timestamp: 2026-12-26T10:25:20.319Z
 source: agentmemory
-graph_id: gn_mwtz26xl_cfbb57255ea8
+graph_id: gn_my49ws73_253bc6173cd9
 ---
 # Node
 

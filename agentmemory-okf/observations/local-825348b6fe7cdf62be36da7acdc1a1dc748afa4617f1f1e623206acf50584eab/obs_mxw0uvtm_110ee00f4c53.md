@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Searched streaming calls and ToolSpec definitions
+description: Post-tool grep in the freefall repository
 resource: agentmemory://observation/obs_mxw0uvtm_110ee00f4c53
-tags: ["observation"]
+tags: ["provider.stream", "ToolSpec", "Python code search", "commandrun"]
 timestamp: 2026-12-20T15:49:45.754481+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":757,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_b9b1089cef18","tool_input":{"command":"cd /Users/davec/Work/freefall && grep -rn \"\\.stream(\" src/freefall/brain src/freefall/server src/freefall/decide src/freefall/act 2>/dev/null | head -20; echo \"=== planner tools? ==…
+The agent inspected the freefall codebase to locate streaming provider usage and planner/tool specifications. The results show streaming implemented in two modules and multiple ToolSpec declarations concentrated in live/agent.py, which is useful for understanding the current architecture before further changes.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- The command completed successfully in /Users/davec/Work/freefall with exit code 0 and no error message.
+- A search for .stream( found a provider.stream call at src/freefall/brain/loop.py:1843 that assigns self.provider.stream(messages, images=images, max_tokens=self.cfg.max_tokens) to stream.
+- A search found an async provider.stream iteration at src/freefall/decide/structured.py:129 using max_tokens=max(800, 128 * len(questions)).
+- A search for ToolSpec( found tool definitions in src/freefall/live/agent.py at lines 67, 82, 87, 92, 97, and 108.
+
+## Concepts
+- provider.stream
+- ToolSpec
+- Python code search
+
+## Files
+- `/Users/davec/Work/freefall/src/freefall/brain/loop.py`
+- `/Users/davec/Work/freefall/src/freefall/decide/structured.py`
+- `/Users/davec/Work/freefall/src/freefall/live/agent.py`
+
+_Importance: 3 · Confidence: 1_

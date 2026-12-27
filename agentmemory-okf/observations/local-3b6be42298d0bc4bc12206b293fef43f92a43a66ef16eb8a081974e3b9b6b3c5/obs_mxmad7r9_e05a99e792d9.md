@@ -1,17 +1,39 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Add PassiveColdError handling for passive cloud reads
+description: Patched desktop Electron files to classify cold backend reads separately from logged errors
 resource: agentmemory://observation/obs_mxmad7r9_e05a99e792d9
-tags: ["observation"]
+tags: ["PassiveColdError", "error classification", "Electron main process", "IPC envelope", "cloud sign-in", "background read", "commandrun"]
 timestamp: 2026-12-13T20:18:15.813177+00:00
 source: agentmemory
 session_id: local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5
-importance: 5
-confidence: 0.3
+importance: 7
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":399,"error_message":null,"is_error":false,"status":"ok","task_id":"local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5","tool_call_id":"call_01a2710e524d7d80a8a6cedf","tool_input":{"command":"cd /Users/davec/.hermes/hermes-agent && python3 - <<'EOF'\nimport pathlib\n\n# 2) host-backend-singleton.ts\np = pathlib.Path('apps/desktop/electron/host-backend-singleton.t…
+A Python heredoc script patched several desktop Electron source files to introduce a dedicated passive-cold error type. This lets background reads that cannot be served by a warm backend be treated as expected and propagated as a cold response rather than logged as errors. The change spans error definition, IPC mapping, and main-process handling.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Added PassiveColdError class extending Error with readonly passiveCold = true and constructor setting name to PassiveColdError in apps/desktop/electron/host-backend-singleton.ts
+- Added isPassiveColdError(error: unknown): boolean checking instanceof PassiveColdError, a passiveCold property equal to true, or an Error message starting with 'Passive read:'
+- Changed the passive backend miss throw from new Error(`Passive read: no warm backend for "${poolKey}"`) to new PassiveColdError(...) in apps/desktop/electron/host-backend-singleton.ts
+- Updated apps/desktop/electron/cloud-auth-errors.ts to import ipcCold from '../../shared/src/cloud-signin-ipc' and isPassiveColdError from './host-backend-singleton'
+- Added a branch in cloud-auth-errors.ts returning ipcCold(error.message) when isPassiveColdError(error) is true, after the isExpectedApiNotFound branch
+- Updated apps/desktop/electron/main.ts to import assertNotPassiveSpawn, isPassiveColdError, and PassiveColdError, and to throw PassiveColdError for unconfirmed Cloud machine awake state
+- Added logic in main.ts to rethrow passive-cold errors after ExpectedApiNotFound handling so withCloudSignInSentinel can return the cold envelope
+
+## Concepts
+- PassiveColdError
+- error classification
+- Electron main process
+- IPC envelope
+- cloud sign-in
+- background read
+
+## Files
+- `apps/desktop/electron/host-backend-singleton.ts`
+- `apps/desktop/electron/cloud-auth-errors.ts`
+- `apps/desktop/electron/main.ts`
+
+_Importance: 7 · Confidence: 1_

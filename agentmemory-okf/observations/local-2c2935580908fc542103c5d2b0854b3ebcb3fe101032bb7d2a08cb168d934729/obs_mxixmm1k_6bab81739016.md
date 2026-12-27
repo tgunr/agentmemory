@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Resolved merge conflict in sidebar project hierarchy module
+description: post_tool_call hook output showing str_replace edit
 resource: agentmemory://observation/obs_mxixmm1k_6bab81739016
-tags: ["observation"]
+tags: ["merge conflict resolution", "TypeScript", "React", "depth-first tree traversal", "Codicon icons", "file_edit"]
 timestamp: 2026-12-11T11:58:20.696790+00:00
 source: agentmemory
 session_id: local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":684,"error_message":null,"is_error":false,"status":"ok","task_id":"local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729","tool_call_id":"call_fede7ea01912b2b218ea8724","tool_input":{"new_string":"/** Items the redesign retires: Cron (its Routines live on the rail, its dot is the alert) and the\n *  Command Center (its panels moved into Settings ▸ Usage and Setting…
+A post_tool_call observation recorded a successful string-replacement edit that resolved a git merge conflict. The HEAD side contributed the RETIRED_IN_REDESIGN constant and withoutRetiredItems function, while the other side contributed buildProjectHierarchyMenuItems; the final version retains both. The hierarchy builder walks a SidebarProjectTree depth-first, indenting nested projects and listing cycle-orphaned nodes flat.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool call completed in 684 ms with status ok and no error
+- Edit removed <<<<< HEAD and ======= merge conflict markers
+- Resolved file keeps RETIRED_IN_REDESIGN Set(['cron', 'command-center']) and withoutRetiredItems filter
+- Resolved file keeps buildProjectHierarchyMenuItems with depth-first traversal and cycle fallback
+- buildProjectHierarchyMenuItems indents children with non-breaking spaces and uses Codicon icons
+
+## Concepts
+- merge conflict resolution
+- TypeScript
+- React
+- depth-first tree traversal
+- Codicon icons
+
+_Importance: 5 · Confidence: 1_

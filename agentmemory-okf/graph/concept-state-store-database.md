@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: state_store database
+title: state store database
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T09:49:21.252Z
+timestamp: 2026-12-22T09:49:23.675Z
 source: agentmemory
-graph_id: gn_mxx3f8x0_9c9cb6458040
+graph_id: gn_mxyiv5gb_eaefbd9e0d30
 ---
 # Node
 

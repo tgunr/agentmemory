@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Process manage
+title: process_manage
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:54.496Z
+timestamp: 2026-12-25T10:26:17.078Z
 source: agentmemory
-graph_id: gn_mwtz0iht_f05476849882
+graph_id: gn_mxzzqiam_e2ffb6650cf8
 ---
 # Node
 

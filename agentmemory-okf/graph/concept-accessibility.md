@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Accessibility
+title: accessibility
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:54.527Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtz0iin_3d282dc4117b
+graph_id: gn_mxyvrofe_8c04826db826
 ---
 # Node
 

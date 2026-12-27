@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Patch agent-memory-infrastructure skill with circuit breaker and Ollama guidance
+description: skill_manage applied 1 patch operation successfully
 resource: agentmemory://observation/obs_mwuseopr_5683335e29fd
-tags: ["observation"]
+tags: ["ResilientProvider circuit breaker", "Ollama single-threaded inference", "compression_failed", "file_edit"]
 timestamp: 2026-11-24T14:25:44.607397+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":41,"error_message":null,"is_error":false,"status":"ok","task_id":"0751993e-1776-48ff-8ed9-bb4ad2f6ae6f","tool_call_id":"call-a8eab4e0-453f-4208-a5d0-d80a434e5971","tool_input":{"operations":[{"action":"patch","name":"agent-memory-infrastructure","new_string":"- Restart requires a clean slate: `launchctl unload`, kill any remaining iii/worker processes, `mv ~/.iii/run ~/.iii/run.bak…
+The agent-memory-infrastructure skill was patched to add operational notes on ResilientProvider circuit breaker behavior and recovery, plus local Ollama single-threaded inference constraints and model size recommendations for compression workloads.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Skill name: agent-memory-infrastructure
+- Action: patch, 1 operation applied, success: true
+- ResilientProvider circuit breaker opens after 3 failures within 60s, stays open for 30s, throws circuit_breaker_open which compress.ts catches and returns as compression_failed
+- Local Ollama on port 11434 is single-threaded; large models (qwen3:14b, 8.5GB) block the HTTP frontend during inference
+- Recommendation: prefer qwen3:1.7b for compression volume; use larger models only when tolerating 60-120s per call
+
+## Concepts
+- ResilientProvider circuit breaker
+- Ollama single-threaded inference
+- compression_failed
+
+_Importance: 5 · Confidence: 1_

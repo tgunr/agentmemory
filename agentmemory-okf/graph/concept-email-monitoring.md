@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: email monitoring
+title: Email monitoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T08:50:31.734Z
+timestamp: 2026-12-25T04:53:35.550Z
 source: agentmemory
-graph_id: gn_mxp8zr49_b85f80b3386f
+graph_id: gn_mxzrvkcz_7304ecf8c5b3
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `description`: Automated monitoring of inbox for alerts and issues

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Environment detection
+title: environment detection
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:53.041Z
+timestamp: 2026-12-23T10:29:39.653Z
 source: agentmemory
-graph_id: gn_mwtz0hdd_aa558e827487
+graph_id: gn_mxzzqsat_de07ad3e8342
 ---
 # Node
 

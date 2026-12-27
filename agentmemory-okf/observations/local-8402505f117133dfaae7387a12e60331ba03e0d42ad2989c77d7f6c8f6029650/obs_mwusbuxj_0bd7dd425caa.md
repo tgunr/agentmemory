@@ -1,17 +1,26 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Skills list retrieved successfully
+description: post_tool_call result for skills_list
 resource: agentmemory://observation/obs_mwusbuxj_0bd7dd425caa
-tags: ["observation"]
+tags: ["skills catalog", "available skills discovery", "discovery"]
 timestamp: 2026-11-24T14:23:32.695310+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":25,"error_message":null,"is_error":false,"status":"ok","task_id":"0751993e-1776-48ff-8ed9-bb4ad2f6ae6f","tool_call_id":"call-9ef7b12e-1a9d-4f71-b76e-8114864afb8f","tool_input":{},"tool_name":"skills_list","tool_output":"{\"success\": true, \"skills\": [{\"name\": \"agent-memory-infrastructure\", \"description\": \"Upgrade AgentMemory, fix iii-engine, restart via launchd.\", \"categ…
+The skills_list tool completed successfully, returning the available skill catalog. The visible portion spans agent-memory, API testing, Apple docs, Cloudflare, DIY, Durable Objects, DXF, G-code, Hermes, naming, OpenWarp, project naming, Sandbox migration, and SwiftUI macOS skills. The response was truncated, so additional skills may exist beyond those shown.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool skills_list returned success with status ok and no error.
+- Visible skills include: agent-memory-infrastructure, api-key-testing, apple-docs, cloudflare-one-migrations, diy, durable-objects, dxf-colorize, gcode-resume, gcode-stacked-prints, hermes-multi-machine-sync, hermes-slash-command-dispatch, name-assistant, openwarp-providers, project-name-master, sandbox-migrate-to-next, swiftui-macos (truncated).
+- Output was truncated; full skill count not determinable from this observation.
+
+## Concepts
+- skills catalog
+- available skills discovery
+
+_Importance: 2 · Confidence: 1_

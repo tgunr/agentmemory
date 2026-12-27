@@ -3,7 +3,7 @@ type: GraphFunction
 title: terminal
 description: AgentMemory graph node (function)
 tags: ["function"]
-timestamp: 2026-12-20T13:49:57.548Z
+timestamp: 2026-12-22T14:50:02.974Z
 source: agentmemory
 graph_id: gn_mww6zpzy_19f399bc7dfe
 ---

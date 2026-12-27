@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Inspected smoke-test.js axios stub and require-cache logic
+description: Grep for "Replace the bundled" in tools/smoke-test.js within workspace t_910c8483
 resource: agentmemory://observation/obs_mxudo9lk_ae34b5dbe62e
-tags: ["observation"]
+tags: ["Node.js Module._load interception", "require cache invalidation", "smoke test harness", "axios mocking/stubbing", "search"]
 timestamp: 2026-12-19T12:12:59.672870+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":193,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_026df2572bc8f535b7d17218","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_910c8483 && grep -n \"Replace the bundled\" -A 30 tools/smoke-test.js"},"tool_name":"terminal","tool_output":"{\"output\": \"115:  // Replace the bundled \\\"axios\…
+The agent inspected the smoke test harness to understand how it intercepts the bundled axios module and captures output from running the entry point. This reveals the test's mocking and result-collection mechanism, which matters when reasoning about what the smoke test asserts or how to modify it without breaking stubs.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- grep matched line 115 of tools/smoke-test.js: "// Replace the bundled \"axios\" module for this run."
+- Test harness overrides Node's Module._load so that any request for "axios" returns a custom `transport` object, delegating all other requests to the original loader.
+- Before requiring the entry, it deletes require.cache entries for ENTRY and LIB to force re-evaluation, then requires ENTRY inside try/catch.
+- Because the entry point ends with `await main()`, the test waits one setTimeout(0) tick for it to settle and captures shown, printed, pasted, copied, success, error, and axiosCalls (transport.calls).
+- Module._load is restored to originalLoad in a finally block regardless of outcome.
+
+## Concepts
+- Node.js Module._load interception
+- require cache invalidation
+- smoke test harness
+- axios mocking/stubbing
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js`
+
+_Importance: 2 · Confidence: 1_

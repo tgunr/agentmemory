@@ -3,7 +3,7 @@ type: GraphConcept
 title: SSH remote command execution
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T14:49:45.081Z
+timestamp: 2026-12-26T04:26:07.689Z
 source: agentmemory
 graph_id: gn_mxp6jed5_1c4d0b9c2921
 ---

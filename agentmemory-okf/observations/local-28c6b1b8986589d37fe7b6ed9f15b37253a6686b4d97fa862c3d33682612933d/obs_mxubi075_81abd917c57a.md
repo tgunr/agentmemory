@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect desktop src routes and router usage
+description: Routine reconnaissance of route definitions and app directory structure
 resource: agentmemory://observation/obs_mxubi075_81abd917c57a
-tags: ["observation"]
+tags: ["React Router", "hash routing", "desktop app routing", "commandrun"]
 timestamp: 2026-12-19T11:12:08.321567+00:00
 source: agentmemory
 session_id: local-28c6b1b8986589d37fe7b6ed9f15b37253a6686b4d97fa862c3d33682612933d
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":436,"error_message":null,"is_error":false,"status":"ok","task_id":"6e4e76fb-812b-40d9-81bf-159287c396ea","tool_call_id":"call_ba9a96cdf6f1f19e39081c86","tool_input":{"command":"cd ~/.hermes/hermes-agent/apps/desktop/src && grep -rn \"chat\" app/routes.ts 2>/dev/null | head; ls app | head -50; grep -rln \"createHashRouter\\|HashRouter\\|routes = \\[\" --include=*.tsx --include=*.ts …
+Inspected the desktop app source to locate route definitions and identify where hash routing is used. The routes file centers chat as a default view, while router references are spread across plugin tests and utility modules.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran in ~/.hermes/hermes-agent/apps/desktop/src
+- app/routes.ts contains chat-related route logic at lines 41, 46-47, 83, 226, 228-229, 282, 289, and 298
+- The app directory contains agents, agent-settings, artifacts, chat, command-center, command-palette, context-menu, contrib, cron, discovery, and other feature folders
+- Files containing createHashRouter, HashRouter, or routes = [ include plugins/hermes-bots/canonical-group-peer-join.test.tsx, plugins/hermes-bots/data.roster.test.tsx, lib/preview-markdown-links.ts, lib/tour/run-tour.ts, and lib/browser-desktop-bridge.test.ts
+
+## Concepts
+- React Router
+- hash routing
+- desktop app routing
+
+## Files
+- `~/.hermes/hermes-agent/apps/desktop/src/app/routes.ts`
+
+_Importance: 3 · Confidence: 1_

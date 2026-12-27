@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Found compressWithRetry implementation in agentmemory eval harness
+description: Grep of /opt/mcp/agentmemory/src for compressWithRetry
 resource: agentmemory://observation/obs_mxud6m1s_607b1eb2250a
-tags: ["observation"]
+tags: ["memory compression", "retry loop", "validator function", "TypeScript", "eval harness", "commandrun"]
 timestamp: 2026-12-19T11:59:16.000173+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":679,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_540e17f38a266ad2ecab8502","tool_input":{"command":"cd /opt/mcp/agentmemory && grep -rn 'function compressWithRetry' -A 40 src/ | head -60"},"tool_name":"terminal","tool_output":"{\"output\": \"src/eval/self-correct.ts:11:exp…
+A grep in the agentmemory repository located the compressWithRetry helper used by the evaluation harness for self-correction of compressed memory. The function wraps a single compression call with a bounded retry loop that strengthens the system prompt on failure. This is useful for understanding how eval pipelines handle invalid compressed output.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Function compressWithRetry is defined in src/eval/self-correct.ts at line 11 within /opt/mcp/agentmemory
+- Signature accepts a MemoryProvider, systemPrompt, userPrompt, a validator function, and maxRetries defaulting to 1
+- First attempt calls provider.compress(systemPrompt, userPrompt) and validates the result; a valid result returns immediately with retried false
+- On invalid output it retries up to maxRetries times, appending STRICTER_SUFFIX to the systemPrompt on each attempt
+- Return type is the validation result plus a boolean retried flag indicating whether any retry occurred
+
+## Concepts
+- memory compression
+- retry loop
+- validator function
+- TypeScript
+- eval harness
+
+## Files
+- `/opt/mcp/agentmemory/src/eval/self-correct.ts`
+
+_Importance: 3 · Confidence: 1_

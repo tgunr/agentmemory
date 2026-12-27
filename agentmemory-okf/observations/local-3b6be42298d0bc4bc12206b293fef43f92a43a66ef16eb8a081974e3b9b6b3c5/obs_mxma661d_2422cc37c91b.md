@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: MCP schema cache filename location confirmed
+description: grep and ls on hermes agent tools and profiles
 resource: agentmemory://observation/obs_mxma661d_2422cc37c91b
-tags: ["observation"]
+tags: ["MCP schema cache", "hermes profiles", "commandrun"]
 timestamp: 2026-12-13T20:12:46.993596+00:00
 source: agentmemory
 session_id: local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":7272,"error_message":null,"is_error":false,"status":"ok","task_id":"local-3b6be42298d0bc4bc12206b293fef43f92a43a66ef16eb8a081974e3b9b6b3c5","tool_call_id":"call_01a2710937ed7e618a068818","tool_input":{"command":"cd ~/.hermes/hermes-agent && grep -n \"_CACHE_FILENAME\" tools/mcp/schema.py | head; echo ====; grep -rn \"mcp_schema_cache\" --include=*.py . | grep -v node_modules | grep…
+A terminal command searched for the MCP schema cache filename constant and checked for existing cache files across profiles. The constant is defined in tools/mcp/schema.py, but no cache files currently exist under any profile directory, though config.yaml files are present for seven profiles.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- _CACHE_FILENAME = "mcp_schema_cache.json" is defined in tools/mcp/schema.py line 25
+- tools/mcp/schema.py line 402 returns get_hermes_home() / "cache" / _CACHE_FILENAME
+- No mcp_schema_cache.json files exist under ~/.hermes/profiles/*/
+- config.yaml files exist for profiles: ai, cc, default, designer, ollama, systems, worker
+
+## Concepts
+- MCP schema cache
+- hermes profiles
+
+## Files
+- `tools/mcp/schema.py`
+
+_Importance: 4 · Confidence: 1_

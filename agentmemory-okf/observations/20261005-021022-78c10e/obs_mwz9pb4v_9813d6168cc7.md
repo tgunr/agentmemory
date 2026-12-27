@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Venv python test fails with resource deadlock
+description: Terminal command in /Users/davec/Desktop/DXF/imgtagplus removed lock files and tested .venv/bin/python
 resource: agentmemory://observation/obs_mwz9pb4v_9813d6168cc7
-tags: ["observation"]
+tags: ["Python virtual environment", "venv", "resource deadlock", "OSError", "site-packages", "commandrun"]
 timestamp: 2026-11-27T17:40:58.399218+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":320,"error_message":null,"is_error":false,"status":"ok","task_id":"20261005_021022_78c10e","tool_call_id":"call-45ae6a0b-29d0-493c-b62f-74a771b7804b","tool_input":{"command":"rm -f .venv/.lock .venv/lib/python3.14/site-packages/setuptools/_vendor/.lock 2>&1; echo \"=== test venv python ===\"; .venv/bin/python -c \"print('venv python ok')\" 2>&1 | tail -2","workdir":"/Users/davec/De…
+A terminal command was executed to clean virtual environment lock files and verify the Python venv at the project path. The venv python invocation failed with a resource deadlock OSError while loading site packages, though the shell exit code remained 0. The command had been pre-approved by the user for script execution via -c flags.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command removed .venv/.lock and .venv/lib/python3.14/site-packages/setuptools/_vendor/.lock, then ran .venv/bin/python -c to verify the venv
+- Working directory: /Users/davec/Desktop/DXF/imgtagplus
+- Python venv test failed with OSError: [Errno 11] Resource deadlock avoided at frozen site line 624 in venv
+- Shell exit code was 0 despite the Python error output
+- Command duration: 320ms; auto-approved via saved 'always' approval for script execution via -c flag
+
+## Concepts
+- Python virtual environment
+- venv
+- resource deadlock
+- OSError
+- site-packages
+
+## Files
+- `/Users/davec/Desktop/DXF/imgtagplus/.venv/bin/python`
+- `/Users/davec/Desktop/DXF/imgtagplus/.venv/lib/python3.14/site-packages/setuptools/_vendor/.lock`
+
+_Importance: 4 · Confidence: 1_

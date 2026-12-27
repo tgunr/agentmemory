@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: cua_driver
+title: CUA driver
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:41.990Z
+timestamp: 2026-12-25T22:25:23.464Z
 source: agentmemory
-graph_id: gn_mwtz08uh_1ca6c45cc1f9
+graph_id: gn_my3k6xal_f1a4f6cb6e97
 ---
 # Node
 

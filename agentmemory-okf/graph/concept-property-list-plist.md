@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Property list (plist)
+title: property list plist
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.302Z
+timestamp: 2026-12-25T13:25:25.158Z
 source: agentmemory
-graph_id: gn_mwtz2ady_fa10f430e636
+graph_id: gn_my30wilk_b32c483004ff
 ---
 # Node
 

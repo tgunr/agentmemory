@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Removed pre-resync backup archives on remote tank
+description: SSH cleanup of /tank/backup/*.pre-resync-202612090740
 resource: agentmemory://observation/obs_mxgpglq4_5d96fe987210
-tags: ["observation"]
+tags: ["backup cleanup", "SSH remote administration", "sparsebundle", "commandrun"]
 timestamp: 2026-12-09T22:34:11.068437+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1767,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_312d1464b4f2fce07cb2546c","tool_input":{"command":"ssh -o BatchMode=yes root@10.1.2.1 \"rm -rf /tank/backup/*.pre-resync-202612090740 && echo removed; ls -la /tank/backup/; df -h /tank/backup | tail -1\"","timeout":300},"to…
+Cleaned up pre-resync-202612090740 backup artifacts on the remote /tank/backup volume. Two sparsebundle backups (iMacM1 and pro) remain intact, and the volume reports 6.9T used with 808G free.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Deleted /tank/backup/*.pre-resync-202612090740 via SSH on root@10.1.2.1
+- Remaining contents: iMacM1.sparsebundle and pro.sparsebundle
+- Disk usage after cleanup: 6.9T used, 808G available, 6.1T total, 12% used on /tank/backup
+- Command auto-approved by smart approval (delete in root path flagged)
+
+## Concepts
+- backup cleanup
+- SSH remote administration
+- sparsebundle
+
+## Files
+- `/tank/backup`
+
+_Importance: 4 · Confidence: 1_

@@ -3,7 +3,7 @@ type: GraphFile
 title: /home/davec/data/okf/hermes/bundle
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-21T09:50:19.813Z
+timestamp: 2026-12-27T09:25:47.611Z
 source: agentmemory
 graph_id: gn_mxx3ff4k_567f2357520a
 ---
@@ -12,5 +12,7 @@ graph_id: gn_mxx3ff4k_567f2357520a
 - **Type:** file
 
 ## Properties
-- `contents`: session exports
+- `contents`: 1504 Hermes sessions totaling 50MB
+- `description`: Bundle directory for exported Hermes sessions
 - `size`: 54M
+- `type`: directory

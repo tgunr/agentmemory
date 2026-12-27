@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Opportunity scanner CLI backcompat and live classification test
+description: Verified config.example.yaml and classified 2 sample items in workspace t_2f9f127b
 resource: agentmemory://observation/obs_mxw2kbix_b26d1c224bee
-tags: ["observation"]
+tags: ["CLI backcompat", "opportunity scanner", "lead classification", "config.example.yaml", "commandrun"]
 timestamp: 2026-12-20T16:37:32.121372+00:00
 source: agentmemory
 session_id: local-832b51394b3bd488989be0b9493b3d0b972e9158a9f4c8db2cb231a1c263619c
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":71903,"error_message":null,"is_error":false,"status":"ok","task_id":"a6e7c928-02a0-49ff-99ff-3c796c031d9d","tool_call_id":"call_a57d4d017f25bfb4946c67e8","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_2f9f127b && echo \"=== config CLI (backcompat) ===\" && python3 -m opportunity_scanner config.example.yaml && echo \"=== live model, limit 2 ===\" && timeout 400 …
+A terminal command tested the opportunity scanner's config CLI backcompat and live model classification on a sample input. Both succeeded: config validated with 8 sources/topics, and exactly 2 leads were classified and written to /tmp/leads_live2.jsonl with no errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Ran python3 -m opportunity_scanner config.example.yaml: OK, 8 sources (5 enabled), 8 topics, runs at 07:00 America/Chicago, output /home/davec/opportunities
+- Ran classify with --input fixtures/sample_input.jsonl --output /tmp/leads_live2.jsonl --limit 2 --debug
+- Result: classified 2 items -> 2 leads, 0 errors, 0 skipped; wrote 2 leads to /tmp/leads_live2.jsonl
+- Leads: reddit-lasercutting (DXF open paths/LightBurn) and reddit-cnc (VCarve post processor for Onefinity)
+- Exit code 0, no error, duration 71903ms
+
+## Concepts
+- CLI backcompat
+- opportunity scanner
+- lead classification
+- config.example.yaml
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_2f9f127b/config.example.yaml`
+- `/home/davec/.hermes/kanban/workspaces/t_2f9f127b/fixtures/sample_input.jsonl`
+- `/tmp/leads_live2.jsonl`
+
+_Importance: 5 · Confidence: 1_

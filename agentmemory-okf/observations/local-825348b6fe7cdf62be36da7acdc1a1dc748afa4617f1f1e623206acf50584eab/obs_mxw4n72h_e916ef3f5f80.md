@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Viewed SettingsView.swift lines 200-260
+description: Settings UI: API keys section and privacy/capture mode controls
 resource: agentmemory://observation/obs_mxw4n72h_e916ef3f5f80
-tags: ["observation"]
+tags: ["SwiftUI settings UI", "Keychain storage", "capture mode privacy", "fileread"]
 timestamp: 2026-12-20T17:35:45.545547+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":617,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_b08d8347bffe","tool_input":{"command":"cd /Users/davec/Work/freefall && sed -n '200,260p' app/Sources/FreefallApp/SettingsView.swift"},"tool_name":"terminal","tool_output":"{\"output\": \"}()\\n        return HStack(spacing:…
+Inspected a slice of SettingsView.swift covering the models/API-keys UI and the start of the privacy section. The code manages Keychain-backed API keys per account and capture-mode privacy settings. No changes were made.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File: /Users/davec/Work/freefall/app/Sources/FreefallApp/SettingsView.swift
+- Lines 200-260 show `models` view (Form with brainSection and API keys section) and `safety`/`privacy` views
+- API keys section uses KeychainStore, KeychainDraft, BrainLaunch.keyAccounts; supports saving/replacing keys per account
+- Privacy section has Picker for captureMode (.screen vs .app) and privateApp selection, with explanatory text about data leaving Mac
+- Command exited 0, no error; output truncated
+
+## Concepts
+- SwiftUI settings UI
+- Keychain storage
+- capture mode privacy
+
+## Files
+- `app/Sources/FreefallApp/SettingsView.swift`
+
+_Importance: 2 · Confidence: 1_

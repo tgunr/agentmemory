@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Terminal command rejected for inline backgrounding with ampersand
+description: post_tool_call hook, terminal tool error
 resource: agentmemory://observation/obs_mwtwuzq8_c4be0e60cc5a
-tags: ["observation"]
+tags: ["terminal command execution", "background process handling", "commandrun"]
 timestamp: 2026-11-23T23:42:37.664383+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":404,"error_message":"Foreground command uses '&' backgrounding. Re-send WITHOUT the '&' as terminal(command=\"<cmd>\", background=true) — add notify_on_complete=true for bounded jobs — then run health checks and tests in follow-up terminal calls.","is_error":true,"status":"error","task_id":"local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650","tool_call_id":"call…
+A terminal command was rejected because it used the '&' shell operator to background a process directly in the command string. The system requires background jobs to be submitted via the background=true parameter instead, with health checks and tests run in follow-up calls. The blocked command intended to execute a Python recovery script and capture output to a log file.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command attempted to background process using '&' inline in a foreground terminal call
+- System returned exit_code -1, status error, is_error true after 404ms
+- Required pattern: remove '&' and use terminal(command="...", background=true) with optional notify_on_complete=true
+- Target script was /tmp/recover_all_sessions.py, redirecting output to /tmp/recover_all_v2.log
+
+## Concepts
+- terminal command execution
+- background process handling
+
+## Files
+- `/tmp/recover_all_sessions.py`
+- `/tmp/recover_all_v2.log`
+
+_Importance: 4 · Confidence: 1_

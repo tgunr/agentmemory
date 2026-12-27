@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Cropped and rotated Duck image tile from refs grid
+description: Python/PIL script ran via terminal heredoc, auto-approved by user's saved 'always' approval
 resource: agentmemory://observation/obs_mxi1iy5c_c1dd69b04d50
-tags: ["observation"]
+tags: ["PIL image crop and rotate", "Python heredoc script execution", "image tile extraction", "commandrun"]
 timestamp: 2026-12-10T20:59:42.048691+00:00
 source: agentmemory
 session_id: 20261210_135748_60caed
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":327,"error_message":null,"is_error":false,"status":"ok","task_id":"20261210_135748_60caed","tool_call_id":"call_7ba7db70611ced70c8a97500","tool_input":{"command":"cd /Volumes/projects/Products/LaserUV/work/Kids/memory-animals && python3 - <<'EOF'\nimport glob\nfrom PIL import Image\np=[x for x in glob.glob('refs/*.png') if '12.51.40' in x][0]\nim=Image.open(p).convert('RGB')\n# col…
+A Python script using PIL opened a timestamped reference PNG, cropped the Duck tile from a grid position, rotated it 90 degrees clockwise, and saved the 260x342 output as a scratch cache file. The heredoc execution triggered a flag but was auto-approved under the user's standing 'always' rule.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: terminal, command ran python3 heredoc in /Volumes/projects/Products/LaserUV/work/Kids/memory-animals
+- Selected the single PNG matching glob refs/*.png containing '12.51.40' in filename
+- Cropped region (491,490) to (833,750), identified as col2 row2 (Duck) from displayed grid
+- Applied Image.ROTATE_270 (90 degrees clockwise)
+- Saved result to /Users/davec/.hermes/cache/scratch/tile_duck.png
+- Resulting image size: (260, 342); exit code 0; no error
+- Command was flagged for script execution via heredoc and auto-approved by a previously saved 'always' approval
+
+## Concepts
+- PIL image crop and rotate
+- Python heredoc script execution
+- image tile extraction
+
+## Files
+- `/Volumes/projects/Products/LaserUV/work/Kids/memory-animals/refs/*.png`
+- `/Users/davec/.hermes/cache/scratch/tile_duck.png`
+
+_Importance: 4 · Confidence: 1_

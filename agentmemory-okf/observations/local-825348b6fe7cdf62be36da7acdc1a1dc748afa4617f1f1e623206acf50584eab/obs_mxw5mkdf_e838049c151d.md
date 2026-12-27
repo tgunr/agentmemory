@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: grep found interrupt input handling in Swift client source
+description: Searched app/Sources for interruptsOnInput/interruptOnUserInput
 resource: agentmemory://observation/obs_mxw5mkdf_e838049c151d
-tags: ["observation"]
+tags: ["Swift client interrupt handling", "interruptsOnInput", "interruptOnUserInput", "commandrun"]
 timestamp: 2026-12-20T18:03:15.747448+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":121,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-115b56b3710b4ed5b5d290c5e264052b","tool_input":{"command":"cd /Users/davec/Work/freefall && grep -rn \"interruptsOnInput\\|interruptOnUserInput\" app/Sources --include=*.swift | head -20"},"tool_name":"terminal","to…
+A grep search located interrupt-on-input handling across two Swift files in the Freefall client. Connect.swift reads the "interrupt-on-input" argument to set interruptOnUserInput, while ClientSession.swift defines both the stored optional property and a computed interruptsOnInput property that defaults true unless in background or guide mode, then consumes it in session control flow.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran in /Users/davec/Work/freefall, exit code 0, no error
+- Connect.swift:35 sets cfg.interruptOnUserInput from args.options["interrupt-on-input"] when value is "yes"
+- ClientSession.swift:41 declares public var interruptOnUserInput: Bool? = nil
+- ClientSession.swift:44 declares computed public var interruptsOnInput: Bool defaulting based on mode != .background and mode != .guide
+- ClientSession.swift:137 uses config.interruptsOnInput in conditional logic
+- ClientSession.swift:1366 uses config.interruptsOnInput for interrupt plan scope .userInput
+
+## Concepts
+- Swift client interrupt handling
+- interruptsOnInput
+- interruptOnUserInput
+
+## Files
+- `app/Sources/freefall-client/Connect.swift`
+- `app/Sources/FreefallClient/ClientSession.swift`
+
+_Importance: 5 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: daily-ops
+title: Daily Ops
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T23:53:41.160Z
+timestamp: 2026-12-26T15:25:04.012Z
 source: agentmemory
-graph_id: gn_mxpcxyco_4a4d116d3922
+graph_id: gn_my4km8i5_3c4baf90d389
 ---
 # Node
 

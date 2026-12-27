@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search terminal output log for FROM column header
+description: Searched /Users/davec/.hermes/cache/terminal-output/out-1797789633-29161-9f30.log for pattern "┆ (From|FROM)"
 resource: agentmemory://observation/obs_mxw5kofq_f4471a499e5f
-tags: ["observation"]
+tags: ["file pattern search", "terminal output logging", "search"]
 timestamp: 2026-12-20T18:01:47.702565+00:00
 source: agentmemory
 session_id: local-5e0e7b567c5ee88ecbb7b6ecb1a0a945d56053c2b74b821e8c5b94fb3e7f6316
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":116,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:a7da2d5fc6774e1dba1d8f0394a5c730","tool_call_id":"call_db7bffa5665bb13fe0c04e74","tool_input":{"limit":150,"output_mode":"content","path":"/Users/davec/.hermes/cache/terminal-output/out-1797789633-29161-9f30.log","pattern":"┆ (From|FROM)"},"tool_name":"search_files","tool_output":"{\"total_count\":…
+A file search was performed on a terminal output log file using the pattern "┆ (From|FROM)". One match was found at line 3, which is a table header row containing email metadata columns including FROM, SUBJECT, DATE, and SIZE. The search completed successfully with no errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: search_files, status: ok, duration: 116 ms
+- Searched path: /Users/davec/.hermes/cache/terminal-output/out-1797789633-29161-9f30.log
+- Pattern matched: "┆ (From|FROM)" found exactly 1 result at line 3
+- Matched content is a table header row showing email columns: ID, FLAGS, SUBJECT, FROM, DATE, SIZE
+
+## Concepts
+- file pattern search
+- terminal output logging
+
+## Files
+- `/Users/davec/.hermes/cache/terminal-output/out-1797789633-29161-9f30.log`
+
+_Importance: 2 · Confidence: 1_

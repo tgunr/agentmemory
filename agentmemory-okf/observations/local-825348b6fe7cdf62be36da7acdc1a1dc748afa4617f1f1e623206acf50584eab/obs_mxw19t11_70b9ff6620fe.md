@@ -1,17 +1,43 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Grep install.sh for brain/pip/uv references
+description: scripts/install.sh Python brain installation details
 resource: agentmemory://observation/obs_mxw19t11_70b9ff6620fe
-tags: ["observation"]
+tags: ["shell script", "Python virtual environment", "uv package manager", "pip install", "Freefall app", "brain.json", "installation script", "commandrun"]
 timestamp: 2026-12-20T16:01:21.973203+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":134,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"chatcmpl-tool-dbcda7ece75140e1b867271e15376b4c","tool_input":{"command":"cd /Users/davec/Work/freefall && grep -n \"brain\\|pip\\|uv \" scripts/install.sh | head -20"},"tool_name":"terminal","tool_output":"{\"output\": \"4:#   sc…
+A terminal grep searched scripts/install.sh for brain, pip, and uv references in the freefall project. The script installs a Python virtual environment ("brain") using uv or pip, requires Python 3.11+, records configuration in ~/Library/Application Support/Freefall/brain.json, and offers a --brain flag to skip the Swift app build.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Project located at /Users/davec/Work/freefall
+- scripts/install.sh line 4: Python brain in .venv + Freefall.app (release build)
+- Line 6: --brain flag installs only Python brain (no Swift build)
+- Line 18: brain lives at ~/Library/Application Support/Freefall/brain.json
+- Line 29: --brain sets APP_BUILD=0
+- Line 44-45: step "Python brain (.venv)"
+- Line 47: UV detected via command -v uv
+- Line 65: requires Python 3.11 or newer
+- Line 78: uses $UV pip install --python "$VENV/bin/python" -e "$TARGET"
+- Line 80: fallback to "$VENV/bin/python" -m pip install
+- Line 82: validates import via freefall.cli --version
+- Line 109: make brain runs the brain by hand
+
+## Concepts
+- shell script
+- Python virtual environment
+- uv package manager
+- pip install
+- Freefall app
+- brain.json
+- installation script
+
+## Files
+- `/Users/davec/Work/freefall/scripts/install.sh`
+
+_Importance: 4 · Confidence: 1_

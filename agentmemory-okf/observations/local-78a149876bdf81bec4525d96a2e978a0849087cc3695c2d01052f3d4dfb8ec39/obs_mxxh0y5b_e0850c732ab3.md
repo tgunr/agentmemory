@@ -1,17 +1,37 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search Audio.swift for voice processing and audio engine APIs
+description: Located start/stop, AVAudioEngine, installTap references in FreefallClient/Audio.swift
 resource: agentmemory://observation/obs_mxxh0y5b_e0850c732ab3
-tags: ["observation"]
+tags: ["AVAudioEngine", "installTap", "audio capture", "format mismatch", "search"]
 timestamp: 2026-12-21T16:10:08.735762+00:00
 source: agentmemory
 session_id: local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":102,"error_message":null,"is_error":false,"status":"ok","task_id":"local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39","tool_call_id":"chatcmpl-tool-96eed8948458d691","tool_input":{"command":"cd /Users/davec/Work/freefall && grep -n \"setVoiceProcessing\\|voiceProcessing\\|AVAudioEngine\\|installTap\\|func start\\|func stop\" app/Sources/FreefallClient/Audio.swi…
+A grep of Audio.swift located the AVAudioEngine-based capture implementation, including tap installation on bus 0, and several start/stop entry points (public and mutating). The comments highlight two known failure modes: duplicate taps on bus 0 and format mismatch at 48 kHz input sample rate. No voice processing calls were matched by this search.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File searched: app/Sources/FreefallClient/Audio.swift
+- Line 143: func start(); line 144: func stop()
+- Line 150: let engine = AVAudioEngine()
+- Line 163: public func start(); line 173: input.installTap(onBus: 0, bufferSize: 1024, format: fmt)
+- Line 178: comment noting only one tap allowed on bus 0, otherwise AVAudioEngine raises an uncaught exception
+- Line 188: comment noting installTap raises "format mismatch" when input runs at 48 kHz
+- Line 195: public func stop()
+- Line 226: public mutating func start(now: TimeInterval); line 232: public mutating func stop()
+- No matches for setVoiceProcessing or voiceProcessing in this grep output
+
+## Concepts
+- AVAudioEngine
+- installTap
+- audio capture
+- format mismatch
+
+## Files
+- `app/Sources/FreefallClient/Audio.swift`
+
+_Importance: 2 · Confidence: 1_

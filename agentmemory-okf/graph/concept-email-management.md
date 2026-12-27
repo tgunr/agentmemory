@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email management
+title: Email management
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T19:53:33.450Z
+timestamp: 2026-12-24T23:52:51.814Z
 source: agentmemory
-graph_id: gn_mxp4d5ai_bc80501d55ae
+graph_id: gn_my27vk9y_a55509ee25ae
 ---
 # Node
 

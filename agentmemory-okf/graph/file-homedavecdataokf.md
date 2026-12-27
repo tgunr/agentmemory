@@ -1,15 +1,15 @@
 ---
 type: GraphFile
-title: /home/davec/data/okf
+title: /home/davec/data/okf/
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T11:50:20.283Z
+timestamp: 2026-12-25T08:53:25.787Z
 source: agentmemory
-graph_id: gn_mxvsazcr_a0f1eed8f106
+graph_id: gn_my2r6qhn_130a34c6545c
 ---
 # Node
 
 - **Type:** file
 
 ## Properties
-- `description`: OKF data directory
+- `description`: Directory containing OKF nightly data and logs

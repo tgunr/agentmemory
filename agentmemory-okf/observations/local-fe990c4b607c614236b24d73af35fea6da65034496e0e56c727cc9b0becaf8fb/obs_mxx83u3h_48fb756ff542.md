@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Himalaya Gmail email search executed
+description: Searched Gmail account for emails after 2026-12-19 using Himalaya CLI
 resource: agentmemory://observation/obs_mxx83u3h_48fb756ff542
-tags: ["observation"]
+tags: ["Himalaya CLI email search", "Gmail integration", "terminal command execution", "commandrun"]
 timestamp: 2026-12-21T12:00:26.909183+00:00
 source: agentmemory
 session_id: local-fe990c4b607c614236b24d73af35fea6da65034496e0e56c727cc9b0becaf8fb
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2144,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:c3936552072949168dbd0976a971ad1f","tool_call_id":"call_7531569025495f7a9fbfaf66","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --account gmail -s 50 \"after 2026-12-19\" 2>&1 | tail -60"},"tool_name":"terminal","tool_output":"{\"output\": \"┌────────┬───────┬─────────────────…
+A terminal command searched the Gmail account using Himalaya CLI for messages after December 19, 2026, limiting output to 50 envelopes and piping through tail. The command completed successfully in 2144ms with no errors, returning recent emails including multiple threads about "Hermes Agent" from davec@mac.com.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope search --account gmail -s 50 "after 2026-12-19" 2>&1 | tail -60
+- Status: ok, duration 2144ms, no error
+- Task ID: cron:4146a8cc1cca:c3936552072949168dbd0976a971ad1f
+- Results include emails from Ollama, Internxt, Quora Digest, Tailscale, and multiple "Re: Hermes Agent" threads from davec@mac.com
+- Date range covers 2026-12-19 to 2026-12-21
+
+## Concepts
+- Himalaya CLI email search
+- Gmail integration
+- terminal command execution
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 4 · Confidence: 1_

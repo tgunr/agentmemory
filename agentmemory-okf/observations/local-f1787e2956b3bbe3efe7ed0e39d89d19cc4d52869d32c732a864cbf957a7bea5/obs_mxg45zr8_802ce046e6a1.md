@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspected tank/backup mount and Samba TimeMachine share
+description: Remote SSH command on 10.1.2.1
 resource: agentmemory://observation/obs_mxg45zr8_802ce046e6a1
-tags: ["observation"]
+tags: ["ZFS", "Samba", "Time Machine", "commandrun"]
 timestamp: 2026-12-09T12:38:04.100483+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":42003,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_c672af01c0cd76d806d385a9","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=8 root@10.1.2.1 'mkdir -p /tank/backup && zfs mount tank/backup 2>&1; ls -ld /tank/backup; df -h /tank/backup; echo ---SMBCONF-TM---…
+The remote command confirmed that tank/backup cannot be mounted due to canmount=off and is currently absent from the mount table. The Samba configuration shows Time Machine backups are served from /tmpool/timemachine rather than /tank/backup.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- ZFS mount of tank/backup failed because its canmount property is off.
+- /tank/backup exists but is not mounted; df shows the root filesystem on /.
+- Samba [TimeMachine] share uses path /tmpool/timemachine.
+- The [TimeMachine] share is configured with fruit:time machine = yes and a 3T maximum size.
+
+## Concepts
+- ZFS
+- Samba
+- Time Machine
+
+## Files
+- `/etc/samba/smb.conf`
+
+_Importance: 4 · Confidence: 1_

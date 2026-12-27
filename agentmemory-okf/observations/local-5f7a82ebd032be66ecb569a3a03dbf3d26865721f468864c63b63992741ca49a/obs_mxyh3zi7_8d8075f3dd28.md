@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked himalaya envelope search help
+description: Retrieved CLI help for envelope search query DSL syntax
 resource: agentmemory://observation/obs_mxyh3zi7_8d8075f3dd28
-tags: ["observation"]
+tags: ["himalaya CLI", "email envelope search", "query DSL", "commandrun"]
 timestamp: 2026-12-22T09:00:16.639002+00:00
 source: agentmemory
 session_id: local-5f7a82ebd032be66ecb569a3a03dbf3d26865721f468864c63b63992741ca49a
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":260,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:3b9e2c547c1c453d82ccaaf467b08ced","tool_call_id":"call_ab425a3f3981b1de8d52218e","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --help 2>&1 | head -40","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"Search envelopes for the active account using the shared se…
+Ran the himalaya envelope search --help command to inspect the available search query DSL and options. The output documents the condition keywords, boolean combinators, grouping, sorting, and CLI flags for searching envelopes.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope search --help
+- Conditions: date, after, from, to, subject, body, flag (seen|answered|flagged|draft)
+- Combine conditions with and, or, not; group with parentheses
+- Sort with order by date|from|to|subject asc|desc
+- Options: -m mailbox, -p page (default 1), -s page-size (default 25), -w max-width, -r recipient
+- Exit code 0, no error
+
+## Concepts
+- himalaya CLI
+- email envelope search
+- query DSL
+
+_Importance: 2 · Confidence: 1_

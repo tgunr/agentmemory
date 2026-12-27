@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: task
+title: View kanban task: document PopClip Hermes extension
+description: Task t_73196033 is todo, blocked by unsatisfied parent t_910c8483
 resource: agentmemory://observation/obs_mxub7uly_575c7c30b9d0
-tags: ["observation"]
+tags: ["PopClip extension", "macOS documentation", "kanban task", "task"]
 timestamp: 2026-12-19T11:04:14.518342+00:00
 source: agentmemory
 session_id: local-28c6b1b8986589d37fe7b6ed9f15b37253a6686b4d97fa862c3d33682612933d
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":20,"error_message":null,"is_error":false,"status":"ok","task_id":"6e4e76fb-812b-40d9-81bf-159287c396ea","tool_call_id":"call_7ce190ce8f4e2c22922db7b8","tool_input":{"task_id":"t_73196033"},"tool_name":"kanban_show","tool_output":"{\"task\": {\"id\": \"t_73196033\", \"title\": \"Document installation, configuration, and troubleshooting\", \"body\": \"Write `popclip-hermes/README.md`…
+The kanban_show call retrieved a pending documentation task for the PopClip Hermes extension. It is blocked by an unsatisfied parent task and has no runs yet, so implementation cannot start until dependencies resolve.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Task ID t_73196033: "Document installation, configuration, and troubleshooting"
+- Deliverable is popclip-hermes/README.md covering install of .popclipext, endpoint/token config, selection/clipboard usage, security/privacy notes, and troubleshooting
+- Status todo, assignee default, priority 0, workspace scratch unresolved
+- Parent t_910c8483 is unsatisfied (todo); child t_025d5325 exists
+- Created by auto-decomposer; acceptance requires new macOS user can install/use from README alone with copy-pasteable commands
+
+## Concepts
+- PopClip extension
+- macOS documentation
+- kanban task
+
+## Files
+- `popclip-hermes/README.md`
+
+_Importance: 3 · Confidence: 1_

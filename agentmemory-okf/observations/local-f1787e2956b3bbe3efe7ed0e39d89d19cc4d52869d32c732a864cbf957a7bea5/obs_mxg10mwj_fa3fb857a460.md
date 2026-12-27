@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: ZFS tank/backup dataset exists but mountpoint missing
+description: Remote ZFS inspection on 10.1.2.1
 resource: agentmemory://observation/obs_mxg10mwj_fa3fb857a460
-tags: ["observation"]
+tags: ["ZFS dataset", "zpool capacity", "mountpoint", "commandrun"]
 timestamp: 2026-12-09T11:09:55.315649+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":41730,"error_message":null,"is_error":false,"status":"ok","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_d713ae468b360228902fb19c","tool_input":{"command":"ssh -o BatchMode=yes -o ConnectTimeout=8 root@10.1.2.1 'zfs list -o name,used,avail,mountpoint,quota tank/backup 2>&1; echo ---; ls -ld /tank/backup 2>&1; echo ---POOLS---…
+Ran SSH inspection of ZFS datasets and pools on 10.1.2.1. The tank/backup dataset is defined with mountpoint /tank/backup but that directory is absent, indicating the dataset is not mounted (or mountpoint path missing). Pool capacity across the system ranges from 1% to 78%.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- tank/backup dataset: USED 96K, AVAIL 6.84T, MOUNTPOINT /tank/backup, QUOTA none
+- /tank/backup directory does not exist on host (ls cannot access)
+- Pools: alpha 7.27T (66% cap), beta 5.45T (78%), dpool 1.81T (1%), home 5.45T (32%), rpool 2.73T (38%), tank 20T (65%), tmpool 3.62T (77%)
+
+## Concepts
+- ZFS dataset
+- zpool capacity
+- mountpoint
+
+_Importance: 5 · Confidence: 1_

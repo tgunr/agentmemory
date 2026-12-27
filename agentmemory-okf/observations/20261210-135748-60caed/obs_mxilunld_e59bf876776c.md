@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: discovery
+title: Goose alpha image has edge halo after background removal
+description: Vision analysis of goose_alpha2.png composited over magenta
 resource: agentmemory://observation/obs_mxilunld_e59bf876776c
-tags: ["observation"]
+tags: ["background removal", "alpha channel", "edge halo", "image matting", "transparency compositing", "discovery"]
 timestamp: 2026-12-11T06:28:40.561561+00:00
 source: agentmemory
 session_id: 20261210_135748_60caed
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":5169,"error_message":null,"is_error":false,"status":"ok","task_id":"20261210_135748_60caed","tool_call_id":"call_f44c2706fa465a8d80d38009","tool_input":{"image_url":"/Users/davec/.hermes/cache/scratch/goose_alpha2.png","question":"Composited over magenta to show transparency: is the background gone, the goose intact, and is the edge clean (no white halo)?"},"tool_name":"vision_anal…
+Vision analysis of the background-removed goose image composited over magenta confirms the background is gone and the subject is intact, but reveals a thin whitish-gray halo along the figure and text edges. This indicates incomplete alpha matting that will need cleanup before the image is production-ready.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Original background successfully removed; magenta shows through around the figure and between letters
+- Goose figure is intact: white cartoon goose in profile facing left, long curved neck, black eye, orange bill and webbed feet, gray shading, dark wing/feather lines
+- Lettering "Goose" centered below figure in large rounded black letters is intact
+- Thin whitish-gray halo fringe visible along edges, especially around head, bill, back, and feet
+- Similar fringe on the "Goose" lettering edges
+- No patches of old background remain apart from the edge fringe
+
+## Concepts
+- background removal
+- alpha channel
+- edge halo
+- image matting
+- transparency compositing
+
+## Files
+- `/Users/davec/.hermes/cache/scratch/goose_alpha2.png`
+
+_Importance: 5 · Confidence: 1_

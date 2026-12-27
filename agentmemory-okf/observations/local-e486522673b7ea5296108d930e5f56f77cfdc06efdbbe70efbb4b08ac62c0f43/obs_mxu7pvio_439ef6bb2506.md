@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: OKF pipeline status check: 2 indexed docs, 2 scripts running
+description: Diagnostic check of /home/davec OKF index and background processes
 resource: agentmemory://observation/obs_mxu7pvio_439ef6bb2506
-tags: ["observation"]
+tags: ["OKF indexing pipeline", "background process monitoring", "shell diagnostic commands", "commandrun"]
 timestamp: 2026-12-19T09:26:17.040144+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":383,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_977700f5808cd7aa8c712f20","tool_input":{"command":"cd /home/davec && tail -3 ~/data/okf/consolidated-okf/nightly.log 2>/dev/null; ls ~/data/okf/indexed.json 2>/dev/null && python3 -c \"\nimport json; d=json.load(open('/home/…
+The user ran a diagnostic to check the OKF knowledge-base indexing pipeline: it confirmed indexed.json holds 2 documents and showed two background jobs active (the nightly index script and the OKF-to-agentmemory converter). This indicates the indexing pipeline is running but only partially populated at 2 docs.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tail of /home/davec/data/okf/consolidated-okf/nightly.log produced no output (log empty or missing)
+- /home/davec/data/okf/indexed.json exists and contains 2 indexed documents
+- Process 2579995 is running bash /home/davec/.hermes/scripts/nightly_okf_index.sh for 04:25
+- Process 2581566 is running python3 /home/davec/.hermes/scripts/okf_to_agentmemory.py with --bundle /home/davec/data/okf/bundle for 04:11
+- Command exited 0 with no errors; it was auto-approved by a saved 'always' approval for script execution via -e/-c flags
+
+## Concepts
+- OKF indexing pipeline
+- background process monitoring
+- shell diagnostic commands
+
+## Files
+- `/home/davec/data/okf/indexed.json`
+- `/home/davec/data/okf/consolidated-okf/nightly.log`
+- `/home/davec/.hermes/scripts/nightly_okf_index.sh`
+- `/home/davec/.hermes/scripts/okf_to_agentmemory.py`
+
+_Importance: 2 · Confidence: 1_

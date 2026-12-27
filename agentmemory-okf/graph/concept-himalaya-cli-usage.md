@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Himalaya CLI usage
+title: himalaya CLI usage
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.645Z
+timestamp: 2026-12-24T20:52:49.168Z
 source: agentmemory
-graph_id: gn_mwtz03y5_46bfedaa9255
+graph_id: gn_my21g0wg_7817144b82b9
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Users/davec/.hermes/cron/output/
+title: /Users/davec/.hermes/cron/output
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-22T02:49:24.610Z
+timestamp: 2026-12-23T00:49:42.082Z
 source: agentmemory
-graph_id: gn_mxy3v1qa_8dac7451bce2
+graph_id: gn_mxzf0ybm_925d1989f8dd
 ---
 # Node
 

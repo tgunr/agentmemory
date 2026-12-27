@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: workerEnvironment references in compose-project.ts
+description: Grep for AGENTMEMORY_WORKER_ENV_ALLOWLIST and workerEnvironment in src/cli
 resource: agentmemory://observation/obs_mxugxxmz_60c1a53cfe9a
-tags: ["observation"]
+tags: ["Docker compose environment variables", "workerEnvironment", "NodeJS.ProcessEnv", "commandrun"]
 timestamp: 2026-12-19T13:44:29.579960+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":130,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_f6a446baecc529c7d28eb020","tool_input":{"command":"cd /opt/mcp/agentmemory && grep -n 'AGENTMEMORY_WORKER_ENV_ALLOWLIST' -A 20 src/cli/compose-project.ts | grep -n 'process.env\\|workerEnvironment\\|for (' | head; grep -n 'w…
+A terminal command searched src/cli/compose-project.ts for AGENTMEMORY_WORKER_ENV_ALLOWLIST and workerEnvironment usage. The results show how worker environment variables are threaded into Docker compose generation, including typed ProcessEnv, state save interval configuration, explicit env entries, and PATH fallback behavior.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- workerEnvironment is typed as NodeJS.ProcessEnv at line 251 of src/cli/compose-project.ts
+- AGENTMEMORY_STATE_SAVE_INTERVAL_MS is read from workerEnvironment at line 330
+- explicitWorkerEnvironment is built via Object.entries(options.workerEnvironment ?? {}) at line 366
+- PATH falls back to process.env.PATH when workerEnvironment.PATH is unset at line 374
+- Command exit code was 0; output showed 5 matching lines across compose-project.ts
+
+## Concepts
+- Docker compose environment variables
+- workerEnvironment
+- NodeJS.ProcessEnv
+
+## Files
+- `/opt/mcp/agentmemory/src/cli/compose-project.ts`
+
+_Importance: 4 · Confidence: 1_

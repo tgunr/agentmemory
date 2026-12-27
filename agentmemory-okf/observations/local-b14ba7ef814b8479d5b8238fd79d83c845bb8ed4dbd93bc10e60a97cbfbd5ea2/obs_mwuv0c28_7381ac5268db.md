@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: ENV_FILE usage found in agentmemory config
+description: Searched *.ts for ENV_FILE pattern in /Users/davec/MCP_Local/agentmemory/src/config.ts
 resource: agentmemory://observation/obs_mwuv0c28_7381ac5268db
-tags: ["observation"]
+tags: ["environment variable configuration", ".env file loading", "ENV_FILE", "agentmemory config", "search"]
 timestamp: 2026-11-24T15:38:33.872086+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":766,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-ee60bd97-69b2-483c-a3b4-fe38397e7dd1","tool_input":{"file_glob":"*.ts","limit":5,"path":"/Users/davec/MCP_Local/agentmemory/src/config.ts","pattern":"ENV_FILE"},"tool_name":"search_files","tool_output":"{\"total_count\": 4, …
+A search_files call located all references to ENV_FILE in the agentmemory config module. The variable determines which .env file is loaded, supporting an override via AGENTMEMORY_ENV_FILE with a fallback to the user home directory. This reveals the environment-file loading pattern central to the project's configuration.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- ENV_FILE defined at line 25: defaults to ~/.agentmemory/.env if AGENTMEMORY_ENV_FILE env var unset
+- ENV_FILE used at line 48 for existsSync check
+- ENV_FILE used at line 52 with readFileSync and parseEnvContent
+- ENV_FILE used as default parameter in export function envFileLabel at line 192
+- Total 4 matches, all within config.ts
+
+## Concepts
+- environment variable configuration
+- .env file loading
+- ENV_FILE
+- agentmemory config
+
+## Files
+- `/Users/davec/MCP_Local/agentmemory/src/config.ts`
+
+_Importance: 5 · Confidence: 1_

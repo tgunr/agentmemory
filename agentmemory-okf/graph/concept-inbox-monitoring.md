@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: inbox monitoring
+title: INBOX monitoring
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T19:49:24.490Z
+timestamp: 2026-12-24T07:29:23.692Z
 source: agentmemory
-graph_id: gn_mxxoux6z_7d2064f9d778
+graph_id: gn_my18qtbh_fbaeb0cd9b7a
 ---
 # Node
 

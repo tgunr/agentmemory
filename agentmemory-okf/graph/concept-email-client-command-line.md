@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email client command line
+title: email client command-line
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T08:49:19.458Z
+timestamp: 2026-12-24T12:52:46.499Z
 source: agentmemory
-graph_id: gn_mxygpwf6_b137e8af4e21
+graph_id: gn_my1kaomb_cd420c142b97
 ---
 # Node
 

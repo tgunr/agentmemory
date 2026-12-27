@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/email-triage-lastrun.txt
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-21T17:50:28.652Z
+timestamp: 2026-12-27T06:25:05.850Z
 source: agentmemory
 graph_id: gn_mwtz01v2_1a9385e12081
 ---

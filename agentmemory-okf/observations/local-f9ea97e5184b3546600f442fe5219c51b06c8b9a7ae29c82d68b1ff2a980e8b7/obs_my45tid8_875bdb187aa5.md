@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_my45tid8_875bdb187aa5
+tags: ["observation"]
+timestamp: 2026-12-26T08:30:49.148858+00:00
+source: agentmemory
+session_id: local-f9ea97e5184b3546600f442fe5219c51b06c8b9a7ae29c82d68b1ff2a980e8b7
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":1435,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:169a447a6f92495e8c7a1b55b00d8bc0","tool_call_id":"call_cf4b6601f0b9543ed0ff2c6a","tool_input":{"command":"cd /tmp/triage && python3 readmsg.py gmail appleid github 2>&1 | head -c 6000","timeout":180},"tool_name":"terminal","tool_output":"{\"output\": \"########## 115078 | 2026-12-26T04:01:18 | Res…
+
+_Importance: 5 · Confidence: 0.3_

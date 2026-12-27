@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: subagent
+title: Viewed network-infrastructure skill documentation
+description: skill_view tool returned skill definition and usage guide
 resource: agentmemory://observation/obs_mx9ipd28_19cb3907cc3a
-tags: ["observation"]
+tags: ["MikroTik RouterOS", "port forwarding / dst-nat", "hairpin NAT", "firewall rule ordering / place-before", "nftables", "subagent"]
 timestamp: 2026-12-04T21:50:39.200899+00:00
 source: agentmemory
 session_id: 20261204_155027_a1a427
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":439,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-b453da92","tool_call_id":"call_44e44bb58afe4913a64ae4558c23a35a","tool_input":{"name":"network-infrastructure"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"network-infrastructure\", \"description\": \"Networking tasks: MikroTik RouterOS port forwarding, firewall rules, hairpin NAT, W…
+A post_tool_call hook captured a skill_view invocation for the network-infrastructure skill. The output returned the full skill markdown documenting MikroTik RouterOS port forwarding, hairpin NAT, firewall rule ordering, and related networking troubleshooting topics. This matters because it establishes the reference procedures used for WAN service exposure and LAN connectivity debugging.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_view, skill name: network-infrastructure, version: 1.3.0, author: Hermes Agent
+- Tags: mikrotik, routeros, firewall, nat, port-forward, networking, nftables, samba, smb, connectivity, tcpdump
+- SSH access alias: ssh mikrotik (defined in ~/.ssh/config)
+- Port forwarding requires dst-nat rule plus forward accept rule with place-before to sit above the WAN drop rule
+- Hairpin NAT requires both dst-nat redirect and src-nat masquerade so internal clients can reach services via public IP
+- Skill covers MikroTik RouterOS, nftables host firewall on PVE/Debian, and Mac SMB/dedicated-link connectivity issues
+
+## Concepts
+- MikroTik RouterOS
+- port forwarding / dst-nat
+- hairpin NAT
+- firewall rule ordering / place-before
+- nftables
+
+## Files
+- `~/.ssh/config`
+
+_Importance: 5 · Confidence: 1_

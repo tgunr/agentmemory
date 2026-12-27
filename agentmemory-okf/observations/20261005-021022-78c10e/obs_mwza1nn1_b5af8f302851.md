@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Start imgtagplus server in background
+description: Launched Python server process PID 4568 from imgtagplus working directory
 resource: agentmemory://observation/obs_mwza1nn1_b5af8f302851
-tags: ["observation"]
+tags: ["background process", "Python server", "imgtagplus", "commandrun"]
 timestamp: 2026-11-27T17:50:34.477522+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":332,"error_message":null,"is_error":false,"status":"ok","task_id":"20261005_021022_78c10e","tool_call_id":"call-19a9690b-0310-4fc4-8bf1-2b1922e6959a","tool_input":{"background":true,"command":"IMGTAGPLUS_DEFAULT_DIR=/Users/davec/Desktop/DXF/Samples .venv/bin/python imgtagplus/server.py 2>/tmp/server_stderr.log","timeout":15,"workdir":"/Users/davec/Desktop/DXF/imgtagplus"},"tool_nam…
+A background Python server process (imgtagplus/server.py) was started with PID 4568 from the /Users/davec/Desktop/DXF/imgtagplus directory, using IMGTAGPLUS_DEFAULT_DIR set to /Users/davec/Desktop/DXF/Samples. Stderr was redirected to /tmp/server_stderr.log. The process runs silently without completion notification since notify_on_complete was not enabled.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: IMGTAGPLUS_DEFAULT_DIR=/Users/davec/Desktop/DXF/Samples .venv/bin/python imgtagplus/server.py 2>/tmp/server_stderr.log
+- Working directory: /Users/davec/Desktop/DXF/imgtagplus
+- Process ID: 4568, session ID: proc_6c274392bda1, background mode enabled
+- Stderr redirected to /tmp/server_stderr.log
+- Status: ok, exit code 0, no error message
+
+## Concepts
+- background process
+- Python server
+- imgtagplus
+
+## Files
+- `/Users/davec/Desktop/DXF/imgtagplus/server.py`
+- `/tmp/server_stderr.log`
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Read config.ts environment helper functions
+description: Lines 345-374 of 731 in agentmemory config module
 resource: agentmemory://observation/obs_mwuuylkr_b794431d2854
-tags: ["observation"]
+tags: ["environment variable configuration", "session sweep settings", "config.ts", "fileread"]
 timestamp: 2026-11-24T15:37:12.891752+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":43,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-60be6a3a-58c3-45bf-986b-48e6390b691b","tool_input":{"limit":30,"offset":345,"path":"/Users/davec/MCP_Local/agentmemory/src/config.ts"},"tool_name":"read_file","tool_output":"{\"content\": \"345|): Record<string, string> {\\n3…
+Read a slice of config.ts revealing environment-variable merging helpers and session sweep / idle finalize configuration. The module merges file-based env, process.env, and overrides, then exposes typed getters for provider keys and sweep timing defaults.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File: /Users/davec/MCP_Local/agentmemory/src/config.ts
+- Read lines 345-374 via read_file (offset 345, limit 30), 43ms duration, status ok
+- File has 731 total lines, 27920 bytes, content was truncated
+- Functions exposed: getEnvVar, getProviderKey, isSessionSweepEnabled, getSessionSweepStaleHours, getFinalizeIdleMs
+- isSessionSweepEnabled checks AGENTMEMORY_SESSION_SWEEP_ENABLED !== "false"
+- getSessionSweepStaleHours parses AGENTMEMORY_SESSION_SWEEP_STALE_HOURS, defaults to 24
+- getFinalizeIdleMs parses AGENTMEMORY_FINALIZE_IDLE_MS, defaults to 120000
+
+## Concepts
+- environment variable configuration
+- session sweep settings
+- config.ts
+
+## Files
+- `/Users/davec/MCP_Local/agentmemory/src/config.ts`
+
+_Importance: 3 · Confidence: 1_

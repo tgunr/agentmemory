@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Viewed creative-ideation skill definition
+description: skill_view returned creative-ideation v2.1.0 by SHL0MS
 resource: agentmemory://observation/obs_mxi2oebo_fbd80584485c
-tags: ["observation"]
+tags: ["creative ideation", "anti-slop", "method routing", "brainstorming methods", "fileread"]
 timestamp: 2026-12-10T21:31:55.908744+00:00
 source: agentmemory
 session_id: 20261210_135748_60caed
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":82,"error_message":null,"is_error":false,"status":"ok","task_id":"20261210_135748_60caed","tool_call_id":"call_f23f8b02d24632478d4e2814","tool_input":{"name":"creative-ideation"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"creative-ideation\", \"description\": \"Generate ideas via named methods from creative practice.\", \"tags\": [\"Creative\", \"Ideati…
+The skill_view tool successfully retrieved the creative-ideation skill (v2.1.0). It defines a routed library of named creative methods with a 4-step routing procedure (extract phase/domain/material signals), operating rules emphasizing anti-slop, specificity, and attribution, and requires one method per response. Content was truncated in the output.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_view, status ok, duration 82ms, no error
+- Skill name: creative-ideation, version 2.1.0, author SHL0MS, MIT license
+- Description: Generate ideas via named methods from creative practice
+- Tags: Creative, Ideation, Brainstorming, Methods, Inspiration; category: creative
+- Operating rules: refuse first three ideas (anti-slop), one method per response unless asked, specificity over abstraction, weird must also be good, name method and inventor, build when user picks
+- Routing procedure: extract PHASE, DOMAIN, MATERIAL signals before generating output
+- Phases include GENERATING, EXPANDING, SELECTING, UNBLOCKING, SUBVERTING, REFINING, SYNTHESIZING
+
+## Concepts
+- creative ideation
+- anti-slop
+- method routing
+- brainstorming methods
+
+_Importance: 3 · Confidence: 1_

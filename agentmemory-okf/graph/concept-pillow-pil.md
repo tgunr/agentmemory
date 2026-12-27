@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Pillow (PIL)
+title: Pillow / PIL
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T02:50:22.925Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtyzqq6_4c03ab8ca5e3
+graph_id: gn_mxyvrofc_803b331f3167
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email triage cron
+title: Email triage cron
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T06:49:38.666Z
+timestamp: 2026-12-23T10:29:28.474Z
 source: agentmemory
-graph_id: gn_mxycfzoq_4bd9de4a3031
+graph_id: gn_mxzzqjoa_cac1e23ed190
 ---
 # Node
 

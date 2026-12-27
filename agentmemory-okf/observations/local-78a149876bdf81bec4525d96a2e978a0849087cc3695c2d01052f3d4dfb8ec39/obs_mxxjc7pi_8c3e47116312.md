@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check FREEFALL_SIGN_ID signing identity
+description: Verified the configured macOS code-signing identity in the freefall project
 resource: agentmemory://observation/obs_mxxjc7pi_8c3e47116312
-tags: ["observation"]
+tags: ["code signing", "environment variable", "macOS Developer ID", "commandrun"]
 timestamp: 2026-12-21T17:14:53.574752+00:00
 source: agentmemory
 session_id: local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":4693,"error_message":null,"is_error":false,"status":"ok","task_id":"local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39","tool_call_id":"chatcmpl-tool-ab06de3bedfe99d0","tool_input":{"command":"cd /Users/davec/Work/freefall && zsh -ic 'echo \"FREEFALL_SIGN_ID=$FREEFALL_SIGN_ID\"' 2>/dev/null | tail -1","timeout":120},"tool_name":"terminal","tool_output":"{\"outpu…
+A shell check confirmed the FREEFALL_SIGN_ID environment variable resolves to the Developer ID Application identity for David Carlton (BG856GB4D8). This validates the signing identity available for macOS build or release tasks in the freefall repository.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran in /Users/davec/Work/freefall
+- Invoked zsh -ic to print FREEFALL_SIGN_ID
+- Output: FREEFALL_SIGN_ID=Developer ID Application: David Carlton (BG856GB4D8)
+- Exit code: 0
+- Duration: 4693 ms
+
+## Concepts
+- code signing
+- environment variable
+- macOS Developer ID
+
+_Importance: 3 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: himalaya IMAP
+title: Himalaya IMAP
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T06:50:37.475Z
+timestamp: 2026-12-24T21:52:50.557Z
 source: agentmemory
-graph_id: gn_mxuapw30_f247f29301c3
+graph_id: gn_my23l7r2_ea7923552a35
 ---
 # Node
 

@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Smoke test: 36 passed, 1 failed
+description: 429 retry test reports "Hermes: not found: Not found"
 resource: agentmemory://observation/obs_mxudxd9s_9190e6c14ea3
-tags: ["observation"]
+tags: ["smoke test", "HTTP 429 retry", "Hermes client", "commandrun"]
 timestamp: 2026-12-19T12:20:04.336747+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1121,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_b564d812a3b519015e2a6a50","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_910c8483 && MOCK_HERMES_URL=http://127.0.0.1:8643 node tools/smoke-test.js 2>&1 | tail -12"},"tool_name":"terminal","tool_output":"{\"output\": \"PASS  entry: ask …
+The smoke test completed with one failing live retry case. The 429-then-success scenario did not retry successfully and instead surfaced a Hermes "not found" error, while all other 36 checks passed.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran tools/smoke-test.js with MOCK_HERMES_URL=http://127.0.0.1:8643
+- 36 checks passed and 1 check failed
+- Failed check: "live: 429 then success retries once with the same key"
+- Failure output: "Hermes: not found: Not found"
+- Command exit code was 0 despite the failed check
+
+## Concepts
+- smoke test
+- HTTP 429 retry
+- Hermes client
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/tools/smoke-test.js`
+
+_Importance: 5 · Confidence: 1_

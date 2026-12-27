@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: invalid_argument
+title: invalid argument
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:47:25.795Z
+timestamp: 2026-12-24T10:53:00.611Z
 source: agentmemory
-graph_id: gn_mwtz0d3a_c4c0e14981aa
+graph_id: gn_my0pgck4_2143616c3cae
 ---
 # Node
 

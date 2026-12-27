@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Inspect line 96 auth header in hermes-client.js
+description: Read line 96 of the Hermes Popclip client to verify the Bearer API key header.
 resource: agentmemory://observation/obs_mxuctxia_d0ee356fc1af
-tags: ["observation"]
+tags: ["HTTP Authorization header", "Bearer token", "JavaScript template literals", "API key configuration", "Popclip extension", "Hermes client", "commandrun"]
 timestamp: 2026-12-19T11:49:24.322744+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":107,"error_message":null,"is_error":false,"status":"ok","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_24fe7e443c983b65c4474c90","tool_input":{"command":"cd /home/davec/.hermes/kanban/workspaces/t_910c8483 && sed -n '96p' Hermes.popclipext/lib/hermes-client.js | od -c | head -5"},"tool_name":"terminal","tool_output":"{\"output\": \"0000000                   A…
+The terminal command inspected line 96 of the Hermes Popclip client library to confirm how the HTTP Authorization header is constructed. The output was successful and shows a Bearer token built from settings.apiKey, which is useful for understanding the extension's API authentication format.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Ran in /home/davec/.hermes/kanban/workspaces/t_910c8483 with: cd /home/davec/.hermes/kanban/workspaces/t_910c8483 && sed -n '96p' Hermes.popclipext/lib/hermes-client.js | od -c | head -5.
+- Command exited 0 with status ok and no error message.
+- Line 96 contains an Authorization header whose value is displayed as `Bearer ${settings.apiKey}` using a template literal, so the API key comes from settings.apiKey.
+- The od -c output shows the line as byte/character data beginning with Authorization:.
+
+## Concepts
+- HTTP Authorization header
+- Bearer token
+- JavaScript template literals
+- API key configuration
+- Popclip extension
+- Hermes client
+
+## Files
+- `/home/davec/.hermes/kanban/workspaces/t_910c8483/Hermes.popclipext/lib/hermes-client.js`
+
+_Importance: 2 · Confidence: 1_

@@ -3,7 +3,7 @@ type: GraphFile
 title: /home/davec/.hermes/scripts/hermes-okf-mirror.sh
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-21T09:50:19.813Z
+timestamp: 2026-12-27T09:25:47.611Z
 source: agentmemory
 graph_id: gn_mxvnzkfl_0afdb4f8930f
 ---
@@ -12,9 +12,12 @@ graph_id: gn_mxvnzkfl_0afdb4f8930f
 - **Type:** file
 
 ## Properties
-- `description`: Shell script for mirroring OKF data
+- `data_size_mb`: 50
+- `description`: Hermes OKF mirror backup script
+- `duration_seconds`: 27.6
 - `exit_code`: 0
 - `invocation`: bash /home/davec/.hermes/scripts/hermes-okf-mirror.sh
-- `purpose`: Hermes OKF mirror script
-- `sessions_exported`: 1495
+- `purpose`: Export Hermes OKF mirror sessions to a bundle and create a dated tarball archive
+- `role`: scheduled backup script
+- `sessions_exported`: 1502
 - `timeout_seconds`: 300

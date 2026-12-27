@@ -1,15 +1,15 @@
 ---
 type: GraphError
-title: usage error
+title: Usage error
 description: AgentMemory graph node (error)
 tags: ["error"]
-timestamp: 2026-12-21T18:50:26.863Z
+timestamp: 2026-12-23T01:50:00.216Z
 source: agentmemory
-graph_id: gn_mxxmr3jk_19ddd055a17d
+graph_id: gn_mxzh6i3c_1e0deadca5c6
 ---
 # Node
 
 - **Type:** error
 
 ## Properties
-- `context`: invalid positional date argument passed to envelope list
+- `cause`: invalid 'date' argument for envelope list

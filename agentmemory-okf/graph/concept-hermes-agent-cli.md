@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Hermes Agent CLI
+title: hermes agent CLI
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T16:49:48.934Z
+timestamp: 2026-12-23T10:29:36.052Z
 source: agentmemory
-graph_id: gn_mxxifypy_514a33b83e9f
+graph_id: gn_mxzzqpit_9b485e0eada6
 ---
 # Node
 

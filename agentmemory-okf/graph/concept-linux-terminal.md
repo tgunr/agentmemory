@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Linux Terminal
+title: Linux terminal
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:13.251Z
+timestamp: 2026-12-25T14:26:24.678Z
 source: agentmemory
-graph_id: gn_mwtz279f_a78a561e34be
+graph_id: gn_my332yay_67b6dbd4266e
 ---
 # Node
 

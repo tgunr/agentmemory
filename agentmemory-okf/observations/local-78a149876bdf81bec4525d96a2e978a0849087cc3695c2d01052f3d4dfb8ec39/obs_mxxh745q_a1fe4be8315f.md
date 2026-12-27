@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check macOS keychain for Kilo and OpenAI API keys
+description: Verified both API keys are stored in keychain under ai.freefall.app
 resource: agentmemory://observation/obs_mxxh745q_a1fe4be8315f
-tags: ["observation"]
+tags: ["macOS keychain", "API key management", "secret storage", "commandrun"]
 timestamp: 2026-12-21T16:14:56.462933+00:00
 source: agentmemory
 session_id: local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":588,"error_message":null,"is_error":false,"status":"ok","task_id":"local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39","tool_call_id":"chatcmpl-tool-80226201611e1f99","tool_input":{"command":"security find-generic-password -s ai.freefall.app -a KILO_API_KEY -w >/dev/null 2>&1 && echo \"kilo key present\" || echo \"no kilo key in keychain\"; security find-generic…
+Ran a keychain presence check for two API keys used by the freefall app. Both KILO_API_KEY and OPENAI_API_KEY exist in the macOS keychain under service "ai.freefall.app".
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command queried keychain for service "ai.freefall.app" with account "KILO_API_KEY"
+- Command queried keychain for service "ai.freefall.app" with account "OPENAI_API_KEY"
+- Both keys reported present (exit code 0)
+- No secret values were printed
+
+## Concepts
+- macOS keychain
+- API key management
+- secret storage
+
+_Importance: 2 · Confidence: 1_

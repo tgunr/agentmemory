@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Basic auth
+title: basic_auth
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.539Z
+timestamp: 2026-12-25T20:25:16.448Z
 source: agentmemory
-graph_id: gn_mwtz03v9_96dc49b318a7
+graph_id: gn_my3fwgbl_672abb2912fc
 ---
 # Node
 

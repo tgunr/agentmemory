@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Cloudflared
+title: cloudflared
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:54.447Z
+timestamp: 2026-12-23T11:29:32.678Z
 source: agentmemory
-graph_id: gn_mwtz0igf_c58d71e87fa1
+graph_id: gn_my01vsp7_cf21696c23bf
 ---
 # Node
 

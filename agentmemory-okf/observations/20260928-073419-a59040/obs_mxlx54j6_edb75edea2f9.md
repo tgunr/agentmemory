@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Terminal grep command timed out after 120 seconds
+description: Searching ~/.hermes for hash or Price & availability string
 resource: agentmemory://observation/obs_mxlx54j6_edb75edea2f9
-tags: ["observation"]
+tags: ["terminal command timeout", "grep recursive search", "exit code 124", "commandrun"]
 timestamp: 2026-12-13T14:08:03.378667+00:00
 source: agentmemory
 session_id: 20260928_073419_a59040
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":120224,"error_message":"exit 124","is_error":true,"status":"error","task_id":"20260928_073419_a59040","tool_call_id":"call_01a26fb993a67ad3bb22f882","tool_input":{"command":"grep -rn \"e383dfd59601\\|Price & availability\" ~/.hermes --include=\"*\" -l 2>/dev/null | grep -v sessions | head","timeout":120},"tool_name":"terminal","tool_output":"{\"output\": \"[Command timed out after …
+A recursive grep command searching ~/.hermes for a specific hash or the string "Price & availability" timed out after 120 seconds, returning exit code 124. The command was run as part of task 20260928_073419_a59040 and exceeded the foreground timeout limit.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: terminal, command: grep -rn "e383dfd59601\|Price & availability" ~/.hermes --include="*" -l 2>/dev/null | grep -v sessions | head
+- Timeout: 120s, exit code: 124, status: error, duration: 120224ms
+- Task ID: 20260928_073419_a59040, tool call ID: call_01a26fb993a67ad3bb22f882
+- Hint: raise timeout= (foreground max 600s) or run with background=true and notify_on_complete=true
+
+## Concepts
+- terminal command timeout
+- grep recursive search
+- exit code 124
+
+## Files
+- `~/.hermes`
+
+_Importance: 4 · Confidence: 1_

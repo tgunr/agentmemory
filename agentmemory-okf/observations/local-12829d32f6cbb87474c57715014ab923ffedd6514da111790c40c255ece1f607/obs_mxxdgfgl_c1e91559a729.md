@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Himalaya envelope list rejected --folder flag
+description: Terminal command failed due to unsupported argument
 resource: agentmemory://observation/obs_mxxdgfgl_c1e91559a729
-tags: ["observation"]
+tags: ["Himalaya CLI", "email envelope listing", "command line argument validation", "commandrun"]
 timestamp: 2026-12-21T14:30:12.549177+00:00
 source: agentmemory
 session_id: local-12829d32f6cbb87474c57715014ab923ffedd6514da111790c40c255ece1f607
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":231,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:fac4a38f4d08462b9c34dcf819b9f3cf","tool_call_id":"call_1e316d8a4425cb54a478c5ae","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope list --account gmail --folder INBOX --page-size 25 2>&1 | head -50"},"tool_name":"terminal","tool_output":"{\"output\": \"error: unexpected argument '--folde…
+A terminal command attempted to list email envelopes from Gmail INBOX using Himalaya CLI, but failed because the `envelope list` subcommand does not support the `--folder` argument. The command only accepts `--account <NAME>`, so INBOX filtering was not applied and the operation returned a usage error.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope list --account gmail --folder INBOX --page-size 25 2&>1 | head -50
+- Error: unexpected argument '--folder' found
+- Usage: himalaya envelope list --account <NAME> only accepts --account
+- Exit code was 0 despite error message in output
+- Duration: 231ms
+
+## Concepts
+- Himalaya CLI
+- email envelope listing
+- command line argument validation
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

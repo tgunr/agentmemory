@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Inspect freefall protocol JSON schema for "say" message type
+description: protocol/freefall-protocol.v1.json
 resource: agentmemory://observation/obs_mxxh0lpb_e45c0dbaf787
-tags: ["observation"]
+tags: ["JSON Schema discriminated union", "protocol message envelope", "freefall protocol", "fileread"]
 timestamp: 2026-12-21T16:09:52.607631+00:00
 source: agentmemory
 session_id: local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":721,"error_message":null,"is_error":false,"status":"ok","task_id":"local-78a149876bdf81bec4525d96a2e978a0849087cc3695c2d01052f3d4dfb8ec39","tool_call_id":"chatcmpl-tool-b7a27aaba8a15907","tool_input":{"command":"cd /Users/davec/Work/freefall && python3 - <<'PY'\nimport json\nd = json.load(open('protocol/freefall-protocol.v1.json'))\ns = json.dumps(d)\nimport re\ni = s.find('\"say\"…
+Read the freefall protocol v1 JSON schema to locate the "say" message definition and surrounding envelope structure. The schema uses a discriminated union via allOf/if-then on the type field to bind each message type to its data shape.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Protocol file is protocol/freefall-protocol.v1.json in /Users/davec/Work/freefall
+- Message types include "say" among: answer.insert, draw.event, routines.set, session.created, computer.label.updated, computer.commands, computer.safety.started, computer.safety.finished, confirm.request, ink.draw, say, task.updated, clock.report, error, live.state, live.transcript, live.activity, ax.query
+- Envelope fields: id (string, 1-128), session (string or null, max 128), ts (number >= 0), data (object)
+- allOf conditionals map each type const to a $ref data schema (e.g. session.create -> SessionCreate, input.text.append -> InputTextAppend, input.audio.end -> Empty)
+
+## Concepts
+- JSON Schema discriminated union
+- protocol message envelope
+- freefall protocol
+
+## Files
+- `protocol/freefall-protocol.v1.json`
+
+_Importance: 4 · Confidence: 1_

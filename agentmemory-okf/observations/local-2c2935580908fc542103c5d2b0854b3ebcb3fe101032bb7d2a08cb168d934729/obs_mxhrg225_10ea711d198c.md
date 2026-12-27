@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: FileRead
+title: Viewed git-workflows merge conflict resolution reference
+description: Skill reference: references/merge-conflict-resolution.md
 resource: agentmemory://observation/obs_mxhrg225_10ea711d198c
-tags: ["observation"]
+tags: ["merge conflict resolution", "git checkout --theirs", "git diff --check", "bulk conflict resolution", "fileread"]
 timestamp: 2026-12-10T16:17:30.989287+00:00
 source: agentmemory
 session_id: local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":73,"error_message":null,"is_error":false,"status":"ok","task_id":"236839fe-bd69-4cf1-832c-fe7f8c06a2df","tool_call_id":"call_462d4487582b736499829a09","tool_input":{"file_path":"references/merge-conflict-resolution.md","name":"git-workflows"},"tool_name":"skill_view","tool_output":"{\"success\": true, \"name\": \"git-workflows\", \"file\": \"references/merge-conflict-resolution.md\…
+Read the merge-conflict-resolution.md reference from the git-workflows skill. It documents when to use bulk --theirs resolution (remote branch authoritative, mechanical local changes), the exact checkout/add commands, post-resolution verification with git diff --check, and guidance for mixing individual and bulk resolution.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File content documents bulk --theirs resolution pattern for merge conflicts
+- Pattern: git checkout --theirs -- <files> then git add <files>
+- Verification step: git diff --check to detect leftover markers/whitespace
+- Guidance: resolve specific files individually before bulk --theirs on remainder
+- Skill name: git-workflows; file type: .md
+
+## Concepts
+- merge conflict resolution
+- git checkout --theirs
+- git diff --check
+- bulk conflict resolution
+
+## Files
+- `references/merge-conflict-resolution.md`
+
+_Importance: 2 · Confidence: 1_

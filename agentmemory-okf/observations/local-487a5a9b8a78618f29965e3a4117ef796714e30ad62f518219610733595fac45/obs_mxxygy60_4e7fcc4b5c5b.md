@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Search for hash "3fb2e095" in shared-state.db
+description: Investigating whether a specific hash exists in Hermes shared state database
 resource: agentmemory://observation/obs_mxxygy60_4e7fcc4b5c5b
-tags: ["observation"]
+tags: ["SQLite database search", "Hermes shared state", "search"]
 timestamp: 2026-12-22T00:18:28.728034+00:00
 source: agentmemory
 session_id: local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":142,"error_message":null,"is_error":false,"status":"ok","task_id":"local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45","tool_call_id":"call_cfb81c51a467685838f96d8a","tool_input":{"command":"grep -a -c \"3fb2e095bf95d625\" ~/.hermes/shared-state.db 2>/dev/null; for f in ~/.hermes/shared-state.db*; do echo \"$f $(grep -a -c '3fb2e095' \"$f\" 2>/dev/null)\"; done;…
+A grep search was run across all shared-state.db files (main, shm, wal) for the hash string "3fb2e095bf95d625". No matches were found, confirming the hash is not present in the current shared state database.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Searched ~/.hermes/shared-state.db, .db-shm, and .db-wal for string "3fb2e095bf95d625"
+- Zero matches found in all three database files
+- Database file sizes: shared-state.db 184320 bytes, .db-shm 32768 bytes, .db-wal 0 bytes
+- Command completed successfully with exit code 0
+
+## Concepts
+- SQLite database search
+- Hermes shared state
+
+## Files
+- `~/.hermes/shared-state.db`
+
+_Importance: 2 · Confidence: 1_

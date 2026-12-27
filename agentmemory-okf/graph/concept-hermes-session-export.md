@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: hermes session export
+title: Hermes session export
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:35.583Z
+timestamp: 2026-12-27T09:25:47.611Z
 source: agentmemory
-graph_id: gn_mwtz03wf_736e2420c31c
+graph_id: gn_mxyiv57s_429ba7eee6cd
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `description`: Process of exporting 1534 sessions totaling 120M

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Ollama API
+title: ollama API
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:13.037Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtz273j_bfc8a7eeb9e8
+graph_id: gn_mxyvrofc_bdd90eca7ef8
 ---
 # Node
 

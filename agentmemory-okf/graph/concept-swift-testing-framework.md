@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Swift testing framework
+title: Swift Testing framework
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.135Z
+timestamp: 2026-12-22T21:50:10.920Z
 source: agentmemory
-graph_id: gn_mwtz2a9b_0794056d6e20
+graph_id: gn_mxyvrofi_4904a12c30f3
 ---
 # Node
 

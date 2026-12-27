@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Search
+title: Tool search for image/video vision capabilities
+description: Searched for multimodal image and video analysis tools
 resource: agentmemory://observation/obs_mx99lpe4_8c62253cceb0
-tags: ["observation"]
+tags: ["tool search", "multimodal AI", "CLIP embeddings", "image search", "video analysis", "search"]
 timestamp: 2026-12-04T17:35:52.012510+00:00
 source: agentmemory
 session_id: 20261204_113509_4beb45
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1269,"error_message":null,"is_error":false,"status":"ok","task_id":"sa-0-16794fa9","tool_call_id":"call_TCCoErswwuRZtqolr4dMWjzJ","tool_input":{"limit":10,"queries":["image vision analyze multimodal","local image description vision"]},"tool_name":"tool_search","tool_output":"{\"queries\": [\"image vision analyze multimodal\", \"local image description vision\"], \"total_available\"…
+A tool search was performed to find image and video analysis capabilities. The search returned two relevant tools: video_analyze for analyzing video files using multimodal AI models, and mcp__agentmemory__memory_vision_search for cross-modal image search via CLIP embeddings.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool called: tool_search with queries ["image vision analyze multimodal", "local image description vision"]
+- Total available tools: 3412
+- Found video_analyze (plugin, source: video): analyzes video files (mp4, webm, mov, avi, mpeg) using multimodal AI, max ~50 MB, requires video_url and question
+- Found mcp__agentmemory__memory_vision_search (mcp, source: mcp-agentmemory): cross-modal image search via CLIP embeddings, requires AGENTMEMORY_IMAGE_EMBEDDINGS=true
+- Status: ok, duration 1269ms, no error
+
+## Concepts
+- tool search
+- multimodal AI
+- CLIP embeddings
+- image search
+- video analysis
+
+_Importance: 4 · Confidence: 1_

@@ -1,17 +1,35 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: AgentMemory service health check on port 3111
+description: Post-wait verification after 45s sleep
 resource: agentmemory://observation/obs_mxucxaqa_5514f60982ac
-tags: ["observation"]
+tags: ["health check", "agentmemory service", "function metrics", "monitoring", "commandrun"]
 timestamp: 2026-12-19T11:52:01.426165+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":48737,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_29712df24f71eedc1d389c33","tool_input":{"command":"sleep 45; ss -ltn | grep -E ':3111'; SECRET=$(grep -m1 '^AGENTMEMORY_SECRET=' /home/davec/.agentmemory/.env | cut -d= -f2-); curl -s -m 10 -o /dev/null -w 'livez %{http_co…
+After a 45-second wait, the agentmemory service on port 3111 was confirmed listening and healthy. Both livez and authenticated health endpoints returned success, though function metrics show a high failure-to-success ratio for mem::compress and mem::summarize, which may warrant investigation.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Service listening on 0.0.0.0:3111 (ss confirmed LISTEN)
+- /agentmemory/livez returned HTTP 200
+- /agentmemory/health reported status "healthy"
+- mem::compress metrics: 44357 successes, 68339 failures
+- mem::summarize metrics: 10046 successes, 45142 failures
+- Secret read from /home/davec/.agentmemory/.env via AGENTMEMORY_SECRET
+- Command duration 48737ms, exit code 0
+
+## Concepts
+- health check
+- agentmemory service
+- function metrics
+- monitoring
+
+## Files
+- `/home/davec/.agentmemory/.env`
+
+_Importance: 4 · Confidence: 1_

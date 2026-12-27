@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List agent memory and Hermes profile directories
+description: Routine inspection of local state directories
 resource: agentmemory://observation/obs_mwupxsd6_484c443f4e4f
-tags: ["observation"]
+tags: ["directory listing", "Hermes profiles", "commandrun"]
 timestamp: 2026-11-24T13:16:36.954528+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 0.9
 ---
 # Summary
 
-{"duration_ms":1309,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-815ed1d4-0834-41f7-9f22-5daee1dec5c2","tool_input":{"command":"ls ~/.agentmemory/ 2>/dev/null; echo \"---profiles---\"; ls ~/.hermes/profiles/ 2>/dev/null"},"tool_name":"terminal","tool_output":"{\"output\": \"backups\\ncur…
+Listed the contents of the agent memory directory and Hermes profiles directory to inspect local state and available profiles. No errors occurred.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- ~/.agentmemory/ contains backups, current-session, data, engine-state.json, iii-config.yaml, images, launchd-wrapper.sh, preferences.json, standalone.json, state_store.db, worker.pid
+- ~/.hermes/profiles/ contains ai, cc, default, designer, ollama, systems, worker
+
+## Concepts
+- directory listing
+- Hermes profiles
+
+## Files
+- `~/.agentmemory/`
+- `~/.hermes/profiles/`
+
+_Importance: 2 · Confidence: 0.9_

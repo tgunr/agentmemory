@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked Kilo gateway models endpoint
+description: HTTP reachability and response preview succeeded
 resource: agentmemory://observation/obs_mxw0tukp_13b9b59bfb14
-tags: ["observation"]
+tags: ["API gateway", "models endpoint", "curl HTTP check", "commandrun"]
 timestamp: 2026-12-20T15:48:57.481662+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":717,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_4095aeee77d9","tool_input":{"command":"curl -s -o /dev/null -w \"%{http_code}\\n\" -m 15 https://api.kilo.ai/api/gateway/models; curl -s -m 15 https://api.kilo.ai/api/gateway/models | head -c 200; echo"},"tool_name":"termina…
+The models endpoint was reachable within the 15-second timeout and returned a successful response. The preview confirms the API returns model metadata in a data array.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command returned HTTP status code 200 for https://api.kilo.ai/api/gateway/models
+- Response body began with a JSON data array containing model "kilo-auto/efficient"
+- curl completed with exit code 0 and no error
+
+## Concepts
+- API gateway
+- models endpoint
+- curl HTTP check
+
+_Importance: 2 · Confidence: 1_

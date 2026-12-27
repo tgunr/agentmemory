@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Syncoid Runner cleanup
+title: syncoid-runner cleanup
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:46.342Z
+timestamp: 2026-12-25T08:53:53.078Z
 source: agentmemory
-graph_id: gn_mwtz0c7a_733b6d66437c
+graph_id: gn_mxyxvfay_2c23a92d31a9
 ---
 # Node
 

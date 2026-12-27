@@ -3,7 +3,7 @@ type: GraphConcept
 title: ollama
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T18:51:43.187Z
+timestamp: 2026-12-22T15:50:37.871Z
 source: agentmemory
 graph_id: gn_mwtz2as1_ba8e083374d0
 ---

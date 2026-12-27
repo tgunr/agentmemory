@@ -3,7 +3,7 @@ type: GraphConcept
 title: gmail account
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T03:50:03.654Z
+timestamp: 2026-12-25T20:26:02.449Z
 source: agentmemory
 graph_id: gn_mxxxghda_70be15a47f7d
 ---
@@ -12,4 +12,9 @@ graph_id: gn_mxxxghda_70be15a47f7d
 - **Type:** concept
 
 ## Properties
-- `description`: gmail email account integrated with himalaya
+- `account`: gmail
+- `backend`: Gmail
+- `description`: Gmail configured email account in himalaya, contains unread notifications and promotions
+- `role`: email account accessed via himalaya
+- `tool`: himalaya
+- `type`: email account

@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Terminal command timed out checking Ollama API
+description: sleep 60; curl to localhost:11434/api/tags exceeded 90s timeout
 resource: agentmemory://observation/obs_mwupjp6l_7faca3b8b65b
-tags: ["observation"]
+tags: ["terminal command timeout", "Ollama API", "exit code 124", "commandrun"]
 timestamp: 2026-11-24T13:05:39.645651+00:00
 source: agentmemory
 session_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":90766,"error_message":"exit 124","is_error":true,"status":"error","task_id":"local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650","tool_call_id":"call-fc1f175d-b8a7-4483-a9e0-73278e490538","tool_input":{"command":"sleep 60; curl -s http://127.0.0.1:11434/api/tags 2>&1 | grep -o '\"name\":\"[^\"]*\"'","timeout":90},"tool_name":"terminal","tool_output":"{\"output\"…
+A terminal command intended to wait 60 seconds then query the Ollama API tags endpoint timed out after 90 seconds (exit code 124). The command likely hung because the Ollama service was not responding within the expected window, causing the full pipeline to exceed the foreground timeout limit.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: sleep 60; curl -s http://127.0.0.1:11434/api/tags 2&1 | grep -o '"name":"[^"]*"'
+- Timeout: 90 seconds, exit code 124
+- Duration: 90766 ms
+- Status: error, is_error: true
+- Tool: terminal, task_id: local-8402505f117133dfaae7387a12e60331ba03e0d42ad2989c77d7f6c8f6029650
+
+## Concepts
+- terminal command timeout
+- Ollama API
+- exit code 124
+
+_Importance: 4 · Confidence: 1_

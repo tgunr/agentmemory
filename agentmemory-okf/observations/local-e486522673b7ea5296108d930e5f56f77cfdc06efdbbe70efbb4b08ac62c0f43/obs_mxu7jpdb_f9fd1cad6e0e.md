@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Run okf_to_agentmemory.py with limit 2
+description: Indexed 2 OKF entries into agent memory, 0 failures
 resource: agentmemory://observation/obs_mxu7jpdb_f9fd1cad6e0e
-tags: ["observation"]
+tags: ["OKF migration", "agent memory indexing", "commandrun"]
 timestamp: 2026-12-19T09:21:29.135716+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":5903,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_299fae2269c99448d4bf55d8","tool_input":{"command":"cd /home/davec && python3 ~/.hermes/scripts/okf_to_agentmemory.py --limit 2 2>&1 | tail -6","timeout":120},"tool_name":"terminal","tool_output":"{\"output\": \"{\\n  \\\"in…
+Ran the OKF-to-agent-memory migration script with a limit of 2 entries. Both entries were indexed successfully with no skips or failures; the agent memory store now totals 1469 entries.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: python3 ~/.hermes/scripts/okf_to_agentmemory.py --limit 2
+- Working directory: /home/davec
+- Result: indexed 2, skipped 0, failed 0, total 1469
+- Exit code: 0, no error
+
+## Concepts
+- OKF migration
+- agent memory indexing
+
+## Files
+- `~/.hermes/scripts/okf_to_agentmemory.py`
+
+_Importance: 4 · Confidence: 1_

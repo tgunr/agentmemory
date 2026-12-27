@@ -1,16 +1,15 @@
 ---
 type: GraphLibrary
-title: Python
+title: python
 description: AgentMemory graph node (library)
 tags: ["library"]
-timestamp: 2026-12-22T05:50:05.241Z
+timestamp: 2026-12-26T01:26:21.073Z
 source: agentmemory
-graph_id: gn_mxxow5dg_9ae72b885567
+graph_id: gn_my3qnn2p_cd89df1d9efb
 ---
 # Node
 
 - **Type:** library
 
 ## Properties
-- `description`: Programming language used to parse weather JSON and inspect filesystem
-- `usage`: stdin parsing and filtering of himalaya output
+- `usage`: JSON parsing via json.load()

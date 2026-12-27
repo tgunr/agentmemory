@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SSH remote command failed with exit 255
+description: Remote Time Machine rsync cleanup and sparsebundle checks did not return output
 resource: agentmemory://observation/obs_mxg5qhlm_5bae3f59dceb
-tags: ["observation"]
+tags: ["SSH connection failure", "rsync cleanup", "Time Machine sparsebundle", "commandrun"]
 timestamp: 2026-12-09T13:21:59.962369+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":48554,"error_message":"exit 255","is_error":true,"status":"error","task_id":"local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5","tool_call_id":"call_34cb212a3f01e819c674607f","tool_input":{"command":"ssh -o BatchMode=yes root@10.1.2.1 'pkill -f \"rsync -a --info=progress2\" ; sleep 2; pgrep -af rsync | grep -v pgrep; echo \"kill done\"; echo ---MACHINEID---; fo…
+The attempted remote maintenance command did not complete successfully and produced no output. Because the SSH connection failed with exit code 255, the rsync cleanup, MachineID comparisons, and destination size checks were not confirmed.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command targeted root@10.1.2.1 over SSH with BatchMode enabled.
+- Intended to kill running rsync processes, compare MachineID.plist files for pro and iMacM1 sparsebundles, and report destination sizes.
+- SSH command exited with status 255 after 48554 ms.
+- No stdout or stderr output was returned.
+
+## Concepts
+- SSH connection failure
+- rsync cleanup
+- Time Machine sparsebundle
+
+_Importance: 4 · Confidence: 1_

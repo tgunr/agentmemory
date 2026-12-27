@@ -1,15 +1,12 @@
 ---
 type: GraphConcept
-title: hermes-cron-jobs
+title: hermes cron jobs
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-14T13:53:23.815Z
+timestamp: 2026-12-23T21:29:23.767Z
 source: agentmemory
-graph_id: gn_mxnc24iv_521f6d07a58f
+graph_id: gn_my0nb7lj_68f27a438563
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `type`: skill

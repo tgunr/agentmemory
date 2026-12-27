@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Check AgentMemory circuit breaker status via terminal
+description: localhost:3111/agentmemory/status
 resource: agentmemory://observation/obs_mwuuras2_92dceeef8bba
-tags: ["observation"]
+tags: ["circuit breaker", "AgentMemory status endpoint", "HTTP Bearer authentication", "commandrun"]
 timestamp: 2026-11-24T15:31:32.306956+00:00
 source: agentmemory
 session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":12262,"error_message":null,"is_error":false,"status":"ok","task_id":"local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2","tool_call_id":"call-37db971f-566a-4010-b2fa-1d3e482aadae","tool_input":{"command":"SECRET=$(grep '^AGENTMEMORY_SECRET=' ~/.agentmemory/.env | cut -d= -f2-); curl -s -X GET http://localhost:3111/agentmemory/status -H \"Authorization: Bearer $S…
+A terminal command queried the AgentMemory status endpoint on localhost:3111 using bearer authentication from ~/.agentmemory/.env. The response revealed the circuit breaker is in half-open state with 2 failures, having been open for approximately 50.8 seconds. This diagnostic confirms the service's resilience state after a prior failure window.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Circuit breaker state: half-open
+- Circuit breaker failures: 2
+- openedAt: 1795534241436; ms since opened: 50809
+- Auth: Bearer token from AGENTMEMORY_SECRET in ~/.agentmemory/.env
+- Command completed successfully in 12262ms with exit code 0
+
+## Concepts
+- circuit breaker
+- AgentMemory status endpoint
+- HTTP Bearer authentication
+
+## Files
+- `~/.agentmemory/.env`
+
+_Importance: 5 · Confidence: 1_

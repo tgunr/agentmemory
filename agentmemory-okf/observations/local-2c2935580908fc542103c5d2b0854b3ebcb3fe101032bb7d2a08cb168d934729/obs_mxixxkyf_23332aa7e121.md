@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Patched git-workflows skill reference
+description: Removed submodules.md reference from skill documentation pointer
 resource: agentmemory://observation/obs_mxixxkyf_23332aa7e121
-tags: ["observation"]
+tags: ["skill_manage", "git workflows", "patch operation", "commandrun"]
 timestamp: 2026-12-11T12:06:52.503222+00:00
 source: agentmemory
 session_id: local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":240,"error_message":null,"is_error":false,"status":"ok","task_id":"f7ba017f-aab1-4f4b-9288-c281cf1b6597","tool_call_id":"call_5698aaae74afc39e610a85f2","tool_input":{"operations":[{"action":"patch","name":"git-workflows","new_string":"See `references/rebase-partial-clone.md` for the promisor-fetch triage and\n`references/merge-conflict-resolution.md` for bulk resolution.","old_stri…
+A skill_manage patch operation updated the git-workflows skill by removing the submodules.md reference from its documentation pointer string, keeping only the rebase-partial-clone.md and merge-conflict-resolution.md references. The change was applied successfully in 240ms with no errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: skill_manage, action: patch, skill name: git-workflows
+- Removed reference to `references/submodules.md` for submodule triage, conversion and de-submoduling
+- Retained references to rebase-partial-clone.md and merge-conflict-resolution.md
+- Operation succeeded: operations_applied=1, duration 240ms, no error
+
+## Concepts
+- skill_manage
+- git workflows
+- patch operation
+
+_Importance: 5 · Confidence: 1_

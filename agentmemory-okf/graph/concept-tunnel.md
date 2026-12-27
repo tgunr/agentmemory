@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Tunnel
+title: tunnel
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:46:44.885Z
+timestamp: 2026-12-24T10:52:46.825Z
 source: agentmemory
-graph_id: gn_mwtz0igf_9cccd6d36c23
+graph_id: gn_my1g0dbd_95d63824db36
 ---
 # Node
 

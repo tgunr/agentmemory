@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Health check probe on port 5002
+description: curl to 127.0.0.1 and localhost /health endpoints
 resource: agentmemory://observation/obs_mwza9ztu_ea24b9330f89
-tags: ["observation"]
+tags: ["health endpoint", "uvicorn", "IPv4-only binding", "DNS resolution localhost", "commandrun"]
 timestamp: 2026-11-27T17:57:03.522580+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":219,"error_message":null,"is_error":false,"status":"ok","task_id":"20261005_021022_78c10e","tool_call_id":"call_708c99f8ebab4d8492407ad6","tool_input":{"command":"echo \"=== 127.0.0.1 ===\"; curl -sv -m 5 http://127.0.0.1:5002/health 2>&1 | head -20; echo; echo \"=== localhost (curl default) ===\"; curl -sv -m 5 http://localhost:5002/health 2>&1 | head -20","timeout":20},"tool_name…
+A diagnostic curl confirmed the app's health endpoint is reachable on 127.0.0.1:5002 and returns 200 OK from uvicorn. localhost resolution attempted IPv6 ::1 first (refused) before falling back to IPv4, indicating the server binds only to IPv4.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Service on 127.0.0.1:5002/health returns HTTP 200 OK with JSON body (15 bytes)
+- Server is uvicorn; response includes security headers (x-frame-options DENY, x-content-type-options nosniff, CSP, referrer-policy)
+- localhost resolves to IPv6 ::1 first, connection refused on ::1:5002, then falls back to 127.0.0.1 which succeeds
+- Service binds IPv4 only; no IPv6 listener on port 5002
+
+## Concepts
+- health endpoint
+- uvicorn
+- IPv4-only binding
+- DNS resolution localhost
+
+_Importance: 3 · Confidence: 1_

@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya IMAP search fails: no backend configured for default account
+description: Terminal tool executed himalaya command via post_tool_call hook
 resource: agentmemory://observation/obs_mx7fvv8e_809ada11fb72
-tags: ["observation"]
+tags: ["himalaya", "IMAP backend configuration", "email CLI", "commandrun"]
 timestamp: 2026-12-03T10:56:11.486710+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":93,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-1b2e9da4-8928-4f75-a3e2-fec851aab741","tool_input":{"command":"himalaya -a default --backend imap envelope search --json --mailbox INBOX after 2026-09-13 order by date desc -s 200 2>&1 | head -c 12000","timeout":180},"tool_name":"terminal","tool…
+The terminal tool ran a himalaya command to search IMAP email envelopes in the INBOX after 2026-09-13, but himalaya returned an error because no IMAP backend is configured for the `default` account. Despite the application-level error, the shell command exited with code 0 and the hook reported status ok.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: terminal; command: himalaya -a default --backend imap envelope search --json --mailbox INBOX after 2026-09-13 order by date desc -s 200
+- himalaya error: No backend matching `imap` is configured for this account
+- Shell exit code: 0; tool duration: 93ms; hook status: ok
+- Task ID: cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15
+
+## Concepts
+- himalaya
+- IMAP backend configuration
+- email CLI
+
+_Importance: 3 · Confidence: 1_

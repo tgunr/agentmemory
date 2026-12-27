@@ -1,15 +1,12 @@
 ---
 type: GraphFile
-title: ~/.hermes/mail-triage-state.json
+title: ~/.hermes/mail-triage-state.json*
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-21T15:49:30.350Z
+timestamp: 2026-12-25T16:25:21.076Z
 source: agentmemory
-graph_id: gn_mxp8pcy7_f231a433c4e7
+graph_id: gn_my37bws4_51d800307d70
 ---
 # Node
 
 - **Type:** file
-
-## Properties
-- `purpose`: Email triage state tracking

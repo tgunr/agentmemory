@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Project folders
+title: project_folders
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.467Z
+timestamp: 2026-12-23T10:29:36.052Z
 source: agentmemory
-graph_id: gn_mwtz2aik_6bacb4264981
+graph_id: gn_mxzzqpis_733007db4a33
 ---
 # Node
 

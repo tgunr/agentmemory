@@ -3,7 +3,7 @@ type: GraphConcept
 title: shell approval checks
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T23:50:08.415Z
+timestamp: 2026-12-24T01:29:28.476Z
 source: agentmemory
 graph_id: gn_mxxxfkyo_f43d9b433cc3
 ---

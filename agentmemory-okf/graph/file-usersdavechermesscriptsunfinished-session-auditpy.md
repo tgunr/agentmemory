@@ -3,7 +3,7 @@ type: GraphFile
 title: /Users/davec/.hermes/scripts/unfinished_session_audit.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-19T10:50:18.053Z
+timestamp: 2026-12-25T14:26:04.876Z
 source: agentmemory
 graph_id: gn_mrtd1q08_af56ef277b4c
 ---

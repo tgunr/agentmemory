@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /Users/davec/.hermes/logs
+title: /Users/davec/.hermes/logs/
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:42.076Z
+timestamp: 2026-12-23T11:29:32.678Z
 source: agentmemory
-graph_id: gn_mwtz08wt_586589551633
+graph_id: gn_my01vsp3_62d6884867ff
 ---
 # Node
 

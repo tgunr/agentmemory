@@ -1,17 +1,27 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Search bundle markdown files for two hashes
+description: No matching files found
 resource: agentmemory://observation/obs_mxxyerte_fb040487ed55
-tags: ["observation"]
+tags: ["grep", "markdown bundle search", "commandrun"]
 timestamp: 2026-12-22T00:16:47.186988+00:00
 source: agentmemory
 session_id: local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2462,"error_message":null,"is_error":false,"status":"ok","task_id":"local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45","tool_call_id":"call_a9b3667e96056a33621d332b","tool_input":{"command":"grep -l \"3fb2e095\\|8db7e3ff\" ~/data/hermes-okf/bundle/*.md 2>/dev/null | head","timeout":120},"tool_name":"terminal","tool_output":"{\"output\": \"\", \"exit_code\": 0, …
+A grep search was run across markdown files in ~/data/hermes-okf/bundle/ for the hash strings 3fb2e095 and 8db7e3ff. The command completed successfully but found no matching files.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: grep -l "3fb2e095|8db7e3ff" ~/data/hermes-okf/bundle/*.md
+- No matching markdown files were returned
+- Exit code: 0
+- Duration: 2462 ms
+
+## Concepts
+- grep
+- markdown bundle search
+
+_Importance: 2 · Confidence: 1_

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Record gold-on-black baseline preview on carltoncrafted.com
+description: Browser regression capture for Floral category design
 resource: agentmemory://observation/obs_mx9a0w8j_bee7f484b14d
-tags: ["observation"]
+tags: ["visual regression testing", "canvas pixel hashing", "browser automation baseline", "commandrun"]
 timestamp: 2026-12-04T17:47:40.723081+00:00
 source: agentmemory
 session_id: local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":5985,"error_message":null,"is_error":false,"status":"ok","task_id":"local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce","tool_call_id":"call_2dgcOuL0YDg59v908zjkLgQK","tool_input":{"code":"# Recording current gold-on-black output\nnew_tab('https://carltoncrafted.com/designs/?cat=Floral'); wait_for_load(); cdp('Page.bringToFront'); print(js(\"(()=>{document.query…
+A browser regression step captured the current "gold" grid-style preview of a Floral design on the production site. The rendered design image (400x786) hashed to 1110024545 and displayed "Gold preview" status, establishing a baseline for future comparison.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- URL: https://carltoncrafted.com/designs/?cat=Floral
+- Selected grid-style radio value "gold"
+- Canvas image dimensions: 400x786
+- FNV-style pixel hash: 1110024545
+- Preview status text: "Gold preview"
+- Session: carlton-prod-regression
+- Execution succeeded with no error
+
+## Concepts
+- visual regression testing
+- canvas pixel hashing
+- browser automation baseline
+
+_Importance: 5 · Confidence: 1_

@@ -3,7 +3,7 @@ type: GraphFunction
 title: events_fetch
 description: AgentMemory graph node (function)
 tags: ["function"]
-timestamp: 2026-12-21T23:50:05.455Z
+timestamp: 2026-12-24T15:53:05.227Z
 source: agentmemory
 graph_id: gn_mwuxf09m_469638a097dc
 ---
@@ -12,5 +12,6 @@ graph_id: gn_mwuxf09m_469638a097dc
 - **Type:** function
 
 ## Properties
-- `description`: iMCP events fetch tool returning empty result for Dec 21–22 2026
+- `description`: iMCP tool to fetch calendar events for a date range
 - `purpose`: calendar event management
+- `timezone`: CST

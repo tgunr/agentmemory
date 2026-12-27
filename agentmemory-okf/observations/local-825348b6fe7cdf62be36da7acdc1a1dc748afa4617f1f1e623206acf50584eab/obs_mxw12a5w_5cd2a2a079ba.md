@@ -1,17 +1,30 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Add Kilo Code to README model list
+description: Patch applied to README.md table row at line 508
 resource: agentmemory://observation/obs_mxw12a5w_5cd2a2a079ba
-tags: ["observation"]
+tags: ["documentation update", "model provider list", "Kilo Code", "file_edit"]
 timestamp: 2026-12-20T15:55:30.932398+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":30,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_6d5d3e26b528","tool_input":{"new_string":"| Your model (OpenRouter, Kilo Code, OpenAI, Anthropic, Google, DeepSeek) | Newest frame, task, accessibility text, your notes for the app in use | Once per planning turn |","old_stri…
+A patch tool inserted "Kilo Code" into the supported model providers list in a README.md comparison table. The edit was a single-word addition to an existing row describing model context capture frequency.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Modified /Users/davec/Work/freefall/README.md
+- Changed table cell from "(OpenRouter, OpenAI, Anthropic, Google, DeepSeek)" to "(OpenRouter, Kilo Code, OpenAI, Anthropic, Google, DeepSeek)"
+- Patch succeeded, no lint for .md files, line 508
+
+## Concepts
+- documentation update
+- model provider list
+- Kilo Code
+
+## Files
+- `/Users/davec/Work/freefall/README.md`
+
+_Importance: 3 · Confidence: 1_

@@ -1,12 +1,15 @@
 ---
 type: GraphFile
-title: /~/.hermes/verification_evidence.db
+title: ~/.hermes/verification_evidence.db
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:38.638Z
+timestamp: 2026-12-23T00:50:22.009Z
 source: agentmemory
-graph_id: gn_mwtz069a_169f197ab192
+graph_id: gn_mxzf1t4p_67ae23ae4056
 ---
 # Node
 
 - **Type:** file
+
+## Properties
+- `description`: Hermes verification evidence database

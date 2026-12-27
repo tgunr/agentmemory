@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Memory update rejected for exceeding character limit
+description: Attempted memory batch would reach 4,161/4,096 chars; no changes applied
 resource: agentmemory://observation/obs_mxkrsyqq_c0c7543bfff5
-tags: ["observation"]
+tags: ["memory tool", "memory quota", "all-or-nothing batch", "agentmemory", "Time Machine storage mapping", "error"]
 timestamp: 2026-12-12T18:50:51.746361+00:00
 source: agentmemory
 session_id: local-f1787e2956b3bbe3efe7ed0e39d89d19cc4d52869d32c732a864cbf957a7bea5
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":11,"error_message":"Applying all 2 operations would put memory at 4,161/4,096 chars: free at least 65 chars more. Add removes or shortening patches of other stale entries to the same batch, then retry. No operations were applied (batch is all-or-nothing).","is_error":true,"status":"error","task_id":"3d895594-82ef-42cf-b5fe-a254b61096ba","tool_call_id":"call_3102651aeae421b24364ef85…
+A memory update tried to remove a stale agentmemory log-size note and add Time Machine storage mappings, but the combined edits exceeded the memory quota by 65 characters. The tool rejected the entire batch, leaving memory unchanged at 4,075/4,096 chars. Retry should include additional removals or shortened patches.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- memory tool call target was "memory" with a 2-operation batch; current usage is 4,075/4,096 chars.
+- The batch would bring memory to 4,161/4,096 chars, so at least 65 more chars must be freed.
+- Operation 1 removes: "Check agentmemory log size tomorrow to verify growth rate with warn level and logrotate."
+- Operation 2 adds: "Time Machine on pve: share [TimeMachine] → /tmpool/timemachine serves Mini; [TimeMachine2] → /tank/backup (dataset tank/backup) serves pro + iMacM1. tmpool is the small pool."
+- The batch is all-or-nothing; no operations were applied.
+- Tool advised adding removals or shortening patches of other stale entries to the same batch, then retrying.
+
+## Concepts
+- memory tool
+- memory quota
+- all-or-nothing batch
+- agentmemory
+- Time Machine storage mapping
+
+_Importance: 3 · Confidence: 1_

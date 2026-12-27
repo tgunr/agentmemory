@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Test backup system alert path via logger and journalctl
+description: logger exists, but the filtered journalctl query returned rc=1
 resource: agentmemory://observation/obs_mxu7hpud_2ec2a5013912
-tags: ["observation"]
+tags: ["journald", "logger", "alert path testing", "commandrun"]
 timestamp: 2026-12-19T09:19:56.437279+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1238,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_e2fdb530f602769d9b3d1dde","tool_input":{"command":"cd /home/davec && logger -t backup-system-check \"test: pve alert path\"; sleep 1; journalctl -t backup-system-check --no-pager -n 2 2>/dev/null; echo \"rc=$?\"; which logg…
+The command tested whether a logger message can be retrieved from journald using the backup-system-check tag. Logger is installed, but journalctl did not return matching entries or could not access the journal, yielding rc=1.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran from /home/davec and invoked /usr/bin/logger with tag backup-system-check.
+- After a one-second delay, journalctl -t backup-system-check returned exit code 1.
+- which logger resolved to /usr/bin/logger.
+- The terminal tool itself exited with status 0.
+
+## Concepts
+- journald
+- logger
+- alert path testing
+
+_Importance: 4 · Confidence: 1_

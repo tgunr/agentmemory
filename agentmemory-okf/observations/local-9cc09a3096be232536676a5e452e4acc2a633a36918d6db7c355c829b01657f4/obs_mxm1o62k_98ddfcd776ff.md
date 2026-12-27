@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Image generation: Carlton Ranch porch sign edit
+description: post_tool_call hook result for image_generate
 resource: agentmemory://observation/obs_mxm1o62k_98ddfcd776ff
-tags: ["observation"]
+tags: ["image generation", "AI image editing", "fal.ai", "commandrun"]
 timestamp: 2026-12-13T16:14:50.300927+00:00
 source: agentmemory
 session_id: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2711,"error_message":null,"is_error":false,"status":"ok","task_id":"local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4","tool_call_id":"call_01a2702f655e7962a744fef3","tool_input":{"aspect_ratio":"landscape","image_url":"/tmp/atomm/gen_signs2.png","prompt":"Edit this photo of a longhorn porch sign: add the words \"Carlton Ranch\" in large, layered, carved wooden…
+An image generation tool successfully edited a longhorn porch sign photo by adding "Carlton Ranch" in large layered carved wooden letters mounted across the sign surface above the bluebonnets, matching the rustic cedar style while preserving all other design elements. The operation completed in 2711ms and produced an output image hosted on fal.media.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: image_generate, status: ok, duration: 2711ms
+- Input image: /tmp/atomm/gen_signs2.png (aspect ratio: landscape)
+- Edit: Add "Carlton Ranch" in large layered carved wooden letters across bottom of longhorn porch sign above bluebonnets
+- Output image: https://v3b.fal.media/files/b/0ab646d8/kIGNk5RB8dISdeVl1E7Zs_HOf3422S.png
+- Task ID: local-9cc09a3096be232536676a5e452e4acc2a633a36918d6db7c355c829b01657f4
+
+## Concepts
+- image generation
+- AI image editing
+- fal.ai
+
+## Files
+- `/tmp/atomm/gen_signs2.png`
+
+_Importance: 3 · Confidence: 1_

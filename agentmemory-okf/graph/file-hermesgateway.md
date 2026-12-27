@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: ~/.hermes/gateway
+title: ~/.hermes/gateway/
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:38.857Z
+timestamp: 2026-12-23T19:29:25.381Z
 source: agentmemory
-graph_id: gn_mwtz06fd_44008efe6d1f
+graph_id: gn_my0j0xaf_3a4daa9e0c5f
 ---
 # Node
 

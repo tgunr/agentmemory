@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: email search query syntax
+title: Email search query syntax
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-22T00:49:25.221Z
+timestamp: 2026-12-25T04:53:35.343Z
 source: agentmemory
-graph_id: gn_mxxzkqna_c6fd6e1356e0
+graph_id: gn_my2imar3_5fc54bb70dfd
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `description`: Syntax rules for himalaya envelope search filters

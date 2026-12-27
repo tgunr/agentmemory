@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: Memory tool call rejected for missing top-level target
+description: Batched memory operations failed validation
 resource: agentmemory://observation/obs_mwzaaztq_3bba109846f4
-tags: ["observation"]
+tags: ["memory tool API usage", "top-level target parameter", "error"]
 timestamp: 2026-11-27T17:57:50.174286+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1,"error_message":"Missing required target. Retry with target='memory' or target='user' at the top level. For a batch, remove target from every operation; use separate calls for different stores. Nothing was written or staged.","is_error":true,"status":"error","task_id":"a1906186-e8bf-4234-a4e8-85a3afea8763","tool_call_id":"call-d6714eed-a55f-4af4-9cea-722de1000ab4","tool_input":{"…
+A batched memory operation failed because target was placed inside each operation instead of at the top level. No changes were written or staged. The intended edits included removing stale entries about background apps, shared-skills paths, desktop rebuild command, and JEV aux LLM cap, plus adding new facts about the imgtagplus project, an APFS resource-deadlock quirk on sample files, and an OSError handling fix in metadata.py.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: memory, status: error, duration 1ms
+- Error: Missing required target. Retry with target='memory' or target='user' at the top level.
+- For a batch, remove target from every operation; use separate calls for different stores.
+- Nothing was written or staged.
+- Operations included 4 patches removing old text and 3 adds (imgtagplus project info, APFS deadlock quirk, metadata.py OSError fix).
+
+## Concepts
+- memory tool API usage
+- top-level target parameter
+
+## Files
+- `/Users/davec/Desktop/DXF/imgtagplus`
+
+_Importance: 2 · Confidence: 1_

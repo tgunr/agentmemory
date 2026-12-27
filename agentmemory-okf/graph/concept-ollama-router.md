@@ -1,12 +1,15 @@
 ---
 type: GraphConcept
-title: ollama router
+title: ollama-router
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T18:51:28.560Z
+timestamp: 2026-12-23T19:29:33.395Z
 source: agentmemory
-graph_id: gn_mxp25b5c_801cdbac9c2b
+graph_id: gn_my0j13h0_3d9fec6da759
 ---
 # Node
 
 - **Type:** concept
+
+## Properties
+- `type`: MCP server

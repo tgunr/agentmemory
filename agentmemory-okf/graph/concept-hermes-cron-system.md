@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: hermes cron system
+title: Hermes cron system
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-21T21:49:27.491Z
+timestamp: 2026-12-26T23:25:16.818Z
 source: agentmemory
-graph_id: gn_mxxt5b2b_7470a2ac7e39
+graph_id: gn_my3srhjo_dc7ec97445f1
 ---
 # Node
 

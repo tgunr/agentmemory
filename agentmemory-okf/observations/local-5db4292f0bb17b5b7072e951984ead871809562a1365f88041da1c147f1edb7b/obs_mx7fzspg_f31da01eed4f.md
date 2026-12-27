@@ -1,17 +1,34 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Queried macOS Mail Envelope Index SQLite schema
+description: terminal command inspected addresses, senders, sender_addresses, subjects, recipients tables
 resource: agentmemory://observation/obs_mx7fzspg_f31da01eed4f
-tags: ["observation"]
+tags: ["SQLite database schema", "macOS Mail Envelope Index", "email metadata database", "commandrun"]
 timestamp: 2026-12-03T10:59:14.836985+00:00
 source: agentmemory
 session_id: local-5db4292f0bb17b5b7072e951984ead871809562a1365f88041da1c147f1edb7b
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":95,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:e5d518385bd1416c9f72e70b05f39d15","tool_call_id":"call-55a7815d-c7f6-4de2-a10b-529d59d12367","tool_input":{"command":"sqlite3 ~/Library/Mail/V10/MailData/\"Envelope Index\" \".schema addresses\" \".schema senders\" \".schema sender_addresses\" \".schema subjects\" \".schema recipients\" 2>&1 | head …
+A terminal command inspected the schema of macOS Mail's Envelope Index SQLite database, retrieving table definitions for addresses, senders, sender_addresses, subjects, and recipients. The query succeeded, revealing how email metadata (addresses, senders, subjects, recipients) is structured and indexed in the Mail app's local database.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: sqlite3 ~/Library/Mail/V10/MailData/"Envelope Index" .schema addresses .schema senders .schema sender_addresses .schema subjects .schema recipients
+- Status: ok, exit_code: 0, duration_ms: 95
+- addresses table: ROWID, address TEXT COLLATE NOCASE, comment TEXT COLLATE BINARY, UNIQUE(address, comment)
+- senders table: ROWID, contact_identifier, bucket INTEGER DEFAULT 0, user_initiated INTEGER DEFAULT 1, UNIQUE(contact_identifier)
+- sender_addresses table: address INTEGER PRIMARY KEY, sender INTEGER REFERENCES senders(ROWID) ON DELETE CASCADE
+- subjects table: ROWID, subject TEXT COLLATE RTRIM, UNIQUE(subject)
+- recipients table: ROWID, message INTEGER, address INTEGER, type INTEGER, position INTEGER, UNIQUE(message, type, position)
+
+## Concepts
+- SQLite database schema
+- macOS Mail Envelope Index
+- email metadata database
+
+## Files
+- `~/Library/Mail/V10/MailData/"Envelope Index"`
+
+_Importance: 5 · Confidence: 1_

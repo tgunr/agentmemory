@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Verified all 16 inlay colors render correct pixel colors
+description: Browser regression test on carlton-stage-regression session
 resource: agentmemory://observation/obs_mx9csi0f_f14d5ace6565
-tags: ["observation"]
+tags: ["inlay color swatches", "browser regression test", "pixel color verification", "commandrun"]
 timestamp: 2026-12-04T19:05:07.887432+00:00
 source: agentmemory
 session_id: local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":800,"error_message":null,"is_error":false,"status":"ok","task_id":"local-ba502811945e5830acf9de24d21c2a936d71c55340063d110d975f988cf095ce","tool_call_id":"call_khVQO5Dp2CktgN8akxte4uuQ","tool_input":{"code":"# Testing all 16 inlay colors against rendered pixels\nimport json, os\npath='/tmp/hermes-verify-swatches.sveVF88F/color-results.jsonl'\nopen(path,'w').close()\njs(\"(()=>{[...…
+A browser_exec script clicked each of the 16 inlay color swatches, sampled the rendered image pixel, and compared it to the expected hex value. Every color passed all checks including grid/dialog selection state and modal image sync, confirming the inlay color feature works end-to-end.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tested 16 inlay colors: Red, Orange, Yellow, Lime, Green, Mint, Cyan, Sky blue, Blue, Violet, Magenta, Pink, Brown, Gold, Silver, White
+- All 16 passed: rendered pixel matches expected hex value, image loaded, grid and dialog checked colors match selected color, modal image matches
+- Results written to /tmp/hermes-verify-swatches.sveVF88F/color-results.jsonl (16 distinct rows)
+- Session: carlton-stage-regression; no errors
+
+## Concepts
+- inlay color swatches
+- browser regression test
+- pixel color verification
+
+## Files
+- `/tmp/hermes-verify-swatches.sveVF88F/color-results.jsonl`
+
+_Importance: 5 · Confidence: 1_

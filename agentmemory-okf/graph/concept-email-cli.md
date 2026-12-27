@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: email cli
+title: Email CLI
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T22:53:09.488Z
+timestamp: 2026-12-26T04:25:47.264Z
 source: agentmemory
-graph_id: gn_mxpas44w_0b58d23da1e8
+graph_id: gn_my0ag3di_04d5ddb1820c
 ---
 # Node
 

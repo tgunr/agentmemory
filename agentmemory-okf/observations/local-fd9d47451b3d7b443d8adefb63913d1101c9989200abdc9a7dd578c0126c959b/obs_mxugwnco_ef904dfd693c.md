@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Agent memory compression failed due to invalid OpenAI token
+description: post_tool_call hook for compression CLI on session local-fd9d4745...
 resource: agentmemory://observation/obs_mxugwnco_ef904dfd693c
-tags: ["observation"]
+tags: ["agentmemory compression", "OpenAI API authentication error", "INVALID_TOKEN", "compression retry", "commandrun"]
 timestamp: 2026-12-19T13:43:29.592141+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 6
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":48060,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_f048a163927ced17ce2a4d79","tool_input":{"command":"sleep 45; SID=local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b; cd /opt/mcp/agentmemory && AGENTMEMORY_URL=http://127.0.0.1:3111 node dist/cli.mjs co…
+A post_tool_call hook recorded the result of an agentmemory compression command (sleep 45s then CLI with --retry --limit 2 --json) for session local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b. One observation, obs_mxubnxn8_3fd22881b163, failed compression due to an OpenAI 401 INVALID_TOKEN authentication error, leaving zero recovered. Logs confirm two observations were retained for retry across two different sessions.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Compression CLI reported attempted=1, failed=1, recovered=0 with --retry --limit 2 --json
+- Observation obs_mxubnxn8_3fd22881b163 failed compression with status compression_failed
+- Root cause: OpenAI API 401 INVALID_TOKEN / authentication_required ("Your authentication token is invalid. Please sign in again.")
+- Logs show two observations retained for compression retry, including obs_muwfx5dt_a735455f392b (session 20261006_033134_c51687)
+- Log file pattern: /home/davec/data/agentmemory/compose-state/*/agentmemory-3111/logs/agentmemory.log
+
+## Concepts
+- agentmemory compression
+- OpenAI API authentication error
+- INVALID_TOKEN
+- compression retry
+
+## Files
+- `/home/davec/data/agentmemory/compose-state/*/agentmemory-3111/logs/agentmemory.log`
+
+_Importance: 6 · Confidence: 1_

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: List Hermes system scripts directory
+description: Terminal command listing ~/.hermes/profiles/systems/scripts/
 resource: agentmemory://observation/obs_mxu8295p_4af599dd8bdb
-tags: ["observation"]
+tags: ["terminal command execution", "directory listing", "Hermes system scripts", "commandrun"]
 timestamp: 2026-12-19T09:35:54.589267+00:00
 source: agentmemory
 session_id: local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":623,"error_message":null,"is_error":false,"status":"ok","task_id":"local-e486522673b7ea5296108d930e5f56f77cfdc06efdbbe70efbb4b08ac62c0f43","tool_call_id":"call_038e971363861df6646c118a","tool_input":{"command":"cd ~ && ls ~/.hermes/profiles/systems/scripts/","device":"user"},"tool_name":"terminal","tool_output":"{\"output\": \"__pycache__\\nbackup-check-monthly.py\\nsdr_longtest_wa…
+A terminal command executed successfully to list the Hermes system scripts directory, revealing __pycache__, backup-check-monthly.py, and sdr_longtest_watch.sh. The command completed in 623ms with exit code 0 on the user device.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: cd ~ && ls ~/.hermes/profiles/systems/scripts/
+- Output: __pycache__, backup-check-monthly.py, sdr_longtest_watch.sh
+- Exit code: 0, duration: 623ms, device: user
+- Status: ok, no error
+
+## Concepts
+- terminal command execution
+- directory listing
+- Hermes system scripts
+
+## Files
+- `~/.hermes/profiles/systems/scripts/`
+
+_Importance: 2 · Confidence: 1_

@@ -1,17 +1,33 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: SQLite queries against Hermes state database via execute_code
+description: Python subprocess ran three sqlite3 SELECT queries on /Users/davec/.hermes/state.db
 resource: agentmemory://observation/obs_mxxxt8p1_f9b0a109d681
-tags: ["observation"]
+tags: ["sqlite3", "SQL query", "Hermes state database", "execute_code", "commandrun"]
 timestamp: 2026-12-22T00:00:02.629687+00:00
 source: agentmemory
 session_id: local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2876,"error_message":null,"is_error":false,"status":"ok","task_id":"local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45","tool_call_id":"call_a10d941e5aee0a2c1923f7a7","tool_input":{"code":"import subprocess\nfor q in [\"SELECT count(*) FROM messages WHERE session_id LIKE '%3fb2e095%';\",\n          \"SELECT count(*) FROM messages WHERE session_id LIKE '%8db7e3ff…
+execute_code ran Python that invoked sqlite3 three times against the Hermes state database. Two session lookup queries returned no rows, while a full-text search for "fuse black powder coating" matched one message in the current task session, despite a SQL parsing error in that query.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: execute_code, task_id local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45, duration 2876ms, status ok
+- Query 1 (session_id LIKE %3fb2e095%) returned count 0
+- Query 2 (session_id LIKE %8db7e3ff%) returned count 0
+- Query 3 (content LIKE %fuse black powder coating%) found session local-487a5a9b8a78618f29965e3a4117ef796714e30ad62f518219610733595fac45 with 1 message, but had SQL syntax error from trailing "}"
+- Database path: /Users/davec/.hermes/state.db; kernel execution_count 20, reused session
+
+## Concepts
+- sqlite3
+- SQL query
+- Hermes state database
+- execute_code
+
+## Files
+- `/Users/davec/.hermes/state.db`
+
+_Importance: 5 · Confidence: 1_

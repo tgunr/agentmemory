@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Terminal output parsing
+title: terminal output parsing
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:42.187Z
+timestamp: 2026-12-24T22:53:37.059Z
 source: agentmemory
-graph_id: gn_mwtz08zv_9860e4ef3c88
+graph_id: gn_my0tqo48_ecbea9b0c9db
 ---
 # Node
 

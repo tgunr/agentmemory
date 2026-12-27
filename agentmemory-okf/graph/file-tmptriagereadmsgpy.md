@@ -1,0 +1,12 @@
+---
+type: GraphFile
+title: /tmp/triage/readmsg.py
+description: AgentMemory graph node (file)
+tags: ["file"]
+timestamp: 2026-12-27T09:25:04.389Z
+source: agentmemory
+graph_id: gn_my5n74sm_638900670747
+---
+# Node
+
+- **Type:** file

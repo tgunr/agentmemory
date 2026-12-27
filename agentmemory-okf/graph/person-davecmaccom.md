@@ -3,7 +3,7 @@ type: GraphPerson
 title: davec@mac.com
 description: AgentMemory graph node (person)
 tags: ["person"]
-timestamp: 2026-12-22T05:50:05.241Z
+timestamp: 2026-12-26T07:25:20.589Z
 source: agentmemory
 graph_id: gn_mxy1qpi3_b753e7a03bd0
 ---
@@ -12,5 +12,8 @@ graph_id: gn_mxy1qpi3_b753e7a03bd0
 - **Type:** person
 
 ## Properties
-- `description`: Sender of Hermes Agent email thread
-- `role`: Email sender in Hermes Agent thread
+- `context`: Sender of Hermes Agent reply threads
+- `correspondence`: Hermes Agent email thread
+- `description`: Sender of Hermes Agent reply threads
+- `email`: davec@mac.com
+- `role`: Gmail sender

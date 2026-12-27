@@ -1,17 +1,37 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: himalaya envelope search and list help output
+description: Ran himalaya envelope search --help and envelope list --help via terminal
 resource: agentmemory://observation/obs_mxx712e0_971ceaf2694b
-tags: ["observation"]
+tags: ["himalaya", "CLI email client", "envelope search", "query DSL", "himalaya envelope list", "commandrun"]
 timestamp: 2026-12-21T11:30:18.072599+00:00
 source: agentmemory
 session_id: local-153f1e4b92e2ed4c727db71961a006cded8af9b31b57ba7747cf577613fc6896
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":206,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:f166f6619b70498b8615311d847a0319","tool_call_id":"call_8467310aafb9064d5a1e4ee1","tool_input":{"command":"/opt/homebrew/bin/himalaya envelope search --help 2>&1 | head -40; echo ---; /opt/homebrew/bin/himalaya envelope list --help 2>&1 | head -40","timeout":60},"tool_name":"terminal","tool_output":…
+The agent executed help commands for the himalaya CLI's envelope search and list subcommands to learn their syntax. The output documents a shared search query DSL for filtering and sorting email envelopes by headers and flags, plus pagination and display options. This matters because it establishes how email querying works in the himalaya email client.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: /opt/homebrew/bin/himalaya envelope search --help 2&>1 | head -40 and envelope list --help
+- Exit code: 0, status ok, no error
+- envelope search supports query DSL with conditions: date <yyyy-mm-dd>, after <yyyy-mm-dd>, from <pattern>, to <pattern>, subject <pattern>, body <pattern>, flag <seen|answered|flagged|draft>
+- Search DSL combines with and/or/not, parentheses, and order by <date|from|to|subject> [asc|desc]
+- envelope list orders envelopes by date descending (most recent first)
+- Both commands support -m/--mailbox, -p/--page, -s/--page-size, -w/--max-width, -r/--recipient options
+- Default page size is 25 when config envelope.list.page-size is unset
+- envelope list has optional --has-attachment and -c/--config flags
+
+## Concepts
+- himalaya
+- CLI email client
+- envelope search
+- query DSL
+- himalaya envelope list
+
+## Files
+- `/opt/homebrew/bin/himalaya`
+
+_Importance: 3 · Confidence: 1_

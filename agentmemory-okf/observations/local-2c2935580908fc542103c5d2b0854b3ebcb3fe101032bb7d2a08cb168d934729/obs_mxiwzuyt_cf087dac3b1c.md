@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Add closeSessionTile mock to session-actions-menu test
+description: Missing mock added to @/store/windows mock in test file
 resource: agentmemory://observation/obs_mxiwzuyt_cf087dac3b1c
-tags: ["observation"]
+tags: ["vitest mock", "session tile store", "file_edit"]
 timestamp: 2026-12-11T11:40:39.173789+00:00
 source: agentmemory
 session_id: local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729
-importance: 5
-confidence: 0.3
+importance: 3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":282,"error_message":null,"is_error":false,"status":"ok","task_id":"local-2c2935580908fc542103c5d2b0854b3ebcb3fe101032bb7d2a08cb168d934729","tool_call_id":"call_712493df608c25120f4bb688","tool_input":{"new_string":"  $sessionTiles: atom<unknown[]>([]),\n  closeAllOpenSessionTiles: vi.fn(),\n  closeSessionTile: vi.fn(),\n  openSessionTile: vi.fn()","old_string":"  $sessionTiles: atom…
+A missing `closeSessionTile` mock was added to the `@/store/windows` mock in the session-actions-menu test file, matching the existing pattern of `vi.fn()` mocks for session tile actions. This keeps the test mock complete with the store's exported API.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- File edited: /Users/davec/.hermes/hermes-agent/apps/desktop/src/app/chat/sidebar/session-actions-menu.test.tsx
+- Added `closeSessionTile: vi.fn(),` to the store mock, between closeAllOpenSessionTiles and openSessionTile
+- Patch succeeded with no errors
+
+## Concepts
+- vitest mock
+- session tile store
+
+## Files
+- `/Users/davec/.hermes/hermes-agent/apps/desktop/src/app/chat/sidebar/session-actions-menu.test.tsx`
+
+_Importance: 3 · Confidence: 1_

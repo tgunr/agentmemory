@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: macOS keychain lookup
+title: macOS Keychain lookup
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-20T22:49:27.618Z
+timestamp: 2026-12-25T12:25:33.978Z
 source: agentmemory
-graph_id: gn_mxwfum9v_f19d344bada6
+graph_id: gn_my2yrjmj_9fed91487944
 ---
 # Node
 

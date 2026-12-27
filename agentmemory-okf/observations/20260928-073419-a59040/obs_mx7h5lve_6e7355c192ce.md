@@ -1,17 +1,38 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Checked Important-mail monitor cron job via hermes CLI
+description: Post-tool-call output showing cron job status and last execution
 resource: agentmemory://observation/obs_mx7h5lve_6e7355c192ce
-tags: ["observation"]
+tags: ["cron job scheduling", "hermes CLI", "email-inbox-triage", "task monitoring", "commandrun"]
 timestamp: 2026-12-03T11:31:45.530168+00:00
 source: agentmemory
 session_id: 20260928_073419_a59040
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":2153,"error_message":null,"is_error":false,"status":"ok","task_id":"20260928_073419_a59040","tool_call_id":"call_8dd8507878d674edbc4d04c2","tool_input":{"command":"hermes cron list | grep -A8 \"Important-mail monitor\"","timeout":60},"tool_name":"terminal","tool_output":"{\"output\": \"Name:      Important-mail monitor\\n    Schedule:  */30 * * * *\\n    Repeat:    ∞\\n    Next run…
+A terminal command was run to inspect the Important-mail monitor cron job using the hermes CLI. The job runs every 30 minutes, triggers the email-inbox-triage skill, and delivers to local, email, and bot-chat channels. Its last execution completed successfully and on schedule.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command executed: hermes cron list | grep -A8 "Important-mail monitor"
+- Cron job name: Important-mail monitor
+- Schedule: */30 * * * * (every 30 minutes)
+- Repeat mode: infinite
+- Next run: 2026-12-03T06:00:00-06:00
+- Delivery channels: local, email, bot-chat:default
+- Associated skill: email-inbox-triage
+- Last run: 2026-12-03T05:31:25.893834-06:00, status ok, dispatched on time
+- Execution ID: b271c1d7e2b54c2a8ab1c8da8b5f9f59
+- Command exit code: 0, no error
+
+## Concepts
+- cron job scheduling
+- hermes CLI
+- email-inbox-triage
+- task monitoring
+
+## Files
+- `hermes cron`
+
+_Importance: 2 · Confidence: 1_

@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: file_edit
+title: Add checksKey property to Route struct
+description: KeyCheck.swift via patch tool
 resource: agentmemory://observation/obs_mxw0zupn_bdf4502c61ee
-tags: ["observation"]
+tags: ["Swift struct property", "route configuration", "key check validation", "file_edit"]
 timestamp: 2026-12-20T15:53:37.595943+00:00
 source: agentmemory
 session_id: local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab
 importance: 5
-confidence: 0.3
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":692,"error_message":null,"is_error":false,"status":"ok","task_id":"local-825348b6fe7cdf62be36da7acdc1a1dc748afa4617f1f1e623206acf50584eab","tool_call_id":"call_a40dfaf94b15","tool_input":{"new_string":"    struct Route {\n        let vendor: String\n        let base: String\n        let path: String\n        let headers: (String) -> [String: String]\n        /// False when a 200 fr…
+The patch tool added a new `checksKey` Boolean property with a default value of `true` to the `Route` struct in KeyCheck.swift, including a doc comment clarifying when it should be set to false. The edit was applied successfully with no errors, modifying exactly one file.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Added `var checksKey: Bool = true` to the `Route` struct in /Users/davec/Work/freefall/app/Sources/FreefallCore/KeyCheck.swift
+- Documentation comment explains checksKey is false when a 200 from `path` would not prove the key (public list, key only read by billed Kilo Code request)
+- Patch succeeded with no errors; lint status skipped (no linter for .swift files)
+- Duration: 692ms
+
+## Concepts
+- Swift struct property
+- route configuration
+- key check validation
+
+## Files
+- `/Users/davec/Work/freefall/app/Sources/FreefallCore/KeyCheck.swift`
+
+_Importance: 5 · Confidence: 1_

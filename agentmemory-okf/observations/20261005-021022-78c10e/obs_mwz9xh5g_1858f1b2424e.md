@@ -1,17 +1,32 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: Terminal executed sleep 30 command successfully
+description: Command completed within 35s timeout
 resource: agentmemory://observation/obs_mwz9xh5g_1858f1b2424e
-tags: ["observation"]
+tags: ["terminal command execution", "sleep command", "command timeout", "commandrun"]
 timestamp: 2026-11-27T17:47:19.444022+00:00
 source: agentmemory
 session_id: 20261005_021022_78c10e
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":30331,"error_message":null,"is_error":false,"status":"ok","task_id":"20261005_021022_78c10e","tool_call_id":"call-d39731c0-68a0-4d9a-bbd6-c6525924aa7f","tool_input":{"command":"sleep 30","timeout":35},"tool_name":"terminal","tool_output":"{\"output\": \"\", \"exit_code\": 0, \"error\": null}","turn_id":"20261005_021022_78c10e:20261005_021022_78c10e:a6473622"}
+A terminal command `sleep 30` was executed with a 35-second timeout. The command completed successfully after approximately 30.3 seconds with exit code 0 and no output, confirming the sleep command finished without errors.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command: sleep 30
+- Duration: 30331 ms
+- Exit code: 0
+- Timeout: 35 seconds
+- Tool name: terminal
+- Status: ok
+- Task ID: 20261005_021022_78c10e
+- Tool call ID: call-d39731c0-68a0-4d9a-bbd6-c6525924aa7f
+
+## Concepts
+- terminal command execution
+- sleep command
+- command timeout
+
+_Importance: 2 · Confidence: 1_

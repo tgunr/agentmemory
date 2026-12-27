@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: LLM provider-agnostic
+title: LLM provider agnostic
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-20T22:49:27.618Z
+timestamp: 2026-12-23T08:49:41.814Z
 source: agentmemory
-graph_id: gn_mxwfum9x_d6580dd9386c
+graph_id: gn_mxzw68c6_928aed1c62ef
 ---
 # Node
 

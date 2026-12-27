@@ -1,16 +1,12 @@
 ---
 type: GraphConcept
-title: amazon-orders
+title: Amazon orders
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-20T13:49:57.409Z
+timestamp: 2026-12-25T12:25:33.978Z
 source: agentmemory
-graph_id: gn_mxvwkt9e_aa317c4d4bf7
+graph_id: gn_my2yrjmi_5e486f21b5be
 ---
 # Node
 
 - **Type:** concept
-
-## Properties
-- `role`: entry point
-- `skill`: amazon-access

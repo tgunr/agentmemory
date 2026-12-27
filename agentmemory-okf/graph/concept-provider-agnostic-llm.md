@@ -3,7 +3,7 @@ type: GraphConcept
 title: provider-agnostic LLM
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-15T19:54:09.520Z
+timestamp: 2026-12-23T19:29:33.663Z
 source: agentmemory
 graph_id: gn_mxp4dx4i_e2eef07de3e2
 ---

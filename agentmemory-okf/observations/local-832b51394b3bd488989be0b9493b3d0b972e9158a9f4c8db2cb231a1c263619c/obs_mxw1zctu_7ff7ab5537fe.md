@@ -1,17 +1,29 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: hermes chat --help output
+description: Ran hermes chat help to inspect available CLI options
 resource: agentmemory://observation/obs_mxw1zctu_7ff7ab5537fe
-tags: ["observation"]
+tags: ["hermes CLI", "chat command options", "commandrun"]
 timestamp: 2026-12-20T16:21:14.034634+00:00
 source: agentmemory
 session_id: local-832b51394b3bd488989be0b9493b3d0b972e9158a9f4c8db2cb231a1c263619c
-importance: 5
-confidence: 0.3
+importance: 2
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":1847,"error_message":null,"is_error":false,"status":"ok","task_id":"a6e7c928-02a0-49ff-99ff-3c796c031d9d","tool_call_id":"call-eb0be662-48b2-48ea-85e3-a94725a49bd7","tool_input":{"command":"cd /home/davec/.hermes/hermes-agent && .hermes/bin/hermes chat --help 2>&1 | head -40"},"tool_name":"terminal","tool_output":"{\"output\": \"usage: hermes chat [-h] [-q QUERY | --query-file PATH…
+Inspected the hermes chat CLI help to understand available flags and options. The command completed successfully and printed the full usage text including query, model, toolset, reasoning, session, and mode options.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command exited successfully (exit_code 0) in 1847ms
+- hermes chat supports -q/--query, --query-file, --oneshot, --image, -m/--model, -t/--toolsets, --reasoning, -s/--skills, --provider, --base-url, --api-key, -v, -Q, --format {text,stream-json}, --resume, --no-restore-cwd, --in DIR, --continue, --create-if-missing, --worktree, --accept-hooks, --checkpoints, --max-turns, --run-budget, --yolo, --pass-session-id, --ignore-user-config, --ignore-rules, --safe-mode, --source, --tui, --native, --cli, --dev
+- Binary invoked from /home/davec/.hermes/hermes-agent/.hermes/bin/hermes
+
+## Concepts
+- hermes CLI
+- chat command options
+
+## Files
+- `/home/davec/.hermes/hermes-agent/.hermes/bin/hermes`
+
+_Importance: 2 · Confidence: 1_

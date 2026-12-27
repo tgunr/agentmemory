@@ -3,7 +3,7 @@ type: GraphConcept
 title: webapp
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:42:19.355Z
+timestamp: 2026-12-23T08:50:42.011Z
 source: agentmemory
 graph_id: gn_mwtyzrdn_1b79419440bb
 ---

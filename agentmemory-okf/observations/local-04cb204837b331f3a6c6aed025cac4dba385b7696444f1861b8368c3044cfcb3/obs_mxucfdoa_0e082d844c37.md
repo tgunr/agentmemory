@@ -1,17 +1,28 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: Error
+title: web_extract failed: Brave Search backend is search-only
+description: Attempted to extract two PopClip dev documentation URLs
 resource: agentmemory://observation/obs_mxucfdoa_0e082d844c37
-tags: ["observation"]
+tags: ["web extraction backend limitation", "PopClip JavaScript actions", "error"]
 timestamp: 2026-12-19T11:38:05.434152+00:00
 source: agentmemory
 session_id: local-04cb204837b331f3a6c6aed025cac4dba385b7696444f1861b8368c3044cfcb3
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":27,"error_message":"Brave Search (Free) is a search-only backend and cannot extract URL content. Set web.extract_backend to firecrawl, tavily, keenable, exa, or parallel.","is_error":true,"status":"error","task_id":"f52d0758-1a55-42b6-b0c8-c774d9f69415","tool_call_id":"call_35c5de100e68f5f32190d8d5","tool_input":{"urls":["https://www.popclip.app/dev/js-environment","https://www.pop…
+The agent attempted to extract content from two PopClip developer documentation pages (js-environment and js-actions) but the configured web backend (Brave Search Free) only supports search, not content extraction. To retrieve these pages, the extract backend must be switched to one that supports URL extraction such as firecrawl, tavily, keenable, exa, or parallel.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Tool: web_extract
+- URLs attempted: https://www.popclip.app/dev/js-environment and https://www.popclip.app/dev/js-actions
+- Error: Brave Search (Free) is a search-only backend and cannot extract URL content
+- Resolution: Set web.extract_backend to firecrawl, tavily, keenable, exa, or parallel
+- Duration: 27ms
+
+## Concepts
+- web extraction backend limitation
+- PopClip JavaScript actions
+
+_Importance: 4 · Confidence: 1_

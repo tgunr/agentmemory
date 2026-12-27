@@ -1,17 +1,31 @@
 ---
-type: Observation
-title: post_tool_call
-description: 
+type: CommandRun
+title: grep finds workerEnvironment in src/cli.ts
+description: Searched agentmemory CLI source for workerEnvironment references
 resource: agentmemory://observation/obs_mxugy6vj_9f58ab5b5550
-tags: ["observation"]
+tags: ["grep source code search", "workerEnvironment configuration", "commandrun"]
 timestamp: 2026-12-19T13:44:41.551876+00:00
 source: agentmemory
 session_id: local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b
-importance: 5
-confidence: 0.3
+importance: 4
+confidence: 1
 ---
 # Summary
 
-{"duration_ms":138,"error_message":null,"is_error":false,"status":"ok","task_id":"local-fd9d47451b3d7b443d8adefb63913d1101c9989200abdc9a7dd578c0126c959b","tool_call_id":"call_6bc6f8a4a167abf04097a4d4","tool_input":{"command":"cd /opt/mcp/agentmemory && grep -rn 'workerEnvironment' src/cli/index.ts src/cli/main.ts src/cli/start.ts 2>/dev/null | head; grep -rln 'workerEnvironment:' src/ | head"},"t…
+A terminal grep command searched the agentmemory source tree for workerEnvironment references. The search located src/cli.ts as the file containing workerEnvironment:, confirming where this configuration is defined or used in the CLI codebase.
 
-_Importance: 5 · Confidence: 0.3_
+## Facts
+- Command ran in /opt/mcp/agentmemory directory
+- Searched for 'workerEnvironment' in src/cli/index.ts, src/cli/main.ts, src/cli/start.ts
+- Searched all src/ for 'workerEnvironment:' pattern
+- Result: src/cli.ts contains 'workerEnvironment:'
+- Exit code 0, no error
+
+## Concepts
+- grep source code search
+- workerEnvironment configuration
+
+## Files
+- `/opt/mcp/agentmemory/src/cli.ts`
+
+_Importance: 4 · Confidence: 1_

@@ -1,11 +1,11 @@
 ---
 type: GraphFile
-title: /beta/design
+title: beta/design
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-11-24T00:42:47.528Z
+timestamp: 2026-12-23T11:29:32.678Z
 source: agentmemory
-graph_id: gn_mwtz0d48_93f69c10417a
+graph_id: gn_my01vsp4_6920459979c6
 ---
 # Node
 

@@ -3,7 +3,7 @@ type: GraphFile
 title: /home/davec/.hermes/scripts/consolidate_conversations.py
 description: AgentMemory graph node (file)
 tags: ["file"]
-timestamp: 2026-12-20T11:50:20.283Z
+timestamp: 2026-12-25T08:53:25.958Z
 source: agentmemory
 graph_id: gn_mxvsazcr_1ced666c2731
 ---
@@ -12,4 +12,5 @@ graph_id: gn_mxvsazcr_1ced666c2731
 - **Type:** file
 
 ## Properties
-- `description`: Hermes script for consolidating conversations
+- `description`: Python script referenced in nightly workflow
+- `role`: Conversation consolidation script

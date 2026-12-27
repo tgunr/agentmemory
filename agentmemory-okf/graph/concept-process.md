@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: process
+title: Process()
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:13.253Z
+timestamp: 2026-12-22T15:50:36.647Z
 source: agentmemory
-graph_id: gn_mwtz279h_b6905571eb67
+graph_id: gn_mxyvrofh_6897346c0ded
 ---
 # Node
 
