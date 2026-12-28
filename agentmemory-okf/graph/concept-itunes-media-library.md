@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: iTunes Media library
+title: iTunes media library
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-25T22:25:23.464Z
+timestamp: 2026-12-27T17:25:04.291Z
 source: agentmemory
-graph_id: gn_my3k6xag_d107ca666a98
+graph_id: gn_my64cexw_3afd27b3ed14
 ---
 # Node
 

@@ -19,8 +19,8 @@ session_id: local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5e
 
 ## Observations
 
-* [Search for AGENTMEMORY_AUTO_COMPRESS across ~/.hermes](observations/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2/obs_mwupg18r_4b547bb74012.md)
 * [Search for AUTO_COMPRESS references in ~/.hermes](observations/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2/obs_mwupg18r_5e3615146352.md)
+* [Search for AGENTMEMORY_AUTO_COMPRESS across ~/.hermes](observations/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2/obs_mwupg18r_4b547bb74012.md)
 * [Checked AGENTMEMORY_AUTO_COMPRESS setting in ~/.agentmemory/.env](observations/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2/obs_mwupgh11_835c12541785.md)
 * [Disable automatic memory compression in agentmemory config](observations/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2/obs_mwupgtxb_20e2e178224d.md)
 * [Checked agentmemory environment configuration](observations/local-b14ba7ef814b8479d5b8238fd79d83c845bb8ed4dbd93bc10e60a97cbfbd5ea2/obs_mwuprxi1_5a865b7d31e6.md)

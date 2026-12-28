@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_my6s3pd9_ed2b39e88a82
+tags: ["observation"]
+timestamp: 2026-12-28T04:30:08.685709+00:00
+source: agentmemory
+session_id: local-e908e5134cc902d049542d4f5eda1ccd99e5ad3da41f0886c27af6d40091408a
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":2064,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:74742b3681514410a0fc6ee17f2b321f","tool_call_id":"call_7181ad719462b0e2fa86a3a0","tool_input":{"command":"/opt/homebrew/bin/himalaya --version; echo \"---\"; /opt/homebrew/bin/himalaya envelope list --account default --page-size 20 2>&1 | head -40","timeout":120},"tool_name":"terminal","tool_outpu…
+
+_Importance: 5 · Confidence: 0.3_

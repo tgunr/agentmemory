@@ -3,7 +3,7 @@ type: GraphConcept
 title: email retrieval
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-27T06:25:05.850Z
+timestamp: 2026-12-27T10:25:05.125Z
 source: agentmemory
 graph_id: gn_mxxov00z_4636d9745905
 ---

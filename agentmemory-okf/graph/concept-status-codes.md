@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: status_codes
+title: status codes
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-11-24T00:44:17.467Z
+timestamp: 2026-12-27T17:25:04.291Z
 source: agentmemory
-graph_id: gn_mwtz2aij_316a8476d5e1
+graph_id: gn_my64cexz_d301b9aaf318
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Persistent ID
+title: persistent ID
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-25T13:25:25.158Z
+timestamp: 2026-12-27T17:25:04.291Z
 source: agentmemory
-graph_id: gn_my30will_3dd913cf58f7
+graph_id: gn_my64cexz_a1035e10d75e
 ---
 # Node
 

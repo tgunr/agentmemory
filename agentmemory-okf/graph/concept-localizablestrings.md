@@ -1,0 +1,12 @@
+---
+type: GraphConcept
+title: Localizable.strings
+description: AgentMemory graph node (concept)
+tags: ["concept"]
+timestamp: 2026-12-27T17:25:04.291Z
+source: agentmemory
+graph_id: gn_my64cexz_e88aa64be902
+---
+# Node
+
+- **Type:** concept

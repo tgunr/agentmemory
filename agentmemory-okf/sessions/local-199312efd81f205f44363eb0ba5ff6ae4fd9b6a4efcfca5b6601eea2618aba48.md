@@ -3,7 +3,7 @@ type: Session
 title: Session local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48
 description: AgentMemory session (21 observations)
 resource: agentmemory://session/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-26T13:30:50.411Z
 source: agentmemory
 session_id: local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48
@@ -12,7 +12,7 @@ session_id: local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 21
 - **Started:** 2026-12-26T13:30:08.227Z
 - **Updated:** 2026-12-26T13:30:50.411Z
@@ -36,7 +36,7 @@ session_id: local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba
 * [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gj6sk_2b004602ffd4.md)
 * [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gj6sk_0574bc4486c3.md)
 * [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gj71n_5772200ae63a.md)
-* [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gj8f6_a1169f7b80e5.md)
 * [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gj8f6_4f11d4ea8aba.md)
-* [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gjc6t_e2bd7faf6f99.md)
+* [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gj8f6_a1169f7b80e5.md)
 * [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gjc6t_e1122195eef6.md)
+* [post_tool_call](observations/local-199312efd81f205f44363eb0ba5ff6ae4fd9b6a4efcfca5b6601eea2618aba48/obs_my4gjc6t_e2bd7faf6f99.md)

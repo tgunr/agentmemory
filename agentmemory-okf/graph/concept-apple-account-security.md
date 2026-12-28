@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: Apple Account security
+title: Apple account security
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-27T08:25:03.386Z
+timestamp: 2026-12-27T11:25:04.013Z
 source: agentmemory
-graph_id: gn_my5iwsre_cb5c2df09abc
+graph_id: gn_my5rhg25_72c09987fdce
 ---
 # Node
 

@@ -3,7 +3,7 @@ type: GraphConcept
 title: GitHub PR review requirements
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-27T06:25:03.465Z
+timestamp: 2026-12-27T11:25:04.256Z
 source: agentmemory
 graph_id: gn_my5grmqx_3789dbe89376
 ---

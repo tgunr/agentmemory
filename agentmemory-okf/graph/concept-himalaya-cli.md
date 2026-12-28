@@ -3,7 +3,7 @@ type: GraphConcept
 title: himalaya CLI
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-27T09:25:28.880Z
+timestamp: 2026-12-27T11:25:04.256Z
 source: agentmemory
 graph_id: gn_mx8y5rzn_7900e75cde72
 ---

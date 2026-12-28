@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: iCloud status
+title: iCloud Status
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-25T13:25:25.158Z
+timestamp: 2026-12-27T17:25:04.291Z
 source: agentmemory
-graph_id: gn_my30wilj_d5a94c8c00ee
+graph_id: gn_my64cexy_8303109bf052
 ---
 # Node
 

@@ -1,11 +1,11 @@
 ---
 type: GraphConcept
-title: MP3
+title: mp3
 description: AgentMemory graph node (concept)
 tags: ["concept"]
-timestamp: 2026-12-25T14:26:24.678Z
+timestamp: 2026-12-27T17:25:04.291Z
 source: agentmemory
-graph_id: gn_my332yav_f8a96c36af18
+graph_id: gn_my64cexw_1e865c6a9e6c
 ---
 # Node
 

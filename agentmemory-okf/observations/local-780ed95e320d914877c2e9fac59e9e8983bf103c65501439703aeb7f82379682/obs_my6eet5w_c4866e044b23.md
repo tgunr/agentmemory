@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_my6eet5w_c4866e044b23
+tags: ["observation"]
+timestamp: 2026-12-27T22:06:52.196456+00:00
+source: agentmemory
+session_id: local-780ed95e320d914877c2e9fac59e9e8983bf103c65501439703aeb7f82379682
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":16919,"error_message":null,"is_error":false,"status":"ok","task_id":"3d35d9aa-a945-4eb2-ae21-1bc1a1fd1d4b","tool_call_id":"call_5ccda03f6d3a19ef82829b12","tool_input":{"image_url":"/tmp/kh/left_tools.jpg","question":"This is a crop of the photo region x=300..2500, y=1100..3600 of the original. Describe each tool from left to right: what is it, where does its top tip and bottom hand…
+
+_Importance: 5 · Confidence: 0.3_
