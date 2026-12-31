@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_my9chrni_847853dea6ff
+tags: ["observation"]
+timestamp: 2026-12-29T23:36:29.502275+00:00
+source: agentmemory
+session_id: local-88fb25c32277486bdb1bd7927600d1c09015661df740ef0ae42e4713c3adde0b
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":2145,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:451ecfe64d8e4b3c881f8367008cd22b","tool_call_id":"call_fe2081dc209f05f560b2ce56","tool_input":{"command":"/opt/homebrew/bin/himalaya mailbox list --account default 2>&1 | head -30","timeout":120},"tool_name":"terminal","tool_output":"{\"output\": \"┌──────────────────┬──────────────────┐\\n│ ID   …
+
+_Importance: 5 · Confidence: 0.3_

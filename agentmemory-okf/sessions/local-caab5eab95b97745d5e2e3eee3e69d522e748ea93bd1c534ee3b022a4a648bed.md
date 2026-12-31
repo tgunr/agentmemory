@@ -3,7 +3,7 @@ type: Session
 title: Session local-caab5eab95b97745d5e2e3eee3e69d522e748ea93bd1c534ee3b022a4a648bed
 description: AgentMemory session (154 observations)
 resource: agentmemory://session/local-caab5eab95b97745d5e2e3eee3e69d522e748ea93bd1c534ee3b022a4a648bed
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-28T02:17:55.898Z
 source: agentmemory
 session_id: local-caab5eab95b97745d5e2e3eee3e69d522e748ea93bd1c534ee3b022a4a648bed
@@ -12,7 +12,7 @@ session_id: local-caab5eab95b97745d5e2e3eee3e69d522e748ea93bd1c534ee3b022a4a648b
 
 - **Project:** /home/projects/Personal/KnifeHolder
 - **CWD:** /home/projects/Personal/KnifeHolder
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 154
 - **Started:** 2026-12-28T02:14:01.239Z
 - **Updated:** 2026-12-28T02:17:55.898Z

@@ -3,7 +3,7 @@ type: Session
 title: Session local-e74fc5f31f37d3d00ac7e4ebd9acfd3786bdfb7c0971d53cd90fef751ae8744e
 description: AgentMemory session (99 observations)
 resource: agentmemory://session/local-e74fc5f31f37d3d00ac7e4ebd9acfd3786bdfb7c0971d53cd90fef751ae8744e
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-27T23:07:46.228Z
 source: agentmemory
 session_id: local-e74fc5f31f37d3d00ac7e4ebd9acfd3786bdfb7c0971d53cd90fef751ae8744e
@@ -12,7 +12,7 @@ session_id: local-e74fc5f31f37d3d00ac7e4ebd9acfd3786bdfb7c0971d53cd90fef751ae874
 
 - **Project:** /home/projects/Develop
 - **CWD:** /home/projects/Develop
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 99
 - **Started:** 2026-12-27T23:07:33.438Z
 - **Updated:** 2026-12-27T23:07:46.228Z

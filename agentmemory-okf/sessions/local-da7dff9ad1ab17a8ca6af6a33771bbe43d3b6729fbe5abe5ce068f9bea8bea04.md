@@ -3,7 +3,7 @@ type: Session
 title: Session local-da7dff9ad1ab17a8ca6af6a33771bbe43d3b6729fbe5abe5ce068f9bea8bea04
 description: AgentMemory session (10 observations)
 resource: agentmemory://session/local-da7dff9ad1ab17a8ca6af6a33771bbe43d3b6729fbe5abe5ce068f9bea8bea04
-tags: ["session", "active"]
+tags: ["session", "abandoned"]
 timestamp: 2026-12-28T05:03:14.004Z
 source: agentmemory
 session_id: local-da7dff9ad1ab17a8ca6af6a33771bbe43d3b6729fbe5abe5ce068f9bea8bea04
@@ -12,7 +12,7 @@ session_id: local-da7dff9ad1ab17a8ca6af6a33771bbe43d3b6729fbe5abe5ce068f9bea8bea
 
 - **Project:** /Users/davec/.hermes
 - **CWD:** /Users/davec/.hermes
-- **Status:** active
+- **Status:** abandoned
 - **Observations:** 10
 - **Started:** 2026-12-28T05:00:09.447Z
 - **Updated:** 2026-12-28T05:03:14.004Z

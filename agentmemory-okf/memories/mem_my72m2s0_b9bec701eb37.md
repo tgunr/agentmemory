@@ -11,7 +11,7 @@ session_id: local-f8ad2f05690189a824717f90d2af66d7c887cad5fe70f79c0309e36231901f
 resource: hermes://session/local-f8ad2f05690
 resource: agentmemory://memory/mem_my72m2s0_b9bec701eb37
 tags: ["okf", "okf-hermes", "hermes", "/Volumes/projects/Personal/KnifeHolder"]
-timestamp: 2026-12-28T09:24:18.876Z
+timestamp: 2026-12-29T09:21:45.601Z
 source: agentmemory
 strength: 7
 ---

@@ -1,0 +1,22 @@
+---
+type: Session
+title: Session evt_2c78c3a1a001w4EDfChRiNnVL6
+description: AgentMemory session (1 observations)
+resource: agentmemory://session/evt_2c78c3a1a001w4EDfChRiNnVL6
+tags: ["session", "active"]
+timestamp: 2026-12-30T15:23:05.661Z
+source: agentmemory
+session_id: evt_2c78c3a1a001w4EDfChRiNnVL6
+---
+# Session
+
+- **Project:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo.core/agent/runtime
+- **CWD:** /Users/davec/Library/Application Support/Kilo Desktop/plugins/kilo.core/agent/runtime
+- **Status:** active
+- **Observations:** 1
+- **Started:** 2026-12-30T15:23:05.631Z
+- **Updated:** 2026-12-30T15:23:05.661Z
+
+## Observations
+
+* [SessionStart](observations/evt-2c78c3a1a001w4edfchrinnvl6/obs_myaab3ue_575baf7892b4.md)

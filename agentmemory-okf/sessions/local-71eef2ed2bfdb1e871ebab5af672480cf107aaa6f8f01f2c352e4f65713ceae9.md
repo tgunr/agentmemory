@@ -1,0 +1,87 @@
+---
+type: Session
+title: Session local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9
+description: AgentMemory session (66 observations)
+resource: agentmemory://session/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9
+tags: ["session", "abandoned"]
+timestamp: 2026-12-28T13:50:04.651Z
+source: agentmemory
+session_id: local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9
+---
+# Session
+
+- **Project:** /home/projects/Personal/KnifeHolder
+- **CWD:** /home/projects/Personal/KnifeHolder
+- **Status:** abandoned
+- **Observations:** 66
+- **Started:** 2026-12-28T13:49:29.335Z
+- **Updated:** 2026-12-28T13:50:04.651Z
+
+## Observations
+
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bio3x_19f2848ca43d.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7biqsc_16bf14bcb05c.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7biutd_5f75b2534a91.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7biv0i_42c264dec90e.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7biz5a_a0af9555683a.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bj147_5e01f05a23db.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bja78_080aef63d3a3.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bjjnv_625f1823e0c6.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bjxsr_feca4a1d0899.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bk8lw_ae0d01b65bdb.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bkc24_4532533cec9d.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bki0j_4342675491a2.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bl0k2_489383c9a50c.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bl59g_6f045f593ed0.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7blf9b_d30aea2a1ae5.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7blu8l_4b41e10204ac.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7blwuv_5946e8d33ba2.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bm1w3_274120233355.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bmujp_581ed541294f.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bnszu_90ff553928f1.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7boi1b_a146d3ba9691.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7boqkq_56200c933f78.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bovk6_51e2eeb5629f.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bp0y2_e95c7a86c602.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bp5c8_aaabcf1b2e96.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7br956_7da67e7ace58.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7brh69_9732f07eef12.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bruu6_b3d96e77f7e1.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bs1hn_80605f67ee2e.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bsanh_56cf1fcde21a.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bshaf_e52db17c46f2.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bsqav_c9976d919404.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bsz8u_88fcaca5df19.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bt5jr_bd373c6253b3.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bthlm_0d17941acd0f.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7btina_1df3050f68b3.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bts5u_710e3c18cdfa.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7btwuv_761461b2d306.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bux8x_f749791ccdfc.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bvak9_c5c45071964f.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bvmk2_6240ad8f5e8b.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bw090_7e4cc4589cc1.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bw9f1_7237aa9a5084.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bxe56_1c183a0681f2.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bxhfd_e4ef061d9799.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7by9m4_0dd0097beeda.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7byi6b_32ed4eee17f3.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bytxp_9e6cc3a86a24.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bz3x5_f4d08f3489ae.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7bzdrk_fbfd582379a5.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c0c92_c9781ecc4499.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c0id3_11e37c18bea3.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c1gts_afe2d60bfe6e.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c1jb0_7d0d2440b5e5.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c1yn4_2f75acb7e453.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c2qmi_67ff65408f26.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c311t_4bc7fbc4935f.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c36q9_7ee1fa565e84.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c36yb_dc3b0dde97a4.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c3774_11e89f5ba57b.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c37fh_03081972d0a5.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c37mx_b32d638899c0.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c3bx9_76782557d59f.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c3gpz_09c1d2239e23.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c3la5_9d2e4b670866.md)
+* [post_tool_call](observations/local-71eef2ed2bfdb1e871ebab5af672480cf107aaa6f8f01f2c352e4f65713ceae9/obs_my7c3s5r_c02dc24a352a.md)
