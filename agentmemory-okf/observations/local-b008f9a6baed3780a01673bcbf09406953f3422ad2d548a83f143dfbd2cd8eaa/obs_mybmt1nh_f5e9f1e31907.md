@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_mybmt1nh_f5e9f1e31907
+tags: ["observation"]
+timestamp: 2026-12-31T14:00:44.189620+00:00
+source: agentmemory
+session_id: local-b008f9a6baed3780a01673bcbf09406953f3422ad2d548a83f143dfbd2cd8eaa
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":3597,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:a9b330e497a5:50b38474950749aea9275792cb4798ec","tool_call_id":"call_495f7ceb1336485983baf86e8de3c8fd","tool_input":{"action":"status"},"tool_name":"manage_connections","tool_output":"{\"connectors\": [{\"connector\": \"gmail\", \"enabled\": true, \"connected\": false, \"connectionStatus\": null, \"statusReason…
+
+_Importance: 5 · Confidence: 0.3_

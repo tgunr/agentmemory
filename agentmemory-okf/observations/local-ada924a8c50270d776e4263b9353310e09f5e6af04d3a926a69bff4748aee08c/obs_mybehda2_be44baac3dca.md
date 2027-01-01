@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_mybehda2_be44baac3dca
+tags: ["observation"]
+timestamp: 2026-12-31T10:07:42.458022+00:00
+source: agentmemory
+session_id: local-ada924a8c50270d776e4263b9353310e09f5e6af04d3a926a69bff4748aee08c
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":1029,"error_message":null,"is_error":false,"status":"ok","task_id":"59013dc3-bcd3-4c1e-8adf-932ac11d05aa","tool_call_id":"call_987267128020","tool_input":{"command":"ssh mini.local 'cd ~/shortcuts-build && echo \"=== remote_test.sh ===\"; cat remote_test.sh; echo; echo \"=== bisect.py ===\"; cat bisect.py; echo \"=== add_root_ordering.py ===\"; cat add_root_ordering.py'"},"tool_nam…
+
+_Importance: 5 · Confidence: 0.3_
