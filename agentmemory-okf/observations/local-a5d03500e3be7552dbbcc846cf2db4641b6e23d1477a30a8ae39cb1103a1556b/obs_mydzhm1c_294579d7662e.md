@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_mydzhm1c_294579d7662e
+tags: ["observation"]
+timestamp: 2027-01-02T05:31:18.096046+00:00
+source: agentmemory
+session_id: local-a5d03500e3be7552dbbcc846cf2db4641b6e23d1477a30a8ae39cb1103a1556b
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":117,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:815daeca096441859f7a957155c22f68","tool_call_id":"call_20c81b7107e80be8b0bf9738","tool_input":{"file_glob":"*.py","limit":30,"path":"/Users/davec/.hermes/cache/scratch/triage","pattern":"classif"},"tool_name":"search_files","tool_output":"{\"total_count\": 31, \"matches_format\": \"path-grouped: ea…
+
+_Importance: 5 · Confidence: 0.3_

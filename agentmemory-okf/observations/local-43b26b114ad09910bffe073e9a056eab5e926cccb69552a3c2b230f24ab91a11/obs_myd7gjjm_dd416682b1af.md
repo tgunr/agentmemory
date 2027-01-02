@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_myd7gjjm_dd416682b1af
+tags: ["observation"]
+timestamp: 2027-01-01T16:26:38.962936+00:00
+source: agentmemory
+session_id: local-43b26b114ad09910bffe073e9a056eab5e926cccb69552a3c2b230f24ab91a11
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":176,"error_message":null,"is_error":false,"status":"ok","task_id":"8a44bde1-c5d4-40db-be06-37f201e33c1d","tool_call_id":"chatcmpl-tool-551b281202804447afa7df30b5f378de","tool_input":{"content":"<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE plist PUBLIC \"-//Apple//DTD PLIST 1.0//EN\" \"http://www.apple.com/DTDs/PropertyList-1.0.dtd\">\n<plist version=\"1.0\">\n<dict>\n\t<ke…
+
+_Importance: 5 · Confidence: 0.3_

@@ -18,7 +18,7 @@ resource: abacus://conversation/1066da0ece
 - **Proje
 resource: agentmemory://memory/mem_mti8qakf_0662140aa97b
 tags: ["okf", "okf-abacus", "abacus", "abacus://conversation/1066da0ece"]
-timestamp: 2026-09-01T05:42:32.586Z
+timestamp: 2027-01-01T14:52:43.305Z
 source: agentmemory
 strength: 7
 ---

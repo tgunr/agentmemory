@@ -18,7 +18,7 @@ resource: abacus://conversation/92280b397
 - **Project:** AI Vaul
 resource: agentmemory://memory/mem_mti8sl31_7c285c30b14f
 tags: ["okf", "okf-abacus", "abacus", "abacus://conversation/92280b397"]
-timestamp: 2026-09-01T05:44:19.527Z
+timestamp: 2027-01-01T14:26:20.880Z
 source: agentmemory
 strength: 7
 ---

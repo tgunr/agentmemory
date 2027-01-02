@@ -1,0 +1,17 @@
+---
+type: Observation
+title: post_tool_call
+description: 
+resource: agentmemory://observation/obs_myd2at9b_b635f16fbcbe
+tags: ["observation"]
+timestamp: 2027-01-01T14:02:13.535258+00:00
+source: agentmemory
+session_id: local-cb4a0c61ab7c915e56a2f9543d758c0601f1b3074bc75dfaee4df5d3130dbe8a
+importance: 5
+confidence: 0.3
+---
+# Summary
+
+{"duration_ms":6,"error_message":null,"is_error":false,"status":"ok","task_id":"cron:4146a8cc1cca:2efc06e323434305894657b3b23ed07b","tool_call_id":"call_0bd8f8bcbae8","tool_input":{"path":"/Users/davec/.hermes/cache/scratch/update_triage_state.py"},"tool_name":"read_file","tool_output":"{\"content\": \"1|import json, datetime\\n2|\\n3|p = \\\"/Users/davec/.hermes/cron/email-inbox-triage.state.jso…
+
+_Importance: 5 · Confidence: 0.3_

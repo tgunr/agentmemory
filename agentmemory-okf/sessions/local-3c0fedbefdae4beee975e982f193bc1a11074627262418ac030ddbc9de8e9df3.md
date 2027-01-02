@@ -1,0 +1,61 @@
+---
+type: Session
+title: Session local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3
+description: AgentMemory session (40 observations)
+resource: agentmemory://session/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3
+tags: ["session", "active"]
+timestamp: 2027-01-01T17:28:04.563Z
+source: agentmemory
+session_id: local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3
+---
+# Session
+
+- **Project:** /Users/davec/.hermes/kanban/workspaces/t_b22ea138
+- **CWD:** /Users/davec/.hermes/kanban/workspaces/t_b22ea138
+- **Status:** active
+- **Observations:** 40
+- **Started:** 2027-01-01T17:28:04.337Z
+- **Updated:** 2027-01-01T17:28:04.563Z
+
+## Observations
+
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd8zo2a_44221edf2842.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd8zqex_c13cdff540d0.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd8zqwm_5e0d711c34c1.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd8zr4h_983ed442f391.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd8zyr3_502edf70f567.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd8zywv_4a0e6dd46107.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd909r0_701ac181ab13.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd909vh_ed7b65f4aec4.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd90ejp_d83e857fbfcd.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd90i25_e7824f2a80ca.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd90pob_3c86ad6daa55.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd90swl_9bab89ad9016.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd90vje_ff966c254c16.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd92w3c_12539a47b549.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd92yyf_4c3199370f58.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd931ef_6eb180048bc5.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd933gm_6416609f0724.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98adl_e81958479fcb.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98drn_38078b11222f.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98fpa_6b39d560b977.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98hz7_7173de6d3fb0.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98jck_8c2f43ed2baa.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98n6w_0f99b2dee784.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98sc7_837bde4dc07d.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd98zj6_96a628a6c38d.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd996us_1ce2362dc37c.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd99c4y_dc7a1c612d14.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd99evc_8b433c89917a.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd99kbz_388ba332cd3a.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd99nlq_942e8d81bb5f.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd99r41_2eba5c261e9e.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd99w9d_f4a51d8462c2.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9a3fy_84e4dfbfcaed.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9a6wl_2cace04050bf.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9aajl_cbc2faac6d9a.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9hwm5_475048ea8505.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9hzrd_bada254360ea.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9i4n0_53459be54695.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9i6hu_879893a23ecc.md)
+* [post_tool_call](observations/local-3c0fedbefdae4beee975e982f193bc1a11074627262418ac030ddbc9de8e9df3/obs_myd9nj7v_0cf071fd7a7f.md)
